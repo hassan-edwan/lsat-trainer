@@ -1,12 +1,16 @@
 """Assemble verified interest passages into RC sections for public/samples/reading-through-ideas.json.
 
-Usage: python3 scripts/build-ideas.py <scratch dir with writer JSON files> <last verified passage number>
-Passages int-p1..int-pN are grouped four to a section in id order and three sections to a test, so test
-and section ids stay stable as later batches are added.
+Usage: python3 scripts/build-ideas.py <scratch dir with writer JSON files> <ranges, e.g. 1-116,135-146>
+Passages are grouped four to a section in the order the ranges list them, and three sections to a test.
+Append new ranges at the end (never insert earlier) so existing test and section ids stay stable.
 """
 import glob, json, sys
 
-src, last = sys.argv[1], int(sys.argv[2])
+src = sys.argv[1]
+order = []
+for part in sys.argv[2].split(','):
+    a, _, b = part.partition('-')
+    order += list(range(int(a), int(b or a) + 1))
 P, Q = {}, {}
 for f in glob.glob(f'{src}/*.json'):
     try:
@@ -20,7 +24,10 @@ for f in glob.glob(f'{src}/*.json'):
     for q in d['questions']:
         Q.setdefault(q['passageId'], []).append(q)
 
-ids = [f'int-p{i}' for i in range(1, last + 1) if f'int-p{i}' in P]
+missing = [i for i in order if f'int-p{i}' not in P]
+if missing:
+    sys.exit(f'missing passages: {missing}')
+ids = [f'int-p{i}' for i in order]
 sections = []
 for si in range(0, len(ids), 4):
     chunk = ids[si:si + 4]
