@@ -15,7 +15,7 @@ const TIPS = [
 ];
 
 export default function Stamina() {
-  const { allTests, sessions, attempts, index, saveSession, finishSession } = useStore();
+  const { tests, allTests, sessions, attempts, index, saveSession, finishSession } = useStore();
   const history = useMemo(() => staminaHistory(sessions, attempts, index), [sessions, attempts, index]);
   const ladder = useMemo(() => ladderStatus(history), [history]);
   const supply = useMemo(() => staminaSupply(allTests, attempts, sessions), [allTests, attempts, sessions]);
