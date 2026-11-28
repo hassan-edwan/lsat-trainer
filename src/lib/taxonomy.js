@@ -246,6 +246,7 @@ export const INTERESTS = {
   'palestine-history': 'Ottoman & Mandate Palestine',
   science: 'Science & the history of science',
   arts: 'Art, architecture & music',
+  kahf: 'From Kahf Magazine',
 };
 
 export const CATEGORY_GROUPS = [
