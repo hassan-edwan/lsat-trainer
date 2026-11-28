@@ -10,3 +10,4 @@ private/
 # Your progress, saved locally by the dev server. Personal: never committed.
 data/*
 !data/README.md
+progress-summary.json
