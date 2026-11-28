@@ -55,7 +55,7 @@ export default function Stats() {
   if (!attempts.length) {
     return (
       <div className="stack">
-        <PageHeader eyebrow="Review" title="Progress" subtitle="Your accuracy by question type and category, so you know exactly what to work on." />
+        <PageHeader title="Stats" subtitle="Your accuracy by question type and category, so you know exactly what to work on." />
         <section className="card empty-state"><div className="empty-icon">📊</div>Finish a test or drill and your stats will show up here.</section>
       </div>
     );
@@ -63,7 +63,7 @@ export default function Stats() {
 
   return (
     <div className="stack">
-      <PageHeader eyebrow="Review" title="Progress" subtitle="Your accuracy by question type and category, weakest first. Every row has a drill button." />
+      <PageHeader title="Stats" subtitle="Your accuracy by question type and category, weakest first. Every row has a drill button." />
       <section className="card">
         <h2>Overview</h2>
         <div className="stat-row">

@@ -40,7 +40,6 @@ export default function Home() {
   return (
     <div className="stack">
       <PageHeader
-        eyebrow="Practice"
         title="Practice tests"
         subtitle="Full tests under real conditions: 35-minute sections, a break after section 2, then blind review. Take one a week to track your score."
         actions={<a className="button" href="#/import">Import a test</a>}

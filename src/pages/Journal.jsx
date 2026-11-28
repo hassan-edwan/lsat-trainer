@@ -178,7 +178,6 @@ export default function Journal() {
   return (
     <div className="stack">
       <PageHeader
-        eyebrow="Review"
         title="Mistake journal"
         subtitle="Every question you got wrong after blind review lands here. Write down how you were thinking, then review on schedule until it's mastered."
         actions={(

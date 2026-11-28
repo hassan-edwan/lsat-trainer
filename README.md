@@ -7,6 +7,11 @@ It runs entirely in your browser. There's no account and no server, and your dat
 
 ## Features
 
+- **Four places to go:** *Today* (your daily plan), *Practice* (tabs for Drills, Tests and Stamina), *Progress*
+  (tabs for Skills, Stats and your Mistakes journal) and *Settings* (tabs for Settings and Import). On a phone these
+  are the four buttons along the bottom. Below, "the Drills page" means Practice → Drills, "the Progress page" means
+  Progress → Stats, and so on.
+
 - **Today page with a daily plan:** a goal ring for the day, and a short queue built from your history: mistakes
   due for spaced review, a drill on your current weakest category, a stretch set of level-5 questions, and one
   bigger task (the diagnostic, journal write-ups, or a weekly full test). One **Start next** button, plus a

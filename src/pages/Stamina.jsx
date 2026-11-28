@@ -42,7 +42,6 @@ export default function Stamina() {
   return (
     <div className="stack">
       <PageHeader
-        eyebrow="Practice"
         title="Stamina"
         subtitle="Test day is four 35-minute sections and a 10-minute break. Build up to it one level at a time, and watch how much your accuracy fades late in a long sitting."
       />

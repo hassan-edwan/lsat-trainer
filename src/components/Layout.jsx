@@ -1,40 +1,64 @@
-import { useState } from 'react';
-import {
-  BarChart3, BookOpen, Dumbbell, Ellipsis, Hourglass, NotebookPen, Settings as SettingsIcon, Stethoscope, Sun, Upload,
-} from 'lucide-react';
+import { BarChart3, BookOpen, Dumbbell, Settings as SettingsIcon, Sun } from 'lucide-react';
 import { useStore } from '../store.jsx';
 import { AchievementToaster, LevelBar } from './ProgressWidgets.jsx';
 
-const PRACTICE = [
-  { path: '/', label: 'Today', icon: Sun, hint: 'Your daily plan' },
-  { path: '/drill', label: 'Drills', icon: Dumbbell, hint: 'Practice by type or weakness' },
-  { path: '/diagnostic', label: 'Skills', icon: Stethoscope, hint: 'Diagnostic, predicted score, mastery path' },
-  { path: '/stamina', label: 'Stamina', icon: Hourglass, hint: 'Build up to test length' },
-  { path: '/library', label: 'Practice tests', icon: BookOpen, hint: 'Full timed tests' },
-];
-const REVIEW = [
-  { path: '/journal', label: 'Mistake journal', icon: NotebookPen, hint: 'Review and learn from misses' },
-  { path: '/stats', label: 'Progress', icon: BarChart3, hint: 'Accuracy by type and category' },
-];
-const FOOT = [
-  { path: '/import', label: 'Import tests', icon: Upload },
-  { path: '/settings', label: 'Settings', icon: SettingsIcon },
+// Four destinations. Each groups related pages, shown as tabs across the top of the page, so the
+// sidebar (and the phone's tab bar) stays short and every page is one tap from where you'd look for it.
+const DESTINATIONS = [
+  { id: 'today', label: 'Today', icon: Sun, hint: 'Your daily plan', tabs: [{ path: '/', label: 'Today' }] },
+  {
+    id: 'practice', label: 'Practice', icon: Dumbbell, hint: 'Drills, full tests and stamina',
+    tabs: [
+      { path: '/drill', label: 'Drills' },
+      { path: '/library', label: 'Tests', also: ['test'] },
+      { path: '/stamina', label: 'Stamina' },
+    ],
+  },
+  {
+    id: 'progress', label: 'Progress', icon: BarChart3, hint: 'Skills, stats and your mistake journal',
+    tabs: [
+      { path: '/diagnostic', label: 'Skills' },
+      { path: '/stats', label: 'Stats' },
+      { path: '/journal', label: 'Mistakes', badge: 'due' },
+    ],
+  },
+  {
+    id: 'settings', label: 'Settings', icon: SettingsIcon, hint: 'Settings, reading interests, import and backups',
+    tabs: [
+      { path: '/settings', label: 'Settings' },
+      { path: '/import', label: 'Import' },
+    ],
+  },
 ];
 
-function isActive(path, section) {
-  if (path === '/') return !section;
-  if (path === '/library') return section === 'library' || section === 'test';
-  return `/${section}` === path;
-}
+const tabActive = (tab, section) => (tab.path === '/' ? !section : tab.path === `/${section}` || (tab.also || []).includes(section));
+const destinationOf = (section) => DESTINATIONS.find((d) => d.tabs.some((t) => tabActive(t, section))) || DESTINATIONS[0];
 
-function NavLink({ item, section, badge }) {
-  const Icon = item.icon;
+function NavLink({ dest, section, badge }) {
+  const Icon = dest.icon;
+  const active = destinationOf(section).id === dest.id;
   return (
-    <a href={`#${item.path}`} className={`nav-link ${isActive(item.path, section) ? 'active' : ''}`} title={item.hint}>
+    <a href={`#${dest.tabs[0].path}`} className={`nav-link ${active ? 'active' : ''}`} title={dest.hint}>
       <Icon size={18} strokeWidth={2} aria-hidden="true" />
-      <span>{item.label}</span>
+      <span>{dest.label}</span>
       {badge ? <span className="count" aria-label={`${badge} due`}>{badge}</span> : null}
     </a>
+  );
+}
+
+/** Tabs across the top of a destination with more than one page. */
+function SubTabs({ section, due }) {
+  const dest = destinationOf(section);
+  if (dest.tabs.length < 2) return null;
+  return (
+    <nav className="subtabs" aria-label={dest.label}>
+      {dest.tabs.map((t) => (
+        <a key={t.path} href={`#${t.path}`} className={tabActive(t, section) ? 'active' : ''} aria-current={tabActive(t, section) ? 'page' : undefined}>
+          {t.label}
+          {t.badge === 'due' && due ? <span className="count">{due}</span> : null}
+        </a>
+      ))}
+    </nav>
   );
 }
 
@@ -66,24 +90,14 @@ export function Brand() {
 
 export default function Layout({ section, children }) {
   const { progress, prefs } = useStore();
-  const [more, setMore] = useState(false);
   const due = progress.due.length;
-  const tabs = [PRACTICE[0], PRACTICE[1], REVIEW[0], REVIEW[1]];
   return (
     <div className="app">
       <aside className="sidebar" aria-label="Main navigation">
         <Brand />
         <ProgressCard />
-        <nav className="nav-group" aria-label="Practice">
-          <div className="nav-label">Practice</div>
-          {PRACTICE.map((it) => <NavLink key={it.path} item={it} section={section} />)}
-        </nav>
-        <nav className="nav-group" aria-label="Review">
-          <div className="nav-label">Review</div>
-          {REVIEW.map((it) => <NavLink key={it.path} item={it} section={section} badge={it.path === '/journal' ? due : 0} />)}
-        </nav>
-        <nav className="sidebar-foot" aria-label="More">
-          {FOOT.map((it) => <NavLink key={it.path} item={it} section={section} />)}
+        <nav className="nav-group" aria-label="Main">
+          {DESTINATIONS.map((d) => <NavLink key={d.id} dest={d} section={section} badge={d.id === 'progress' ? due : 0} />)}
         </nav>
       </aside>
 
@@ -94,32 +108,24 @@ export default function Layout({ section, children }) {
             <span className={`streak-pill ${progress.streak.todayDone ? 'lit' : ''}`}><span className="flame">🔥</span>{progress.streak.current}</span>
           )}
         </header>
-        <main className="page">{children}</main>
+        <main className="page">
+          <SubTabs section={section} due={due} />
+          {children}
+        </main>
       </div>
 
       <nav className="tabbar" aria-label="Main navigation">
-        {tabs.map((it) => {
-          const Icon = it.icon;
+        {DESTINATIONS.map((d) => {
+          const Icon = d.icon;
           return (
-            <a key={it.path} href={`#${it.path}`} className={isActive(it.path, section) ? 'active' : ''}>
+            <a key={d.id} href={`#${d.tabs[0].path}`} className={destinationOf(section).id === d.id ? 'active' : ''}>
               <Icon size={20} aria-hidden="true" />
-              {it.label.split(' ').pop().replace(/^\w/, (c) => c.toUpperCase())}
+              {d.label}
+              {d.id === 'progress' && due ? <span className="tab-dot" aria-label={`${due} due`} /> : null}
             </a>
           );
         })}
-        <a href="#more" onClick={(e) => { e.preventDefault(); setMore(true); }} className={more ? 'active' : ''}>
-          <Ellipsis size={20} aria-hidden="true" />More
-        </a>
       </nav>
-      {more && (
-        <div className="more-sheet" onClick={() => setMore(false)}>
-          <div className="sheet" onClick={(e) => e.stopPropagation()}>
-            {[PRACTICE[2], PRACTICE[3], ...FOOT].map((it) => (
-              <span key={it.path} onClick={() => setMore(false)}><NavLink item={it} section={section} /></span>
-            ))}
-          </div>
-        </div>
-      )}
       <AchievementToaster />
     </div>
   );

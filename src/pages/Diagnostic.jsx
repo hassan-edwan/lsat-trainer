@@ -253,7 +253,6 @@ export default function Diagnostic() {
   return (
     <div className="stack">
       <PageHeader
-        eyebrow="Practice"
         title="Skills"
         subtitle="Find where each skill breaks, see what it means for your score, and train each skill level by level until it's mastered."
       />

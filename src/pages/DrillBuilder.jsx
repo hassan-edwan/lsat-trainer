@@ -108,7 +108,6 @@ export default function DrillBuilder() {
   return (
     <div className="stack">
       <PageHeader
-        eyebrow="Practice"
         title="Drills"
         subtitle="Short, focused sets. Pick how questions are chosen, then set the length and pacing."
       />
