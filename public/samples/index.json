@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "notes": "Adds twelve more Reading Through Ideas sections: modern Arab history from less-told angles (the All-Palestine Government, Jordan and the West Bank, Egypt's Yemen war, the Jordan waters, Palestinians in Kuwait, 1988 disengagement, Syria in Lebanon, Iraq's Jews, petrodollars, the Grand Mosque, Egypt's military economy, QIZs), how Arab states work inside (Lebanon, Syria, Iraq, Jordan, Egypt, Saudi Arabia, Kuwait, Algeria, Tunisia, Sudan, Arab opinion, Al Jazeera), Islamic law (maqasid, the waqf and the trust, the Mecelle, Egypt's Article 2, the mandates, the qadi's register), and Ottoman Palestine and the move to British rule.",
+  "version": 17,
+  "notes": "Completes Reading Through Ideas: 146 passages in 37 sections. The last five sections cover al-Shaybani and Grotius, partition in India and Palestine, the 1924 caliphate, the decline thesis, the Hadrami diaspora, girih tiles, Ibn al-Haytham, Khayyam the mathematician, the maqam, Arabic diglossia, translating the Qur'an, Qabbani after 1967, Habibi, Ibn Fadlan and Ibn Battuta, Islamic finance, brain death in Islamic bioethics, the replication crisis and causal inference.",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",

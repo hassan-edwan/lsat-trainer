@@ -31,8 +31,6 @@ ids = [f'int-p{i}' for i in order]
 sections = []
 for si in range(0, len(ids), 4):
     chunk = ids[si:si + 4]
-    if len(chunk) < 4:
-        break  # wait for a full section
     passages, questions = [], []
     for pid in chunk:
         p = P[pid]
