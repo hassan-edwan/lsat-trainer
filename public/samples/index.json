@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "notes": "Completes Reading Through Ideas: 146 passages in 37 sections. The last five sections cover al-Shaybani and Grotius, partition in India and Palestine, the 1924 caliphate, the decline thesis, the Hadrami diaspora, girih tiles, Ibn al-Haytham, Khayyam the mathematician, the maqam, Arabic diglossia, translating the Qur'an, Qabbani after 1967, Habibi, Ibn Fadlan and Ibn Battuta, Islamic finance, brain death in Islamic bioethics, the replication crisis and causal inference.",
+  "version": 18,
+  "notes": "Adds 16 Reading Through Ideas passages built on essays from Kahf Magazine (kahfmagazine.com): Ortega and Ibn Hazm, Buck-Morss on Hegel and Haiti, Marx in Algiers, the bimaristans, coffee and its critics, Muhammad Asad, recitation and music, Ibn al-'Arabi and Laozi, public squares, Bergson in Mahfouz, the madrasa as barzakh, animals in Islam, Ibn Khaldun and the captive mind, sacred craft, beauty in Qur'anic interpretation, and orality. Each links to its Kahf essay. Pick 'From Kahf Magazine' in Settings to read them first.",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",

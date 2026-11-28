@@ -223,7 +223,8 @@ comparative pair per section. Every section was solved blind by a separate check
   Arab and Palestinian history. Each passage presents real scholars' arguments in their own terms, with short
   quotations checked against the sources, and lists those sources as further reading after you answer. Questions
   are real-test difficulty and each is built on a named RC skill. Every key was confirmed by a blind solver and every
-  passage checked for accuracy. More sections are added as they're verified.
+  passage checked for accuracy. Sixteen passages respond to essays from [Kahf Magazine](https://kahfmagazine.com/), presenting
+  each essay's argument in its author's name, setting it in the scholarly debate, and linking to the essay.
 - **The skill diagnostic** described above.
 - **A full breakdown for every built-in question:** the conclusion and reasoning (or facts, paradox, or task),
   an analysis with the prephrase, and a note on every answer choice, with example arguments for wrong flaw
