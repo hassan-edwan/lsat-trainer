@@ -17,6 +17,22 @@ function scoreText(session, test) {
   return scaled ? `${scaled} → ${scaledBR} (${raw})` : raw;
 }
 
+// The library, grouped so it reads as a few shelves rather than one long wall of cards.
+const LIBRARY_GROUPS = [
+  { id: 'full', title: 'Full practice tests', open: true, desc: 'LR, RC, LR under test-day conditions: 35-minute sections, a break after section 2, then blind review. Take one a week to track your score.' },
+  { id: 'ideas', title: 'Reading Through Ideas', open: true, compact: true, desc: 'Reading sections built from real scholarship on the topics you pick under Reading interests in Settings. Open Sections to take one 35-minute section, or start a whole test of three.' },
+  { id: 'sets', title: 'Practice sets', open: false, desc: 'Targeted sets: flaw patterns, skill builders for the mastery path, and full reading sections.' },
+  { id: 'hard', title: 'Harder than the LSAT', open: false, desc: 'Overdrive: questions written to be harder than the real test. Kept out of automatic drills; missing them barely moves your predicted score.' },
+  { id: 'mine', title: 'Your imported tests', open: true, desc: 'Tests you imported. They stay in your browser.' },
+];
+function groupOf(t) {
+  if (t.purpose === 'overdrive') return 'hard';
+  if (t.id.startsWith('classic-style-test')) return 'full';
+  if (t.id.startsWith('reading-through-ideas')) return 'ideas';
+  if (/^(flaw-pattern-practice|skill-builder|rc-sections)/.test(t.id)) return 'sets';
+  return 'mine';
+}
+
 export default function Home() {
   const { tests, sessions, prefs, installBundle, saveSession, discardSession } = useStore();
   const [busy, setBusy] = useState(false);
@@ -37,11 +53,55 @@ export default function Home() {
   };
 
   const KIND = { LR: 'Logical Reasoning', RC: 'Reading Comp', AR: 'Logic Games' };
+  const card = (t) => {
+    const taken = done.filter((s) => s.kind === 'pt' && s.testId === t.id);
+    const qCount = t.sections.reduce((n, s) => n + s.questions.length, 0);
+    return (
+      <article key={t.id} className="test-card">
+        <div>
+          <h3>{t.name}</h3>
+          <div className="meta" style={{ marginTop: '0.5rem' }}>
+            {Object.entries(t.sections.reduce((acc, s) => ({ ...acc, [s.kind]: (acc[s.kind] || 0) + 1 }), {})).map(([k, n]) => (
+              <span key={k} className="chip">{KIND[k] || k}{n > 1 ? ` ×${n}` : ''}</span>
+            ))}
+          </div>
+        </div>
+        <div className="score">
+          {qCount} questions · {t.sections.length} section{t.sections.length === 1 ? '' : 's'}
+          <br />
+          {taken[0] ? <>Last score: <strong style={{ color: 'var(--text)' }}>{scoreText(taken[0], t)}</strong></> : 'Not taken yet'}
+        </div>
+        <div className="actions">
+          <button className="primary" onClick={() => start(t)}>{taken.length ? 'Retake' : 'Start test'}</button>
+          <a className="button" href={`#/test/${encodeURIComponent(t.id)}`}>Details</a>
+        </div>
+      </article>
+    );
+  };
+
+  // A compact row for a long series: the reading topics it covers, at a glance.
+  const row = (t) => {
+    const taken = done.some((s) => s.kind === 'pt' && s.testId === t.id);
+    const topics = t.sections.flatMap((s) => s.passages.map((p) => p.title)).filter(Boolean);
+    return (
+      <div key={t.id} className="series-row">
+        <div className="series-text">
+          <strong>{t.name}</strong>{taken && <span className="badge">taken</span>}
+          <span className="muted small-text">{topics.join(' · ')}</span>
+        </div>
+        <div className="series-actions">
+          <a className="button small" href={`#/test/${encodeURIComponent(t.id)}`}>Sections</a>
+          <button className="small" onClick={() => start(t)}>Whole test</button>
+        </div>
+      </div>
+    );
+  };
+
   return (
     <div className="stack">
       <PageHeader
-        title="Practice tests"
-        subtitle="Full tests under real conditions: 35-minute sections, a break after section 2, then blind review. Take one a week to track your score."
+        title="Tests"
+        subtitle="Every test and set in one place, grouped by kind. Click a group to open or close it."
         actions={<a className="button" href="#/import">Import a test</a>}
       />
 
@@ -84,35 +144,20 @@ export default function Home() {
         </section>
       )}
 
-      {practiceTests.length > 0 && (
-        <div className="test-grid">
-          {practiceTests.map((t) => {
-            const taken = done.filter((s) => s.kind === 'pt' && s.testId === t.id);
-            const qCount = t.sections.reduce((n, s) => n + s.questions.length, 0);
-            return (
-              <article key={t.id} className="test-card">
-                <div>
-                  <h3>{t.name}{t.purpose === 'overdrive' && <span className="badge warn" title="Written to be harder than the real LSAT. Kept out of automatic drills.">Overdrive</span>}</h3>
-                  <div className="meta" style={{ marginTop: '0.5rem' }}>
-                    {Object.entries(t.sections.reduce((acc, s) => ({ ...acc, [s.kind]: (acc[s.kind] || 0) + 1 }), {})).map(([k, n]) => (
-                      <span key={k} className="chip">{KIND[k] || k}{n > 1 ? ` ×${n}` : ''}</span>
-                    ))}
-                  </div>
-                </div>
-                <div className="score">
-                  {qCount} questions · {t.sections.length} section{t.sections.length === 1 ? '' : 's'}
-                  <br />
-                  {taken[0] ? <>Last score: <strong style={{ color: 'var(--text)' }}>{scoreText(taken[0], t)}</strong></> : 'Not taken yet'}
-                </div>
-                <div className="actions">
-                  <button className="primary" onClick={() => start(t)}>{taken.length ? 'Retake' : 'Start test'}</button>
-                  <a className="button" href={`#/test/${encodeURIComponent(t.id)}`}>Details</a>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      )}
+      {practiceTests.length > 0 && LIBRARY_GROUPS.map((g) => {
+        const list = practiceTests.filter((t) => groupOf(t) === g.id);
+        if (!list.length) return null;
+        return (
+          <details key={g.id} className="library-group" open={g.open}>
+            <summary>
+              <span className="library-title">{g.title}</span>
+              <span className="muted small-text">{list.length} {list.length === 1 ? 'test' : 'tests'}</span>
+            </summary>
+            <p className="muted small-text library-desc">{g.desc}</p>
+            {g.compact ? <div className="series-list">{list.map(row)}</div> : <div className="test-grid">{list.map(card)}</div>}
+          </details>
+        );
+      })}
 
       {hasDiagnostic && (
         <section className="card row spread">
