@@ -7,9 +7,10 @@ import { AchievementToaster, LevelBar } from './ProgressWidgets.jsx';
 const DESTINATIONS = [
   { id: 'today', label: 'Today', icon: Sun, hint: 'Your daily plan', tabs: [{ path: '/', label: 'Today' }] },
   {
-    id: 'practice', label: 'Practice', icon: Dumbbell, hint: 'Drills, full tests and stamina',
+    id: 'practice', label: 'Practice', icon: Dumbbell, hint: 'Drills, reading, full tests and stamina',
     tabs: [
       { path: '/drill', label: 'Drills' },
+      { path: '/reading', label: 'Reading' },
       { path: '/library', label: 'Tests', also: ['test'] },
       { path: '/stamina', label: 'Stamina' },
     ],
@@ -23,7 +24,7 @@ const DESTINATIONS = [
     ],
   },
   {
-    id: 'settings', label: 'Settings', icon: SettingsIcon, hint: 'Settings, reading interests, import and backups',
+    id: 'settings', label: 'Settings', icon: SettingsIcon, hint: 'Settings, import and backups',
     tabs: [
       { path: '/settings', label: 'Settings' },
       { path: '/import', label: 'Import' },

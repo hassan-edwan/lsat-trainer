@@ -1,4 +1,3 @@
-import { INTERESTS, INTEREST_GROUPS } from '../lib/taxonomy.js';
 import { useEffect, useState } from 'react';
 import { useStore } from '../store.jsx';
 import { PageHeader } from '../components/Layout.jsx';
@@ -35,30 +34,6 @@ export default function Settings() {
           Your streak counts days you reach the daily goal. Every 7 goal days earns a streak freeze (up to 2), which
           covers a missed day automatically.
         </p>
-      </section>
-      <section className="card">
-        <h2>Reading interests</h2>
-        <p className="muted small-text">
-          Reading drills serve unread passages on these topics first. Passages that have them list their sources, so
-          you can read further once you've answered the questions.
-        </p>
-        <div className="interest-groups">
-          {INTEREST_GROUPS.map((g) => (
-            <fieldset key={g.label} className="interest-group">
-              <legend>{g.label}</legend>
-              {g.ids.filter((id) => INTERESTS[id]).map((id) => {
-                const on = (prefs.readingInterests || []).includes(id);
-                return (
-                  <label key={id}>
-                    <input type="checkbox" checked={on} onChange={() => savePrefs({
-                      readingInterests: on ? prefs.readingInterests.filter((x) => x !== id) : [...(prefs.readingInterests || []), id],
-                    })} /> {INTERESTS[id]}
-                  </label>
-                );
-              })}
-            </fieldset>
-          ))}
-        </div>
       </section>
       <section className="card">
         <h2>Data</h2>

@@ -249,7 +249,7 @@ export const INTERESTS = {
   kahf: 'From Kahf Magazine',
 };
 
-// How Settings lays the interests out, so a long list reads as a few short ones.
+// How the Reading page groups its topics, so a long list reads as a few short ones.
 export const INTEREST_GROUPS = [
   { label: 'Thought', ids: ['philosophy', 'epistemology', 'theism', 'islamic-thought', 'mathematics', 'science'] },
   { label: 'Language & literature', ids: ['etymology', 'poetry', 'literature', 'arts'] },

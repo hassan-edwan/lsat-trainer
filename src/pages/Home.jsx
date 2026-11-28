@@ -20,7 +20,7 @@ function scoreText(session, test) {
 // The library, grouped so it reads as a few shelves rather than one long wall of cards.
 const LIBRARY_GROUPS = [
   { id: 'full', title: 'Full practice tests', open: true, desc: 'LR, RC, LR under test-day conditions: 35-minute sections, a break after section 2, then blind review. Take one a week to track your score.' },
-  { id: 'ideas', title: 'Reading Through Ideas', open: true, compact: true, desc: 'Reading sections built from real scholarship on the topics you pick under Reading interests in Settings. Open Sections to take one 35-minute section, or start a whole test of three.' },
+  { id: 'ideas', title: 'Reading Through Ideas', open: true, compact: true, desc: 'The passages from the Reading tab, gathered into timed sections: open Sections to take one 35-minute section, or start a whole test of three. To pick single passages by topic, use Reading.' },
   { id: 'sets', title: 'Practice sets', open: false, desc: 'Targeted sets: flaw patterns, skill builders for the mastery path, and full reading sections.' },
   { id: 'hard', title: 'Harder than the LSAT', open: false, desc: 'Overdrive: questions written to be harder than the real test. Kept out of automatic drills; missing them barely moves your predicted score.' },
   { id: 'mine', title: 'Your imported tests', open: true, desc: 'Tests you imported. They stay in your browser.' },

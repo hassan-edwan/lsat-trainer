@@ -7,7 +7,7 @@ It runs entirely in your browser. There's no account and no server, and your dat
 
 ## Features
 
-- **Four places to go:** *Today* (your daily plan), *Practice* (tabs for Drills, Tests and Stamina), *Progress*
+- **Four places to go:** *Today* (your daily plan), *Practice* (tabs for Drills, Reading, Tests and Stamina), *Progress*
   (tabs for Skills, Stats and your Mistakes journal) and *Settings* (tabs for Settings and Import). On a phone these
   are the four buttons along the bottom. Below, "the Drills page" means Practice → Drills, "the Progress page" means
   Progress → Stats, and so on.
@@ -222,8 +222,9 @@ comparative pair per section. Every section was solved blind by a separate check
   stamina and plans, and the skill model counts a miss there as weak evidence, so they don't drag your predicted
   score down. Take the test from the library, or drill 8 LR questions or one passage from the Overdrive box on the
   Drills page. Every key was confirmed by an independent blind solver.
-- **Reading Through Ideas:** RC sections built from real scholarship in the fields a reader picks under *Reading
-  interests* in Settings: philosophy and epistemology, etymology and language, Arabic, Persian and world poetry and
+- **Reading Through Ideas:** 162 RC passages built from real scholarship, browsable by topic on the *Reading* tab
+  (pick any passage to read with its questions, timed or not, or start a timed drill from the topic you're on) and
+  also gathered into timed sections in the Tests library. Topics: philosophy and epistemology, etymology and language, Arabic, Persian and world poetry and
   literature, history, the implications of mathematics, Islamic thought and law, economics and politics, and modern
   Arab and Palestinian history. Each passage presents real scholars' arguments in their own terms, with short
   quotations checked against the sources, and lists those sources as further reading after you answer. Questions

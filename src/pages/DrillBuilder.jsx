@@ -8,7 +8,7 @@ import { startMixed } from './Diagnostic.jsx';
 import { seenIds } from '../lib/mastery.js';
 import { nextReadingTarget, readingDrillPassages } from '../lib/readingDrill.js';
 import { staminaSupply } from '../lib/stamina.js';
-import { CATEGORY_GROUPS, SECTION_KINDS, categoriesOf, categoryLabel, typeLabel, typesForKind } from '../lib/taxonomy.js';
+import { CATEGORY_GROUPS, INTERESTS, SECTION_KINDS, categoriesOf, categoryLabel, typeLabel, typesForKind } from '../lib/taxonomy.js';
 
 const MODES = [
   { id: 'smart', icon: '🎯', title: 'Smart drill', desc: 'Picks questions from the types you miss most, weighted by how often they appear on the LSAT.' },
@@ -29,8 +29,10 @@ const mmss = (sec) => `${Math.floor(sec / 60)}:${String(Math.round(sec % 60)).pa
  * Start a reading drill: two whole passages you've never read, timed against your next reading
  * target (the drill's pace is scaled so the passage clock and question time match that target).
  */
-export async function startReadingDrill({ questions, attempts, sessions, index, saveSession, allTests, prefs }, count = 2) {
-  const picked = readingDrillPassages(questions, seenIds({ attempts, sessions, tests: allTests }), count, Math.random, prefs?.readingInterests || []);
+export async function startReadingDrill({ questions, attempts, sessions, index, saveSession, allTests, prefs }, count = 2, topics = null) {
+  // Passages on the topic you last picked on the Reading page come first.
+  const wanted = topics ?? (prefs?.readingTopic ? [prefs.readingTopic] : []);
+  const picked = readingDrillPassages(questions, seenIds({ attempts, sessions, tests: allTests }), count, Math.random, wanted);
   if (!picked.length) {
     alert('Every reading passage in the bank has been read. Add more passages to keep drilling reading.');
     return;
@@ -235,17 +237,18 @@ export default function DrillBuilder() {
 export function ReadingDrillBox({ store, tile = false }) {
   const target = useMemo(() => nextReadingTarget(store.sessions, store.index), [store.sessions, store.index]);
   const left = useMemo(() => staminaSupply(store.allTests, store.attempts, store.sessions).passages, [store.allTests, store.attempts, store.sessions]);
-  const interests = store.prefs?.readingInterests?.length;
+  const topic = store.prefs?.readingTopic;
+  const topicName = topic ? INTERESTS[topic] || topic : null;
   if (tile) {
     return (
       <div className="quick-tile">
         <div className="quick-head"><span className="quick-icon">📖</span><strong>Reading drill</strong><span className="badge">target {mmss(target)}</span></div>
         <p className="small-text muted">
-          Two unread passages{interests ? ' on your reading interests' : ''}, timed against your target. Meet it with 75% right and the next one aims 15 seconds faster.
+          Two unread passages{topicName ? ` on ${topicName}` : ''}, timed against your target. Meet it with 75% right and the next one aims 15 seconds faster.
         </p>
         <div className="quick-actions">
           <button className="primary" disabled={left === 0} onClick={() => startReadingDrill(store)}>▶ Start</button>
-          {!interests && <a className="small-text" href="#/settings">Pick interests</a>}
+          <a className="small-text" href="#/reading">{topicName ? 'Change topic' : 'Pick a topic'}</a>
         </div>
       </div>
     );
@@ -257,7 +260,7 @@ export function ReadingDrillBox({ store, tile = false }) {
         <div className="small-text">
           Two passages you've never read. Read each against the target, say the main point in a few words, then answer its questions.
           Meet the target with 75% or more right and the next drill aims 15 seconds faster, down to the test's 3:30.
-          {interests ? ' Passages on your reading interests come first.' : ' Pick reading interests in Settings to get passages on topics you like first.'}
+          {topicName ? ` Passages on ${topicName} come first.` : ' Pick a topic on the Reading page to get passages on it first.'}
         </div>
         <div className="muted small-text">{left} unread passage{left === 1 ? '' : 's'} left; each RC stamina section needs 4.</div>
       </div>

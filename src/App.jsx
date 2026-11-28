@@ -5,6 +5,7 @@ import ImportPage from './pages/ImportPage.jsx';
 import TestDetail from './pages/TestDetail.jsx';
 import SessionPage from './pages/SessionPage.jsx';
 import DrillBuilder from './pages/DrillBuilder.jsx';
+import Reading from './pages/Reading.jsx';
 import Journal from './pages/Journal.jsx';
 import Stats from './pages/Stats.jsx';
 import Settings from './pages/Settings.jsx';
@@ -39,6 +40,7 @@ function Shell() {
   if (section === 'import') page = <ImportPage />;
   else if (section === 'test' && id) page = <TestDetail id={decodeURIComponent(id)} />;
   else if (section === 'drill') page = <DrillBuilder />;
+  else if (section === 'reading') page = <Reading />;
   else if (section === 'diagnostic') page = <Diagnostic />;
   else if (section === 'stamina') page = <Stamina />;
   else if (section === 'journal') page = <Journal />;
