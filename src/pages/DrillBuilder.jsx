@@ -109,17 +109,18 @@ export default function DrillBuilder() {
     <div className="stack">
       <PageHeader
         title="Drills"
-        subtitle="Short, focused sets. Pick how questions are chosen, then set the length and pacing."
+        subtitle="Start one of these, or build your own set below."
       />
-      <div className="mix-box">
-        <div>
-          <strong>Mixed set</strong>
-          <div className="small-text">10 questions you've never seen, mostly level 3–5: about 6 from your weak spots and 4 for variety, led by skills you haven't practiced in a while.</div>
+      <div className="quick-tiles" aria-label="Quick starts">
+        <div className="quick-tile">
+          <div className="quick-head"><span className="quick-icon">🎲</span><strong>Mixed set</strong></div>
+          <p className="small-text muted">10 new questions, mostly level 3–5: your weak spots plus some variety.</p>
+          <div className="quick-actions"><button className="primary" onClick={() => startMixed(store)}>▶ Start</button></div>
         </div>
-        <button className="primary" onClick={() => startMixed(store)}>▶ Start mixed set</button>
+        <ReadingDrillBox store={store} tile />
+        <OverdriveBox store={store} />
       </div>
-      <ReadingDrillBox store={store} />
-      <OverdriveBox store={store} />
+      <h2 className="section-heading">Build your own</h2>
       <div className="mode-cards" role="radiogroup" aria-label="Drill type">
         {MODES.map((m) => (
           <button key={m.id} role="radio" aria-checked={mode === m.id} className={`mode-card ${mode === m.id ? 'active' : ''}`} onClick={() => setMode(m.id)}>
@@ -231,9 +232,24 @@ export default function DrillBuilder() {
 }
 
 /** The reading drill entry: your next target and how many unread passages are left. */
-export function ReadingDrillBox({ store }) {
+export function ReadingDrillBox({ store, tile = false }) {
   const target = useMemo(() => nextReadingTarget(store.sessions, store.index), [store.sessions, store.index]);
   const left = useMemo(() => staminaSupply(store.allTests, store.attempts, store.sessions).passages, [store.allTests, store.attempts, store.sessions]);
+  const interests = store.prefs?.readingInterests?.length;
+  if (tile) {
+    return (
+      <div className="quick-tile">
+        <div className="quick-head"><span className="quick-icon">📖</span><strong>Reading drill</strong><span className="badge">target {mmss(target)}</span></div>
+        <p className="small-text muted">
+          Two unread passages{interests ? ' on your reading interests' : ''}, timed against your target. Meet it with 75% right and the next one aims 15 seconds faster.
+        </p>
+        <div className="quick-actions">
+          <button className="primary" disabled={left === 0} onClick={() => startReadingDrill(store)}>▶ Start</button>
+          {!interests && <a className="small-text" href="#/settings">Pick interests</a>}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="mix-box">
       <div>
@@ -241,7 +257,7 @@ export function ReadingDrillBox({ store }) {
         <div className="small-text">
           Two passages you've never read. Read each against the target, say the main point in a few words, then answer its questions.
           Meet the target with 75% or more right and the next drill aims 15 seconds faster, down to the test's 3:30.
-          {store.prefs?.readingInterests?.length ? ' Passages on your reading interests come first.' : ' Pick reading interests in Settings to get passages on topics you like first.'}
+          {interests ? ' Passages on your reading interests come first.' : ' Pick reading interests in Settings to get passages on topics you like first.'}
         </div>
         <div className="muted small-text">{left} unread passage{left === 1 ? '' : 's'} left; each RC stamina section needs 4.</div>
       </div>
@@ -280,17 +296,13 @@ export function OverdriveBox({ store }) {
   };
 
   return (
-    <div className="mix-box">
-      <div>
-        <strong>Overdrive <span className="badge warn">harder than the LSAT</span></strong>
-        <div className="small-text">
-          Questions built to be harder than anything on the real test: longer stimuli, deeper conditional chains,
-          two strong contenders. Same question types and wording as the test, so real questions feel easy afterward.
-          They stay out of your other drills, and missing them barely moves your predicted score.
-        </div>
-        <div className="muted small-text">{freshLR} unseen LR question{freshLR === 1 ? '' : 's'} · {freshPassages} unread passage{freshPassages === 1 ? '' : 's'}</div>
-      </div>
-      <div className="row">
+    <div className="quick-tile overdrive">
+      <div className="quick-head"><span className="quick-icon">🔥</span><strong>Overdrive</strong><span className="badge warn">harder than the LSAT</span></div>
+      <p className="small-text muted">
+        Harder than the real test, in the test's own types and wording, so real questions feel easy. Kept out of your other drills.
+        {' '}{freshLR} LR · {freshPassages} passage{freshPassages === 1 ? '' : 's'} unseen.
+      </p>
+      <div className="quick-actions">
         <button className="primary" onClick={() => startOverdrive('LR')}>▶ 8 LR</button>
         <button onClick={() => startOverdrive('RC')}>▶ 1 passage</button>
       </div>

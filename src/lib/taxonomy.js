@@ -234,20 +234,28 @@ export const INTERESTS = {
   epistemology: 'Epistemology',
   etymology: 'Etymology & language',
   poetry: 'Poetry',
-  literature: 'Literature & the novel',
+  literature: 'Literature',
   history: 'History',
-  mathematics: 'Mathematics & its implications',
+  mathematics: 'Mathematics',
   'islamic-thought': 'Islamic thought',
-  theism: 'Theism & philosophy of religion',
+  theism: 'Philosophy of religion',
   law: 'Law',
-  economics: 'Economics & economic history',
-  politics: 'Politics & how the world order came to be',
-  'arab-world': 'Modern Arab history & politics',
+  economics: 'Economics',
+  politics: 'Politics & world order',
+  'arab-world': 'Modern Arab world',
   'palestine-history': 'Ottoman & Mandate Palestine',
-  science: 'Science & the history of science',
-  arts: 'Art, architecture & music',
+  science: 'Science & its history',
+  arts: 'Art & music',
   kahf: 'From Kahf Magazine',
 };
+
+// How Settings lays the interests out, so a long list reads as a few short ones.
+export const INTEREST_GROUPS = [
+  { label: 'Thought', ids: ['philosophy', 'epistemology', 'theism', 'islamic-thought', 'mathematics', 'science'] },
+  { label: 'Language & literature', ids: ['etymology', 'poetry', 'literature', 'arts'] },
+  { label: 'History & politics', ids: ['history', 'arab-world', 'palestine-history', 'politics', 'economics'] },
+  { label: 'Law & sources', ids: ['law', 'kahf'] },
+];
 
 export const CATEGORY_GROUPS = [
   { id: 'family', label: 'Question family', entries: Object.fromEntries(Object.entries(FAMILIES).map(([k, v]) => [k, v.label])) },

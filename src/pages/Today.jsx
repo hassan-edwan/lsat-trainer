@@ -91,16 +91,58 @@ export default function Today() {
     <div className="stack">
       <BundleUpdate />
       <section className="card today-hero">
-        <GoalRing value={today} goal={prefs.dailyGoal} size={128} />
-        <div>
-          <h1>{greeting()}</h1>
-          <p className="today-msg">{message}</p>
-          <div className="row">
-            {next && <button className="primary big" onClick={() => startTask(next, store)}>▶ {next.title}</button>}
-            <button className="big" onClick={quick5} title="Five questions with instant feedback">⚡ Quick 5</button>
-            {inProgress && <a className="button big" href={`#/session/${inProgress.id}`}>↻ Resume “{inProgress.title}”</a>}
-          </div>
+        <GoalRing value={today} goal={prefs.dailyGoal} size={112} />
+        <div className="today-focus">
+          <div className="eyebrow">{greeting()} · {message}</div>
+          {inProgress ? (
+            <>
+              <h1>Pick up where you left off</h1>
+              <p className="today-msg">“{inProgress.title}” is still open. Finishing it is the best next step.</p>
+              <div className="row">
+                <a className="button primary big" href={`#/session/${inProgress.id}`}>↻ Resume</a>
+                {next && <button className="big" onClick={() => startTask(next, store)}>Or start: {next.title}</button>}
+              </div>
+            </>
+          ) : next ? (
+            <>
+              <h1><span aria-hidden="true">{next.icon}</span> {next.title}</h1>
+              <p className="today-msg">{next.detail}</p>
+              <div className="row">
+                <button className="primary big" onClick={() => startTask(next, store)}>▶ Start</button>
+                <button className="big" onClick={quick5} title="Five questions with instant feedback">⚡ Only have a minute? Quick 5</button>
+              </div>
+            </>
+          ) : (
+            <>
+              <h1>You're done for today</h1>
+              <p className="today-msg">Today's plan is complete. Keep going with a quick set, or come back tomorrow.</p>
+              <div className="row"><button className="primary big" onClick={quick5}>⚡ Quick 5</button></div>
+            </>
+          )}
         </div>
+      </section>
+
+      <section className="card">
+        <div className="row spread">
+          <div>
+            <h2>The rest of today's plan</h2>
+            <p className="card-sub">Built from your history: review what you missed, then work your weakest area.</p>
+          </div>
+          <span className="badge">{doneCount} of {plan.length} done</span>
+        </div>
+        <ol className="plan">
+          {plan.filter((t) => inProgress || t.id !== next?.id).map((t) => (
+            <li key={t.id} className={`plan-item ${t.done ? 'done' : ''}`}>
+              <span className="plan-icon">{t.done ? '✓' : t.icon}</span>
+              <div className="plan-text">
+                <strong>{t.title}</strong>
+                <span className="muted small-text">{t.detail}</span>
+              </div>
+              {!t.done && t.action && <button onClick={() => startTask(t, store)}>Start</button>}
+            </li>
+          ))}
+        </ol>
+        {doneCount === plan.length && <p className="plan-complete">🎉 Plan complete. Come back tomorrow for a fresh one{game ? ', or keep going for bonus XP' : ''}.</p>}
       </section>
 
       {game && (
@@ -133,29 +175,6 @@ export default function Today() {
       <section className="card">
         <div className="row spread">
           <div>
-            <h2>Today's plan</h2>
-            <p className="card-sub">Built from your history: review what you missed, then work your weakest area.</p>
-          </div>
-          <span className="badge">{doneCount} of {plan.length} done</span>
-        </div>
-        <ol className="plan">
-          {plan.map((t) => (
-            <li key={t.id} className={`plan-item ${t.done ? 'done' : ''} ${next?.id === t.id ? 'next' : ''}`}>
-              <span className="plan-icon">{t.done ? '✓' : t.icon}</span>
-              <div className="plan-text">
-                <strong>{t.title}</strong>
-                <span className="muted small-text">{t.detail}</span>
-              </div>
-              {!t.done && t.action && <button className={next?.id === t.id ? 'primary' : ''} onClick={() => startTask(t, store)}>Start</button>}
-            </li>
-          ))}
-        </ol>
-        {doneCount === plan.length && <p className="plan-complete">🎉 Plan complete. Come back tomorrow for a fresh one{game ? ', or keep going for bonus XP' : ''}.</p>}
-      </section>
-
-      <section className="card">
-        <div className="row spread">
-          <div>
             <h2>Activity</h2>
             <p className="card-sub">Questions answered per day over the last 12 weeks. Darker means more.</p>
           </div>
@@ -165,16 +184,14 @@ export default function Today() {
       </section>
 
       {game && (
-        <section className="card">
-          <div className="row spread">
-            <div>
-              <h2>Achievements</h2>
-              <p className="card-sub">Milestones for consistency, volume, and mastery.</p>
-            </div>
+        <details className="card fold">
+          <summary className="row spread">
+            <h2>Achievements</h2>
             <span className="badge">{progress.earned.length} / {ACHIEVEMENTS.length}</span>
-          </div>
+          </summary>
+          <p className="card-sub">Milestones for consistency, volume, and mastery.</p>
           <AchievementGrid earned={progress.earned} />
-        </section>
+        </details>
       )}
     </div>
   );
