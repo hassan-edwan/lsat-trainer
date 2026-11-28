@@ -237,3 +237,63 @@ test('a level with fewer than three questions is skipped, so the path can still 
   assert.equal(t.levels[4].status, 'none');
   assert.equal(t.levels[4].available, 2);
 });
+
+test('untimed and instant-feedback answers inform understanding but not the test-day estimate', () => {
+  const { questions, index } = library();
+  const lr = questions.filter((q) => !q.purpose && q.difficulty >= 4);
+  const section = (limit) => ({ kind: 'LR', qids: lr.map((q) => q.id), timeLimitSec: limit });
+  const run = (sess) => {
+    const attempts = lr.map((q) => att(q.id, 'A', 'A', { sessionId: 'x', timeMs: 60000 }));
+    return skillProfile({ attempts, index, sessions: { x: { id: 'x', ...sess } }, now });
+  };
+  const timed = run({ kind: 'drill', settings: { blindReview: true }, sections: [section(84 * lr.length)] });
+  const untimed = run({ kind: 'drill', settings: { blindReview: true }, sections: [section(null)] });
+  const instant = run({ kind: 'drill', settings: { instant: true }, sections: [section(null)] });
+  assert.ok(timed.global.LR.timed.theta > 1, 'all right on hard questions at test pace lifts the timed estimate');
+  assert.ok(Math.abs(untimed.global.LR.timed.theta) < 0.01, 'untimed answers leave the timed estimate at the prior');
+  assert.ok(Math.abs(instant.global.LR.timed.theta) < 0.01);
+  assert.ok(untimed.global.LR.understanding.theta > 1, 'but they still count for understanding');
+  assert.equal(untimed.global.LR.untimed, lr.length);
+  const loose = run({ kind: 'drill', settings: { blindReview: true }, sections: [section(84 * 2 * lr.length)] });
+  assert.ok(loose.global.LR.timed.theta > 0.3 && loose.global.LR.timed.theta < timed.global.LR.timed.theta, 'a loose clock counts for less');
+});
+
+test('a repeat within two weeks adds no evidence; an older repeat adds a little', () => {
+  const { index } = library();
+  const once = [att('flaw-5-0', 'A', 'A', { at: '2026-10-01T00:00:00Z' })];
+  const soon = [...once, att('flaw-5-0', 'A', 'A', { at: '2026-10-05T00:00:00Z' }), att('flaw-5-0', 'A', 'A', { at: '2026-10-06T00:00:00Z' })];
+  const later = [...once, att('flaw-5-0', 'A', 'A', { at: '2026-10-20T00:00:00Z' })];
+  const th = (attempts) => skillProfile({ attempts, index, now }).global.LR.timed.theta;
+  assert.ok(Math.abs(th(soon) - th(once)) < 1e-9);
+  assert.ok(th(later) > th(once));
+  assert.equal(skillProfile({ attempts: soon, index, now }).global.LR.repeats, 2);
+});
+
+test('in a finished full test, questions the clock ran out on count as guesses', () => {
+  const { questions, index } = library();
+  const lr = questions.filter((q) => !q.purpose && q.difficulty === 3);
+  const sessions = { t: { id: 't', kind: 'pt', phase: 'done', settings: { blindReview: true }, sections: [{ kind: 'LR', qids: lr.map((q) => q.id), timeLimitSec: 84 * lr.length }] } };
+  const half = lr.length / 2;
+  const answered = lr.slice(0, half).map((q) => att(q.id, 'A', 'A', { sessionId: 't', timeMs: 60000 }));
+  const blank = lr.slice(half).map((q) => att(q.id, null, null, { sessionId: 't', timeMs: 0 }));
+  const withBlank = skillProfile({ attempts: [...answered, ...blank], index, sessions, now });
+  const without = skillProfile({ attempts: answered, index, sessions, now });
+  assert.ok(withBlank.global.LR.timed.theta < without.global.LR.timed.theta - 0.5);
+  assert.equal(withBlank.global.LR.unreached, lr.length - half);
+  assert.equal(withBlank.global.LR.n, half, 'they are not counted as answers');
+  // Understanding ignores them: running out of time isn't a gap in the skill.
+  assert.ok(Math.abs(withBlank.global.LR.understanding.theta - without.global.LR.understanding.theta) < 1e-9);
+});
+
+test('official scores shift the prediction and the range is never just the statistical one', async () => {
+  const { calibrate } = await import('../src/lib/mastery.js');
+  const p = { exact: 165, score: 165, low: 164, high: 166, lowPct: 0.79, highPct: 0.81, pct: 0.8 };
+  const bare = calibrate(p);
+  assert.equal(bare.score, 165);
+  assert.ok(bare.high - bare.low >= 8, 'uncalibrated: at least ±4 for the scale itself');
+  const day = new Date('2026-10-10T12:00:00').getTime();
+  const one = calibrate(p, { official: [{ at: day, score: 159 }], history: [{ at: day - 1000, exact: 165 }] });
+  assert.equal(one.score, 162, 'one official score 6 below moves it halfway');
+  assert.equal(one.officialN, 1);
+  assert.ok(one.high - one.low < bare.high - bare.low);
+});

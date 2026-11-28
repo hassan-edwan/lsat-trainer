@@ -4,10 +4,9 @@ import { PageHeader } from '../components/Layout.jsx';
 import { navigate } from '../lib/nav.js';
 import { LADDERS, LEVELS, diagnosticOrder, ladderQuestions, ladderResults } from '../lib/diagnostic.js';
 import {
-  DIAGNOSIS, chanceAt, freshHardCount, predictionHistory, trackRecord, masteryTrack, mixedSet, predictScore, priorities, seenIds, shownEntries, skillProfile, trainingPool, trainingSet,
+  DIAGNOSIS, calibrate, chanceAt, masteryTrack, mixedSet, predictScore, predictionHistory, seenIds, shownEntries, skillProfile, trainingPool, trainingSet,
 } from '../lib/mastery.js';
 import { createDrillSession } from '../lib/session.js';
-import { PredictionHistory, ScoreCurve, ScoreRange, ScoreSteps, TrackRecord } from '../components/ScoreCharts.jsx';
 import { loadBundledTests } from '../lib/bundle.js';
 
 const CELL = {
@@ -27,7 +26,7 @@ const MASTERY_CELL = {
 };
 
 const PACES = [['90', '1:30 per question'], ['80', 'Test pace (1:20)'], ['0', 'Untimed']];
-const MIN_FOR_SCORE = 15;
+export const MIN_FOR_SCORE = 15;
 
 export function useSkillProfile() {
   const { attempts, index, sessions, journal } = useStore();
@@ -103,10 +102,10 @@ export async function startMixed({ questions, attempts, index, sessions, journal
   navigate(`/session/${s.id}`);
 }
 
-const ago = (s) => (s.daysSince == null ? 'never practiced'
+export const ago = (s) => (s.daysSince == null ? 'never practiced'
   : `last practiced ${s.daysSince < 1 ? 'today' : `${Math.floor(s.daysSince)} day${Math.floor(s.daysSince) === 1 ? '' : 's'} ago`}, ${s.answersSince} answer${s.answersSince === 1 ? '' : 's'} ago`);
 
-function evidenceLine(s) {
+export function evidenceLine(s) {
   const parts = [`${s.counts.correct + s.counts['br-broke']} right`];
   if (s.counts.execution) parts.push(`${s.counts.execution} fixed in blind review`);
   if (s.counts.genuine) parts.push(`${s.counts.genuine} still wrong after blind review`);
@@ -119,14 +118,14 @@ function evidenceLine(s) {
  * A skill's level in words. Past level 5 the 1–5 scale tops out, so it says how many of the
  * hardest questions you'd get right instead, which still tells strong skills apart.
  */
-function levelText(s) {
+export function levelText(s) {
   if (s.level < 5) return `Skill level ${s.level.toFixed(1)} after blind review · ${s.timedLevel.toFixed(1)} under time.`;
   const pct = (th) => Math.round(chanceAt(th, 5) * 100);
   return `Past level 5: about ${pct(s.timed.theta)}% of level-5 questions right under time, ${pct(s.understanding.theta)}% after blind review.`;
 }
 
 /** Official PrepTest scores you logged, each next to what the prediction said that day. */
-function OfficialScores({ store, history }) {
+export function OfficialScores({ store, history }) {
   const list = [...(store.prefs.officialScores || [])].sort((a, b) => b.at - a.at);
   const today = new Date().toISOString().slice(0, 10);
   const [date, setDate] = useState(today);
@@ -184,7 +183,7 @@ function OfficialScores({ store, history }) {
 }
 
 /** One line on how close past predictions came: the typical gap and how many landed within 10 points. */
-function TrackSummary({ rows }) {
+export function TrackSummary({ rows }) {
   const gaps = rows.map((r) => Math.abs(r.actual - r.expected) * 100);
   const avg = Math.round(gaps.reduce((a, b) => a + b, 0) / gaps.length);
   const within = gaps.filter((g) => g <= 10).length;
@@ -206,11 +205,8 @@ export default function Diagnostic() {
   const [pace, setPace] = useState('90');
   const results = useMemo(() => ladderResults(diagnosticQuestions, attempts), [diagnosticQuestions, attempts]);
   const profile = useSkillProfile();
-  const ranked = useMemo(() => priorities(profile), [profile]);
   const prediction = useMemo(() => predictScore(profile), [profile]);
-  const potential = useMemo(() => predictScore(profile, { field: 'understanding' }), [profile]);
   const history = useMemo(() => predictionHistory({ attempts, index: store.index, sessions: store.sessions, minAnswers: MIN_FOR_SCORE }), [attempts, store.index, store.sessions]);
-  const record = useMemo(() => trackRecord({ attempts, index: store.index, sessions: store.sessions }), [attempts, store.index, store.sessions]);
   const tracks = useMemo(() => Object.fromEntries(profile.skills.map((s) => [s.id, masteryTrack(s, profile.rows, trainingPool(s.id, questions))])), [profile, questions]);
 
   const start = async (ids) => {
@@ -225,9 +221,6 @@ export default function Diagnostic() {
     return startTraining(skill, t.next ?? 5, store);
   };
   const openSet = (skill) => openTraining(store.sessions, skill.id).length > 0;
-  const seen = useMemo(() => seenIds({ attempts, sessions: store.sessions, tests: store.allTests }), [attempts, store.sessions, store.allTests]);
-  const freshHard = (skill) => freshHardCount(skill.id, questions, seen);
-  const unseenAt = (skill) => tracks[skill.id].levels[(tracks[skill.id].next ?? 5) - 1].unseen;
 
   if (!ladders.length) {
     return (
@@ -241,160 +234,19 @@ export default function Diagnostic() {
 
   const count = diagnosticOrder(diagnosticQuestions, [...selected]).length;
   const enough = prediction.n >= MIN_FOR_SCORE;
-  // LR and RC are ranked separately, so a section never crowds the other out of the list.
-  const sections = ['LR', 'RC'].map((kind) => {
-    const focus = ranked.filter((s) => s.kind === kind && s.diagnosis !== 'strong' && s.diagnosis !== 'solid').slice(0, 4);
-    const focusIds = new Set(focus.map((s) => s.id));
-    const stale = profile.skills.filter((s) => s.kind === kind && s.stale && !focusIds.has(s.id))
-      .sort((a, b) => (b.answersSince ?? 0) - (a.answersSince ?? 0)).slice(0, 3);
-    return { kind, title: kind === 'LR' ? 'Logical Reasoning' : 'Reading Comprehension', focus, stale };
-  });
 
   return (
     <div className="stack">
       <PageHeader
         title="Skills"
-        subtitle="Find where each skill breaks, see what it means for your score, and train each skill level by level until it's mastered."
+        subtitle="Train each skill level by level until it's mastered, and find where each one breaks with the diagnostic."
       />
 
-      <section className="card">
-        <h2>Predicted score</h2>
-        {enough ? (
-          <>
-            <div className="score-hero">
-              <span className="hero-value">{prediction.score}</span>
-              <span className="muted">likely {prediction.low}–{prediction.high} if you sat a test today</span>
-            </div>
-            <ScoreRange prediction={prediction} potential={potential} />
-            <div className="stat-row">
-              <div className="stat"><div className="stat-label">With no execution slips</div><div className="stat-value">{potential.score}</div><div className="muted">if every miss you fix in blind review were right</div></div>
-              <div className="stat"><div className="stat-label">Points lost to slips</div><div className="stat-value">{Math.max(0, potential.score - prediction.score)}</div><div className="muted">misreads and rushing</div></div>
-              <div className="stat"><div className="stat-label">Based on</div><div className="stat-value">{prediction.n}</div><div className="muted">answers ({profile.global.LR.n} LR, {profile.global.RC.n} RC)</div></div>
-            </div>
-
-            <div className="score-block">
-              <h3>How it's worked out</h3>
-              <p className="card-sub">
-                Each skill gets an ability estimate from how hard the questions you got right and wrong were, with recent answers counting
-                more. Those give the share you'd get right on a test-day mix of questions in each section, two scored LR sections and one RC.
-                The total goes through the score curve below.
-              </p>
-              <div className="score-explain">
-                <ScoreSteps prediction={prediction} />
-                <ScoreCurve prediction={prediction} />
-              </div>
-            </div>
-
-            {history.length >= 2 && (
-              <div className="score-block">
-                <h3>How it has moved</h3>
-                <p className="card-sub">
-                  The prediction at the end of each day you practiced, using only the answers you had by then. The shaded band is the likely
-                  range; it narrows as answers add up, so a narrow band means a steadier estimate.
-                </p>
-                <PredictionHistory points={history} official={store.prefs.officialScores || []} />
-              </div>
-            )}
-
-            <div className="score-block">
-              <h3>Has it been right?</h3>
-              {record.length ? (
-                <>
-                  <p className="card-sub">
-                    Before each recent session, the model used only your earlier answers to predict how many of that session's exact
-                    questions you'd get right under time, harder questions included. Here's that prediction next to what you got.
-                    {' '}<TrackSummary rows={record} />
-                  </p>
-                  <TrackRecord rows={record} />
-                </>
-              ) : (
-                <p className="muted">Once you finish a few more sessions, this shows how the prediction made before each one compared with your result.</p>
-              )}
-            </div>
-            <div className="score-block">
-              <h3>Check it against a real test</h3>
-              <p className="card-sub">
-                Every question here is written in the LSAT's style, not taken from an official test, so the best check is a real one. Take an official
-                PrepTest (LawHub has free ones), log the score here, and see how far the prediction was from it.
-              </p>
-              <OfficialScores store={store} history={history} />
-            </div>
-            <p className="muted small-text">It's an estimate from your practice, not an official score, and it assumes test-day conditions like your timed practice.</p>
-          </>
-        ) : (
-          <p className="muted">Answer at least {MIN_FOR_SCORE} questions (the full diagnostic is {count}) to see a prediction. {prediction.n ? `${prediction.n} so far.` : ''}</p>
-        )}
-      </section>
-
       {enough && (
-        <section className="card">
-          <h2>What to work on</h2>
-          <p className="card-sub">
-            Ranked by how many points one level of improvement is worth, with genuine gaps (still wrong after blind review) ahead of
-            execution slips (fixed in blind review). Misses you fix in blind review count as slips, not as a weak skill.
-          </p>
-          <div className="mix-box">
-            <div>
-              <strong>Mixed set</strong>
-              <div className="small-text">10 questions you've never seen, mostly level 3–5: about 6 from your weak spots below and 4 for variety, led by skills you haven't practiced in a while.</div>
-            </div>
-            <button className="primary" onClick={() => startMixed(store)}>▶ Start mixed set</button>
-          </div>
-          {sections.map(({ kind, title, focus, stale }) => (
-            <div key={kind} className="work-section">
-              <h3>{title}</h3>
-              {focus.length === 0 ? <p className="muted">Every {title} skill with data is solid or strong. Keep training at higher levels below.</p> : (
-                <div className="focus-list">
-                  {focus.map((s) => (
-                    <div key={s.id} className="focus-item">
-                      <div className="focus-main">
-                        <div className="row">
-                          <strong>{s.title}</strong>
-                          <span className={`chip dx-${s.diagnosis}`}>{DIAGNOSIS[s.diagnosis].label}</span>
-                          {s.gain != null && s.diagnosis !== 'no-data' && <span className="muted small-text">+{s.gain.toFixed(1)} pts per level</span>}
-                        </div>
-                        <div className="small-text">
-                          {s.diagnosis !== 'no-data' && <>{levelText(s)} </>}
-                          {DIAGNOSIS[s.diagnosis].tip}
-                        </div>
-                        {s.n > 0 && <div className="muted small-text">{evidenceLine(s)} · {ago(s)}</div>}
-                      </div>
-                      <div className="focus-action">
-                        <div className="row">
-                          {openSet(s) && <button className="small" onClick={() => resumeTraining(s, store)} title="Go back to the set you didn't finish">Resume</button>}
-                          <button className="primary small" onClick={() => (s.diagnosis === 'no-data' ? start([s.id]) : train(s))}
-                            title={openSet(s) ? 'Scores what you answered in your unfinished set and starts new questions' : undefined}>
-                            {s.diagnosis === 'no-data' ? 'Take ladder' : `${openSet(s) ? 'New set' : 'Train'} · level ${tracks[s.id].next ?? 5}`}
-                          </button>
-                        </div>
-                        {s.diagnosis !== 'no-data' && <span className="muted small-text">{unseenAt(s)} new at this level · {freshHard(s)} new at level 3+</span>}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              )}
-              {stale.length > 0 && (
-                <>
-                  <h4>Keep fresh</h4>
-                  <p className="card-sub">Skills you haven't practiced in a while. A quick 4-question check-in keeps them sharp, or shows they've slipped.</p>
-                  <div className="focus-list">
-                    {stale.map((s) => (
-                      <div key={s.id} className="focus-item">
-                        <div className="focus-main">
-                          <div className="row"><strong>{s.title}</strong><span className={`chip dx-${s.diagnosis}`}>{DIAGNOSIS[s.diagnosis].label}</span></div>
-                          <div className="muted small-text">{levelText(s)} · {ago(s)} · {freshHard(s)} new at level 3+</div>
-                        </div>
-                        <div className="focus-action">
-                          <button className="small" onClick={() => startTraining(s, Math.max(3, tracks[s.id].next ?? 5), store, {}, 4)}>Check in</button>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </>
-              )}
-            </div>
-          ))}
-        </section>
+        <a className="card overview-link" href="#/stats">
+          <span>Predicted score <strong>{calibrate(prediction, { official: store.prefs.officialScores || [], history }).score}</strong></span>
+          <span className="muted small-text">What to work on next, the skill map and how far to trust the estimate are on Overview →</span>
+        </a>
       )}
 
       <section className="card">

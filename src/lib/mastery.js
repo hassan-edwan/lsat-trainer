@@ -15,7 +15,7 @@
 import { LADDERS, ladderOf } from './diagnostic.js';
 import { QUESTION_TYPES } from './taxonomy.js';
 import { shuffle, wasSeen } from './analytics.js';
-import { passageKey, passageMap, wholePassages } from './passages.js';
+import { RC_QUESTION_SEC, RC_READ_SEC, passageKey, passageMap, wholePassages } from './passages.js';
 import { contentLinks, withLinked } from './lineage.js';
 
 export const LEVELS = [1, 2, 3, 4, 5];
@@ -77,6 +77,7 @@ export function evidenceOf(a, reviewed) {
   return brOk ? 'execution' : 'genuine';
 }
 const UNDERSTOOD = { correct: 1, execution: 1, 'br-broke': 0.5, genuine: 0, unreviewed: 0 };
+const GUESS = 0.2; // a blind guess on five choices
 
 /** MAP estimate of ability from weighted responses [{ b, y, w }] with a normal prior. */
 export function estimateTheta(items, mu = 0, sd = 1) {
@@ -110,50 +111,121 @@ export const STALE_ANSWERS = 100;
 export const STALE_DAYS = 10;
 
 /**
+ * How much an answer says about test-day (timed) performance, from the conditions it was
+ * answered under: 1 at test pace or tighter, less on a looser clock, 0 with no clock at all
+ * (untimed sets, instant-feedback drills). Answers with no session on record count fully.
+ */
+export function makePaceWeigher(sessions, index) {
+  const cache = new Map();
+  const sectionOf = (s, qid) => {
+    let m = cache.get(s.id);
+    if (!m) {
+      m = new Map();
+      s.sections.forEach((sec) => {
+        const n = sec.qids.length;
+        let limit = null;
+        if (sec.timeLimitSec && !s.settings?.instant) {
+          const passages = new Set(sec.qids.map((id) => index[id]?.passage?.id).filter(Boolean)).size;
+          const testPace = passages ? RC_READ_SEC * passages + RC_QUESTION_SEC * n : TEST_PACE_LR * n;
+          const ratio = sec.timeLimitSec / Math.max(1, testPace);
+          limit = ratio <= 1.15 ? 1 : ratio <= 1.5 ? 0.5 : 0.25;
+        }
+        for (const id of sec.qids) m.set(id, limit ?? 0);
+      });
+      cache.set(s.id, m);
+    }
+    return m.get(qid);
+  };
+  return (a) => {
+    const s = sessions[a.sessionId];
+    if (!s?.sections) return 1;
+    return sectionOf(s, a.qid) ?? 1;
+  };
+}
+const TEST_PACE_LR = 84; // 35 minutes for 25 questions
+
+/**
  * Evidence for every answer, with how much it counts: recent answers count
- * more, and a repeat of a question you've seen counts less. `fresh` is false
- * for a repeat within RECENT_DAYS of the last attempt at that question.
+ * more, and a repeat of a question you've seen counts less (nothing at all
+ * within RECENT_DAYS, when you remember it). `fresh` is false for a repeat
+ * within RECENT_DAYS of the last attempt at that question. `tw` is how much
+ * the answer counts toward the timed (test-day) estimate, from the clock it
+ * was answered under. In a finished full test or stamina set, a question the
+ * clock ran out on counts as a blind guess (`unreached`), as it would on test day.
  */
 export function evidenceRows({ attempts, index, sessions = {}, now = Date.now() }) {
   const seen = new Set();
   const lastAt = new Map();
   const sorted = [...attempts].sort((a, b) => (a.at < b.at ? -1 : 1));
+  const paceWeight = makePaceWeigher(sessions, index);
   const rows = [];
   for (const a of sorted) {
     const entry = index[a.qid];
-    if (!entry || !wasSeen(a)) continue;
+    if (!entry) continue;
     const q = entry.question;
     const kind = entry.section?.kind || a.kind;
     if (kind !== 'LR' && kind !== 'RC') continue;
-    const reviewed = a.reviewed ?? sessions[a.sessionId]?.settings?.blindReview ?? true;
     const age = Math.max(0, (now - new Date(a.at).getTime()) / DAY_MS);
-    const w = Math.pow(0.5, age / HALF_LIFE_DAYS) * (seen.has(a.qid) ? 0.5 : 1);
+    const decay = Math.pow(0.5, age / HALF_LIFE_DAYS);
+    if (!wasSeen(a)) {
+      const s = sessions[a.sessionId];
+      if (s && (s.kind === 'pt' || s.kind === 'stamina') && !s.abandoned && !seen.has(a.qid) && paceWeight(a) > 0) {
+        rows.push({ a, q, kind, d: q.difficulty ?? 3, skills: skillsOf(q, kind), ev: 'unreached', w: decay, tw: decay, decay, fresh: false, unreached: true });
+      }
+      continue;
+    }
+    const reviewed = a.reviewed ?? sessions[a.sessionId]?.settings?.blindReview ?? true;
     const prev = lastAt.get(a.qid);
     const fresh = prev == null || new Date(a.at) - prev >= RECENT_DAYS * DAY_MS;
+    // A repeat you remember says little: nothing within two weeks, a third after that.
+    const w = decay * (prev == null ? 1 : fresh ? REPEAT_WEIGHT : 0);
     seen.add(a.qid);
     lastAt.set(a.qid, new Date(a.at).getTime());
-    rows.push({ a, q, kind, d: q.difficulty ?? 3, skills: skillsOf(q, kind), ev: evidenceOf(a, reviewed), w, fresh });
+    rows.push({ a, q, kind, d: q.difficulty ?? 3, skills: skillsOf(q, kind), ev: evidenceOf(a, reviewed), w, tw: w * paceWeight(a), decay, repeat: prev != null, fresh });
   }
   return rows;
 }
+const REPEAT_WEIGHT = 0.35;
 
 /** Ability estimates for each section type and each skill. */
 export function skillProfile({ attempts, index, sessions = {}, journal = {}, now = Date.now() }) {
-  const rows = evidenceRows({ attempts, index, sessions, now });
-  const fit = (rs, field, mu, sd) => estimateTheta(rs.map((r) => ({
-    b: B[r.d] ?? 0, w: r.w, y: field === 'timed' ? (r.ev === 'correct' || r.ev === 'br-broke' ? 1 : 0) : UNDERSTOOD[r.ev],
-  })), mu, sd);
+  const all = evidenceRows({ attempts, index, sessions, now });
+  const rows = all.filter((r) => !r.unreached);
+  // A miss with no blind review could be a slip or a gap; count it at the rate your reviewed
+  // misses turn out to be slips (pulled toward 35% until there are a few of them).
+  const fixRate = {};
+  for (const kind of ['LR', 'RC']) {
+    const missed = rows.filter((r) => r.kind === kind && (r.ev === 'execution' || r.ev === 'genuine'));
+    fixRate[kind] = (missed.filter((r) => r.ev === 'execution').length + 0.35 * 10) / (missed.length + 10);
+  }
+  const yOf = (r, field) => {
+    if (field === 'timed') return r.ev === 'correct' || r.ev === 'br-broke' ? 1 : r.ev === 'unreached' ? GUESS : 0;
+    return r.ev === 'unreviewed' ? fixRate[r.kind] : UNDERSTOOD[r.ev];
+  };
+  const fit = (rs, field, mu, sd) => estimateTheta(
+    rs.filter((r) => (field === 'timed' ? r.tw : r.w) > 0 && (field === 'timed' || !r.unreached))
+      .map((r) => ({ b: B[r.d] ?? 0, w: field === 'timed' ? r.tw : r.w, y: yOf(r, field) })),
+    mu, sd,
+  );
 
   const global = {};
   for (const kind of ['LR', 'RC']) {
-    const rs = rows.filter((r) => r.kind === kind);
-    global[kind] = { n: rs.length, timed: fit(rs, 'timed', 0, GLOBAL_SD), understanding: fit(rs, 'understanding', 0, GLOBAL_SD) };
+    const rs = all.filter((r) => r.kind === kind);
+    const counted = rs.filter((r) => r.tw > 0);
+    global[kind] = {
+      n: rs.filter((r) => !r.unreached).length, timed: fit(rs, 'timed', 0, GLOBAL_SD), understanding: fit(rs, 'understanding', 0, GLOBAL_SD),
+      // How much timed evidence there really is: repeats, untimed and loose-clock answers count for less.
+      timedWeight: counted.reduce((t, r) => t + r.tw / r.decay, 0),
+      untimed: rs.filter((r) => !r.unreached && r.w > 0 && r.tw === 0).length,
+      repeats: rs.filter((r) => r.repeat).length,
+      unreached: rs.filter((r) => r.unreached).length,
+    };
   }
 
   const skills = LADDERS.map((l) => {
     const rs = rows.filter((r) => r.skills.includes(l.id));
     const g = global[l.kind];
-    const timed = fit(rs, 'timed', g.timed.theta, SKILL_SD);
+    const timed = fit(all.filter((r) => r.skills.includes(l.id)), 'timed', g.timed.theta, SKILL_SD);
     const understanding = fit(rs, 'understanding', g.understanding.theta, SKILL_SD);
     const counts = { correct: 0, execution: 0, genuine: 0, unreviewed: 0, 'br-broke': 0 };
     for (const r of rs) counts[r.ev] += 1;
@@ -168,7 +240,8 @@ export function skillProfile({ attempts, index, sessions = {}, journal = {}, now
     let diagnosis;
     if (rs.length < 3) diagnosis = 'no-data';
     else if (level < 3 || understanding.theta < g.understanding.theta - 0.5) diagnosis = 'gap';
-    else if (gap >= 0.6 && counts.execution >= 2) diagnosis = 'execution';
+    // Slips are the problem only when they outnumber the misses blind review doesn't fix.
+    else if (gap >= 0.6 && counts.execution >= 2 && counts.execution >= counts.genuine) diagnosis = 'execution';
     else if (timedLevel >= 4.5) diagnosis = 'strong';
     else diagnosis = 'solid';
     // How long since you last practiced it, in answers and days.
@@ -525,5 +598,37 @@ export function mixedSet({ profile, tracks, questions, seen, count = 10, weakSha
     weak: weak.map((s) => s.id),
     variety: [...new Set(picked.filter((q) => tag.get(q.id) === 'variety').flatMap((q) => skillsOf(q, q.kind).filter((id) => !weakIds.has(id)).slice(0, 1)))],
     counts: { weak: picked.filter((q) => tag.get(q.id) === 'weak').length, variety: picked.filter((q) => tag.get(q.id) === 'variety').length },
+  };
+}
+
+// ---- calibration ------------------------------------------------------------
+
+// How far off the scale itself may be before any official score checks it: difficulty levels
+// here are set by the question writers, not measured on real test takers, so level 3 here may
+// not be exactly a median real LSAT question. That error doesn't shrink with more practice.
+const MODEL_ERROR_PTS = 4;
+
+/**
+ * The prediction checked against official scores you logged. Each official score is compared
+ * with the prediction on that day; the average gap shifts the estimate (shrunk toward none
+ * while there are few), and the range widens for what the scale itself can't know.
+ * `history` is predictionHistory's output. Returns the prediction with `shift`, `officialN`
+ * and `raw` (the unadjusted one).
+ */
+export function calibrate(prediction, { official = [], history = [] } = {}) {
+  const gaps = [];
+  for (const o of official) {
+    const p = [...history].reverse().find((h) => h.at <= dayEnd(o.at));
+    if (p) gaps.push(o.score - p.exact);
+  }
+  const n = gaps.length;
+  const shift = n ? (gaps.reduce((a, b) => a + b, 0) / n) * (n / (n + 1)) : 0;
+  const statHalf = (scoreFromPct(prediction.highPct) - scoreFromPct(prediction.lowPct)) / 2;
+  const half = Math.sqrt(statHalf ** 2 + (MODEL_ERROR_PTS / Math.sqrt(n + 1)) ** 2);
+  const clamp = (v) => Math.max(120, Math.min(180, v));
+  const exact = clamp(prediction.exact + shift);
+  return {
+    ...prediction, raw: prediction, shift, officialN: n,
+    exact, score: Math.round(exact), low: Math.round(clamp(exact - half)), high: Math.round(clamp(exact + half)),
   };
 }

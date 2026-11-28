@@ -8,9 +8,21 @@ It runs entirely in your browser. There's no account and no server, and your dat
 ## Features
 
 - **Four places to go:** *Today* (your daily plan), *Practice* (tabs for Drills, Reading, Tests and Stamina), *Progress*
-  (tabs for Skills, Stats and your Mistakes journal) and *Settings* (tabs for Settings and Import). On a phone these
-  are the four buttons along the bottom. Below, "the Drills page" means Practice → Drills, "the Progress page" means
-  Progress → Stats, and so on.
+  (tabs for Overview, Skills and your Mistakes journal) and *Settings* (tabs for Settings and Import). On a phone these
+  are the four buttons along the bottom. Below, "the Drills page" means Practice → Drills, "Overview" means
+  Progress → Overview, and so on.
+
+- **Overview: what to do, and how far to trust the number:** one page that leads with action.
+  - *Predicted score* with its likely range, how many points slips cost you, and a short checklist of how far to
+    trust it: how many timed answers are behind it (and how many untimed answers or repeats were left out),
+    whether there's enough timed reading, whether you've taken a full timed test lately, whether past predictions
+    held up, and whether it's been checked against an official PrepTest.
+  - *Do next:* up to four moves in order, each with one button: the skills worth the most points (genuine gaps
+    first), mistakes due for review, reading pace, slips, a full test, a stale skill, or logging an official score.
+  - *Skill map:* every skill on one 1–5 scale, its level under time (dot) and after blind review (ring), so a long
+    line means slips and both far left means a real gap, with the points a level is worth and a Train button.
+  - Folded below: how the estimate is worked out and how it has moved, its track record and official scores,
+    reading pace, and plain accuracy by question type and category with a drill for each.
 
 - **Today page with a daily plan:** a goal ring for the day, and a short queue built from your history: mistakes
   due for spaced review, a drill on your current weakest category, a stretch set of level-5 questions, and one
@@ -62,7 +74,7 @@ It runs entirely in your browser. There's no account and no server, and your dat
 - **Question-type tagging:** every question is tagged with its type (Flaw, Necessary Assumption, MSS, RC
   Inference, …). Tags come from the test file or are guessed from the wording of the question stem, and you
   can change any of them.
-- **Skills: diagnostic, predicted score and mastery path:**
+- **Skills: diagnostic, skill model and mastery path** (the score and what to work on are on Overview):
   - *Diagnostic ladders:* every skill (17 of them, including conditional reasoning and debate/dialogue
     questions) has a ladder of questions from level 1 (a typical early-section question) to level 5 (the hardest
     kind of question on PrepTests 150–159). A skill *breaks* at the first level you still miss after blind review.
@@ -72,9 +84,18 @@ It runs entirely in your browser. There's no account and no server, and your dat
     two levels: under time (your first answer) and after blind review (what you understand). Skills with little data
     lean on your overall ability, so one misread doesn't sink a skill. A skill is a *skill gap* when you still miss
     its questions after blind review. It's an *execution* problem when you fix them in blind review but miss them
-    under time. Journal tags like "Misread the stem" are shown alongside.
+    under time and those slips outnumber the misses blind review doesn't fix. Journal tags like "Misread the stem"
+    are shown alongside.
+  - *What counts as evidence:* only answers under a clock count toward the test-day estimate: fully at test pace or
+    tighter, half on a clock up to 1.5× as loose, a quarter looser than that, and not at all untimed or with instant
+    feedback (those still count toward understanding). A question you've answered before counts for nothing within two
+    weeks (you remember it) and a third after that. In a finished full test or stamina set, questions the clock ran out
+    on count as blind guesses, as they would on test day. A miss with no blind review counts toward understanding at the
+    rate your reviewed misses turn out to be slips.
   - *Predicted score:* the skill estimates applied to a current-format test (two scored LR sections and one RC
-    section), with a likely range. A second number shows your score with no execution slips.
+    section), with a likely range. A second number shows your score with no execution slips. The range includes ±4
+    points for the difficulty scale itself, since question levels are set by the writers rather than measured on real
+    test takers; each official PrepTest score you log shifts the estimate toward your real results and narrows that.
     Charts show the work: where the score and its range sit on the 120–180 scale; the steps from LR and RC accuracy to
     the scaled score, on the score curve; how the prediction has moved day by day as its range narrows; and a track
     record. The track record shows, for each recent session, the accuracy predicted beforehand from earlier answers

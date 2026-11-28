@@ -16,10 +16,10 @@ const DESTINATIONS = [
     ],
   },
   {
-    id: 'progress', label: 'Progress', icon: BarChart3, hint: 'Skills, stats and your mistake journal',
+    id: 'progress', label: 'Progress', icon: BarChart3, hint: 'Your score, what to do next, skills and mistakes',
     tabs: [
+      { path: '/stats', label: 'Overview' },
       { path: '/diagnostic', label: 'Skills' },
-      { path: '/stats', label: 'Stats' },
       { path: '/journal', label: 'Mistakes', badge: 'due' },
     ],
   },
