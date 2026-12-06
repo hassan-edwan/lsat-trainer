@@ -165,13 +165,14 @@ export default function Runner({ initial, index, onSave, onFinish, onExit }) {
   useEffect(() => {
     if (session.phase !== 'timed' || remaining == null) return;
     const key = session.current.section;
-    if (remaining <= 300 && remaining > 0 && !warned.current.has(key)) {
+    // Only sections longer than six minutes get the warning; a short drill would get it at the start.
+    if (sec.timeLimitSec > 360 && remaining <= 300 && remaining > 0 && !warned.current.has(key)) {
       warned.current.add(key);
       setToast('Five minutes remaining in this section.');
       setTimeout(() => setToast(''), 6000);
     }
     if (remaining <= 0) endSection();
-  }, [remaining, session.phase, session.current.section, endSection]);
+  }, [remaining, session.phase, session.current.section, endSection, sec.timeLimitSec]);
 
   // ---- navigation & answering --------------------------------------------
   const visible = useMemo(() => {
@@ -365,7 +366,7 @@ export default function Runner({ initial, index, onSave, onFinish, onExit }) {
             <button key={c} className={`tool swatch hl-${c} ${tool === c ? 'on' : ''}`} title={sec.kind === 'RC' ? `Highlight ${c}: ${RC_KEY[c].label.toLowerCase()} (${RC_KEY[c].hint})` : `Highlight (${c})`} onClick={() => setTool(tool === c ? null : c)} />
           ))}
           <button className={`tool ${tool === 'erase' ? 'on' : ''}`} title="Erase highlights: select highlighted text" onClick={() => setTool(tool === 'erase' ? null : 'erase')}>⌫</button>
- <button className={`tool ${masking ? 'on' : ''}`} title="Response masking: click choices to gray them out" onClick={() => setMasking((m) => !m)}>{masking ? 'Masking on' : 'Masking'}</button>
+ <button className={`tool ${masking ? 'on' : ''}`} title="Response masking: click choices to gray them out" onClick={() => setMasking((m) => !m)}>{masking ? 'Mask on' : 'Mask'}</button>
           <button className={`tool ${qClock ? 'on' : ''}`} title="Show time on this question (not on the real test)" onClick={toggleQClock}>⏱</button>
           {sec.kind === 'RC' && !isBR && !session.readingDrill && (
             <button className={`tool ${readPause ? 'on' : ''}`} title="Reading pause: read each passage first with the question clock stopped" onClick={toggleReadPause}>📖</button>
@@ -517,10 +518,10 @@ export default function Runner({ initial, index, onSave, onFinish, onExit }) {
       </div>
 
       <footer className="exam-bottom">
-        <button onClick={() => step(-1)}>← Previous</button>
-        <button className={resp.flagged ? 'flagged' : ''} onClick={toggleFlag}>⚑ {resp.flagged ? 'Flagged' : 'Flag'}</button>
-        <button onClick={() => step(1)}>Next →</button>
-        <button onClick={resetResponse} disabled={instant && resp.checked} title="Clear your answer and masked choices">Reset response</button>
+        <button onClick={() => step(-1)} aria-label="Previous">←<span className="sm-hide"> Previous</span></button>
+        <button className={resp.flagged ? 'flagged' : ''} onClick={toggleFlag} aria-label={resp.flagged ? 'Flagged' : 'Flag'}>⚑<span className="sm-hide"> {resp.flagged ? 'Flagged' : 'Flag'}</span></button>
+        <button onClick={() => step(1)} aria-label="Next"><span className="sm-hide">Next </span>→</button>
+        <button onClick={resetResponse} disabled={instant && resp.checked} title="Clear your answer and masked choices" aria-label="Reset response">↺<span className="sm-hide"> Reset response</span></button>
         <span className="spacer" />
         <span className="hint">{reading ? 'Keys: Enter start the questions · ←/→ move' : `Keys: A–E answer · Shift+A–E mask · ←/→ move · F flag${instant ? ' · Enter check / continue' : ''}`}</span>
         {instant ? (

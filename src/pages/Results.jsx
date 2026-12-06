@@ -80,25 +80,9 @@ export default function Results({ session }) {
             </button>
           ))}
         </div>
-        {session.kind === 'diagnostic' && (
-          <p>
-            Every question you missed on the timed pass is now in your <a href="#/journal">mistake journal</a>. Write
-            down your thought process for each, then check the <a href="#/diagnostic">diagnostic grid</a> to see where
-            each skill breaks.
-          </p>
-        )}
-        {session.kind !== 'diagnostic' && !session.settings.blindReview && (s.outcomes['wrong-twice'] || 0) > 0 && (
-          <p>
-            {s.outcomes['wrong-twice']} miss{s.outcomes['wrong-twice'] === 1 ? ' is' : 'es are'} now in your <a href="#/journal">mistake journal</a> and
-            will come back for review tomorrow. Write down what tripped you up while it's fresh.
-          </p>
-        )}
-        {session.kind !== 'diagnostic' && session.settings.blindReview && (s.outcomes['wrong-twice'] || 0) > 0 && (
-          <p>
-            {s.outcomes['wrong-twice']} question{s.outcomes['wrong-twice'] === 1 ? ' was' : 's were'} wrong in both the timed pass and blind review and {s.outcomes['wrong-twice'] === 1 ? 'is' : 'are'} now in your{' '}
-            <a href="#/journal">mistake journal</a>. Write down your thought process while it's fresh.
-          </p>
-        )}
+        <ul className="takeaways">
+          {takeaways(rows, s, session, byType).map((t) => <li key={t.id} className={`tk-${t.tone}`}>{t.node}</li>)}
+        </ul>
         <div className="row">
           <a className="button primary" href="#/journal">Open mistake journal</a>
           <button onClick={drillMisses}>Drill the types I missed</button>
@@ -109,6 +93,61 @@ export default function Results({ session }) {
       {session.readingDrill && <ReadingDrillCard session={session} />}
 
       {isLongSitting(session) && <StaminaCard session={session} />}
+
+      <section className="card">
+        <div className="row spread">
+          <h2>Questions</h2>
+          <div className="row">
+          <select value={sortBy} onChange={(e) => setSortBy(e.target.value)} aria-label="Sort">
+            <option value="order">Test order</option>
+            <option value="time">Slowest first</option>
+          </select>
+          <select value={filter} onChange={(e) => setFilter(e.target.value)}>
+            <option value="all">All</option>
+            <option value="missed">Missed in either pass</option>
+            {Object.entries(OUTCOMES).map(([k, o]) => <option key={k} value={k}>{o.label}</option>)}
+          </select>
+          </div>
+        </div>
+        <div className="table-wrap"><table className="table results-table">
+          <thead><tr><th className="hide-sm">Sec</th><th>#</th><th>Type</th><th>Timed</th><th>BR</th><th>Correct</th><th>Time</th>{session.settings.blindReview && <th className="hide-sm">BR time</th>}<th>Result</th><th /></tr></thead>
+          <tbody>
+            {shown.map((row) => {
+              const { qid, si, qi, entry, r, br, oc } = row;
+              if (!entry) return null;
+              const inJournal = !!journal[qid];
+              return (
+                <Fragment key={qid}>
+                  <tr id={`q-${qid}`} className={`clickable oc-row-${oc}`} onClick={() => setOpen(open === qid ? null : qid)}>
+                    <td className="hide-sm">{si + 1}</td>
+                    <td>{qi + 1}{r.flagged ? ' ⚑' : ''}</td>
+                    <td>{entry.question.types.map(typeLabel).join(', ')}</td>
+                    <td>{r.first ?? '—'}</td>
+                    <td>{session.settings.blindReview ? br ?? '—' : ''}</td>
+                    <td>{entry.question.answer}</td>
+                    <td className={`nowrap ${row.slow ? 'time-slow' : ''}`} title={row.targetSec ? `Pace: ${formatMs(row.targetSec * 1000)} per question` : undefined}>
+                      {formatMs(r.timeMs)}
+                      <span className={`time-bar ${row.slow ? 'slow' : ''}`} style={{ width: `${Math.round(40 * (r.timeMs || 0) / maxTimeMs)}px` }} />
+                    </td>
+                    {session.settings.blindReview && <td className="muted hide-sm">{r.brTimeMs ? formatMs(r.brTimeMs) : ''}</td>}
+                    <td><span className={`badge oc-${oc}`}>{OUTCOMES[oc].label}</span></td>
+                    <td className="right" onClick={(e) => e.stopPropagation()}>
+                      {inJournal ? <a href="#/journal" className="small-text">In journal</a> : (
+                        <button className="small" onClick={() => saveJournalEntry(makeEntry(entry.question, {
+                          testName: entry.test.name, sectionTitle: entry.section.title, kind: entry.section.kind, passageText: entry.passage?.text,
+                        }, { first: r.first, br, source: 'manual', sessionId: session.id }))}>+ Journal</button>
+                      )}
+                    </td>
+                  </tr>
+                  {open === qid && (
+                    <tr className="expanded"><td colSpan={session.settings.blindReview ? 10 : 9}><QuestionReview entry={entry} first={r.first} br={session.settings.blindReview ? br : null} /></td></tr>
+                  )}
+                </Fragment>
+              );
+            })}
+          </tbody>
+        </table></div>
+      </section>
 
       {session.sections.length > 1 && (
         <section className="card">
@@ -130,8 +169,8 @@ export default function Results({ session }) {
         setTimeout(() => document.getElementById(`q-${qid}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50);
       }} />
 
-      <section className="card">
-        <h2>By question type</h2>
+      <details className="card fold">
+        <summary><h2>By question type and category</h2><span className="muted small-text">{byType.length} type{byType.length === 1 ? '' : 's'}{byCategory.length ? ` · ${byCategory.length} categories` : ''}, weakest first</span></summary>
         <div className="table-wrap"><table className="table">
           <thead><tr><th>Type</th><th>Questions</th><th>Timed</th><th>Blind review</th><th>Wrong twice</th><th>Avg time</th></tr></thead>
           <tbody>
@@ -143,11 +182,9 @@ export default function Results({ session }) {
             ))}
           </tbody>
         </table></div>
-      </section>
-
-      {byCategory.length > 0 && (
-        <section className="card">
-          <h2>By category</h2>
+        {byCategory.length > 0 && (
+          <>
+          <h3>By category</h3>
           <div className="table-wrap"><table className="table">
             <thead><tr><th>Category</th><th>Group</th><th>Questions</th><th>Timed</th><th>Blind review</th><th>Wrong twice</th></tr></thead>
             <tbody>
@@ -160,63 +197,10 @@ export default function Results({ session }) {
               ))}
             </tbody>
           </table></div>
-        </section>
-      )}
+          </>
+        )}
+      </details>
 
-      <section className="card">
-        <div className="row spread">
-          <h2>Questions</h2>
-          <div className="row">
-          <select value={sortBy} onChange={(e) => setSortBy(e.target.value)} aria-label="Sort">
-            <option value="order">Test order</option>
-            <option value="time">Slowest first</option>
-          </select>
-          <select value={filter} onChange={(e) => setFilter(e.target.value)}>
-            <option value="all">All</option>
-            <option value="missed">Missed in either pass</option>
-            {Object.entries(OUTCOMES).map(([k, o]) => <option key={k} value={k}>{o.label}</option>)}
-          </select>
-          </div>
-        </div>
-        <div className="table-wrap"><table className="table results-table">
-          <thead><tr><th>Sec</th><th>#</th><th>Type</th><th>Timed</th><th>BR</th><th>Correct</th><th>Time</th>{session.settings.blindReview && <th>BR time</th>}<th>Result</th><th /></tr></thead>
-          <tbody>
-            {shown.map((row) => {
-              const { qid, si, qi, entry, r, br, oc } = row;
-              if (!entry) return null;
-              const inJournal = !!journal[qid];
-              return (
-                <Fragment key={qid}>
-                  <tr id={`q-${qid}`} className={`clickable oc-row-${oc}`} onClick={() => setOpen(open === qid ? null : qid)}>
-                    <td>{si + 1}</td>
-                    <td>{qi + 1}{r.flagged ? ' ⚑' : ''}</td>
-                    <td>{entry.question.types.map(typeLabel).join(', ')}</td>
-                    <td>{r.first ?? '—'}</td>
-                    <td>{session.settings.blindReview ? br ?? '—' : ''}</td>
-                    <td>{entry.question.answer}</td>
-                    <td className={`nowrap ${row.slow ? 'time-slow' : ''}`} title={row.targetSec ? `Pace: ${formatMs(row.targetSec * 1000)} per question` : undefined}>
-                      {formatMs(r.timeMs)}
-                      <span className={`time-bar ${row.slow ? 'slow' : ''}`} style={{ width: `${Math.round(40 * (r.timeMs || 0) / maxTimeMs)}px` }} />
-                    </td>
-                    {session.settings.blindReview && <td className="muted">{r.brTimeMs ? formatMs(r.brTimeMs) : ''}</td>}
-                    <td><span className={`badge oc-${oc}`}>{OUTCOMES[oc].label}</span></td>
-                    <td className="right" onClick={(e) => e.stopPropagation()}>
-                      {inJournal ? <a href="#/journal" className="small-text">In journal</a> : (
-                        <button className="small" onClick={() => saveJournalEntry(makeEntry(entry.question, {
-                          testName: entry.test.name, sectionTitle: entry.section.title, kind: entry.section.kind, passageText: entry.passage?.text,
-                        }, { first: r.first, br, source: 'manual', sessionId: session.id }))}>+ Journal</button>
-                      )}
-                    </td>
-                  </tr>
-                  {open === qid && (
-                    <tr className="expanded"><td colSpan={session.settings.blindReview ? 10 : 9}><QuestionReview entry={entry} first={r.first} br={session.settings.blindReview ? br : null} /></td></tr>
-                  )}
-                </Fragment>
-              );
-            })}
-          </tbody>
-        </table></div>
-      </section>
     </div>
   );
 }
@@ -274,8 +258,11 @@ function TimingCard({ rows, index, reading, onOpen }) {
     if (x.r.first === x.entry.question.answer) p.right += 1;
   }
   return (
-    <section className="card">
-      <h2>Timing</h2>
+    <details className="card fold">
+      <summary>
+        <h2>Timing</h2>
+        <span className="muted small-text">{formatMs(avg(timed))} a question{pace ? ` (pace ${formatMs(pace * 1000)})` : ''} · {overTwo} over 2 minutes{wrong.length ? ` · misses took ${formatMs(avg(wrong))}` : ''}</span>
+      </summary>
       <p className="card-sub">Time on each question counts every visit to it. Questions over 1.5× the section pace are marked in orange in the table below.</p>
       <div className="stat-row">
         <div className="stat"><div className="stat-label">Average per question</div><div className="stat-value">{formatMs(avg(timed))}</div>{pace && <div className="muted">pace {formatMs(pace * 1000)}</div>}</div>
@@ -324,6 +311,34 @@ function TimingCard({ rows, index, reading, onOpen }) {
           </table></div>
         </>
       )}
-    </section>
+    </details>
   );
+}
+
+/**
+ * What this session says, in a few lines you can act on: journal entries to write up, slips,
+ * answers changed to wrong, the weakest type, and time sunk into misses.
+ */
+function takeaways(rows, s, session, byType) {
+  const out = [];
+  const n = (k) => s.outcomes[k] || 0;
+  const plural = (x, one, many) => `${x} ${x === 1 ? one : many}`;
+  const br = session.settings.blindReview;
+  if (session.kind === 'diagnostic') {
+    out.push({ id: 'diag', tone: 'info', node: <>Every timed miss is in your <a href="#/journal">mistake journal</a>. The <a href="#/diagnostic">ladders</a> show where each skill breaks.</> });
+  } else if (n('wrong-twice')) {
+    out.push({ id: 'journal', tone: 'bad', node: <><strong>{plural(n('wrong-twice'), 'question is', 'questions are')} in your <a href="#/journal">mistake journal</a>.</strong> {br ? 'Still wrong after blind review, so these are real gaps.' : 'They come back for review tomorrow.'} Write down what tripped you up while it's fresh.</> });
+  }
+  if (br && n('br-fixed')) {
+    out.push({ id: 'slips', tone: 'warn', node: <><strong>{plural(n('br-fixed'), 'slip', 'slips')}:</strong> you fixed {n('br-fixed') === 1 ? 'it' : 'them'} in blind review, so the method is there. Under time, read the stem first and pin down the conclusion before the choices.</> });
+  }
+  if (br && n('br-broke')) {
+    out.push({ id: 'broke', tone: 'warn', node: <><strong>{plural(n('br-broke'), 'right answer', 'right answers')} changed to wrong</strong> in blind review. Change an answer only when you can say exactly what's wrong with it.</> });
+  }
+  const weak = byType.filter((t) => t.n >= 2 && t.firstAccuracy < 0.6)[0];
+  if (weak) out.push({ id: 'weak', tone: 'info', node: <><strong>Weakest here: {typeLabel(weak.type)}</strong>, {weak.firstCorrect} of {weak.n} under time. “Drill the types I missed” above includes it.</> });
+  const sunk = rows.filter((x) => x.slow && x.oc && x.oc !== 'correct' && x.oc !== 'br-broke');
+  if (sunk.length >= 2) out.push({ id: 'sunk', tone: 'info', node: <><strong>{sunk.length} slow misses:</strong> over 1.5× pace and still wrong. When a question stalls you, flag it, guess, and come back.</> });
+  if (!out.length) out.push({ id: 'clean', tone: 'good', node: <><strong>Clean set.</strong> Nothing missed{br ? ' after blind review' : ''}. Try harder questions next.</> });
+  return out.slice(0, 4);
 }
