@@ -23,7 +23,7 @@ export default function Settings() {
           </label>
           <label className="inline">
             <input type="checkbox" checked={prefs.gamification} onChange={(e) => savePrefs({ gamification: e.target.checked })} />
-            Show streaks, XP, levels, and achievements
+            Show streaks, XP ranks, and achievements
           </label>
           <label className="inline">
             <input type="checkbox" checked={prefs.unscoredSection} onChange={(e) => savePrefs({ unscoredSection: e.target.checked })} />

@@ -53,7 +53,8 @@ export default function DrillBuilder() {
   const [count, setCount] = useState(10);
   const [pace, setPace] = useState('80');
   const [blindReview, setBlindReview] = useState(true);
-  const [instant, setInstant] = useState(true);
+  // Off by default: instant-feedback answers don't count toward the predicted score.
+  const [instant, setInstant] = useState(false);
   const [saveFresh, setSaveFresh] = useState(false);
   const [minDifficulty, setMinDifficulty] = useState(1);
 
@@ -105,6 +106,12 @@ export default function DrillBuilder() {
   };
 
   const toggle = (list, setList, v) => setList(list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
+  // Whether this drill will move the predicted score, from the clock it runs on.
+  const counts = instant || pace === '0'
+    ? { cls: 'warn', text: 'Untimed and instant-feedback drills are good for learning, but they don\'t count toward your predicted score.' }
+    : Number(pace) > 90
+      ? { cls: 'half', text: 'A relaxed clock counts half toward your predicted score. Test pace or faster counts fully.' }
+      : { cls: 'ok', text: 'Timed at test pace: counts fully toward your predicted score.' };
   const canStart = mode === 'journal' ? journalOpen.length > 0 : kinds.length > 0 && (mode !== 'types' || types.length > 0 || cats.length > 0);
 
   return (
@@ -203,32 +210,40 @@ export default function DrillBuilder() {
           </label>
           <label className={`inline ${instant ? 'disabled' : ''}`}><input type="checkbox" disabled={instant} checked={blindReview && !instant} onChange={(e) => setBlindReview(e.target.checked)} /> Blind review afterward</label>
         </div>
+        <p className={`counts-note ${counts.cls}`}>{counts.text}</p>
+        {mode === 'smart' && (
+          <p className="small-text focus-line">
+            <strong>This drill would cover:</strong>{' '}
+            {[...weakness].filter((r) => r.slots > 0).sort((a, b) => b.slots - a.slots || b.score - a.score)
+              .map((r) => `${r.label}${r.slots > 1 ? ` ×${r.slots}` : ''}`).join(' · ') || 'a spread of types'}
+            {attempts.length === 0 && <span className="muted"> (no history yet, so it follows how often each type appears on the LSAT)</span>}
+          </p>
+        )}
         <button className="primary big" disabled={!canStart} onClick={start}>▶ Start drill</button>
+        {mode === 'smart' && attempts.length > 0 && (
+          <details className="fold-inline">
+            <summary>Why these types</summary>
+            <p className="card-sub">Higher priority means you miss it more often and it shows up more on the test. For skill-by-skill levels that account for difficulty, see Progress → Overview.</p>
+            <div className="table-wrap"><table className="table compact-table">
+              <thead><tr><th>Type</th><th>Answers</th><th>Miss rate</th><th>Wrong after BR</th><th>Exam share</th><th>Priority</th><th>In this drill</th></tr></thead>
+              <tbody>
+                {[...weakness].sort((a, b) => b.score - a.score).filter((r) => r.slots > 0 || r.n > 0).map((r) => (
+                  <tr key={r.type}>
+                    <td>{r.label}</td>
+                    <td>{r.n}</td>
+                    <td>{r.n ? `${Math.round(r.missRate * 100)}%` : '—'}</td>
+                    <td>{r.n ? `${Math.round(r.twiceRate * 100)}%` : '—'}</td>
+                    <td>{Math.round(r.weight * 100)}%</td>
+                    <td><div className="bar"><div style={{ width: `${(r.score / maxScore) * 100}%` }} /></div></td>
+                    <td>{r.slots || ''}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table></div>
+          </details>
+        )}
       </section>
 
-      {mode === 'smart' && (
-        <section className="card">
-          <h2>What a smart drill of {count} would focus on</h2>
-          <p className="card-sub">Higher priority means you miss it more often and it shows up more on the test.</p>
-          <table className="table">
-            <thead><tr><th>Type</th><th>Your attempts</th><th>Miss rate</th><th>Wrong after BR</th><th>Exam share</th><th>Priority</th><th>Questions</th></tr></thead>
-            <tbody>
-              {[...weakness].sort((a, b) => b.score - a.score).filter((r) => r.slots > 0 || r.n > 0).map((r) => (
-                <tr key={r.type}>
-                  <td>{r.label}</td>
-                  <td>{r.n}</td>
-                  <td>{r.n ? `${Math.round(r.missRate * 100)}%` : '—'}</td>
-                  <td>{r.n ? `${Math.round(r.twiceRate * 100)}%` : '—'}</td>
-                  <td>{Math.round(r.weight * 100)}%</td>
-                  <td><div className="bar"><div style={{ width: `${(r.score / maxScore) * 100}%` }} /></div></td>
-                  <td>{r.slots}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          {attempts.length === 0 && <p className="muted">No history yet, so the mix follows how often each type appears on the LSAT. Take a test or drill to personalize it.</p>}
-        </section>
-      )}
     </div>
   );
 }

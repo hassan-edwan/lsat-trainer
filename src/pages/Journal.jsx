@@ -7,7 +7,9 @@ import { download, today } from '../lib/download.js';
 import QuestionReview from '../components/QuestionReview.jsx';
 import { XP, isWrittenUp, journalDueAt } from '../lib/progress.js';
 import { TUTOR_MODES, applyTutorNote, buildTutorPack, parseTutorNotes } from '../lib/tutorExport.js';
-import { categoryStats, typeStats } from '../lib/analytics.js';
+import { categoryStats, shuffle, typeStats } from '../lib/analytics.js';
+import { createDrillSession } from '../lib/session.js';
+import { navigate } from '../lib/nav.js';
 import { ladderResults } from '../lib/diagnostic.js';
 
 async function copyText(text) {
@@ -124,8 +126,11 @@ function EntryCard({ entry, onSave, onDelete, defaultOpen, onCopyForAI, breakdow
   );
 }
 
+const PAGE = 15;
+
 export default function Journal() {
-  const { journal, index, saveJournalEntry, deleteJournalEntry } = useStore();
+  const { journal, index, progress, saveSession, saveJournalEntry, deleteJournalEntry } = useStore();
+  const [shown, setShown] = useState(PAGE);
   const [status, setStatus] = useState('open');
   const [type, setType] = useState('');
   const [trap, setTrap] = useState('');
@@ -141,6 +146,19 @@ export default function Journal() {
     && (!trap || e.traps.includes(trap))
     && (!q || `${e.stimulus} ${e.stem} ${e.myReasoning} ${e.tricky} ${e.takeaway} ${e.testName}`.toLowerCase().includes(q.toLowerCase())));
   const patterns = journalPatterns(all.filter((e) => e.status !== 'mastered'));
+  const open = all.filter((e) => e.status !== 'mastered' && index[e.qid]);
+  const due = progress.due;
+  const unwritten = open.filter((e) => !isWrittenUp(e)).length;
+  // Due entries first (spaced review), then the rest of what isn't mastered.
+  const retry = async () => {
+    const dueIds = new Set(due.map((e) => e.qid));
+    const picked = [...due, ...shuffle(open.filter((e) => !dueIds.has(e.qid)))].slice(0, 10)
+      .map((e) => index[e.qid]).filter(Boolean)
+      .map(({ question, section, test }) => ({ ...question, kind: section.kind, testId: test.id }));
+    if (!picked.length) return;
+    const saved = await saveSession(createDrillSession(picked, { title: 'Mistake journal retry', secondsPerQuestion: 80, blindReview: true }));
+    navigate(`/session/${saved.id}`);
+  };
   const allTypes = [...new Set(all.flatMap((e) => e.types))];
   const allCats = new Set(all.flatMap((e) => categoriesOf(e)));
 
@@ -179,7 +197,7 @@ export default function Journal() {
     <div className="stack">
       <PageHeader
         title="Mistake journal"
-        subtitle="Every question you got wrong after blind review lands here. Write down how you were thinking, then review on schedule until it's mastered."
+        subtitle="Every question still wrong after blind review lands here. Retry them on schedule until they stick, and write down what tripped you up."
         actions={(
           <>
             <button className="small" disabled={!entries.length} onClick={() => download(`lsat-mistakes-${today()}.md`, toMarkdown(entries), 'text/markdown')}>Export .md</button>
@@ -189,8 +207,69 @@ export default function Journal() {
         )}
       />
       {all.length > 0 && (
-        <section className="card tutor-card">
-          <h2>🤖 Study with an AI tutor</h2>
+        <section className="card journal-now">
+          <div>
+            <strong>{due.length ? `${due.length} due for a retry` : 'Nothing due right now'}</strong>
+            <span className="muted small-text">
+              {open.length} not mastered{unwritten ? ` · ${unwritten} without a write-up (+${XP.journalWriteup} XP each)` : ''}. Retries are timed, with blind review. Get one right on two retries in a row and it's mastered.
+            </span>
+          </div>
+          <button className="primary" disabled={!open.length} onClick={retry}>▶ {due.length ? `Retry ${Math.min(10, due.length)} due` : `Retry ${Math.min(10, open.length)} early`}</button>
+        </section>
+      )}
+
+      <section className="card">
+        {patterns.types.length > 0 && (
+          <div className="miss-chips">
+            <span className="glance-label">Most missed</span>
+            {[...patterns.types.slice(0, 5).map(([t, n]) => [t, typeLabel(t), n]), ...patterns.categories.slice(0, 4).map(([c, n]) => [c, categoryLabel(c), n])].map(([k, label, n]) => (
+              <button key={k} className={`topic-chip ${type === k ? 'active' : ''}`} aria-pressed={type === k} onClick={() => { setType(type === k ? '' : k); setShown(PAGE); }}>
+                {label} <span className="topic-count">{n}</span>
+              </button>
+            ))}
+            {patterns.traps.slice(0, 3).map(([t, n]) => (
+              <button key={t} className={`topic-chip ${trap === t ? 'active' : ''}`} aria-pressed={trap === t} onClick={() => { setTrap(trap === t ? '' : t); setShown(PAGE); }}>
+                {t} <span className="topic-count">{n}</span>
+              </button>
+            ))}
+          </div>
+        )}
+        <div className="form-row">
+          <label>Status
+            <select value={status} onChange={(e) => { setStatus(e.target.value); setShown(PAGE); }}>
+              <option value="open">Not mastered</option><option value="all">All</option>
+              {STATUSES.map((s) => <option key={s} value={s}>{s}</option>)}
+            </select>
+          </label>
+          <label>Type or category
+            <select value={type} onChange={(e) => { setType(e.target.value); setShown(PAGE); }}>
+              <option value="">All types</option>
+              <optgroup label="Question type">
+                {allTypes.map((t) => <option key={t} value={t}>{typeLabel(t)}</option>)}
+              </optgroup>
+              {CATEGORY_GROUPS.map((g) => {
+                const keys = Object.keys(g.entries).map((id) => `${g.id}:${id}`).filter((k) => allCats.has(k));
+                return keys.length ? (
+                  <optgroup key={g.id} label={g.label}>
+                    {keys.map((k) => <option key={k} value={k}>{categoryLabel(k)}</option>)}
+                  </optgroup>
+                ) : null;
+              })}
+            </select>
+          </label>
+          <label>Trap
+            <select value={trap} onChange={(e) => { setTrap(e.target.value); setShown(PAGE); }}>
+              <option value="">Any</option>
+              {TRAP_TAGS.map((t) => <option key={t} value={t}>{t}</option>)}
+            </select>
+          </label>
+          <label>Search <input value={q} onChange={(e) => { setQ(e.target.value); setShown(PAGE); }} placeholder="text or notes" /></label>
+        </div>
+      </section>
+
+      {all.length > 0 && (
+        <details className="card fold tutor-card">
+          <summary><h2>🤖 Study with an AI tutor</h2><span className="muted small-text">a tutoring pack of your missed questions for any AI chat</span></summary>
           <p>
             Download a tutoring pack and paste it into ChatGPT, Claude, Gemini, or any AI chat (or attach the file). It
             tells the AI how to tutor you: hear your reasoning first, pinpoint the exact gap, teach it, test you on a
@@ -225,73 +304,20 @@ export default function Journal() {
             <textarea rows={5} className="code" value={pasted} onChange={(e) => setPasted(e.target.value)} placeholder="Paste the tutor's final message here" />
             <button disabled={!pasted.trim()} onClick={importNotes}>Add notes to journal</button>
           </details>
-        </section>
+        </details>
       )}
 
-      <section className="card">
-        <h2>Filter</h2>
-        <div className="form-row">
-          <label>Status
-            <select value={status} onChange={(e) => setStatus(e.target.value)}>
-              <option value="open">Not mastered</option><option value="all">All</option>
-              {STATUSES.map((s) => <option key={s} value={s}>{s}</option>)}
-            </select>
-          </label>
-          <label>Type or category
-            <select value={type} onChange={(e) => setType(e.target.value)}>
-              <option value="">All types</option>
-              <optgroup label="Question type">
-                {allTypes.map((t) => <option key={t} value={t}>{typeLabel(t)}</option>)}
-              </optgroup>
-              {CATEGORY_GROUPS.map((g) => {
-                const keys = Object.keys(g.entries).map((id) => `${g.id}:${id}`).filter((k) => allCats.has(k));
-                return keys.length ? (
-                  <optgroup key={g.id} label={g.label}>
-                    {keys.map((k) => <option key={k} value={k}>{categoryLabel(k)}</option>)}
-                  </optgroup>
-                ) : null;
-              })}
-            </select>
-          </label>
-          <label>Trap
-            <select value={trap} onChange={(e) => setTrap(e.target.value)}>
-              <option value="">Any</option>
-              {TRAP_TAGS.map((t) => <option key={t} value={t}>{t}</option>)}
-            </select>
-          </label>
-          <label>Search <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="text or notes" /></label>
-        </div>
-      </section>
-
-      {all.length > 0 && (patterns.types.length > 0) && (
-        <section className="card">
-          <h2>Patterns in what you miss</h2>
-          <div className="three-col">
-            <div>
-              <h3>Types</h3>
-              {patterns.types.slice(0, 6).map(([t, n]) => <div key={t} className="pattern-row"><span>{typeLabel(t)}</span><span>{n}</span></div>)}
-            </div>
-            <div>
-              <h3>Reasoning &amp; flaw patterns</h3>
-              {patterns.categories.slice(0, 6).map(([c, n]) => <div key={c} className="pattern-row"><span>{categoryLabel(c)}</span><span>{n}</span></div>)}
-            </div>
-            <div>
-              <h3>Traps</h3>
-              {patterns.traps.length ? patterns.traps.slice(0, 6).map(([t, n]) => <div key={t} className="pattern-row"><span>{t}</span><span>{n}</span></div>)
-                : <p className="muted">Tag traps on your entries to see which ones you fall for most.</p>}
-            </div>
-          </div>
-          <a className="button" href="#/drill">Drill these weaknesses →</a>
-        </section>
-      )}
 
       {entries.length === 0 ? (
         <section className="card empty-state">
           <div className="empty-icon">{all.length ? '🔍' : '📓'}</div>
           {all.length ? 'No entries match these filters.' : 'Nothing here yet. Questions you miss will show up here, ready to review.'}
         </section>
-      ) : entries.map((e, i) => <EntryCard key={e.qid} entry={e} defaultOpen={i === 0} onSave={saveJournalEntry} onDelete={deleteJournalEntry} breakdownOf={(qid) => index[qid]?.question.breakdown}
+      ) : entries.slice(0, shown).map((e, i) => <EntryCard key={e.qid} entry={e} defaultOpen={i === 0} onSave={saveJournalEntry} onDelete={deleteJournalEntry} breakdownOf={(qid) => index[qid]?.question.breakdown}
         onCopyForAI={async (entry) => { await copyText(pack([entry])); flash('Copied this question with tutor instructions. Paste it into your AI chat.'); }} />)}
+      {entries.length > shown && (
+        <button className="show-more" onClick={() => setShown((n) => n + PAGE)}>Show {Math.min(PAGE, entries.length - shown)} more of {entries.length - shown}</button>
+      )}
       {notice && <p className="notice" role="status">{notice}</p>}
     </div>
   );

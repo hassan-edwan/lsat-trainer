@@ -8,7 +8,8 @@ import { ACHIEVEMENTS, dayKey } from '../lib/progress.js';
 import { AchievementGrid, GoalRing, Heatmap } from '../components/ProgressWidgets.jsx';
 import { loadBundledTests } from '../lib/bundle.js';
 import BundleUpdate from '../components/BundleUpdate.jsx';
-import { startMixed, startTraining } from './Diagnostic.jsx';
+import { MIN_FOR_SCORE, startMixed, startTraining, useSkillProfile } from './Diagnostic.jsx';
+import { calibrate, predictScore, predictionHistory } from '../lib/mastery.js';
 import { LADDERS } from '../lib/diagnostic.js';
 import { createStaminaSession, outOfText } from '../lib/stamina.js';
 
@@ -54,6 +55,14 @@ export default function Today() {
   const inProgress = Object.values(sessions).filter((s) => s.phase !== 'done').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
   const { streak, level, today, byDay } = progress;
   const game = prefs.gamification;
+  const profile = useSkillProfile();
+  const score = useMemo(() => {
+    const p = predictScore(profile);
+    if (p.n < MIN_FOR_SCORE) return null;
+    const official = prefs.officialScores || [];
+    const history = official.length ? predictionHistory({ attempts, index, sessions, minAnswers: MIN_FOR_SCORE }) : [];
+    return calibrate(p, { official, history });
+  }, [profile, prefs.officialScores, attempts, index, sessions]);
 
   if (!tests.length) {
     return (
@@ -145,42 +154,42 @@ export default function Today() {
         {doneCount === plan.length && <p className="plan-complete">🎉 Plan complete. Come back tomorrow for a fresh one{game ? ', or keep going for bonus XP' : ''}.</p>}
       </section>
 
-      {game && (
-        <div className="today-stats">
-          <div className="card mini-stat">
-            <span className="mini-icon"><span className={streak.todayDone ? 'flame-lit' : ''}>🔥</span></span>
-            <div>
-              <div className="mini-value">{streak.current} day{streak.current === 1 ? '' : 's'}</div>
-              <div className="mini-label">Streak · best {streak.best}{streak.freezes ? ` · ❄️ ${streak.freezes} freeze${streak.freezes === 1 ? '' : 's'}` : ''}</div>
-            </div>
-          </div>
-          <div className="card mini-stat">
-            <span className="mini-icon">⭐</span>
-            <div style={{ flex: 1 }}>
-              <div className="mini-value">Level {level.level}</div>
-              <div className="mini-label">{level.title} · {level.levelSize - level.intoLevel} XP to next</div>
-              <div className="xp-track" style={{ width: '100%', marginTop: 6 }}><span className="xp-fill" style={{ width: `${Math.round(level.progress * 100)}%` }} /></div>
-            </div>
-          </div>
-          <a className="card mini-stat" href="#/journal" style={{ color: 'inherit', textDecoration: 'none' }}>
-            <span className="mini-icon">🔁</span>
-            <div>
-              <div className="mini-value">{progress.due.length} due</div>
-              <div className="mini-label">Mistakes ready for review</div>
-            </div>
+      <section className="card glance">
+        <div className="glance-row">
+          {score && (
+            <a className="glance-cell" href="#/stats" title="Your predicted score, what to work on and how far to trust it">
+              <span className="glance-label">Predicted</span>
+              <span className="glance-value">{score.score}</span>
+              <span className="glance-sub">{score.low}–{score.high} · Overview →</span>
+            </a>
+          )}
+          <a className="glance-cell" href="#/journal">
+            <span className="glance-label">Mistakes due</span>
+            <span className="glance-value">{progress.due.length}</span>
+            <span className="glance-sub">{progress.due.length ? 'ready to retry →' : 'none right now'}</span>
           </a>
+          {game && (
+            <div className="glance-cell">
+              <span className="glance-label">Streak</span>
+              <span className="glance-value"><span className={streak.todayDone ? 'flame-lit' : 'flame-dim'}>🔥</span> {streak.current}</span>
+              <span className="glance-sub">best {streak.best}{streak.freezes ? ` · ❄️ ${streak.freezes}` : ''}</span>
+            </div>
+          )}
+          {game && (
+            <div className="glance-cell" title={`${level.levelSize - level.intoLevel} XP to rank ${level.level + 1}`}>
+              <span className="glance-label">Rank {level.level}</span>
+              <span className="glance-value glance-title">{level.title}</span>
+              <span className="xp-track"><span className="xp-fill" style={{ width: `${Math.round(level.progress * 100)}%` }} /></span>
+            </div>
+          )}
         </div>
-      )}
-
-      <section className="card">
-        <div className="row spread">
-          <div>
-            <h2>Activity</h2>
-            <p className="card-sub">Questions answered per day over the last 12 weeks. Darker means more.</p>
+        <div className="glance-activity">
+          <div className="row spread">
+            <span className="glance-label">Last 12 weeks</span>
+            <span className="muted small-text">{Object.values(byDay).reduce((a, b) => a + b, 0)} answered all-time · darker means more</span>
           </div>
-          <span className="muted small-text">{Object.values(byDay).reduce((a, b) => a + b, 0)} all-time</span>
+          <Heatmap byDay={byDay} goal={prefs.dailyGoal} frozen={streak.frozenDays} />
         </div>
-        <Heatmap byDay={byDay} goal={prefs.dailyGoal} frozen={streak.frozenDays} />
       </section>
 
       {game && (

@@ -144,7 +144,7 @@ export default function Reading() {
       <div className="reading-tools">
         <input type="search" placeholder="Search titles, scholars, text…" value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }} aria-label="Search passages" />
         <label><input type="checkbox" checked={unreadOnly} onChange={(e) => setUnreadOnly(e.target.checked)} /> Unread only</label>
-        <label title="Off: no clock. On: about 3.5 minutes to read plus 47 seconds per question, as on the test.">
+        <label title="On: about 3.5 minutes to read plus 47 seconds per question, as on the test. Off: no clock, and the passage won't count toward your predicted score.">
           <input type="checkbox" checked={timed} onChange={(e) => setTimed(e.target.checked)} /> Timed at test pace
         </label>
         <span className="muted small-text">{list.length} passage{list.length === 1 ? '' : 's'} · {unreadHere} unread</span>

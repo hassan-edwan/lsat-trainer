@@ -19,8 +19,8 @@ export function GoalRing({ value, goal, size = 120 }) {
 
 export function LevelBar({ level, compact = false }) {
   return (
-    <div className={`level-bar ${compact ? 'compact' : ''}`} title={`${level.intoLevel} / ${level.levelSize} XP to level ${level.level + 1}`}>
-      <span className="level-badge">Lv {level.level}</span>
+    <div className={`level-bar ${compact ? 'compact' : ''}`} title={`Rank ${level.level}, ${level.title}: ${level.intoLevel} / ${level.levelSize} XP to rank ${level.level + 1}`}>
+      <span className="level-badge">Rank {level.level}</span>
       {!compact && <span className="level-title">{level.title}</span>}
       <span className="xp-track"><span className="xp-fill" style={{ width: `${Math.round(level.progress * 100)}%` }} /></span>
       {!compact && <span className="muted small-text">{level.intoLevel}/{level.levelSize} XP</span>}
@@ -28,7 +28,7 @@ export function LevelBar({ level, compact = false }) {
   );
 }
 
-/** Compact streak + level shown in the top navigation. */
+/** Compact streak + XP rank shown in the top navigation. */
 export function NavProgress() {
   const { prefs, progress } = useStore();
   if (!prefs.gamification) return null;

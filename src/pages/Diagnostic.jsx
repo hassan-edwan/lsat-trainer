@@ -233,6 +233,7 @@ export default function Diagnostic() {
   }
 
   const count = diagnosticOrder(diagnosticQuestions, [...selected]).length;
+  const taken = results.some((r) => r.levels.some((x) => x.attempts));
   const enough = prediction.n >= MIN_FOR_SCORE;
 
   return (
@@ -252,11 +253,18 @@ export default function Diagnostic() {
       <section className="card">
         <h2>Mastery path</h2>
         <p className="card-sub">
-          Train one level at a time. A level is mastered when 3 of your last 4 answers there are right under time and none is still wrong
-          after blind review. Every set is new questions you haven't answered. Repeats come back only once a skill's nearby questions are all
-          used, and never within two weeks. A repeat within two weeks also doesn't count toward mastery. Each set has 8 questions: mostly at
-          your level, one below to keep it solid, and two above as a stretch. Diagnostic ladder questions are kept out so retests stay fresh, and journal misses come back in the daily mistake review.
+          Train one level at a time with 8-question sets. A level is mastered (★) when 3 of your last 4 answers there are right under time
+          and none is still wrong after blind review.
         </p>
+        <details className="fold-inline" style={{ marginTop: 0, marginBottom: '0.75rem' }}>
+          <summary>How sets are built</summary>
+          <p className="card-sub">
+            Every set is questions you haven't answered: mostly at your level, one below to keep it solid, and two above as a stretch.
+            Repeats come back only once a skill's nearby questions are all used, never within two weeks, and a repeat within two weeks
+            doesn't count toward mastery. Diagnostic ladder questions are kept out so retests stay fresh, and journal misses come back in
+            the mistake review instead.
+          </p>
+        </details>
         <div className="table-wrap"><table className="table ladder-grid">
           <thead><tr><th>Skill</th>{LEVELS.map((l) => <th key={l} className="center">L{l}</th>)}<th>Level</th><th /></tr></thead>
           <tbody>
@@ -291,8 +299,8 @@ export default function Diagnostic() {
         <p className="muted small-text">★ mastered · ✓ placed out · 2/3 right of your recent answers at that level · · not started. Skill level is where you'd get about half right after blind review (1–5).</p>
       </section>
 
-      <section className="card">
-        <h2>Take the diagnostic</h2>
+      <details className="card fold" open={!taken}>
+        <summary><h2>Take the diagnostic</h2>{taken && <span className="muted small-text">{count} questions selected · retake any ladder from the table below</span>}</summary>
         <p className="card-sub">
           Each skill has a ladder of five questions from level 1 (a typical early-section question) to level 5 (the hardest on recent tests).
           Levels run in order: every level 1 first, then level 2, and so on. Every miss goes to your <a href="#/journal">mistake journal</a>.
@@ -321,10 +329,10 @@ export default function Diagnostic() {
           <button onClick={() => setSelected(new Set())}>Clear</button>
         </div>
         <button className="primary" disabled={!count} onClick={() => start([...selected])}>Start diagnostic</button>
-      </section>
+      </details>
 
-      <section className="card">
-        <h2>Diagnostic ladders</h2>
+      <details className="card fold" open={!taken}>
+        <summary><h2>Diagnostic ladders</h2>{taken && <span className="muted small-text">{results.filter((r) => r.breaksAt).length} of {results.filter((r) => r.levels.some((x) => x.attempts)).length} skills taken break before level 5</span>}</summary>
         <p className="card-sub">Your most recent ladder result at each level. A skill breaks at the first level you still miss after blind review. A miss you fix in blind review (½) is a slip.</p>
         <div className="table-wrap"><table className="table ladder-grid">
           <thead>
@@ -351,7 +359,7 @@ export default function Diagnostic() {
           </tbody>
         </table></div>
         <p className="muted small-text">✓ correct · ½ missed under time, fixed in blind review · ✗ still wrong after blind review · · not tried yet. Retaking reuses the same five questions, so it's most useful after a few weeks of training.</p>
-      </section>
+      </details>
     </div>
   );
 }

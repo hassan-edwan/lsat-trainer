@@ -170,12 +170,12 @@ export default function Home() {
       )}
 
       {done.length > 0 && (
-        <section className="card">
-          <h2>History</h2>
-          <p className="card-sub">
-            Every finished test, drill, and diagnostic: {done.length} session{done.length === 1 ? '' : 's'}, {answeredTotal} questions answered.
-            Scores show timed → after blind review.
-          </p>
+        <details className="card fold">
+          <summary>
+            <h2>History</h2>
+            <span className="muted small-text">{done.length} session{done.length === 1 ? '' : 's'} · {answeredTotal} questions answered · last {new Date(done[0].finishedAt || done[0].updatedAt).toLocaleDateString()}</span>
+          </summary>
+          <p className="card-sub">Every finished test, drill and diagnostic, newest first. Scores show timed → after blind review.</p>
           <div className="table-wrap">
             <table className="table">
               <thead><tr><th>Session</th><th>Type</th><th>Finished</th><th>Answered</th><th>Score</th><th /></tr></thead>
@@ -196,7 +196,7 @@ export default function Home() {
           {done.length > 30 && (
             <button className="small" onClick={() => setShowAll((v) => !v)}>{showAll ? 'Show the latest 30' : `Show all ${done.length}`}</button>
           )}
-        </section>
+        </details>
       )}
     </div>
   );
