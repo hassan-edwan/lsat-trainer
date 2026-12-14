@@ -71,12 +71,15 @@ export function StoreProvider({ children }) {
   const allQuestions = useMemo(() => flatQuestions(tests), [tests]);
   // Diagnostic questions are kept out of drills so retakes stay fresh. Overdrive questions (harder than the
   // real test) are kept out too: they're only served when you ask for them.
-  const questions = useMemo(() => allQuestions.filter((q) => q.purpose !== 'diagnostic' && q.purpose !== 'overdrive'), [allQuestions]);
+  const questions = useMemo(() => allQuestions.filter((q) => q.purpose !== 'diagnostic' && q.purpose !== 'overdrive' && q.purpose !== 'deep'), [allQuestions]);
+  // Deep readings: long readings attached to the Reading passages, read for their own sake. They count toward
+  // your daily activity but not your score, stats, drills or mistake journal.
+  const deepQuestions = useMemo(() => allQuestions.filter((q) => q.purpose === 'deep'), [allQuestions]);
   const overdriveQuestions = useMemo(() => allQuestions.filter((q) => q.purpose === 'overdrive'), [allQuestions]);
   const diagnosticQuestions = useMemo(() => allQuestions.filter((q) => q.purpose === 'diagnostic'), [allQuestions]);
   // Use each question's current tags, so retagging updates past stats too.
   const taggedAttempts = useMemo(
-    () => attempts.map((a) => (index[a.qid] ? { ...a, types: index[a.qid].question.types, categories: categoriesOf(index[a.qid].question) } : a)),
+    () => attempts.filter((a) => index[a.qid]?.test.purpose !== 'deep').map((a) => (index[a.qid] ? { ...a, types: index[a.qid].question.types, categories: categoriesOf(index[a.qid].question) } : a)),
     [attempts, index],
   );
 
@@ -193,7 +196,7 @@ export function StoreProvider({ children }) {
     },
   }), [reload, index, journal, attempts, sessions, allTests]);
 
-  const value = { loaded, tests, allTests, sessions, attempts: taggedAttempts, journal, index, questions, diagnosticQuestions, overdriveQuestions, prefs, progress, ...actions };
+  const value = { loaded, tests, allTests, sessions, attempts: taggedAttempts, journal, index, questions, diagnosticQuestions, overdriveQuestions, deepQuestions, prefs, progress, ...actions };
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
 }
 

@@ -26,10 +26,11 @@ const authors = (sources = []) => [...new Set(sources.map((s) => s.author).filte
  */
 export default function Reading() {
   const store = useStore();
-  const { tests, questions, attempts, sessions, allTests, index, prefs, savePrefs, saveSession } = store;
+  const { tests, questions, deepQuestions = [], attempts, sessions, allTests, index, prefs, savePrefs, saveSession } = store;
   const topic = prefs.readingTopic || 'all';
   const [query, setQuery] = useState('');
   const [unreadOnly, setUnreadOnly] = useState(false);
+  const [deepOnly, setDeepOnly] = useState(false);
   const [timed, setTimed] = useState(true);
   const [shown, setShown] = useState(PAGE);
   const bar = useRef(null);
@@ -71,6 +72,30 @@ export default function Reading() {
     return out;
   }, [tests, questions, attempts, sessions, seen]);
 
+  // Deep readings, keyed by the passage they go deeper on.
+  const deep = useMemo(() => {
+    const out = new Map();
+    const all = Object.values(sessions);
+    for (const t of tests) {
+      if (t.purpose !== 'deep') continue;
+      for (const sec of t.sections) {
+        for (const p of sec.passages || []) {
+          if (!p.followsUp) continue;
+          const qs = deepQuestions.filter((q) => q.testId === t.id && q.passageId === p.id);
+          const mine = all.filter((x) => x.sections.some((y) => y.qids.some((id) => qs.some((q) => q.id === id))));
+          out.set(p.followsUp, {
+            passage: p, questions: qs,
+            minutes: Math.max(1, Math.round((p.text || '').split(/\s+/).length / 230)),
+            open: mine.find((x) => x.phase !== 'done')?.id || null,
+            done: mine.filter((x) => x.phase === 'done').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0]?.id || null,
+          });
+        }
+      }
+    }
+    return out;
+  }, [tests, deepQuestions, sessions]);
+  const deepOf = (p) => deep.get(p.passage.id);
+
   const counts = useMemo(() => {
     const c = { all: passages.length };
     for (const p of passages) for (const t of p.passage.topics) c[t] = (c[t] || 0) + 1;
@@ -82,6 +107,7 @@ export default function Reading() {
   const list = passages
     .filter((p) => topic === 'all' || p.passage.topics.includes(topic))
     .filter((p) => !unreadOnly || !p.read)
+    .filter((p) => !deepOnly || deepOf(p))
     .filter((p) => !q || `${p.passage.title} ${authors(p.passage.sources)} ${p.passage.text || ''}`.toLowerCase().includes(q))
     .sort((a, b) => Number(a.read) - Number(b.read));
 
@@ -90,6 +116,13 @@ export default function Reading() {
   const read = async (p) => {
     if (p.open) return navigate(`/session/${p.open}`);
     const s = createDrillSession(p.questions, { title: p.passage.title || 'Reading passage', secondsPerQuestion: timed ? 80 : null, blindReview: true });
+    const saved = await saveSession(s);
+    navigate(`/session/${saved.id}`);
+  };
+
+  const goDeeper = async (d) => {
+    if (d.open) return navigate(`/session/${d.open}`);
+    const s = createDrillSession(d.questions, { title: d.passage.title || 'Deep reading', secondsPerQuestion: null, blindReview: false, kind: 'deep' });
     const saved = await saveSession(s);
     navigate(`/session/${saved.id}`);
   };
@@ -144,6 +177,11 @@ export default function Reading() {
       <div className="reading-tools">
         <input type="search" placeholder="Search titles, scholars, text…" value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }} aria-label="Search passages" />
         <label><input type="checkbox" checked={unreadOnly} onChange={(e) => setUnreadOnly(e.target.checked)} /> Unread only</label>
+        {deep.size > 0 && (
+          <label title="Passages with a longer reading attached: the scholarship behind the passage, in the scholars' own words where possible. Untimed, and not part of your score.">
+            <input type="checkbox" checked={deepOnly} onChange={(e) => { setDeepOnly(e.target.checked); setShown(PAGE); }} /> With a deep reading
+          </label>
+        )}
         <label title="On: about 3.5 minutes to read plus 47 seconds per question, as on the test. Off: no clock, and the passage won't count toward your predicted score.">
           <input type="checkbox" checked={timed} onChange={(e) => setTimed(e.target.checked)} /> Timed at test pace
         </label>
@@ -164,6 +202,12 @@ export default function Reading() {
               <h3>{p.passage.title || 'Untitled passage'}</h3>
               {authors(p.passage.sources) && <div className="passage-by small-text">Drawing on {authors(p.passage.sources)}</div>}
               <p className="passage-teaser small-text">{teaser(p.passage.text)}</p>
+              {deepOf(p) && (
+                <button className="deep-link" onClick={() => goDeeper(deepOf(p))} title="A longer, untimed reading on the same subject, built from the scholarship. Not part of your score.">
+                  <span className="deep-link-label">{deepOf(p).open ? 'Continue the deep reading' : deepOf(p).done ? 'Deep reading · read' : 'Go deeper'}</span>
+                  <span className="deep-link-meta">{deepOf(p).minutes} min · {deepOf(p).questions.length} questions →</span>
+                </button>
+              )}
               <div className="passage-foot">
                 <span className="small-text muted">
                   {p.questions.length} questions

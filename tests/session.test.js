@@ -117,3 +117,23 @@ test('test-day mode adds an unscored section that is left out of the score', () 
   assert.equal(summary.total, full.sections.reduce((n, s) => n + s.questions.length, 0));
   assert.equal(summary.bySection[0].scored, false);
 });
+
+test('deep readings keep their passage link, stay out of the journal, and run untimed', () => {
+  const raw = JSON.parse(fs.readFileSync(new URL('./fixtures/sample-test.json', import.meta.url)));
+  const rc = raw.sections.find((s) => s.passages?.length);
+  const [deep] = normalizeImport({
+    ...raw, id: 'deep-x', purpose: 'deep',
+    sections: [{ ...rc, passages: rc.passages.map((p) => ({ ...p, followsUp: 'int-p1' })) }],
+  });
+  assert.equal(deep.purpose, 'deep');
+  assert.equal(deep.sections[0].passages[0].followsUp, 'int-p1');
+  const idx = buildIndex([deep]);
+  const qs = flatQuestions([deep]);
+  const s = createDrillSession(qs, { secondsPerQuestion: null, blindReview: false, kind: 'deep' });
+  assert.equal(s.kind, 'deep');
+  assert.equal(s.sections[0].timeLimitSec, null);
+  for (const r of Object.values(s.responses)) r.first = 'Z'; // every answer wrong
+  const { journalPuts, attempts } = finalizeSession(s, idx, {});
+  assert.equal(journalPuts.length, 0);
+  assert.equal(attempts.length, qs.length);
+});

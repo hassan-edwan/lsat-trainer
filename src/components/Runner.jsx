@@ -38,7 +38,7 @@ export default function Runner({ initial, index, onSave, onFinish, onExit }) {
   // RC: read each passage with the question clock stopped, then start the questions.
   const [readPause, setReadPause] = useState(() => localStorage.getItem('lsat.rcReadPause') !== 'off');
   // A reading drill always reads with the pause on: timing the reading is the point.
-  const readOn = readPause || !!initial.readingDrill;
+  const readOn = (readPause && initial.kind !== 'deep') || !!initial.readingDrill;
   const readPauseRef = useRef(readOn);
   readPauseRef.current = readOn;
   const indexRef = useRef(index);

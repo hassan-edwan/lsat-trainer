@@ -224,12 +224,12 @@ export function finalizeSession(session, index, journal) {
       const ctx = { testName: test.name, sectionTitle: section.title, kind: section.kind, passageText: passage?.text };
       // A diagnostic is about finding weak spots, so every timed miss goes
       // to the journal for a write-up, not only misses that survive BR.
-      const missed = oc === 'wrong-twice' || (session.kind === 'diagnostic' && r.first !== question.answer);
+      const missed = test.purpose !== 'deep' && (oc === 'wrong-twice' || (session.kind === 'diagnostic' && r.first !== question.answer));
       if (missed) {
         journalPuts.push(existing
           ? recordRepeat(recordRetry(existing, { correct: false, at }), { first: r.first, br, sessionId: session.id, at })
           : makeEntry(question, ctx, { first: r.first, br, sessionId: session.id, at, source: session.kind === 'diagnostic' ? 'diagnostic' : 'auto' }));
-      } else if (existing) {
+      } else if (existing && test.purpose !== 'deep') {
         journalPuts.push(recordRetry(existing, { correct: r.first === question.answer, at }));
       }
     }

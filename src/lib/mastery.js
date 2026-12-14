@@ -161,7 +161,7 @@ export function evidenceRows({ attempts, index, sessions = {}, now = Date.now() 
   const rows = [];
   for (const a of sorted) {
     const entry = index[a.qid];
-    if (!entry) continue;
+    if (!entry || entry.test?.purpose === 'deep') continue;
     const q = entry.question;
     const kind = entry.section?.kind || a.kind;
     if (kind !== 'LR' && kind !== 'RC') continue;

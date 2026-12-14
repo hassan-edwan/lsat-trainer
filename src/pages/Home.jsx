@@ -43,8 +43,8 @@ export default function Home() {
   const answeredTotal = done.reduce((t, s) => t + sessionAnswered(s), 0);
   const questionCount = (s) => s.sections.reduce((t, x) => t + x.qids.length, 0);
   const testById = Object.fromEntries(tests.map((t) => [t.id, t]));
-  const practiceTests = tests.filter((t) => t.purpose !== 'diagnostic');
-  const hasDiagnostic = tests.length > practiceTests.length;
+  const practiceTests = tests.filter((t) => t.purpose !== 'diagnostic' && t.purpose !== 'deep');
+  const hasDiagnostic = tests.some((t) => t.purpose === 'diagnostic');
 
   const start = async (test) => {
     const unscored = prefs.unscoredSection ? pickUnscoredSection(tests, test) : null;
@@ -183,7 +183,7 @@ export default function Home() {
                 {(showAll ? done : done.slice(0, 30)).map((s) => (
                   <tr key={s.id}>
                     <td>{s.title}</td>
-                    <td><span className="chip">{s.kind === 'pt' ? 'Test' : s.kind === 'stamina' ? 'Stamina' : s.kind === 'diagnostic' ? 'Diagnostic' : 'Drill'}</span></td>
+                    <td><span className="chip">{s.kind === 'pt' ? 'Test' : s.kind === 'stamina' ? 'Stamina' : s.kind === 'diagnostic' ? 'Diagnostic' : s.kind === 'deep' ? 'Deep reading' : 'Drill'}</span></td>
                     <td className="muted">{new Date(s.finishedAt || s.updatedAt).toLocaleDateString()}</td>
                     <td className="muted">{sessionAnswered(s)}{sessionAnswered(s) < questionCount(s) ? ` of ${questionCount(s)}` : ''}</td>
                     <td>{scoreText(s, testById[s.testId])}</td>

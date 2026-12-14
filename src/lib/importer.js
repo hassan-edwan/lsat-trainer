@@ -64,6 +64,7 @@ export function normalizeTest(raw) {
       ...(p.subject ? { subject: String(p.subject) } : {}),
       ...(Array.isArray(p.topics) && p.topics.length ? { topics: p.topics.map(String) } : {}),
       ...(Array.isArray(p.sources) && p.sources.length ? { sources: normalizeSources(p.sources) } : {}),
+      ...(p.followsUp ? { followsUp: String(p.followsUp) } : {}),
     }));
     const passageIds = new Set(passages.map((p) => p.id));
     if (!Array.isArray(s.questions) || s.questions.length === 0) {
@@ -126,7 +127,7 @@ export function normalizeTest(raw) {
     id,
     name,
     number: raw.number != null ? Number(raw.number) : null,
-    purpose: ['diagnostic', 'overdrive'].includes(raw.purpose) ? raw.purpose : 'test',
+    purpose: ['diagnostic', 'overdrive', 'deep'].includes(raw.purpose) ? raw.purpose : 'test',
     source: raw.source ? String(raw.source) : '',
     sections,
     scoreConversion: raw.scoreConversion && typeof raw.scoreConversion === 'object' ? raw.scoreConversion : null,
