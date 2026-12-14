@@ -1,8 +1,9 @@
 """Assemble verified deep readings into public/samples/deep-readings.json.
 
-Usage: python3 scripts/build-deep.py <dir with deep-pN.json files>
-Each deep reading becomes its own untimed section of one test with purpose "deep". Its passage carries
-`followsUp`, the id of the Reading passage it goes deeper on; the app shows it on that passage's card.
+Usage: python3 scripts/build-deep.py <dir with deep-*.json files>
+Each deep reading becomes its own untimed section of one test with purpose "deep". A passage that carries
+`followsUp` (the id of a Reading passage) goes deeper on that passage and is linked from its card; one without
+it is a standalone essay. All of them are listed in the Deep reading tab.
 Deep readings never count toward the score, stats, drills or the mistake journal.
 """
 import glob, json, re, sys
@@ -14,7 +15,7 @@ try:
 except FileNotFoundError:
     sections = {}
 
-for f in sorted(glob.glob(f'{src}/deep-p*.json')):
+for f in sorted(glob.glob(f'{src}/deep-*.json')):
     d = json.load(open(f))
     p = d['passages'][0]
     keep = {k: p[k] for k in ('id', 'followsUp', 'title', 'subject', 'text', 'topics', 'sources') if k in p}
@@ -27,13 +28,13 @@ for f in sorted(glob.glob(f'{src}/deep-p*.json')):
         qs.append(q)
     sections[p['id']] = {
         'id': p['id'], 'kind': 'RC', 'timeLimitMinutes': 90,
-        'title': f"Deep reading: {p['title']}", 'passages': [keep], 'questions': qs,
+        'title': p['title'] if 'followsUp' not in p else f"Deep reading: {p['title']}", 'passages': [keep], 'questions': qs,
     }
 
-num = lambda sid: int(re.sub(r'\D', '', sid))
+num = lambda sid: (0, sid) if 'essay' in sid else (1, int(re.sub(r'\D', '', sid)))
 test = {
     'format': 'lsat-trainer/v1', 'id': 'deep-readings', 'name': 'Deep readings', 'purpose': 'deep',
-    'source': 'Longer readings attached to the Reading passages, assembled from the scholarship on each subject '
+    'source': 'Longer readings, some attached to the Reading passages and some standalone essays, assembled from the scholarship on each subject '
               'with every paragraph attributed to its sources. Untimed; not part of the score. Not LSAC material. MIT licensed.',
     'sections': [sections[k] for k in sorted(sections, key=num)],
 }

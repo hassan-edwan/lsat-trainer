@@ -1002,3 +1002,33 @@ details.fold-inline[open] > summary { margin-bottom: 0.5rem; }
 .deep-link:hover { border-color: var(--border-strong); background: var(--paper); }
 .deep-link-label { font-family: var(--font-reading); font-size: 0.98rem; font-style: italic; }
 .deep-link-meta { font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
+
+/* Deep reading: a shelf of long essays and a book-like reader. */
+.deep-shelf { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0.5rem 0 0; font-weight: 600; }
+.deep-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+.deep-card { display: flex; flex-direction: column; gap: 0.45rem; padding: 1.2rem 1.35rem; border-radius: 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--paper-edge); text-decoration: none; transition: border-color .15s, transform .15s; }
+.deep-card:hover { border-color: var(--accent); transform: translateY(-1px); text-decoration: none; }
+.deep-card, .deep-card * { text-decoration: none; }
+.deep-card h3 { font-family: var(--font-reading); font-size: 1.2rem; line-height: 1.3; margin: 0; font-weight: 600; }
+.deep-card-teaser { font-family: var(--font-reading); color: var(--ink-2); line-height: 1.6; margin: 0.2rem 0 0; flex: 1; }
+.deep-card-foot { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--paper-edge); padding-top: 0.6rem; margin-top: 0.3rem; }
+.deep-reader { max-width: 42rem; margin: 0 auto; background: var(--paper); color: var(--ink); border: 1px solid var(--paper-edge); border-radius: 14px; padding: 2.5rem 3rem 2.75rem; }
+.deep-back { display: inline-block; margin-bottom: 1.25rem; color: var(--muted); text-decoration: none; }
+.deep-back:hover { color: var(--accent); }
+.deep-head { border-bottom: 1px solid var(--paper-edge); padding-bottom: 1.25rem; margin-bottom: 1.75rem; }
+.deep-head h1 { font-family: var(--font-reading); font-size: 2rem; line-height: 1.2; font-weight: 600; margin: 0.4rem 0 0.5rem; text-wrap: balance; }
+.deep-body p { font-family: var(--font-reading); font-size: 1.12rem; line-height: 1.75; margin: 0 0 1.15em; font-kerning: normal; font-variant-ligatures: common-ligatures; text-wrap: pretty; hanging-punctuation: first; }
+.deep-body p.verse { white-space: pre-line; font-style: italic; padding-left: 1.5rem; color: var(--ink-2); }
+.deep-body ::selection { background: rgba(245, 180, 60, .32); }
+.deep-sources { border-top: 1px solid var(--paper-edge); margin-top: 2rem; padding-top: 1.25rem; }
+.deep-sources h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 0.6rem; }
+.deep-sources ol { margin: 0; padding-left: 1.25rem; font-size: 0.92rem; line-height: 1.55; color: var(--ink-2); }
+.deep-sources li { margin-bottom: 0.3rem; }
+.deep-src-author { color: var(--ink); }
+.deep-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 1.75rem; }
+@media (max-width: 800px) {
+  .deep-reader { padding: 1.5rem 1.35rem 1.75rem; border-radius: 10px; margin: 0 -0.25rem; }
+  .deep-head h1 { font-size: 1.55rem; }
+  .deep-body p { font-size: 1.06rem; line-height: 1.7; }
+  .deep-grid { grid-template-columns: 1fr; }
+}

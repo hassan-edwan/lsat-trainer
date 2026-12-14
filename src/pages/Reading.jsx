@@ -8,6 +8,7 @@ import { nextReadingTarget } from '../lib/readingDrill.js';
 import { INTERESTS, INTEREST_GROUPS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import { startReadingDrill } from './DrillBuilder.jsx';
+import { deepReadings } from '../lib/deep.js';
 
 const PAGE = 24;
 const mmss = (sec) => `${Math.floor(sec / 60)}:${String(Math.round(sec % 60)).padStart(2, '0')}`;
@@ -73,27 +74,7 @@ export default function Reading() {
   }, [tests, questions, attempts, sessions, seen]);
 
   // Deep readings, keyed by the passage they go deeper on.
-  const deep = useMemo(() => {
-    const out = new Map();
-    const all = Object.values(sessions);
-    for (const t of tests) {
-      if (t.purpose !== 'deep') continue;
-      for (const sec of t.sections) {
-        for (const p of sec.passages || []) {
-          if (!p.followsUp) continue;
-          const qs = deepQuestions.filter((q) => q.testId === t.id && q.passageId === p.id);
-          const mine = all.filter((x) => x.sections.some((y) => y.qids.some((id) => qs.some((q) => q.id === id))));
-          out.set(p.followsUp, {
-            passage: p, questions: qs,
-            minutes: Math.max(1, Math.round((p.text || '').split(/\s+/).length / 230)),
-            open: mine.find((x) => x.phase !== 'done')?.id || null,
-            done: mine.filter((x) => x.phase === 'done').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0]?.id || null,
-          });
-        }
-      }
-    }
-    return out;
-  }, [tests, deepQuestions, sessions]);
+  const deep = useMemo(() => new Map(deepReadings(tests, deepQuestions, sessions).filter((d) => d.passage.followsUp).map((d) => [d.passage.followsUp, d])), [tests, deepQuestions, sessions]);
   const deepOf = (p) => deep.get(p.passage.id);
 
   const counts = useMemo(() => {
@@ -120,12 +101,7 @@ export default function Reading() {
     navigate(`/session/${saved.id}`);
   };
 
-  const goDeeper = async (d) => {
-    if (d.open) return navigate(`/session/${d.open}`);
-    const s = createDrillSession(d.questions, { title: d.passage.title || 'Deep reading', secondsPerQuestion: null, blindReview: false, kind: 'deep' });
-    const saved = await saveSession(s);
-    navigate(`/session/${saved.id}`);
-  };
+  const goDeeper = (d) => navigate(`/deep/${encodeURIComponent(d.id)}`);
 
   const topicLabel = topic === 'all' ? 'any topic' : INTERESTS[topic] || topic;
   const unreadHere = unreadIn(topic);
@@ -205,7 +181,7 @@ export default function Reading() {
               {deepOf(p) && (
                 <button className="deep-link" onClick={() => goDeeper(deepOf(p))} title="A longer, untimed reading on the same subject, built from the scholarship. Not part of your score.">
                   <span className="deep-link-label">{deepOf(p).open ? 'Continue the deep reading' : deepOf(p).done ? 'Deep reading · read' : 'Go deeper'}</span>
-                  <span className="deep-link-meta">{deepOf(p).minutes} min · {deepOf(p).questions.length} questions →</span>
+                  <span className="deep-link-meta">{deepOf(p).minutes} min read →</span>
                 </button>
               )}
               <div className="passage-foot">
