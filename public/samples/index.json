@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "notes": "Adds deep readings: longer, untimed readings attached to Reading passages, assembled from the scholarship with every paragraph attributed. First three: Hallaq and the gate of ijtihad, Iqbal's principle of movement, and the Ottoman Land Code in Palestine. Find them under Go deeper on those passages' cards.",
+  "version": 20,
+  "notes": "Deep reading now has its own tab, with six readings that go deeper on Reading passages.",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
