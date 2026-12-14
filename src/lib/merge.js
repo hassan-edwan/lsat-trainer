@@ -13,6 +13,16 @@ export function pick(a, b) {
   return (a.retired || b.retired) && !newer.retired ? { ...newer, retired: true } : newer;
 }
 
+/** True when `local` has a record that `files` lacks, or a newer or newly retired version of one. */
+export function hasNewer(store, files = [], local = []) {
+  const key = KEYS[store];
+  const have = new Map(files.map((r) => [r[key], r]));
+  return local.some((r) => {
+    const f = have.get(r[key]);
+    return !f || stamp(r) > stamp(f) || (r.retired && !f.retired);
+  });
+}
+
 /** Union of two record lists by key, newest version of each, minus deleted keys. */
 export function mergeRecords(store, existing = [], incoming = [], deleted = []) {
   const key = KEYS[store];

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mergeRecords } from '../src/lib/merge.js';
+import { hasNewer, mergeRecords } from '../src/lib/merge.js';
 
 test('merging keeps every record, the newest version of each, and honors deletes', () => {
   const file = [
@@ -23,4 +23,14 @@ test('a test retired in either copy stays retired, and prefs compare by their ow
   assert.equal(t.retired, true);
   const [p] = mergeRecords('settings', [{ key: 'prefs', value: { dailyGoal: 30, updatedAt: '2026-10-09' } }], [{ key: 'prefs', value: { dailyGoal: 20, updatedAt: '2026-10-01' } }]);
   assert.equal(p.value.dailyGoal, 30);
+});
+
+test('hasNewer: only a browser record the files lack, or a newer or newly retired one, needs sending', () => {
+  const files = [{ id: 'a', updatedAt: '2026-01-02' }, { id: 'b', updatedAt: '2026-01-02' }];
+  assert.equal(hasNewer('sessions', files, [{ id: 'a', updatedAt: '2026-01-02' }]), false);
+  assert.equal(hasNewer('sessions', files, [{ id: 'a', updatedAt: '2026-01-01' }]), false);
+  assert.equal(hasNewer('sessions', files, []), false);
+  assert.equal(hasNewer('sessions', files, [{ id: 'a', updatedAt: '2026-01-03' }]), true);
+  assert.equal(hasNewer('sessions', files, [{ id: 'c', updatedAt: '2026-01-01' }]), true);
+  assert.equal(hasNewer('tests', [{ id: 't' }], [{ id: 't', retired: true }]), true);
 });

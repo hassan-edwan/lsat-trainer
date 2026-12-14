@@ -4,7 +4,7 @@
 // merged; after that, every change is sent to the files a moment later.
 // On a static copy of the app with no such server, this stays off.
 
-import { KEYS, mergeRecords } from './merge.js';
+import { KEYS, hasNewer, mergeRecords } from './merge.js';
 
 const URL_BASE = './__lsat-data';
 const DELAY_MS = 1200;
@@ -80,19 +80,24 @@ export async function initFileSync(dbApi) {
   } catch {
     return false;
   }
-  enabled = true;
-  status.enabled = true;
-  status.dir = remote.dir;
+  // Merge before turning saving on, so bringing the files' records into the browser isn't sent straight back.
+  const upload = [];
   for (const store of Object.keys(KEYS)) {
+    const files = remote.stores[store] || [];
     const local = await api.getAll(store);
     const key = KEYS[store];
     const before = new Map(local.map((r) => [r[key], r]));
-    const merged = mergeRecords(store, remote.stores[store] || [], local);
+    const merged = mergeRecords(store, files, local);
     const changed = merged.filter((r) => before.get(r[key]) !== r);
     if (changed.length) await api.putMany(store, changed);
-    markDirty(store);
+    // Only send a store back when the browser has something the files don't. Sending everything
+    // on every launch (the tests alone are megabytes) is what made starting the app slow.
+    if (hasNewer(store, files, local)) upload.push(store);
   }
-  await flush();
+  enabled = true;
+  status.enabled = true;
+  status.dir = remote.dir;
+  upload.forEach((store) => markDirty(store)); // saved a moment later, without holding up the first screen
   window.addEventListener('pagehide', () => { flush(); });
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
   emit();
