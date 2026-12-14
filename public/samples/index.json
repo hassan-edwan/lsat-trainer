@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "notes": "New in Deep reading: two essays, \"The Reed and the Mirror\" (love, exile, memory, the mirror) and \"Earning the Turn\" (how a poem moves its reader).",
+  "version": 23,
+  "notes": "Deep reading: \"The Veil and the Archive\" replaces \"The Reed and the Mirror\", built on five essays from Kahf, Renovatio and Aeon on love, exile and memory.",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
