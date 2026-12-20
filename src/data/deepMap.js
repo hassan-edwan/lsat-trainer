@@ -95,6 +95,7 @@ export const NODES = {
   'deep-essay-craft': ['poetry', 4, 'Coleridge'],
   'deep-poem-imrulqays': ['poetry', 3, 'Imru\' al-Qays'],
   'deep-poem-ibnfarid': ['poetry', 3, 'Ibn al-Farid'],
+  'deep-poem-khansa': ['poetry', 3, 'al-Khansa\''],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -176,6 +177,8 @@ export const LINKS = [
   ['deep-p159', 'deep-essay-bennabi', 'Like the "captive mind", Bennabi\'s "colonizability" places part of the problem inside the colonized society.'],
   ['deep-essay-sufilove', 'deep-essay-love', 'From love of God to love between people: Ibn Hazm\'s book on human love.'],
   ['deep-essay-love', 'deep-essay-andalus', 'Ibn Hazm wrote as the caliphate of Cordoba fell; this follows how al-Andalus was mourned.'],
+  ['deep-hub-poetry', 'deep-poem-khansa', 'The greatest elegist of early Arabic, read line by line: a sister\'s grief and the demand for vengeance.'],
+  ['deep-poem-imrulqays', 'deep-poem-khansa', 'From the ode\'s remembered campsite to the elegy\'s remembered brother: the other great early form, in Arabic.'],
   ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
   ['deep-hub-poetry', 'deep-essay-andalus', 'How al-Andalus was mourned in the language of the Arabian ode.'],
   ['deep-hub-poetry', 'deep-essay-modernism', 'After 1947, free verse broke the classical form; this follows the revolution through Adonis.'],
