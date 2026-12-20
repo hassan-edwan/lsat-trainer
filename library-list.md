@@ -1,11 +1,13 @@
 # Library list for the deep readings
 
+✓ = already received and in use.
+
 ★ = most useful for that reading. Any one ★ item is enough to start.
 
 ## Bring back the two withdrawn readings
 
 **Bennabi** (need one thesis or a legitimate copy of his books)
-- ★ Fawzia Bariun, "Malik Bennabi's Life and Theory of Civilization," PhD, University of Michigan, 1988 (ProQuest)
+- ✓ received: Fawzia Bariun, "Malik Bennabi's Life and Theory of Civilization," PhD, University of Michigan, 1988 (ProQuest)
 - ★ Badrane Benlahcene, "A Metatheoretical Study of Malek Bennabi's Approach to Civilization," PhD, Universiti Putra Malaysia, 2004
 - Jamel Elhamri, doctoral thesis on the religious idea in Bennabi, Université de Strasbourg, 2018 (French)
 - Basha, "Malek Bennabi and His Modern Islamic Thought," PhD, University of Salford
@@ -13,7 +15,7 @@
 - Malek Bennabi, *Les Conditions de la renaissance* (ANEP or Seuil)
 
 **Ibn Hazm, *The Ring of the Dove***
-- ★ A. J. Arberry, trans., *The Ring of the Dove* (Luzac, 1953)
+- ✓ received: A. J. Arberry, trans., *The Ring of the Dove* (Luzac, 1953)
 - ★ Daniel Hickman, "Ibn Hazm: An Islamic Source of Courtly Love," PhD, University of Tennessee, 2014 (ProQuest)
 - Lois Anita Giffen, *Theory of Profane Love among the Arabs* (NYU Press, 1971)
 
@@ -21,13 +23,15 @@
 
 **Al-Mutanabbi**
 - ★ Suzanne Pinckney Stetkevych, *The Poetics of Islamic Legitimacy* (Indiana UP, 2002), ch. 6
-- ★ A. J. Arberry, *Poems of al-Mutanabbi* (Cambridge UP, 1967)
+- ✓ received: A. J. Arberry, *Poems of al-Mutanabbi* (Cambridge UP, 1967)
 - Andras Hamori, *The Composition of Mutanabbi's Panegyrics to Sayf al-Dawla* (Brill, 1992)
 - Margaret Larkin, *Al-Mutanabbi: Voice of the 'Abbasid Poetic Ideal* (Oneworld, 2008)
 - D. Latham, "Towards a Better Understanding of al-Mutanabbi's Poem on the Battle of al-Hadath," *Journal of Arabic Literature* 10 (1979)
 
-**Al-Khansa'**
-- ★ Suzanne Pinckney Stetkevych, *The Mute Immortals Speak* (Cornell UP, 1993). This one also helps the ode reading.
+**Al-Khansa'** (live now; these would fill gaps)
+- ★ A. J. Arberry, *Arabic Poetry: A Primer for Students* (Cambridge, 1965), for an English version of her ra'-elegy for Sakhr
+- Anwar Abu Suwaylim's edition of her *Dīwān* with Tha'lab's commentary (Amman, 1988), for vowel-marked Arabic
+- ✓ received: Suzanne Pinckney Stetkevych, *The Mute Immortals Speak* (Cornell UP, 1993). This one also helps the ode reading.
 - ★ Marlé Hammond, *Beyond Elegy: Classical Arabic Women's Poetry in Context* (Oxford UP / British Academy, 2010)
 - Bruno Paoli, "Yâ ʿaynî: remarques sur le style formulaire des élégies funèbres d'al-Khansâʾ" (2008)
 - Any edition of her *Dīwān* with vowel marks (e.g. Cheikho, *Anīs al-julasāʾ*, Beirut 1895; or Abū Suwaylim's edition with Thaʿlab's commentary, Amman 1988)
@@ -54,15 +58,15 @@
 ## Strengthen readings that are already live
 
 **Orientalism**
-- ★ Edward Said, *Orientalism* (Vintage edition with the 1995 Afterword)
-- ★ A. L. Macfie, ed., *Orientalism: A Reader* (NYU Press, 2000), for al-Azm's "Orientalism and Orientalism in Reverse"
+- ✓ received: Edward Said, *Orientalism* (Vintage edition with the 1995 Afterword)
+- ✓ received: A. L. Macfie, ed., *Orientalism: A Reader* (NYU Press, 2000), for al-Azm's "Orientalism and Orientalism in Reverse"
 - Aijaz Ahmad, *In Theory* (Verso, 1992), ch. 5
 - Robert Irwin, *For Lust of Knowing* (2006; US title *Dangerous Knowledge*)
 - Zachary Lockman, *Contending Visions of the Middle East* (Cambridge UP, 2004)
 - Daniel Varisco, *Reading Orientalism* (University of Washington Press, 2007)
 
 **Closing the gate of ijtihad**
-- ★ Wael Hallaq, "Was the Gate of Ijtihad Closed?," *IJMES* 16:1 (1984)
+- ✓ received: Wael Hallaq, "Was the Gate of Ijtihad Closed?," *IJMES* 16:1 (1984)
 - Hallaq, "On the Origins of the Controversy about the Existence of Mujtahids and the Gate of Ijtihad," *Studia Islamica* 63 (1986)
 - *Islamic Law and Society* 3:2 (1996): the articles by Calder, Jackson and Fadel
 - Hallaq, *Authority, Continuity and Change in Islamic Law* (Cambridge UP, 2001)
@@ -72,7 +76,7 @@
 - Joseph Schacht, *An Introduction to Islamic Law* (Oxford, 1964)
 
 **The classical ode**
-- ★ Suzanne Pinckney Stetkevych, *The Mute Immortals Speak* (also listed under al-Khansa')
+- ✓ received: Suzanne Pinckney Stetkevych, *The Mute Immortals Speak* (also listed under al-Khansa')
 - Raymond Farrin, *Abundance from the Desert* (Syracuse UP, 2011)
 - Geert Jan van Gelder, *Beyond the Line* (Brill, 1982)
 - Kamal Abu-Deeb, "Towards a Structural Analysis of Pre-Islamic Poetry," *IJMES* 6 (1975)
@@ -80,7 +84,7 @@
 - Hikmet Yaman, "Applying Modern Literary Theories to Pre-Islamic Arabic Poetry," *İslam Araştırmaları Dergisi* 46 (2021)
 
 **Ibn Khaldun and the captive mind**
-- ★ Syed Farid Alatas, *Applying Ibn Khaldun* (Routledge, 2014)
+- ✓ received: Syed Farid Alatas, *Applying Ibn Khaldun* (Routledge, 2014)
 - Robert Irwin, *Ibn Khaldun: An Intellectual Biography* (Princeton UP, 2018)
 - Aziz al-Azmeh, *Ibn Khaldun in Modern Scholarship* (1981) or *Ibn Khaldun: An Essay in Reinterpretation* (1982/2003)
 - Nurullah Ardıç, "Khaldunian Studies Today," *Journal of Historical Sociology* 30:1 (2017)
@@ -96,7 +100,7 @@
 - Huri İslamoğlu, "Property as a Contested Domain," in *New Perspectives on Property and Land in the Middle East* (Harvard, 2000)
 
 **Eqbal Ahmad**
-- ★ Stuart Schaar, *Eqbal Ahmad: Critical Outsider in a Turbulent Age* (Columbia UP, 2015)
+- ✓ received: Stuart Schaar, *Eqbal Ahmad: Critical Outsider in a Turbulent Age* (Columbia UP, 2015)
 - *The Selected Writings of Eqbal Ahmad*, ed. Bengelsdorf, Cerullo and Chandrani (Columbia UP, 2006)
 - Eqbal Ahmad and David Barsamian, *Confronting Empire* (2000) and *Terrorism: Theirs and Ours* (2001)
 
