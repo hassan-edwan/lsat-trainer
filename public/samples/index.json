@@ -1,6 +1,6 @@
 {
-  "version": 76,
-  "notes": "New poem reading: Ibn al-Farid's Wine Ode line by line, with Arabic verse and Lane word studies",
+  "version": 77,
+  "notes": "Bennabi reading restored, rebuilt on Bariun's thesis; Orientalism reading now quotes Said, al-Azm and Ahmad directly",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
