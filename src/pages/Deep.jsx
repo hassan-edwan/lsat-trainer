@@ -8,6 +8,8 @@ import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import ReadingGraph from '../components/ReadingGraph.jsx';
 import { X } from 'lucide-react';
+import { parseDeepText } from '../lib/deepText.js';
+import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';
 
 const TRACK_KEY = 'deep-track';
 const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch { return null; } };
@@ -267,8 +269,8 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
     return () => window.removeEventListener('scroll', check);
   }, [d.id, isRead]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const paras = (p.text || '').split(/\n{2,}/).map((x) => x.trim()).filter(Boolean);
-  const heads = paras.map((x, i) => ({ i, text: x.slice(3) })).filter((h, i) => paras[i].startsWith('## '));
+  const blocks = useMemo(() => parseDeepText(p.text), [p.text]);
+  const heads = blocks.map((b, i) => ({ i, text: b.text, type: b.type })).filter((h) => h.type === 'h2');
   const t = trackOf(map, d.id);
   const ins = map.parents.get(d.id) || [];
   const outs = map.children.get(d.id) || [];
@@ -299,9 +301,12 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
         </nav>
       )}
       <div className="deep-body">
-        {paras.map((x, i) => (x.startsWith('## ')
-          ? <h2 key={i} id={`sec-${i}`} className="deep-h2">{x.slice(3)}</h2>
-          : <p key={i} className={x.includes('\n') ? 'verse' : undefined}>{x}</p>))}
+        {blocks.map((b, i) => {
+          if (b.type === 'h2') return <h2 key={i} id={`sec-${i}`} className="deep-h2">{b.text}</h2>;
+          if (b.type === 'verse') return <VerseBlock key={i} lines={b.lines} />;
+          if (b.type === 'words') return <WordsBlock key={i} words={b.words} />;
+          return <p key={i} className={b.lines ? 'verse' : undefined}><WithArabic text={b.text} /></p>;
+        })}
       </div>
       <div ref={end} aria-hidden="true" />
       {!!p.sources?.length && (

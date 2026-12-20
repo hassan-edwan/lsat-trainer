@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { plainDeepText } from '../lib/deepText.js';
 import HighlightText from './HighlightText.jsx';
 import { AllChoiceNotes, ChoiceNote } from './Breakdown.jsx';
 import { formatMs } from '../lib/analytics.js';
@@ -317,7 +318,7 @@ export default function Runner({ initial, index, onSave, onFinish, onExit }) {
   const hlKey = highlightKey(entry);
   const highlights = session.highlights?.[hlKey] || [];
   const setHighlights = (list) => update((s) => ({ ...s, highlights: { ...(s.highlights || {}), [hlKey]: list } }));
-  const leftText = passage ? passage.text : question.stimulus;
+  const leftText = passage ? plainDeepText(passage.text) : question.stimulus;
   const chosen = resp[answerField];
   const eliminated = resp[elimField];
   const unanswered = sec.qids.filter((id) => !session.responses[id][answerField]).length;

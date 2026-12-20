@@ -1,3 +1,4 @@
+import { plainDeepText } from './deepText.js';
 import { createDrillSession } from './session.js';
 
 const words = (text = '') => text.split(/\s+/).filter(Boolean).length;
@@ -20,7 +21,7 @@ export function deepReadings(tests, deepQuestions, sessions) {
         out.push({
           id: p.id, passage: p, questions: qs,
           words: words(p.text),
-          minutes: Math.max(1, Math.round(words(p.text) / 230)),
+          minutes: Math.max(1, Math.round(words(plainDeepText(p.text)) / 230)),
           open: mine.find((x) => x.phase !== 'done')?.id || null,
           done: mine.filter((x) => x.phase === 'done').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0]?.id || null,
         });

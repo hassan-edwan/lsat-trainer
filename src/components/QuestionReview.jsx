@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { plainDeepText } from '../lib/deepText.js';
 import { BreakdownHead, ChoiceNote } from './Breakdown.jsx';
 import { typeLabel } from '../lib/taxonomy.js';
 
@@ -16,7 +17,7 @@ export default function QuestionReview({ entry, first, br, showAnswer = true }) 
           <button className="linklike" onClick={() => setShowPassage(!showPassage)}>
             {showPassage ? 'Hide passage' : 'Show passage'}
           </button>
-          {showPassage && <div className="pre passage-box">{passage.text}</div>}
+          {showPassage && <div className="pre passage-box">{plainDeepText(passage.text)}</div>}
           {showAnswer && passage.sources?.length > 0 && <FurtherReading sources={passage.sources} />}
         </div>
       )}
