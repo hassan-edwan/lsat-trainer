@@ -1,6 +1,6 @@
 {
-  "version": 80,
-  "notes": "New poem reading: al-Khansa's elegies for her brother Sakhr, with Arabic verse and word studies",
+  "version": 81,
+  "notes": "Ibn Khaldun reading adds Alatas (Ottoman and Safavid applications, Gellner); Eqbal Ahmad reading now anchored on Schaar's biography",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
