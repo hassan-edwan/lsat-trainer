@@ -3,10 +3,11 @@ import { useStore } from '../store.jsx';
 import { navigate } from '../lib/nav.js';
 import { deepReadings, startDeepQuestions } from '../lib/deep.js';
 import { buildMap, statusOf, readNext } from '../lib/deepMap.js';
-import { TRACKS, NODES, LINKS, LEVELS } from '../data/deepMap.js';
+import { TRACKS, NODES, LINKS } from '../data/deepMap.js';
 import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
-import { Check, Lock, BookOpen, X } from 'lucide-react';
+import ReadingGraph from '../components/ReadingGraph.jsx';
+import { X } from 'lucide-react';
 
 const TRACK_KEY = 'deep-track';
 const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch { return null; } };
@@ -112,25 +113,6 @@ function NextCard({ x, d, map, byId }) {
   );
 }
 
-/** Rows of the chosen track: by depth, with empty depths closed up and each row ordered under its parents. */
-function treeLayout(map, track) {
-  const levels = [...new Set(track.ids.map((x) => map.level.get(x)))].sort((a, b) => a - b);
-  const rows = levels.map((l) => track.ids.filter((x) => map.level.get(x) === l));
-  const xOf = new Map();
-  rows.forEach((row, r) => {
-    if (r > 0) {
-      const bary = (x) => {
-        const ps = map.parents.get(x).map((e) => xOf.get(e.from)).filter((v) => v != null);
-        return ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : 50;
-      };
-      row.sort((a, b) => bary(a) - bary(b));
-    }
-    row.forEach((x, i) => xOf.set(x, ((i + 1) / (row.length + 1)) * 100));
-  });
-  const rowOf = new Map(rows.flatMap((row, r) => row.map((x) => [x, r])));
-  return { rows, levels, xOf, rowOf };
-}
-
 function Ring({ value, color, size = 34 }) {
   const r = size / 2 - 3, c = 2 * Math.PI * r;
   return (
@@ -147,11 +129,7 @@ function SkillTree({ map, byId, read, setRead, next }) {
   const [open, setOpen] = useState(null);
   const pick = (v) => { setTid(v); keepTrack(v); };
   const track = map.tracks.find((t) => t.id === tid) || map.tracks[0];
-  const { rows, levels, xOf, rowOf } = useMemo(() => treeLayout(map, track), [map, track]);
-  const ROW = 176, R = 30, TOP = 58, LABEL = 62;
-  const height = rows.length * ROW;
-  const yOf = (x) => TOP + rowOf.get(x) * ROW;
-  const inTrack = new Set(track.ids);
+  const label = (x) => (NODES[x] && NODES[x][2]) || splitTitle(byId.get(x)?.passage.title || '')[0];
 
   useEffect(() => {
     if (!open) return undefined;
@@ -178,37 +156,28 @@ function SkillTree({ map, byId, read, setRead, next }) {
       </div>
 
       <div className="st-board" style={{ '--track': track.color }}>
-        <p className="st-blurb">{track.blurb}</p>
-        <div className="st-tree" style={{ height }}>
-          <svg className="st-edges" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" aria-hidden="true">
-            {map.edges.filter((e) => inTrack.has(e.from) && inTrack.has(e.to) && rowOf.get(e.from) < rowOf.get(e.to)).map((e) => {
-              const x1 = xOf.get(e.from), y1 = yOf(e.from) + R + LABEL, x2 = xOf.get(e.to), y2 = yOf(e.to) - R - 4, my = (y1 + y2) / 2;
-              return <path key={`${e.from}>${e.to}`} d={`M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`} className={`st-edge ${read.has(e.from) ? 'lit' : ''}`} vectorEffect="non-scaling-stroke" />;
-            })}
-          </svg>
-          {levels.map((l, r) => <div key={l} className="st-level" style={{ top: TOP + r * ROW - R - 26 }}>{LEVELS[l]}</div>)}
-          {track.ids.map((x) => {
-            const st = statusOf(map, x, read);
-            const [main] = splitTitle(byId.get(x).passage.title);
-            const foreign = map.parents.get(x).filter((e) => !inTrack.has(e.from));
-            return (
-              <button key={x} className={`st-node ${st} ${isHub(x) ? 'hub' : ''}`} style={{ left: `${xOf.get(x)}%`, top: yOf(x) - R, '--n': rows[rowOf.get(x)].length }} onClick={() => setOpen(x)} aria-label={`${byId.get(x).passage.title} (${st === 'later' ? 'later' : st})`}>
-                <span className="st-orb">
-                  {st === 'read' ? <Check size={26} strokeWidth={3} /> : st === 'next' ? <BookOpen size={22} /> : <Lock size={18} />}
-                  {foreign.length > 0 && (
-                    <span className="st-foreign">{foreign.map((e) => <i key={e.from} style={{ background: trackOf(map, e.from).color }} />)}</span>
-                  )}
-                </span>
-                <span className="st-label">{main}</span>
-              </button>
-            );
-          })}
+        <div className="st-board-head">
+          <h2 className="st-board-title">{track.title}</h2>
+          <p className="st-blurb">{track.blurb}</p>
         </div>
+        <ReadingGraph
+          key={track.id}
+          map={map}
+          track={track}
+          read={read}
+          statusOf={(x) => statusOf(map, x, read)}
+          label={label}
+          foreignColor={(x) => trackOf(map, x).color}
+          selected={open}
+          onSelect={(x) => setOpen((o) => (o === x ? null : x))}
+        />
         <div className="st-legend small-text muted">
-          <span><i className="st-key read" /> Read</span>
-          <span><i className="st-key next" /> Ready</span>
-          <span><i className="st-key later" /> Later</span>
-          <span><i className="st-key foreign" /> Also follows another track</span>
+          <span><i className="lg lg-theme" /> Theme</span>
+          <span><i className="lg lg-thinker" /> Thinker or country</span>
+          <span><i className="lg lg-arg" /> Argument</span>
+          <span><i className="lg lg-read" /> Read</span>
+          <span><i className="lg lg-next" /> Ready</span>
+          <span className="st-hint">Drag to explore, pinch or scroll to zoom</span>
         </div>
       </div>
 
@@ -299,6 +268,7 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
   }, [d.id, isRead]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const paras = (p.text || '').split(/\n{2,}/).map((x) => x.trim()).filter(Boolean);
+  const heads = paras.map((x, i) => ({ i, text: x.slice(3) })).filter((h, i) => paras[i].startsWith('## '));
   const t = trackOf(map, d.id);
   const ins = map.parents.get(d.id) || [];
   const outs = map.children.get(d.id) || [];
@@ -318,8 +288,20 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
           </div>
         )}
       </header>
+      {heads.length > 1 && (
+        <nav className="deep-toc" aria-label="In this reading">
+          <div className="deep-toc-title">In this reading</div>
+          <ol>
+            {heads.map((h) => (
+              <li key={h.i}><button className="deep-toc-link" onClick={() => document.getElementById(`sec-${h.i}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>{h.text}</button></li>
+            ))}
+          </ol>
+        </nav>
+      )}
       <div className="deep-body">
-        {paras.map((x, i) => <p key={i} className={x.includes('\n') ? 'verse' : undefined}>{x}</p>)}
+        {paras.map((x, i) => (x.startsWith('## ')
+          ? <h2 key={i} id={`sec-${i}`} className="deep-h2">{x.slice(3)}</h2>
+          : <p key={i} className={x.includes('\n') ? 'verse' : undefined}>{x}</p>))}
       </div>
       <div ref={end} aria-hidden="true" />
       {!!p.sources?.length && (
