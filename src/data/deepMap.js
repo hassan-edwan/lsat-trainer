@@ -83,6 +83,7 @@ export const NODES = {
   'deep-arg-maghreb': ['colonial', 4, 'Inventing the Maghreb'],
 
   // Poetry and literature
+  'deep-essay-love': ['tradition', 3, 'Ibn Hazm'],
   'deep-essay-bennabi': ['colonial', 3, 'Bennabi'],
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
@@ -173,6 +174,8 @@ export const LINKS = [
   ['deep-essay-sufilove', 'deep-poem-ibnfarid', 'The Prince of Lovers\' most famous poem, taken line by line with its wine-and-love vocabulary.'],
   ['deep-poem-imrulqays', 'deep-poem-ibnfarid', 'The ode\'s remembered beloved returns six centuries later as a remembered wine.'],
   ['deep-p159', 'deep-essay-bennabi', 'Like the "captive mind", Bennabi\'s "colonizability" places part of the problem inside the colonized society.'],
+  ['deep-essay-sufilove', 'deep-essay-love', 'From love of God to love between people: Ibn Hazm\'s book on human love.'],
+  ['deep-essay-love', 'deep-essay-andalus', 'Ibn Hazm wrote as the caliphate of Cordoba fell; this follows how al-Andalus was mourned.'],
   ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
   ['deep-hub-poetry', 'deep-essay-andalus', 'How al-Andalus was mourned in the language of the Arabian ode.'],
   ['deep-hub-poetry', 'deep-essay-modernism', 'After 1947, free verse broke the classical form; this follows the revolution through Adonis.'],
