@@ -6,11 +6,14 @@ import { buildMap, statusOf, readNext } from '../lib/deepMap.js';
 import { TRACKS, NODES, LINKS } from '../data/deepMap.js';
 import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
+import { Check, Lock, BookOpen, X } from 'lucide-react';
 
-const VIEW_KEY = 'deep-view';
-const loadView = () => { try { return localStorage.getItem(VIEW_KEY) || 'paths'; } catch { return 'paths'; } };
-const keepView = (v) => { try { localStorage.setItem(VIEW_KEY, v); } catch { /* private mode */ } };
+const TRACK_KEY = 'deep-track';
+const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch { return null; } };
+const keepTrack = (v) => { try { localStorage.setItem(TRACK_KEY, v); } catch { /* private mode */ } };
+const splitTitle = (title = '') => { const i = title.indexOf(': '); return i > 0 ? [title.slice(0, i), title.slice(i + 2)] : [title, '']; };
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
+const isHub = (id) => id.startsWith('deep-hub-');
 
 /**
  * Deep reading: long essays built from one thesis or book each, arranged as a map. Each track starts broad and
@@ -52,12 +55,10 @@ export default function Deep({ id }) {
     );
   }
 
-  return <MapPage all={all} map={map} byId={byId} read={read} />;
+  return <MapPage all={all} map={map} byId={byId} read={read} setRead={setRead} />;
 }
 
-function MapPage({ all, map, byId, read }) {
-  const [view, setView] = useState(loadView);
-  const choose = (v) => { setView(v); keepView(v); };
+function MapPage({ all, map, byId, read, setRead }) {
   const next = useMemo(() => readNext(map, read, 3), [map, read]);
   const count = map.ids.filter((x) => read.has(x)).length;
 
@@ -90,15 +91,7 @@ function MapPage({ all, map, byId, read }) {
         </section>
       )}
 
-      <div className="dm-toolbar">
-        <div className="segmented" role="tablist" aria-label="View">
-          <button role="tab" aria-selected={view === 'paths'} className={view === 'paths' ? 'active' : ''} onClick={() => choose('paths')}>Paths</button>
-          <button role="tab" aria-selected={view === 'map'} className={view === 'map' ? 'active' : ''} onClick={() => choose('map')}>Map</button>
-        </div>
-        <Legend />
-      </div>
-
-      {view === 'map' ? <Network map={map} byId={byId} read={read} /> : <Paths map={map} byId={byId} read={read} />}
+      <SkillTree map={map} byId={byId} read={read} setRead={setRead} next={next} />
     </div>
   );
 }
@@ -114,133 +107,154 @@ function NextCard({ x, d, map, byId }) {
       <p className="small-text">
         {x.via ? <>After <i>{byId.get(x.via.from)?.passage.title}</i>: {x.via.why}</> : t.blurb}
       </p>
-      <div className="small-text muted">{d.minutes} min{x.start ? ' · a starting point' : ''}</div>
+      <div className="small-text muted">{d.minutes} min{isHub(x.id) ? ' · the overview' : x.start ? ' · a starting point' : ''}</div>
     </a>
   );
 }
 
-function Legend() {
+/** Rows of the chosen track: by depth, with empty depths closed up and each row ordered under its parents. */
+function treeLayout(map, track) {
+  const depths = [...new Set(track.ids.map((x) => map.depth.get(x)))].sort((a, b) => a - b);
+  const rows = depths.map((d) => track.ids.filter((x) => map.depth.get(x) === d));
+  const xOf = new Map();
+  rows.forEach((row, r) => {
+    if (r > 0) {
+      const bary = (x) => {
+        const ps = map.parents.get(x).map((e) => xOf.get(e.from)).filter((v) => v != null);
+        return ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : 50;
+      };
+      row.sort((a, b) => bary(a) - bary(b));
+    }
+    row.forEach((x, i) => xOf.set(x, ((i + 1) / (row.length + 1)) * 100));
+  });
+  const rowOf = new Map(rows.flatMap((row, r) => row.map((x) => [x, r])));
+  return { rows, xOf, rowOf };
+}
+
+function Ring({ value, color, size = 34 }) {
+  const r = size / 2 - 3, c = 2 * Math.PI * r;
   return (
-    <div className="dm-legend small-text muted">
-      <span><i className="dm-dot read" /> Read</span>
-      <span><i className="dm-dot next" /> Ready</span>
-      <span><i className="dm-dot later" /> Later</span>
-    </div>
+    <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} className="st-ring" aria-hidden="true">
+      <circle cx={size / 2} cy={size / 2} r={r} className="st-ring-bg" />
+      <circle cx={size / 2} cy={size / 2} r={r} stroke={color} strokeDasharray={`${c * value} ${c}`} className="st-ring-fg" transform={`rotate(-90 ${size / 2} ${size / 2})`} />
+    </svg>
   );
 }
 
-/** Each track as a path from its starting point inward, with links from other tracks named. */
-function Paths({ map, byId, read }) {
-  return (
-    <div className="dm-tracks">
-      {map.tracks.map((t) => {
-        const base = Math.min(...t.ids.map((x) => map.depth.get(x)));
-        const done = t.ids.filter((x) => read.has(x)).length;
-        return (
-          <section key={t.id} className="dm-track" style={{ '--track': t.color }}>
-            <header className="dm-track-head">
-              <h2>{t.title}</h2>
-              <span className="small-text muted">{done}/{t.ids.length}</span>
-            </header>
-            {t.blurb && <p className="small-text muted dm-track-blurb">{t.blurb}</p>}
-            <ol className="dm-path">
-              {t.ids.map((x) => {
-                const d = byId.get(x);
-                const st = statusOf(map, x, read);
-                const ps = map.parents.get(x);
-                return (
-                  <li key={x} className={`dm-step ${st}`} style={{ '--indent': Math.min(3, map.depth.get(x) - base) }}>
-                    <i className={`dm-dot ${st}`} aria-label={st} />
-                    <a href={href(x)} className="dm-step-link">
-                      <span className="dm-step-title">{d.passage.title}</span>
-                      <span className="small-text muted"> · {d.minutes} min</span>
-                    </a>
-                    {ps.length > 0 && (
-                      <div className="dm-after small-text muted">
-                        After {ps.map((e, i) => {
-                          const pt = trackOf(map, e.from);
-                          return (
-                            <span key={e.from}>
-                              {i > 0 && (i === ps.length - 1 ? ' or ' : ', ')}
-                              <a href={href(e.from)} className={read.has(e.from) ? 'dm-after-read' : ''} style={{ '--track': pt.color }}>{byId.get(e.from)?.passage.title}</a>
-                            </span>
-                          );
-                        })}
-                      </div>
-                    )}
-                  </li>
-                );
-              })}
-            </ol>
-          </section>
-        );
-      })}
-    </div>
-  );
-}
+function SkillTree({ map, byId, read, setRead, next }) {
+  const first = next[0] ? map.trackOf(next[0].id) : map.tracks[0]?.id;
+  const [tid, setTid] = useState(() => { const v = loadTrack(); return map.tracks.some((t) => t.id === v) ? v : first; });
+  const [open, setOpen] = useState(null);
+  const pick = (v) => { setTid(v); keepTrack(v); };
+  const track = map.tracks.find((t) => t.id === tid) || map.tracks[0];
+  const { rows, xOf, rowOf } = useMemo(() => treeLayout(map, track), [map, track]);
+  const ROW = 168, R = 30, TOP = 44, LABEL = 62;
+  const height = rows.length * ROW;
+  const yOf = (x) => TOP + rowOf.get(x) * ROW;
+  const inTrack = new Set(track.ids);
 
-/** The whole map: columns by depth, a band per track, curved links. Scrolls sideways on a phone. */
-function Network({ map, byId, read }) {
-  const W = 196, H = 54, GX = 70, GY = 14, PAD = 12;
-  const layout = useMemo(() => {
-    const pos = new Map();
-    let y = PAD;
-    const bands = [];
-    for (const t of map.tracks) {
-      const cols = new Map();
-      for (const x of t.ids) { const c = map.depth.get(x); cols.set(c, [...(cols.get(c) || []), x]); }
-      const rows = Math.max(...[...cols.values()].map((v) => v.length));
-      for (const [c, xs] of cols) xs.forEach((x, i) => pos.set(x, { x: PAD + c * (W + GX), y: y + i * (H + GY) }));
-      const h = rows * (H + GY) - GY;
-      bands.push({ t, y, h });
-      y += h + GY * 2.5;
-    }
-    return { pos, bands, width: PAD * 2 + (map.maxDepth + 1) * (W + GX) - GX, height: y };
-  }, [map]);
-
-  const lines = (title) => {
-    const words = title.replace(/:.*$/, '').split(' ');
-    const out = [''];
-    for (const w of words) {
-      if ((out[out.length - 1] + ' ' + w).trim().length > 24 && out.length < 2) out.push(w);
-      else out[out.length - 1] = (out[out.length - 1] + ' ' + w).trim();
-    }
-    if (out[1] && out[1].length > 26) out[1] = `${out[1].slice(0, 25)}…`;
-    return out;
-  };
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape') setOpen(null); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open]);
 
   return (
-    <div className="dm-network-wrap">
-      <svg className="dm-network" width={layout.width} height={layout.height} viewBox={`0 0 ${layout.width} ${layout.height}`} role="img" aria-label="Map of the deep readings">
-        {layout.bands.map(({ t, y, h }) => (
-          <g key={t.id}>
-            <rect x={2} y={y - 6} width={layout.width - 4} height={h + 12} rx={10} className="dm-band" style={{ '--track': t.color }} />
-          </g>
-        ))}
-        {map.edges.map((e) => {
-          const a = layout.pos.get(e.from), b = layout.pos.get(e.to);
-          const x1 = a.x + W, y1 = a.y + H / 2, x2 = b.x, y2 = b.y + H / 2, mx = (x1 + x2) / 2;
-          const lit = read.has(e.from);
-          return <path key={`${e.from}>${e.to}`} d={`M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`} className={`dm-edge ${lit ? 'lit' : ''}`} style={{ '--track': trackOf(map, e.from).color }} />;
-        })}
-        {map.ids.map((x) => {
-          const p = layout.pos.get(x);
-          const st = statusOf(map, x, read);
-          const t = trackOf(map, x);
-          const [l1, l2] = lines(byId.get(x).passage.title);
+    <section className="st">
+      <div className="st-tracks" role="tablist" aria-label="Tracks">
+        {map.tracks.map((t) => {
+          const done = t.ids.filter((x) => read.has(x)).length;
           return (
-            <a key={x} href={href(x)} className={`dm-node ${st}`} style={{ '--track': t.color }}>
-              <title>{byId.get(x).passage.title}</title>
-              <rect x={p.x} y={p.y} width={W} height={H} rx={9} />
-              <text x={p.x + 12} y={p.y + (l2 ? 22 : 31)}>{l1}</text>
-              {l2 && <text x={p.x + 12} y={p.y + 40}>{l2}</text>}
-            </a>
+            <button key={t.id} role="tab" aria-selected={t.id === track.id} className={`st-track ${t.id === track.id ? 'active' : ''}`} style={{ '--track': t.color }} onClick={() => pick(t.id)}>
+              <Ring value={done / t.ids.length} color={t.color} />
+              <span className="st-track-text">
+                <span className="st-track-title">{t.title}</span>
+                <span className="st-track-count">{done}/{t.ids.length}</span>
+              </span>
+            </button>
           );
         })}
-      </svg>
+      </div>
+
+      <div className="st-board" style={{ '--track': track.color }}>
+        <p className="st-blurb">{track.blurb}</p>
+        <div className="st-tree" style={{ height }}>
+          <svg className="st-edges" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" aria-hidden="true">
+            {map.edges.filter((e) => inTrack.has(e.from) && inTrack.has(e.to)).map((e) => {
+              const x1 = xOf.get(e.from), y1 = yOf(e.from) + R + LABEL, x2 = xOf.get(e.to), y2 = yOf(e.to) - R - 4, my = (y1 + y2) / 2;
+              return <path key={`${e.from}>${e.to}`} d={`M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`} className={`st-edge ${read.has(e.from) ? 'lit' : ''}`} vectorEffect="non-scaling-stroke" />;
+            })}
+          </svg>
+          {track.ids.map((x) => {
+            const st = statusOf(map, x, read);
+            const [main] = splitTitle(byId.get(x).passage.title);
+            const foreign = map.parents.get(x).filter((e) => !inTrack.has(e.from));
+            return (
+              <button key={x} className={`st-node ${st} ${isHub(x) ? 'hub' : ''}`} style={{ left: `${xOf.get(x)}%`, top: yOf(x) - R, '--n': rows[rowOf.get(x)].length }} onClick={() => setOpen(x)} aria-label={`${byId.get(x).passage.title} (${st === 'later' ? 'later' : st})`}>
+                <span className="st-orb">
+                  {st === 'read' ? <Check size={26} strokeWidth={3} /> : st === 'next' ? <BookOpen size={22} /> : <Lock size={18} />}
+                  {foreign.length > 0 && (
+                    <span className="st-foreign">{foreign.map((e) => <i key={e.from} style={{ background: trackOf(map, e.from).color }} />)}</span>
+                  )}
+                </span>
+                <span className="st-label">{isHub(x) && <span className="st-hub">Overview</span>}{main}</span>
+              </button>
+            );
+          })}
+        </div>
+        <div className="st-legend small-text muted">
+          <span><i className="st-key read" /> Read</span>
+          <span><i className="st-key next" /> Ready</span>
+          <span><i className="st-key later" /> Later</span>
+          <span><i className="st-key foreign" /> Also follows another track</span>
+        </div>
+      </div>
+
+      {open && <Preview id={open} map={map} byId={byId} read={read} setRead={setRead} onClose={() => setOpen(null)} />}
+    </section>
+  );
+}
+
+function Preview({ id, map, byId, read, setRead, onClose }) {
+  const d = byId.get(id);
+  const t = trackOf(map, id);
+  const st = statusOf(map, id, read);
+  const [main, sub] = splitTitle(d.passage.title);
+  const ins = map.parents.get(id);
+  const outs = map.children.get(id);
+  const via = ins.find((e) => read.has(e.from)) || ins[0];
+  const missing = ins.filter((e) => !read.has(e.from));
+  return (
+    <div className="st-sheet-back" onClick={onClose}>
+      <div className="st-sheet" role="dialog" aria-modal="true" aria-label={d.passage.title} style={{ '--track': t.color }} onClick={(e) => e.stopPropagation()}>
+        <button className="ghost st-close" onClick={onClose} aria-label="Close"><X size={18} /></button>
+        <div className="small-text dm-track-label">{t.title}{isHub(id) ? ' · overview' : ''}</div>
+        <h2 className="st-sheet-title">{main}</h2>
+        {sub && <p className="st-sheet-sub">{sub}</p>}
+        <div className="st-meta small-text">
+          <span className={`st-pill ${st}`}>{st === 'read' ? 'Read' : st === 'next' ? 'Ready to read' : 'Later on the path'}</span>
+          <span className="muted">{d.minutes} min · {d.questions.length} questions</span>
+        </div>
+        <p className="st-why">{via ? via.why : t.blurb}</p>
+        {st === 'later' && missing.length > 0 && (
+          <p className="small-text muted">Best after {missing.map((e, i) => <span key={e.from}>{i > 0 && ' or '}<i>{splitTitle(byId.get(e.from).passage.title)[0]}</i></span>)}, though you can read it now.</p>
+        )}
+        {ins.length > 0 && (
+          <div className="st-rel small-text"><span className="muted">Builds on</span> {ins.map((e) => <a key={e.from} href={href(e.from)} className="st-chip" style={{ '--c': trackOf(map, e.from).color }}>{read.has(e.from) ? '✓ ' : ''}{splitTitle(byId.get(e.from).passage.title)[0]}</a>)}</div>
+        )}
+        {outs.length > 0 && (
+          <div className="st-rel small-text"><span className="muted">Opens</span> {outs.map((e) => <a key={e.to} href={href(e.to)} className="st-chip" style={{ '--c': trackOf(map, e.to).color }}>{splitTitle(byId.get(e.to).passage.title)[0]}</a>)}</div>
+        )}
+        <div className="st-actions">
+          <a className="button primary" href={href(id)}>{st === 'read' ? 'Read again' : 'Read'}</a>
+          <button className="ghost small" onClick={() => setRead(id, st !== 'read')}>{st === 'read' ? 'Mark unread' : 'Mark as read'}</button>
+        </div>
+      </div>
     </div>
   );
 }
+
 
 function Links({ title, items, byId, map, read, dir }) {
   if (!items.length) return null;
@@ -291,7 +305,7 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
     <article className="deep-reader" style={{ '--track': t.color }}>
       <a className="small-text deep-back" href="#/deep">← The reading map</a>
       <header className="deep-head">
-        <div className="small-text dm-track-label">{t.title}{ins.length ? '' : ' · a starting point'}</div>
+        <div className="small-text dm-track-label">{t.title}{isHub(d.id) ? ' · overview' : ins.length ? '' : ' · a starting point'}</div>
         <div className="small-text muted">{(p.topics || []).slice(0, 3).map((x) => INTERESTS[x] || x).join(' · ')} · {d.minutes} min</div>
         <h1>{p.title}</h1>
         {original && <div className="small-text muted">Goes deeper on the Reading passage “{original}”</div>}

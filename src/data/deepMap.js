@@ -7,7 +7,7 @@ export const TRACKS = [
   { id: 'exile', title: 'Exile and homeland', blurb: 'Palestinian and Levantine writers on the lost homeland, from one broad study to single writers.', color: '#c2703d' },
   { id: 'politics', title: 'The Arab century', blurb: 'Land, nation, defeat, the Palestinian movement and the uprisings, in the order they happened.', color: '#4f7cac' },
   { id: 'islam', title: 'Islamic thought and reform', blurb: 'Reasoning from the sources, and the reformers who reopened it under colonial pressure.', color: '#5a8f5c' },
-  { id: 'love', title: 'Love and the Sufi path', blurb: 'How love for God became thinkable, and how love between people was understood.', color: '#a0577a' },
+  { id: 'self', title: 'Philosophy, love and the self', blurb: 'What can be known for certain, what love is, and what a self is, from the philosophers and Sufis to Iqbal.', color: '#a0577a' },
   { id: 'poetry', title: 'Poetry and the novel', blurb: 'The classical ode and what grew from it and against it, to the modern novel.', color: '#8a6db8' },
   { id: 'colonial', title: 'Colonialism and the mind', blurb: 'How colonial rule shaped knowledge and the self, and the thinkers who answered it.', color: '#b08a2e' },
 ];
@@ -30,11 +30,11 @@ export const NODES = {
   'deep-p1': 'islam',
   'deep-essay-reform': 'islam',
   'deep-p69': 'islam',
-  'deep-essay-iqbal': 'islam',
+  'deep-essay-iqbal': 'self',
 
-  'deep-essay-sufilove': 'love',
-  'deep-essay-love': 'love',
-  'deep-essay-ghazali': 'love',
+  'deep-essay-sufilove': 'self',
+  'deep-essay-love': 'self',
+  'deep-essay-ghazali': 'self',
 
   'deep-p9': 'poetry',
   'deep-essay-andalus': 'poetry',
@@ -80,7 +80,7 @@ export const LINKS = [
   ['deep-essay-reform', 'deep-essay-brotherhood', 'Al-Banna founded the Brotherhood in 1928 in the line of Abduh and Rida; this follows the organisation he built.'],
   ['deep-essay-reform', 'deep-essay-bennabi', 'Bennabi asks why reform had not stopped the decline, and answers with "colonizability".'],
 
-  // Love and the Sufi path
+  // Philosophy, love and the self
   ['deep-essay-sufilove', 'deep-essay-love', 'From love of God to love between people: Ibn Hazm\'s book on human love, written in exile.'],
   ['deep-essay-sufilove', 'deep-essay-ghazali', 'Al-Ghazali appears in the Sufi story; here is his own account of doubt and the turn to Sufism.'],
   ['deep-essay-sufilove', 'deep-essay-iqbal', 'Iqbal takes up Sufi love (\'ishq) but refuses the self\'s dissolution in God.'],
@@ -98,8 +98,8 @@ export const LINKS = [
   ['deep-p41', 'deep-p159', 'Who gets to interpret Ibn Khaldun: the Orientalism question applied to social science.'],
   ['deep-p159', 'deep-essay-bennabi', 'Like Alatas\'s "captive mind", Bennabi\'s "colonizability" places part of the problem inside the colonized society.'],
   ['deep-essay-fanon', 'deep-essay-shariati', 'Shariati read Fanon and wrote to him; this asks what his "return to the self" meant.'],
-  ['deep-essay-fanon', 'deep-essay-eqbal', 'Ahmad worked with the FLN in Fanon\'s war; his essays turn that experience into a theory of legitimacy.'],
+  ['deep-essay-fanon', 'deep-essay-eqbal', 'Ahmad\'s thinking grew out of writing for the Algerian and Vietnamese liberation struggles; his essays turn them into a theory of legitimacy.'],
   ['deep-essay-bennabi', 'deep-essay-shariati', 'Both ask what a colonized Muslim society must return to, and both refuse a simple return to the past.'],
   ['deep-essay-said', 'deep-essay-barghouti', 'Said wrote the foreword to I Saw Ramallah.'],
-  ['deep-essay-said', 'deep-essay-eqbal', 'Ahmad was Said\'s close friend and ally; this is his own argument about power and legitimacy.'],
+  ['deep-essay-said', 'deep-essay-eqbal', 'Another exiled intellectual on Palestine, arguing from inside the movement\'s own debates about power and legitimacy.'],
 ];

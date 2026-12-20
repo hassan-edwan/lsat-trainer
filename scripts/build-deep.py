@@ -31,7 +31,7 @@ for f in sorted(glob.glob(f'{src}/deep-*.json')):
         'title': p['title'] if 'followsUp' not in p else f"Deep reading: {p['title']}", 'passages': [keep], 'questions': qs,
     }
 
-num = lambda sid: (0, sid) if 'essay' in sid else (1, int(re.sub(r'\D', '', sid)))
+num = lambda sid: (0, sid) if 'hub' in sid else (1, sid) if 'essay' in sid else (2, int(re.sub(r'\D', '', sid)))
 test = {
     'format': 'lsat-trainer/v1', 'id': 'deep-readings', 'name': 'Deep readings', 'purpose': 'deep',
     'source': 'Longer readings, some attached to the Reading passages and some standalone essays, assembled from the scholarship on each subject '
