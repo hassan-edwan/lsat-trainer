@@ -91,6 +91,7 @@ export const NODES = {
   'deep-essay-qabbani': ['poetry', 3, 'Qabbani'],
   'deep-essay-novel': ['poetry', 3, 'Mahfouz'],
   'deep-essay-craft': ['poetry', 4, 'Coleridge'],
+  'deep-poem-imrulqays': ['poetry', 3, 'Imru\' al-Qays'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -163,6 +164,9 @@ export const LINKS = [
   ['deep-essay-plo', 'deep-essay-eqbal', 'Ahmad argued the PLO question from inside, urging Arafat in 1983 to recognise Israel.'],
 
   // Poetry and literature
+  ['deep-hub-poetry', 'deep-poem-imrulqays', 'The most famous ode of all, read line by line in Arabic: its words, their roots and what the commentators made of them.'],
+  ['deep-p9', 'deep-poem-imrulqays', 'The argument over the ode\'s unity, tested on the poem everyone starts from.'],
+  ['deep-poem-imrulqays', 'deep-essay-andalus', 'The Andalusian elegies open at the same ruined campsite; this follows the vocabulary west.'],
   ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
   ['deep-hub-poetry', 'deep-essay-andalus', 'How al-Andalus was mourned in the language of the Arabian ode.'],
   ['deep-hub-poetry', 'deep-essay-modernism', 'After 1947, free verse broke the classical form; this follows the revolution through Adonis.'],
