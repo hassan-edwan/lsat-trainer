@@ -1,122 +1,178 @@
 /**
- * How the deep readings connect. Each reading belongs to one track; a link says "after this, read that" with a
- * one-line reason. A reading with no incoming link inside the map is a starting point. Depth (how far into the
- * map a reading sits) is computed from the links, so the more you read the further in you go.
+ * How the deep readings are organised. Each field spans four levels, from general to specific:
+ *   1 Overview  -> the whole field
+ *   2 Themes    -> the big questions, movements and periods
+ *   3 Thinkers  -> one author or leader: what they believed and did
+ *   4 Arguments -> one work or argument: exactly what it claims and how it argues
+ * A link says "after this, read that", with the reason. Links usually run down a level inside a field; links across
+ * fields join related readings. Readings listed here but not yet written are left off the tree until they are.
  */
+export const LEVELS = { 1: 'Overview', 2: 'Themes', 3: 'Thinkers', 4: 'Arguments' };
+
 export const TRACKS = [
-  { id: 'exile', title: 'Exile and homeland', blurb: 'Palestinian and Levantine writers on the lost homeland, from one broad study to single writers.', color: '#c2703d' },
-  { id: 'politics', title: 'The Arab century', blurb: 'Land, nation, defeat, the Palestinian movement and the uprisings, in the order they happened.', color: '#4f7cac' },
-  { id: 'islam', title: 'Islamic thought and reform', blurb: 'Reasoning from the sources, and the reformers who reopened it under colonial pressure.', color: '#5a8f5c' },
-  { id: 'self', title: 'Philosophy, love and the self', blurb: 'What can be known for certain, what love is, and what a self is, from the philosophers and Sufis to Iqbal.', color: '#a0577a' },
-  { id: 'poetry', title: 'Poetry and the novel', blurb: 'The classical ode and what grew from it and against it, to the modern novel.', color: '#8a6db8' },
-  { id: 'colonial', title: 'Colonialism and the mind', blurb: 'How colonial rule shaped knowledge and the self, and the thinkers who answered it.', color: '#b08a2e' },
+  { id: 'arabideas', title: 'Arab politics: ideas and movements', blurb: 'Nationalism, Islamism and the left: the ideas that organised Arab politics, and the defeat that tested them.', color: '#4f7cac' },
+  { id: 'states', title: 'Arab states: countries, leaders, today', blurb: 'One country at a time: how each state took its shape, who ruled it, and where it stands now.', color: '#3d8f8a' },
+  { id: 'palestine', title: 'Palestine: land, exile and literature', blurb: 'The loss of the land, the national movement, and the writers who made exile into literature.', color: '#c2703d' },
+  { id: 'tradition', title: 'The Islamic intellectual tradition', blurb: 'Philosophy, theology, Sufism and law: what can be known, what the self is, and how reason meets revelation.', color: '#5a8f5c' },
+  { id: 'colonial', title: 'Colonialism and its critics', blurb: 'How colonial rule shaped knowledge and the self, and the thinkers who answered it.', color: '#b08a2e' },
+  { id: 'southasia', title: 'South Asia: empire, partition, nations', blurb: 'From the Raj to Partition and after: the nationalists, the Muslim League, and the arguments over 1947.', color: '#c45a7a' },
+  { id: 'poetry', title: 'Poetry and literature of the Islamic world', blurb: 'From the desert ode to free verse and the modern novel.', color: '#8a6db8' },
 ];
 
+// id: [field, level]
 export const NODES = {
-  'deep-hub-exile': 'exile',
-  'deep-hub-politics': 'politics',
-  'deep-hub-islam': 'islam',
-  'deep-hub-self': 'self',
-  'deep-hub-poetry': 'poetry',
-  'deep-hub-colonial': 'colonial',
-  'deep-essay-exile': 'exile',
-  'deep-essay-kanafani': 'exile',
-  'deep-essay-darwish': 'exile',
-  'deep-essay-barghouti': 'exile',
-  'deep-essay-khoury': 'exile',
-  'deep-essay-mahjar': 'exile',
+  // Arab politics: ideas and movements
+  'deep-hub-politics': ['arabideas', 1],
+  'deep-essay-nationalism': ['arabideas', 2],
+  'deep-essay-brotherhood': ['arabideas', 2],
+  'deep-essay-1967': ['arabideas', 2],
+  'deep-arg-aflaq': ['arabideas', 4],
+  'deep-arg-milestones': ['arabideas', 4],
+  'deep-arg-azm': ['arabideas', 4],
 
-  'deep-p135': 'politics',
-  'deep-essay-nationalism': 'politics',
-  'deep-essay-1967': 'politics',
-  'deep-essay-plo': 'politics',
-  'deep-essay-brotherhood': 'politics',
-  'deep-essay-2011': 'politics',
+  // Arab states
+  'deep-country-egypt': ['states', 2],
+  'deep-country-syria': ['states', 2],
+  'deep-country-iraq': ['states', 2],
+  'deep-country-saudi': ['states', 2],
+  'deep-country-lebanon': ['states', 2],
+  'deep-country-algeria': ['states', 2],
+  'deep-country-isis': ['states', 3],
+  'deep-essay-2011': ['states', 3],
+  'deep-arg-rentier': ['states', 4],
 
-  'deep-p1': 'islam',
-  'deep-essay-reform': 'islam',
-  'deep-p69': 'islam',
-  'deep-essay-iqbal': 'self',
+  // Palestine
+  'deep-hub-exile': ['palestine', 1],
+  'deep-p135': ['palestine', 2],
+  'deep-essay-exile': ['palestine', 2],
+  'deep-essay-plo': ['palestine', 2],
+  'deep-essay-kanafani': ['palestine', 3],
+  'deep-essay-darwish': ['palestine', 3],
+  'deep-essay-barghouti': ['palestine', 3],
+  'deep-essay-khoury': ['palestine', 3],
+  'deep-arg-mensun': ['palestine', 4],
+  'deep-arg-resistance': ['palestine', 4],
+  'deep-arg-pessoptimist': ['palestine', 4],
+  'deep-arg-memory': ['palestine', 4],
 
-  'deep-essay-sufilove': 'self',
-  'deep-essay-love': 'self',
-  'deep-essay-ghazali': 'self',
+  // The Islamic intellectual tradition
+  'deep-hub-self': ['tradition', 1],
+  'deep-hub-islam': ['tradition', 2],
+  'deep-essay-sufilove': ['tradition', 2],
+  'deep-essay-ghazali': ['tradition', 3],
+  'deep-essay-love': ['tradition', 3],
+  'deep-essay-reform': ['tradition', 3],
+  'deep-essay-iqbal': ['tradition', 3],
+  'deep-p1': ['tradition', 4],
+  'deep-p69': ['tradition', 4],
+  'deep-arg-tahafut': ['tradition', 4],
+  'deep-arg-faslmaqal': ['tradition', 4],
+  'deep-arg-floatingman': ['tradition', 4],
 
-  'deep-p9': 'poetry',
-  'deep-essay-andalus': 'poetry',
-  'deep-essay-craft': 'poetry',
-  'deep-essay-modernism': 'poetry',
-  'deep-essay-qabbani': 'poetry',
-  'deep-essay-novel': 'poetry',
+  // Colonialism and its critics
+  'deep-hub-colonial': ['colonial', 1],
+  'deep-p41': ['colonial', 2],
+  'deep-p159': ['colonial', 2],
+  'deep-essay-said': ['colonial', 3],
+  'deep-essay-fanon': ['colonial', 3],
+  'deep-essay-bennabi': ['colonial', 3],
+  'deep-essay-shariati': ['colonial', 3],
+  'deep-essay-eqbal': ['colonial', 3],
+  'deep-arg-cesaire': ['colonial', 4],
+  'deep-arg-memmi': ['colonial', 4],
+  'deep-arg-onviolence': ['colonial', 4],
+  'deep-arg-lazynative': ['colonial', 4],
 
-  'deep-p41': 'colonial',
-  'deep-essay-said': 'colonial',
-  'deep-essay-fanon': 'colonial',
-  'deep-p159': 'colonial',
-  'deep-essay-bennabi': 'colonial',
-  'deep-essay-shariati': 'colonial',
-  'deep-essay-eqbal': 'colonial',
+  // Poetry and literature
+  'deep-hub-poetry': ['poetry', 1],
+  'deep-p9': ['poetry', 2],
+  'deep-essay-andalus': ['poetry', 2],
+  'deep-essay-modernism': ['poetry', 2],
+  'deep-essay-mahjar': ['poetry', 2],
+  'deep-essay-qabbani': ['poetry', 3],
+  'deep-essay-novel': ['poetry', 3],
+  'deep-essay-craft': ['poetry', 4],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
-  // Overviews into each track
-  ['deep-hub-exile', 'deep-essay-exile', 'From the many forms of Palestinian exile to one argument about them: the homeland as both memory and future.'],
+  // Arab politics: ideas and movements
   ['deep-hub-politics', 'deep-essay-nationalism', 'From one nation and many states to the idea of the one nation itself, as its founders imagined it.'],
-  ['deep-hub-politics', 'deep-p135', 'Before the nation-states: how Palestinian peasants lost their land under Ottoman and British law.'],
-  ['deep-hub-islam', 'deep-p1', 'The overview says the door of ijtihad was never locked; here is the scholars\' argument over whether it ever closed.'],
-  ['deep-hub-self', 'deep-essay-sufilove', 'From the philosophers\' questions about the self to the Sufis\' answer: love, and how love for God became thinkable.'],
-  ['deep-hub-self', 'deep-essay-ghazali', 'The overview\'s al-Ghazali, now in his own account of doubt, breakdown and certainty.'],
-  ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
-  ['deep-hub-colonial', 'deep-p41', 'From the right to look back to the most famous argument about who looks at whom: Said\'s Orientalism.'],
-  ['deep-hub-colonial', 'deep-essay-fanon', 'Fanon, at the centre of the overview, read on his own terms.'],
+  ['deep-hub-politics', 'deep-essay-brotherhood', 'The other great movement of the century: political Islam, through the organisation that defined it.'],
+  ['deep-hub-politics', 'deep-essay-1967', 'The defeat that broke the regimes built on the idea of one Arab nation.'],
+  ['deep-essay-nationalism', 'deep-arg-aflaq', 'The founding text of Ba\'thism, read line by line: Islam, Arabism and the "eternal mission".'],
+  ['deep-essay-brotherhood', 'deep-arg-milestones', 'The prison book that split the movement: Qutb\'s argument step by step, and its readers and critics.'],
+  ['deep-essay-1967', 'deep-arg-azm', 'The most famous answer to the defeat: al-Azm\'s self-criticism, and how he argued it.'],
 
-  // Exile and homeland
-  ['deep-essay-exile', 'deep-essay-kanafani', 'The homeland essay takes its title from Returning to Haifa; this one goes through Kanafani\'s fiction from Men in the Sun on.'],
-  ['deep-essay-exile', 'deep-essay-darwish', 'The homeland argument ends with Darwish; this reading works through his metaphors of exile one by one.'],
-  ['deep-essay-exile', 'deep-essay-barghouti', 'Another exile\'s return: what Barghouti\'s 1996 visit to Ramallah changed, and what it could not.'],
-  ['deep-essay-exile', 'deep-essay-mahjar', 'An earlier exile from Bilad al-Sham: the emigrants to America, and what they made of the homeland.'],
-  ['deep-essay-exile', 'deep-essay-said', 'Said\'s writing on exile underpins the homeland argument; here his thought is followed as one line.'],
-  ['deep-essay-kanafani', 'deep-essay-khoury', 'The Nakba told again a generation later, through many stories instead of one hero.'],
-  ['deep-essay-darwish', 'deep-essay-modernism', 'Darwish wrote inside the free-verse revolution this reading traces through Adonis.'],
-
-  // The Arab century
-  ['deep-p135', 'deep-essay-plo', 'From how Palestinians lost the land under Ottoman and Mandate law to what their national movement chose to seek.'],
-  ['deep-essay-nationalism', 'deep-essay-1967', 'The idea of the one Arab nation, then the defeat that broke the regimes built on it.'],
-  ['deep-essay-1967', 'deep-essay-plo', 'After 1967 the Palestinian resistance rose as the regimes fell; this follows the PLO\'s road to a state.'],
+  // Arab states
+  ['deep-hub-politics', 'deep-country-egypt', 'The largest Arab state, from the Free Officers to Sisi.'],
+  ['deep-hub-politics', 'deep-country-syria', 'From the coup-ridden republic to the Assads and the war.'],
+  ['deep-hub-politics', 'deep-country-iraq', 'From mandate and monarchy to Saddam, invasion and the sectarian state.'],
+  ['deep-hub-politics', 'deep-country-saudi', 'A kingdom built on an alliance of dynasty and doctrine, remade by oil.'],
+  ['deep-hub-politics', 'deep-country-lebanon', 'A state built to balance sects, and what happened when the balance broke.'],
+  ['deep-hub-politics', 'deep-country-algeria', 'From settler colony and liberation war to the FLN state and its crises.'],
+  ['deep-country-egypt', 'deep-essay-2011', 'Egypt\'s uprising and counter-revolution, and why the army ended up at the head of it.'],
+  ['deep-country-syria', 'deep-country-isis', 'From the Syrian and Iraqi wars to the rise and fall of the Islamic State.'],
+  ['deep-country-iraq', 'deep-country-isis', 'From the post-2003 Iraqi state to the rise and fall of the Islamic State.'],
+  ['deep-country-saudi', 'deep-arg-rentier', 'Why oil states need not tax, and so need not represent: the rentier-state argument.'],
   ['deep-essay-1967', 'deep-essay-2011', 'A later generation\'s revolt against the regimes that outlived 1967.'],
   ['deep-essay-brotherhood', 'deep-essay-2011', 'The Brotherhood\'s rise to power and fall in 2011-13 sits at the centre of the Egyptian story.'],
-  ['deep-essay-plo', 'deep-essay-eqbal', 'Ahmad argued the PLO question from inside, urging Arafat in 1983 to recognise Israel.'],
-  ['deep-essay-1967', 'deep-essay-qabbani', 'Qabbani\'s turn from love poetry to politics came with the 1967 defeat.'],
-  ['deep-essay-1967', 'deep-essay-novel', 'Mahfouz\'s sibling rivalry reads the nation turning on itself under tyranny and after 1967.'],
 
-  // Islamic thought and reform
-  ['deep-p1', 'deep-essay-reform', 'Abduh\'s reform turns on the same pair, blind imitation (taqlid) and independent reasoning (ijtihad).'],
+  // Palestine
+  ['deep-hub-exile', 'deep-essay-exile', 'From the many forms of Palestinian exile to one argument about them: the homeland as both memory and future.'],
+  ['deep-hub-exile', 'deep-p135', 'Before the exile, the land: how Palestinian peasants lost it under Ottoman and British law.'],
+  ['deep-hub-exile', 'deep-essay-plo', 'The national movement and its turn from liberation to a state.'],
+  ['deep-essay-exile', 'deep-essay-kanafani', 'The homeland essay takes its title from Returning to Haifa; this one goes through Kanafani\'s fiction.'],
+  ['deep-essay-exile', 'deep-essay-darwish', 'The homeland argument ends with Darwish; this reading works through his metaphors of exile.'],
+  ['deep-essay-exile', 'deep-essay-barghouti', 'Another exile\'s return: what Barghouti\'s 1996 visit to Ramallah changed, and what it could not.'],
+  ['deep-essay-exile', 'deep-essay-khoury', 'The Nakba told again a generation later, through many stories instead of one hero.'],
+  ['deep-essay-kanafani', 'deep-arg-mensun', 'Kanafani\'s most famous novella, read closely: three men, a water tank, and a question.'],
+  ['deep-essay-kanafani', 'deep-arg-resistance', 'Kanafani the critic: the idea of "resistance literature" he named and carried to the Arab world.'],
+  ['deep-essay-exile', 'deep-arg-pessoptimist', 'The Palestinian who stayed: Habiby\'s satire of life inside Israel.'],
+  ['deep-essay-darwish', 'deep-arg-memory', 'One day in besieged Beirut, 1982: Darwish\'s prose book on memory and forgetting.'],
+  ['deep-p135', 'deep-essay-plo', 'From the loss of the land to what the national movement chose to seek.'],
+
+  // The Islamic intellectual tradition
+  ['deep-hub-self', 'deep-essay-sufilove', 'From the philosophers\' questions about the self to the Sufis\' answer: love, and how love for God became thinkable.'],
+  ['deep-hub-self', 'deep-hub-islam', 'The tradition\'s other pillar: law, and the long argument over independent reasoning.'],
+  ['deep-hub-self', 'deep-essay-ghazali', 'The overview\'s al-Ghazali, now in his own account of doubt, breakdown and certainty.'],
+  ['deep-hub-self', 'deep-arg-floatingman', 'Ibn Sina\'s thought experiment: a man suspended in the air, aware of nothing but himself.'],
+  ['deep-essay-sufilove', 'deep-essay-love', 'From love of God to love between people: Ibn Hazm\'s book on human love.'],
+  ['deep-essay-sufilove', 'deep-essay-iqbal', 'Iqbal takes up Sufi love (\'ishq) but refuses the self\'s dissolution in God.'],
+  ['deep-essay-ghazali', 'deep-arg-tahafut', 'His attack on the philosophers, argument by argument: the world\'s eternity, God\'s knowledge, the cotton and the fire.'],
+  ['deep-arg-tahafut', 'deep-arg-faslmaqal', 'Ibn Rushd\'s reply: why the law itself commands philosophy.'],
+  ['deep-hub-islam', 'deep-p1', 'Was the gate of ijtihad ever closed? The scholars\' argument.'],
+  ['deep-hub-islam', 'deep-essay-reform', 'Abduh\'s reform: blind imitation refused, whether of the past or of Europe.'],
   ['deep-essay-reform', 'deep-p69', 'A generation after Abduh, Iqbal calls ijtihad Islam\'s "principle of movement".'],
   ['deep-p69', 'deep-essay-iqbal', 'From Iqbal\'s legal reform to the philosophy of the self beneath it.'],
-  ['deep-essay-reform', 'deep-essay-brotherhood', 'Al-Banna founded the Brotherhood in 1928 in the line of Abduh and Rida; this follows the organisation he built.'],
-  ['deep-essay-reform', 'deep-essay-bennabi', 'Bennabi asks why reform had not stopped the decline, and answers with "colonizability".'],
+  ['deep-essay-reform', 'deep-essay-brotherhood', 'Al-Banna founded the Brotherhood in 1928 in the line of Abduh and Rida.'],
 
-  // Philosophy, love and the self
-  ['deep-essay-sufilove', 'deep-essay-love', 'From love of God to love between people: Ibn Hazm\'s book on human love, written in exile.'],
-  ['deep-essay-sufilove', 'deep-essay-ghazali', 'Al-Ghazali appears in the Sufi story; here is his own account of doubt and the turn to Sufism.'],
-  ['deep-essay-sufilove', 'deep-essay-iqbal', 'Iqbal takes up Sufi love (\'ishq) but refuses the self\'s dissolution in God.'],
-  ['deep-essay-love', 'deep-essay-andalus', 'Ibn Hazm wrote as the caliphate of Cordoba fell; this reading follows how al-Andalus was mourned.'],
-
-  // Poetry and the novel
-  ['deep-p9', 'deep-essay-andalus', 'The elegies for the cities of al-Andalus mourn in the language of the ode\'s opening, the nasib.'],
-  ['deep-p9', 'deep-essay-craft', 'Another argument over what makes a poem hold together, this time Coleridge\'s.'],
-  ['deep-p9', 'deep-essay-modernism', 'After 1947 free verse broke the classical form; this follows the revolution through Adonis.'],
-  ['deep-essay-modernism', 'deep-essay-qabbani', 'A contemporary of the modernists, read through the politics his love poetry carried.'],
-
-  // Colonialism and the mind
+  // Colonialism and its critics
+  ['deep-hub-colonial', 'deep-p41', 'From the right to look back to the most famous argument about who looks at whom: Said\'s Orientalism.'],
+  ['deep-hub-colonial', 'deep-p159', 'Who gets to interpret the colonized world\'s own thinkers: Ibn Khaldun and the captive mind.'],
+  ['deep-hub-colonial', 'deep-essay-fanon', 'Fanon, at the centre of the overview, read on his own terms.'],
+  ['deep-hub-colonial', 'deep-arg-cesaire', 'The founding indictment: Césaire\'s Discourse on Colonialism, step by step.'],
+  ['deep-hub-colonial', 'deep-arg-memmi', 'Memmi\'s two portraits: what colonialism does to the colonizer and the colonized.'],
   ['deep-p41', 'deep-essay-said', 'After the Orientalism debate itself, Said\'s thought read as one line from his own exile.'],
-  ['deep-p41', 'deep-essay-fanon', 'Another account of how colonial rule shapes the colonized\'s sense of self.'],
-  ['deep-p41', 'deep-p159', 'Who gets to interpret Ibn Khaldun: the Orientalism question applied to social science.'],
-  ['deep-p159', 'deep-essay-bennabi', 'Like Alatas\'s "captive mind", Bennabi\'s "colonizability" places part of the problem inside the colonized society.'],
-  ['deep-essay-fanon', 'deep-essay-shariati', 'Shariati read Fanon and wrote to him; this asks what his "return to the self" meant.'],
-  ['deep-essay-fanon', 'deep-essay-eqbal', 'Ahmad\'s thinking grew out of writing for the Algerian and Vietnamese liberation struggles; his essays turn them into a theory of legitimacy.'],
-  ['deep-essay-bennabi', 'deep-essay-shariati', 'Both ask what a colonized Muslim society must return to, and both refuse a simple return to the past.'],
+  ['deep-p159', 'deep-essay-bennabi', 'Like the "captive mind", Bennabi\'s "colonizability" places part of the problem inside the colonized society.'],
+  ['deep-p159', 'deep-arg-lazynative', 'Alatas\'s own book, read closely: how the "lazy native" was invented and what it served.'],
+  ['deep-p41', 'deep-essay-shariati', 'Another answer to Western knowledge of the East: Shariati\'s "return to the self".'],
+  ['deep-essay-fanon', 'deep-arg-onviolence', 'The most argued-over chapter Fanon wrote, read step by step.'],
+  ['deep-essay-fanon', 'deep-essay-eqbal', 'Ahmad\'s thinking grew out of writing for the Algerian and Vietnamese liberation struggles.'],
   ['deep-essay-said', 'deep-essay-barghouti', 'Said wrote the foreword to I Saw Ramallah.'],
-  ['deep-essay-said', 'deep-essay-eqbal', 'Another exiled intellectual on Palestine, arguing from inside the movement\'s own debates about power and legitimacy.'],
+  ['deep-essay-exile', 'deep-essay-said', 'Said\'s writing on exile underpins the homeland argument; here his thought is followed as one line.'],
+  ['deep-essay-plo', 'deep-essay-eqbal', 'Ahmad argued the PLO question from inside, urging Arafat in 1983 to recognise Israel.'],
+
+  // Poetry and literature
+  ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
+  ['deep-hub-poetry', 'deep-essay-andalus', 'How al-Andalus was mourned in the language of the Arabian ode.'],
+  ['deep-hub-poetry', 'deep-essay-modernism', 'After 1947, free verse broke the classical form; this follows the revolution through Adonis.'],
+  ['deep-hub-poetry', 'deep-essay-mahjar', 'The emigrants to the Americas and what they made of Arabic writing and the homeland.'],
+  ['deep-essay-modernism', 'deep-essay-qabbani', 'A contemporary of the modernists, read through the politics his love poetry carried.'],
+  ['deep-hub-poetry', 'deep-essay-novel', 'The modern novel at its height: Mahfouz\'s brothers, sisters and the nation.'],
+  ['deep-p9', 'deep-essay-craft', 'Another argument over what makes a poem hold together, this time Coleridge\'s.'],
+  ['deep-essay-love', 'deep-essay-andalus', 'Ibn Hazm wrote as the caliphate of Cordoba fell; this follows how al-Andalus was mourned.'],
+  ['deep-essay-darwish', 'deep-essay-modernism', 'Darwish wrote inside the free-verse revolution this reading traces through Adonis.'],
+  ['deep-essay-1967', 'deep-essay-qabbani', 'Qabbani\'s turn from love poetry to politics came with the 1967 defeat.'],
+  ['deep-essay-1967', 'deep-essay-novel', 'Mahfouz\'s sibling rivalry reads the nation turning on itself after 1967.'],
 ];

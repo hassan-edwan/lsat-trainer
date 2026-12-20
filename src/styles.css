@@ -1164,3 +1164,5 @@ details.fold-inline[open] > summary { margin-bottom: 0.5rem; }
 .st-actions { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; }
 @media (max-width: 800px) { .st-label { font-size: .72rem; -webkit-line-clamp: 4; } .st-board { padding: .9rem .4rem 1rem; } }
 .st-tree .st-node { width: min(132px, calc((100% / var(--n, 1)) - 10px)); }
+.st-level { position: absolute; left: 0; right: 0; text-align: center; font-size: .66rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--track); opacity: .75; pointer-events: none; }
+.st-level::before, .st-level::after { content: ''; display: inline-block; width: 2.5rem; height: 1px; background: color-mix(in srgb, var(--track) 35%, transparent); vertical-align: middle; margin: 0 .6rem; }

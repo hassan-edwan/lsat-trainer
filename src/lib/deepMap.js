@@ -7,7 +7,9 @@ export function buildMap({ tracks, nodes, links }, available) {
   const ids = Object.keys(nodes).filter((id) => have.has(id));
   // Readings in the bundle that the map doesn't place yet go in an "Other" track as starting points.
   for (const id of available) if (!nodes[id]) ids.push(id);
-  const trackOf = (id) => nodes[id] || 'other';
+  const field = (id) => (Array.isArray(nodes[id]) ? nodes[id][0] : nodes[id]);
+  const trackOf = (id) => field(id) || 'other';
+  const level = new Map(ids.map((id) => [id, (Array.isArray(nodes[id]) && nodes[id][1]) || 2]));
   const edges = links.filter(([a, b]) => have.has(a) && have.has(b)).map(([from, to, why]) => ({ from, to, why }));
   const parents = new Map(ids.map((id) => [id, []]));
   const children = new Map(ids.map((id) => [id, []]));
@@ -30,10 +32,10 @@ export function buildMap({ tracks, nodes, links }, available) {
   const usedTracks = [...tracks];
   if (ids.some((id) => trackOf(id) === 'other')) usedTracks.push({ id: 'other', title: 'Other readings', blurb: '', color: '#8a8a8a' });
   const byTrack = usedTracks
-    .map((t) => ({ ...t, ids: ids.filter((id) => trackOf(id) === t.id).sort((a, b) => depth.get(a) - depth.get(b)) }))
+    .map((t) => ({ ...t, ids: ids.filter((id) => trackOf(id) === t.id).sort((a, b) => (level.get(a) - level.get(b)) || (depth.get(a) - depth.get(b))) }))
     .filter((t) => t.ids.length);
 
-  return { ids, edges, parents, children, depth, trackOf, tracks: byTrack, maxDepth: Math.max(0, ...depth.values()) };
+  return { ids, edges, parents, children, depth, level, trackOf, tracks: byTrack, maxDepth: Math.max(0, ...depth.values()) };
 }
 
 /** 'read' | 'next' (a starting point, or something you've read leads to it) | 'later'. */

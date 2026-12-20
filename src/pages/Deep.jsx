@@ -3,7 +3,7 @@ import { useStore } from '../store.jsx';
 import { navigate } from '../lib/nav.js';
 import { deepReadings, startDeepQuestions } from '../lib/deep.js';
 import { buildMap, statusOf, readNext } from '../lib/deepMap.js';
-import { TRACKS, NODES, LINKS } from '../data/deepMap.js';
+import { TRACKS, NODES, LINKS, LEVELS } from '../data/deepMap.js';
 import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import { Check, Lock, BookOpen, X } from 'lucide-react';
@@ -13,7 +13,7 @@ const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch 
 const keepTrack = (v) => { try { localStorage.setItem(TRACK_KEY, v); } catch { /* private mode */ } };
 const splitTitle = (title = '') => { const m = title.match(/^(.+?)(: |\? )(.+)$/); return m ? [m[2] === '? ' ? `${m[1]}?` : m[1], m[3]] : [title, '']; };
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
-const isHub = (id) => id.startsWith('deep-hub-');
+const isHub = (id) => id.startsWith('deep-hub-') && id !== 'deep-hub-islam';
 
 /**
  * Deep reading: long essays built from one thesis or book each, arranged as a map. Each track starts broad and
@@ -114,8 +114,8 @@ function NextCard({ x, d, map, byId }) {
 
 /** Rows of the chosen track: by depth, with empty depths closed up and each row ordered under its parents. */
 function treeLayout(map, track) {
-  const depths = [...new Set(track.ids.map((x) => map.depth.get(x)))].sort((a, b) => a - b);
-  const rows = depths.map((d) => track.ids.filter((x) => map.depth.get(x) === d));
+  const levels = [...new Set(track.ids.map((x) => map.level.get(x)))].sort((a, b) => a - b);
+  const rows = levels.map((l) => track.ids.filter((x) => map.level.get(x) === l));
   const xOf = new Map();
   rows.forEach((row, r) => {
     if (r > 0) {
@@ -128,7 +128,7 @@ function treeLayout(map, track) {
     row.forEach((x, i) => xOf.set(x, ((i + 1) / (row.length + 1)) * 100));
   });
   const rowOf = new Map(rows.flatMap((row, r) => row.map((x) => [x, r])));
-  return { rows, xOf, rowOf };
+  return { rows, levels, xOf, rowOf };
 }
 
 function Ring({ value, color, size = 34 }) {
@@ -147,8 +147,8 @@ function SkillTree({ map, byId, read, setRead, next }) {
   const [open, setOpen] = useState(null);
   const pick = (v) => { setTid(v); keepTrack(v); };
   const track = map.tracks.find((t) => t.id === tid) || map.tracks[0];
-  const { rows, xOf, rowOf } = useMemo(() => treeLayout(map, track), [map, track]);
-  const ROW = 168, R = 30, TOP = 44, LABEL = 62;
+  const { rows, levels, xOf, rowOf } = useMemo(() => treeLayout(map, track), [map, track]);
+  const ROW = 176, R = 30, TOP = 58, LABEL = 62;
   const height = rows.length * ROW;
   const yOf = (x) => TOP + rowOf.get(x) * ROW;
   const inTrack = new Set(track.ids);
@@ -181,11 +181,12 @@ function SkillTree({ map, byId, read, setRead, next }) {
         <p className="st-blurb">{track.blurb}</p>
         <div className="st-tree" style={{ height }}>
           <svg className="st-edges" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" aria-hidden="true">
-            {map.edges.filter((e) => inTrack.has(e.from) && inTrack.has(e.to)).map((e) => {
+            {map.edges.filter((e) => inTrack.has(e.from) && inTrack.has(e.to) && rowOf.get(e.from) < rowOf.get(e.to)).map((e) => {
               const x1 = xOf.get(e.from), y1 = yOf(e.from) + R + LABEL, x2 = xOf.get(e.to), y2 = yOf(e.to) - R - 4, my = (y1 + y2) / 2;
               return <path key={`${e.from}>${e.to}`} d={`M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}`} className={`st-edge ${read.has(e.from) ? 'lit' : ''}`} vectorEffect="non-scaling-stroke" />;
             })}
           </svg>
+          {levels.map((l, r) => <div key={l} className="st-level" style={{ top: TOP + r * ROW - R - 26 }}>{LEVELS[l]}</div>)}
           {track.ids.map((x) => {
             const st = statusOf(map, x, read);
             const [main] = splitTitle(byId.get(x).passage.title);
@@ -198,7 +199,7 @@ function SkillTree({ map, byId, read, setRead, next }) {
                     <span className="st-foreign">{foreign.map((e) => <i key={e.from} style={{ background: trackOf(map, e.from).color }} />)}</span>
                   )}
                 </span>
-                <span className="st-label">{isHub(x) && <span className="st-hub">Overview</span>}{main}</span>
+                <span className="st-label">{main}</span>
               </button>
             );
           })}
