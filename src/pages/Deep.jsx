@@ -11,7 +11,7 @@ import { Check, Lock, BookOpen, X } from 'lucide-react';
 const TRACK_KEY = 'deep-track';
 const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch { return null; } };
 const keepTrack = (v) => { try { localStorage.setItem(TRACK_KEY, v); } catch { /* private mode */ } };
-const splitTitle = (title = '') => { const i = title.indexOf(': '); return i > 0 ? [title.slice(0, i), title.slice(i + 2)] : [title, '']; };
+const splitTitle = (title = '') => { const m = title.match(/^(.+?)(: |\? )(.+)$/); return m ? [m[2] === '? ' ? `${m[1]}?` : m[1], m[3]] : [title, '']; };
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
 const isHub = (id) => id.startsWith('deep-hub-');
 

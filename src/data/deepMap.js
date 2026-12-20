@@ -13,6 +13,12 @@ export const TRACKS = [
 ];
 
 export const NODES = {
+  'deep-hub-exile': 'exile',
+  'deep-hub-politics': 'politics',
+  'deep-hub-islam': 'islam',
+  'deep-hub-self': 'self',
+  'deep-hub-poetry': 'poetry',
+  'deep-hub-colonial': 'colonial',
   'deep-essay-exile': 'exile',
   'deep-essay-kanafani': 'exile',
   'deep-essay-darwish': 'exile',
@@ -54,6 +60,17 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  // Overviews into each track
+  ['deep-hub-exile', 'deep-essay-exile', 'From the many forms of Palestinian exile to one argument about them: the homeland as both memory and future.'],
+  ['deep-hub-politics', 'deep-essay-nationalism', 'From one nation and many states to the idea of the one nation itself, as its founders imagined it.'],
+  ['deep-hub-politics', 'deep-p135', 'Before the nation-states: how Palestinian peasants lost their land under Ottoman and British law.'],
+  ['deep-hub-islam', 'deep-p1', 'The overview says the door of ijtihad was never locked; here is the scholars\' argument over whether it ever closed.'],
+  ['deep-hub-self', 'deep-essay-sufilove', 'From the philosophers\' questions about the self to the Sufis\' answer: love, and how love for God became thinkable.'],
+  ['deep-hub-self', 'deep-essay-ghazali', 'The overview\'s al-Ghazali, now in his own account of doubt, breakdown and certainty.'],
+  ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
+  ['deep-hub-colonial', 'deep-p41', 'From the right to look back to the most famous argument about who looks at whom: Said\'s Orientalism.'],
+  ['deep-hub-colonial', 'deep-essay-fanon', 'Fanon, at the centre of the overview, read on his own terms.'],
+
   // Exile and homeland
   ['deep-essay-exile', 'deep-essay-kanafani', 'The homeland essay takes its title from Returning to Haifa; this one goes through Kanafani\'s fiction from Men in the Sun on.'],
   ['deep-essay-exile', 'deep-essay-darwish', 'The homeland argument ends with Darwish; this reading works through his metaphors of exile one by one.'],
