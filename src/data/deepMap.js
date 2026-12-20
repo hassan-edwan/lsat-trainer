@@ -92,6 +92,7 @@ export const NODES = {
   'deep-essay-novel': ['poetry', 3, 'Mahfouz'],
   'deep-essay-craft': ['poetry', 4, 'Coleridge'],
   'deep-poem-imrulqays': ['poetry', 3, 'Imru\' al-Qays'],
+  'deep-poem-ibnfarid': ['poetry', 3, 'Ibn al-Farid'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -167,6 +168,9 @@ export const LINKS = [
   ['deep-hub-poetry', 'deep-poem-imrulqays', 'The most famous ode of all, read line by line in Arabic: its words, their roots and what the commentators made of them.'],
   ['deep-p9', 'deep-poem-imrulqays', 'The argument over the ode\'s unity, tested on the poem everyone starts from.'],
   ['deep-poem-imrulqays', 'deep-essay-andalus', 'The Andalusian elegies open at the same ruined campsite; this follows the vocabulary west.'],
+  ['deep-hub-poetry', 'deep-poem-ibnfarid', 'The great Sufi wine ode, read line by line in Arabic: is its wine mystical, literal, or both?'],
+  ['deep-essay-sufilove', 'deep-poem-ibnfarid', 'The Prince of Lovers\' most famous poem, taken line by line with its wine-and-love vocabulary.'],
+  ['deep-poem-imrulqays', 'deep-poem-ibnfarid', 'The ode\'s remembered beloved returns six centuries later as a remembered wine.'],
   ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
   ['deep-hub-poetry', 'deep-essay-andalus', 'How al-Andalus was mourned in the language of the Arabian ode.'],
   ['deep-hub-poetry', 'deep-essay-modernism', 'After 1947, free verse broke the classical form; this follows the revolution through Adonis.'],
