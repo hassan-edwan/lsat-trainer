@@ -109,6 +109,7 @@ export const NODES = {
   'deep-th-nasser': ['arabideas', 3, 'Nasser'],
   'deep-arg-philrev': ['arabideas', 4, 'Nasser: The Philosophy of the Revolution'],
   'deep-arg-talim': ['arabideas', 4, 'al-Banna: Message of the Teachings'],
+  'deep-arg-socialjustice': ['arabideas', 4, 'Qutb: Social Justice in Islam'],
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
@@ -347,5 +348,8 @@ export const LINKS = [
   ['deep-hub-states', 'deep-country-lebanon', 'A state that shares its monopoly of arms: sects, militias and the 2026 ban on Hezbollah\'s arms.'],
   ['deep-hub-states', 'deep-country-algeria', 'A state born from a war of liberation, ruled by the army that won it.'],
   ['deep-hub-states', 'deep-arg-rentier', 'The political-economy branch of the argument: states that live on rent need not tax or represent.'],
+  ['deep-th-qutb', 'deep-arg-socialjustice', 'Qutb\'s first Islamist book (1949): the three foundations of social justice, and six editions that moved toward Milestones.'],
+  ['deep-arg-socialjustice', 'deep-arg-milestones', 'Continuity or rupture: from the 1949 book on social justice to the vanguard and jahiliyya of Milestones.'],
+  ['deep-country-egypt', 'deep-arg-socialjustice', 'The 1940s social question in Egypt (strikes, the left, land) and an Islamist answer to it.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
