@@ -73,6 +73,7 @@ export const NODES = {
   'deep-ph-nietzsche': ['tradition', 3, 'Nietzsche'],
   'deep-ph-kant': ['tradition', 3, 'Kant'],
   'deep-ph-hegel': ['tradition', 3, 'Hegel'],
+  'deep-ph-heidegger': ['tradition', 3, 'Heidegger'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
@@ -402,5 +403,8 @@ export const LINKS = [
   ['deep-th-tahtawi', 'deep-ph-hanafi', 'The "first Occidentalist" and the man who made Occidentalism a science, and judged Tahtawi\'s gaze.'],
   ['deep-hub-self', 'deep-ph-hegel', 'Hegel on master and slave, spirit and history, and how Cairo, Rabat, Beirut, Lahore and Qom read him.'],
   ['deep-ph-hegel', 'deep-essay-fanon', 'Fanon rewrote Hegel\'s master and slave for the colonial world: read the slave\'s heir.'],
+  ['deep-hub-self', 'deep-ph-heidegger', 'Heidegger on being, death and technology, and how Cairo, Tehran and Tunis read him.'],
+  ['deep-ph-heidegger', 'deep-ph-hanafi', 'Phenomenology in Cairo: Husserl\'s student\'s method turned on Islamic heritage.'],
+  ['deep-ph-nietzsche', 'deep-ph-heidegger', 'Badawi named Nietzsche and Heidegger his two masters: from the will to power to the question of being.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
