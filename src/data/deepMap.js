@@ -85,6 +85,7 @@ export const NODES = {
   // Poetry and literature
   'deep-essay-love': ['tradition', 3, 'Ibn Hazm'],
   'deep-essay-bennabi': ['colonial', 3, 'Bennabi'],
+  'deep-sa-thirdway': ['southasia', 3, 'Muslims against Partition'],
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
@@ -182,6 +183,8 @@ export const LINKS = [
   ['deep-poem-imrulqays', 'deep-poem-khansa', 'From the ode\'s remembered campsite to the elegy\'s remembered brother: the other great early form, in Arabic.'],
   ['deep-hub-poetry', 'deep-poem-mutanabbi', 'The proudest poet in Arabic, read line by line: his reproach to Sayf al-Dawla and the "pearls and bricks" quarrel.'],
   ['deep-poem-imrulqays', 'deep-poem-mutanabbi', 'Three centuries on, the desert ode becomes a court poem of praise and reproach.'],
+  ['deep-essay-nationalism', 'deep-sa-thirdway', 'A second argument over whether a nation can hold religion without being defined by it: Azad, Abdullah and Ghaffar Khan against Partition.'],
+  ['deep-essay-iqbal', 'deep-sa-thirdway', 'Iqbal\'s heirs split over Pakistan; these three Muslims argued for one India.'],
   ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
   ['deep-hub-poetry', 'deep-essay-andalus', 'How al-Andalus was mourned in the language of the Arabian ode.'],
   ['deep-hub-poetry', 'deep-essay-modernism', 'After 1947, free verse broke the classical form; this follows the revolution through Adonis.'],

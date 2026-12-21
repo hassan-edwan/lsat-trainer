@@ -244,6 +244,7 @@ export const INTERESTS = {
   politics: 'Politics & world order',
   'arab-world': 'Modern Arab world',
   'palestine-history': 'Ottoman & Mandate Palestine',
+  'south-asia': 'South Asia',
   science: 'Science & its history',
   arts: 'Art & music',
   kahf: 'From Kahf Magazine',
@@ -253,7 +254,7 @@ export const INTERESTS = {
 export const INTEREST_GROUPS = [
   { label: 'Thought', ids: ['philosophy', 'epistemology', 'theism', 'islamic-thought', 'mathematics', 'science'] },
   { label: 'Language & literature', ids: ['etymology', 'poetry', 'literature', 'arts'] },
-  { label: 'History & politics', ids: ['history', 'arab-world', 'palestine-history', 'politics', 'economics'] },
+  { label: 'History & politics', ids: ['history', 'arab-world', 'palestine-history', 'south-asia', 'politics', 'economics'] },
   { label: 'Law & sources', ids: ['law', 'kahf'] },
 ];
 
