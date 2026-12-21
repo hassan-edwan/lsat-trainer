@@ -63,6 +63,7 @@ export const NODES = {
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
+  'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
@@ -414,5 +415,8 @@ export const LINKS = [
   ['deep-arg-siyasa', 'deep-arg-tabai', 'From the ruler as hired shepherd to the ruler as despot: two Arabic theories of accountable power, six centuries apart.'],
   ['deep-ph-hegel', 'deep-ph-laroui', 'Hegel\'s heirs in Rabat and Beirut: Laroui\'s historicism and Mahdi \'Amil\'s colonial mode of production.'],
   ['deep-arg-azm', 'deep-ph-laroui', 'The other self-critique of the 1960s: Laroui\'s case for historical thinking, published just before the defeat.'],
+  ['deep-hub-self', 'deep-tr-kalam', 'The theologians\' great quarrel: can reason know good and evil, is the Qur\'an created, and who acts, God or us?'],
+  ['deep-tr-kalam', 'deep-arg-tahafut', 'The Ash\'ari world remade every instant: al-Ghazali turns kalam against the philosophers on causation.'],
+  ['deep-tr-kalam', 'deep-th-ibntaymiyya', 'The jurist who rejected both the Mu\'tazila and the Ash\'aris, and their ethics, in the name of the early community.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
