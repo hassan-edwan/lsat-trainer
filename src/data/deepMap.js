@@ -121,6 +121,7 @@ export const NODES = {
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
+  'deep-arg-rundi': ['poetry', 4, 'al-Rundi: Elegy for al-Andalus'],
   'deep-essay-modernism': ['poetry', 2, 'Free verse'],
   'deep-essay-mahjar': ['poetry', 2, 'The Mahjar'],
   'deep-essay-qabbani': ['poetry', 3, 'Qabbani'],
@@ -378,5 +379,6 @@ export const LINKS = [
   ['deep-th-tahtawi', 'deep-p41', 'The gaze reversed: Tahtawi\'s de Sacy set beside Said\'s, and the debate over Orientalism in reverse.'],
   ['deep-th-tahtawi', 'deep-essay-nationalism', 'Watan before qawmiyya: the territorial homeland Tahtawi taught, where Arab nationalism begins.'],
   ['deep-essay-bennabi', 'deep-arg-shurut', 'The book itself and its readers: colonizability in context, and how Cairo, Algiers, Ennahda and the developmentalists took it up.'],
+  ['deep-essay-andalus', 'deep-arg-rundi', 'One elegy read line by line in Arabic: al-Rundi\'s lament for the fallen cities of al-Andalus, and its afterlife.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
