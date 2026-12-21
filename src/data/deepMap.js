@@ -67,6 +67,7 @@ export const NODES = {
   'deep-th-ibnarabi': ['tradition', 3, 'Ibn Arabi'],
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
   'deep-th-jabiri': ['tradition', 3, 'al-Jabiri'],
+  'deep-ph-nietzsche': ['tradition', 3, 'Nietzsche'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -365,5 +366,8 @@ export const LINKS = [
   ['deep-arg-asabiyya', 'deep-country-syria', 'asabiyya used to explain the Asads\' rule: the Alawite case as political scientists read it.'],
   ['deep-essay-iqbal', 'deep-ph-iqbal-europe', 'How Iqbal read Nietzsche, Bergson and Kant: the Superman against the Perfect Man, and time as God.'],
   ['deep-th-rumi', 'deep-ph-iqbal-europe', 'Rumi guides Iqbal through the heavens of the Javid Nama, where they meet Nietzsche.'],
+  ['deep-hub-self', 'deep-ph-nietzsche', 'A European philosopher of the self and his Muslim readers: Nietzsche, and how Cairo, Beirut, Rabat and Lahore read him.'],
+  ['deep-ph-nietzsche', 'deep-ph-iqbal-europe', 'The reader who took Nietzsche most seriously: Iqbal\'s Superman against his Perfect Man.'],
+  ['deep-ph-nietzsche', 'deep-essay-modernism', 'Adonis read Nietzsche in Paris and made his Mihyar a Zarathustra: Nietzsche in modern Arabic poetry.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
