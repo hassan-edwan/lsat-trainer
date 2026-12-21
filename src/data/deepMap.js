@@ -31,6 +31,7 @@ export const NODES = {
   'deep-arg-azm': ['arabideas', 4, 'al-Azm: Self-Criticism'],
 
   // Arab states
+  'deep-hub-states': ['states', 1, 'The Arab state'],
   'deep-country-egypt': ['states', 2, 'Egypt'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
@@ -338,5 +339,14 @@ export const LINKS = [
   ['deep-essay-fanon', 'deep-novel-salih', 'Black skin, white masks in fiction: a colonized man who acts out Europe\'s fantasies of him in his London bedroom.'],
   ['deep-arg-memmi', 'deep-novel-salih', 'The colonized man\'s borrowed self-image and the return home as a stranger, told as a novel.'],
   ['deep-p41', 'deep-novel-salih', 'Said read the novel as a "voyage in": the colonized writer entering the metropolis and its stories.'],
+  // The Arab state overview
+  ['deep-hub-states', 'deep-country-egypt', 'The oldest state in the region: a state interest that outlasted every ruler\'s ideology.'],
+  ['deep-hub-states', 'deep-country-syria', 'A late-formed state held by its army and its ruling family, then broken open in 2011.'],
+  ['deep-hub-states', 'deep-country-iraq', 'Why Iraq survived as a territory through coups, sanctions, invasion and the Islamic State.'],
+  ['deep-hub-states', 'deep-country-saudi', 'A desert kingdom built from conquest, a religious pact and oil: the frame applied in depth.'],
+  ['deep-hub-states', 'deep-country-lebanon', 'A state that shares its monopoly of arms: sects, militias and the 2026 ban on Hezbollah\'s arms.'],
+  ['deep-hub-states', 'deep-country-algeria', 'A state born from a war of liberation, ruled by the army that won it.'],
+  ['deep-hub-states', 'deep-arg-rentier', 'The political-economy branch of the argument: states that live on rent need not tax or represent.'],
+  ['deep-hub-politics', 'deep-hub-states', 'One nation, many states: the ideas side of the century, then the states that outlived them.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
