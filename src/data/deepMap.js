@@ -72,6 +72,7 @@ export const NODES = {
   'deep-th-jabiri': ['tradition', 3, 'al-Jabiri'],
   'deep-ph-nietzsche': ['tradition', 3, 'Nietzsche'],
   'deep-ph-kant': ['tradition', 3, 'Kant'],
+  'deep-ph-hegel': ['tradition', 3, 'Hegel'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
@@ -399,5 +400,7 @@ export const LINKS = [
   ['deep-essay-shariati', 'deep-ph-soroush', 'Shariati\'s successor and critic: Soroush\'s Popperian case against religion as ideology.'],
   ['deep-th-jabiri', 'deep-ph-hanafi', 'al-Jabiri\'s partner in the Mashriq-Maghrib dialogue: Hanafi\'s phenomenology of heritage and his science of the West.'],
   ['deep-th-tahtawi', 'deep-ph-hanafi', 'The "first Occidentalist" and the man who made Occidentalism a science, and judged Tahtawi\'s gaze.'],
+  ['deep-hub-self', 'deep-ph-hegel', 'Hegel on master and slave, spirit and history, and how Cairo, Rabat, Beirut, Lahore and Qom read him.'],
+  ['deep-ph-hegel', 'deep-essay-fanon', 'Fanon rewrote Hegel\'s master and slave for the colonial world: read the slave\'s heir.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
