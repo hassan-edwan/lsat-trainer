@@ -55,6 +55,7 @@ export const NODES = {
   'deep-arg-resistance': ['palestine', 4, 'Resistance literature'],
   'deep-arg-pessoptimist': ['palestine', 4, 'The Pessoptimist'],
   'deep-arg-memory': ['palestine', 4, 'Memory for Forgetfulness'],
+  'deep-arg-haifa': ['palestine', 4, 'Kanafani: Returning to Haifa'],
 
   // The Islamic intellectual tradition
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
@@ -369,5 +370,7 @@ export const LINKS = [
   ['deep-hub-self', 'deep-ph-nietzsche', 'A European philosopher of the self and his Muslim readers: Nietzsche, and how Cairo, Beirut, Rabat and Lahore read him.'],
   ['deep-ph-nietzsche', 'deep-ph-iqbal-europe', 'The reader who took Nietzsche most seriously: Iqbal\'s Superman against his Perfect Man.'],
   ['deep-ph-nietzsche', 'deep-essay-modernism', 'Adonis read Nietzsche in Paris and made his Mihyar a Zarathustra: Nietzsche in modern Arabic poetry.'],
+  ['deep-essay-kanafani', 'deep-arg-haifa', 'The novella read closely, in Arabic: the five feathers, the son raised as Dov, and its films, plays and an Israeli reply.'],
+  ['deep-essay-exile', 'deep-arg-haifa', 'Homeland as memory or as future: the hinge of exile writing, argued from Kanafani\'s text.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
