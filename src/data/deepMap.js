@@ -75,6 +75,7 @@ export const NODES = {
   'deep-ph-kant': ['tradition', 3, 'Kant'],
   'deep-ph-hegel': ['tradition', 3, 'Hegel'],
   'deep-ph-heidegger': ['tradition', 3, 'Heidegger'],
+  'deep-ph-sartre': ['tradition', 3, 'Sartre'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
@@ -418,5 +419,8 @@ export const LINKS = [
   ['deep-hub-self', 'deep-tr-kalam', 'The theologians\' great quarrel: can reason know good and evil, is the Qur\'an created, and who acts, God or us?'],
   ['deep-tr-kalam', 'deep-arg-tahafut', 'The Ash\'ari world remade every instant: al-Ghazali turns kalam against the philosophers on causation.'],
   ['deep-tr-kalam', 'deep-th-ibntaymiyya', 'The jurist who rejected both the Mu\'tazila and the Ash\'aris, and their ethics, in the name of the early community.'],
+  ['deep-hub-self', 'deep-ph-sartre', 'Sartre on freedom, bad faith and commitment, and how Cairo and Beirut took up iltizam until 1967.'],
+  ['deep-ph-heidegger', 'deep-ph-sartre', 'From being and time to being and nothingness: the Frenchman who made Heidegger a humanism, and was rebuked for it.'],
+  ['deep-ph-sartre', 'deep-essay-1967', 'Sartre\'s stance in June 1967 broke his Arab readership: "his aura crumbled".'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
