@@ -86,6 +86,7 @@ export const NODES = {
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
   'deep-ph-hanafi': ['tradition', 4, 'Husserl in Cairo'],
+  'deep-ph-laroui': ['tradition', 4, 'Hegel and Marx in Rabat and Beirut'],
 
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
@@ -411,5 +412,7 @@ export const LINKS = [
   ['deep-th-ibnarabi', 'deep-arg-fusus', 'The first chapter of the Bezels of Wisdom read line by line in Arabic: the mirror, Adam, the perfect human, with the commentators.'],
   ['deep-th-ibntaymiyya', 'deep-arg-siyasa', 'His treatise on rule read closely in Arabic: the two verses on trusts and justice, the fittest for office, and sixty years under an unjust ruler.'],
   ['deep-arg-siyasa', 'deep-arg-tabai', 'From the ruler as hired shepherd to the ruler as despot: two Arabic theories of accountable power, six centuries apart.'],
+  ['deep-ph-hegel', 'deep-ph-laroui', 'Hegel\'s heirs in Rabat and Beirut: Laroui\'s historicism and Mahdi \'Amil\'s colonial mode of production.'],
+  ['deep-arg-azm', 'deep-ph-laroui', 'The other self-critique of the 1960s: Laroui\'s case for historical thinking, published just before the defeat.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
