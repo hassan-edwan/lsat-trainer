@@ -111,6 +111,7 @@ export const NODES = {
   'deep-arg-philrev': ['arabideas', 4, 'Nasser: The Philosophy of the Revolution'],
   'deep-arg-talim': ['arabideas', 4, 'al-Banna: Message of the Teachings'],
   'deep-arg-socialjustice': ['arabideas', 4, 'Qutb: Social Justice in Islam'],
+  'deep-arg-tabai': ['arabideas', 4, 'al-Kawakibi: The Nature of Despotism'],
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
@@ -356,5 +357,8 @@ export const LINKS = [
   ['deep-th-jabiri', 'deep-arg-faslmaqal', 'al-Jabiri\'s Averroism: why he made Ibn Rushd the hero of the rational West, and edited the Decisive Treatise.'],
   ['deep-arg-azm', 'deep-th-jabiri', 'After 1967, a second self-critique: from al-Azm\'s politics to al-Jabiri\'s epistemology.'],
   ['deep-p159', 'deep-th-jabiri', 'al-Jabiri began with Ibn Khaldun (his 1970 thesis) and kept tribe and spoils at the centre of his political reason.'],
+  ['deep-essay-nationalism', 'deep-arg-tabai', 'Before the nation, the first Arabist diagnosis of tyranny: al-Kawakibi\'s book read chapter by chapter, in Arabic.'],
+  ['deep-arg-tabai', 'deep-hub-states', 'An Arab theory of the unaccountable state, a century before the states it describes.'],
+  ['deep-essay-reform', 'deep-arg-tabai', 'The Cairo circle of Abduh and Rida, where al-Kawakibi published and died in 1902.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
