@@ -36,6 +36,7 @@ export const NODES = {
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
   'deep-country-saudi': ['states', 2, 'Saudi Arabia'],
+  'deep-th-abdulwahhab': ['states', 3, 'Ibn \'Abd al-Wahhab'],
   'deep-th-odah': ['states', 3, 'Salman al-Odah'],
   'deep-country-lebanon': ['states', 2, 'Lebanon'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
@@ -389,5 +390,8 @@ export const LINKS = [
   ['deep-hub-self', 'deep-ph-kant', 'Kant on the limits of reason and the moral law, and how Cairo, Lahore and Tehran read him.'],
   ['deep-ph-kant', 'deep-ph-iqbal-europe', 'Iqbal answered Kant\'s limit on knowledge with religious experience: read how in Nietzsche in Lahore.'],
   ['deep-arg-tahafut', 'deep-ph-kant', 'al-Ghazali\'s argument against an eternal world set beside Kant\'s first antinomy, and the two on causation.'],
+  ['deep-country-saudi', 'deep-th-abdulwahhab', 'The doctrine half of the 1744 pact: Kitab al-Tawhid in Arabic, his brother\'s refutation, and the quarrel over his heirs.'],
+  ['deep-th-ibntaymiyya', 'deep-th-abdulwahhab', 'The Najdi preacher who claimed Ibn Taymiyya, and the brother who used Ibn Taymiyya against him.'],
+  ['deep-th-abdulwahhab', 'deep-th-odah', 'From the founder\'s doctrine to the Awakening clerics who inherited and contested it.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
