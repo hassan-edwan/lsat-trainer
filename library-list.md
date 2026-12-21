@@ -129,3 +129,24 @@
 - V. G. Kiernan, *Poems by Faiz* (1971), from UMD
 - Ralph Russell, *The Oxford India Ghalib* (2003), from UMD
 - The other South Asia titles are in the plan's list (Metcalf, Aishwary Kumar, Jaffrelot, Dhulipala, Aqil Shah and others)
+
+## Arabic novel (Munif is blocked without one of these)
+
+- ★ Rayah AlRaddadi, *Munif's Cities of Salt as Counter Narrative* (PhD, Kent, 2018), or S. R. Sawafta, *The Dialectic of the Sea and the Desert* (DPhil, Oxford, 2020): both closed online, so through UMD interlibrary loan
+- Or a book that reads the quintet: Rob Nixon, *Slow Violence* (Harvard, 2011), the Munif chapter; Roger Allen, *The Arabic Novel*; Sabry Hafez, "An Arabian Master", *New Left Review* 37 (2006)
+- Ziad Majed, البعد الاجتماعي-التاريخي في خماسية مدن الملح (MA, AUB, 1999; Arabic): "request a copy" at https://scholarworks.aub.edu.lb/items/7a8a329d-74fb-41e7-8f95-b261067c6bd8
+- For Salih (already live; these would strengthen it): Waïl S. Hassan, *Tayeb Salih: Ideology and the Craft of Fiction* (Syracuse, 2003); Sofia Samatar's Wisconsin PhD (2013) via ProQuest
+
+## Thinkers just added (optional upgrades; the readings are live)
+
+- Rumi: Franklin D. Lewis, *Rumi: Past and Present, East and West* (Oneworld, 2000)
+- Ibn Taymiyya: Yahya Michot, *Muslims under Non-Muslim Rule* (Interface, 2006), the published Mardin fatwa translation
+- al-Banna: *A Collection of Tracts of Al-Imam Ash-Shaheed Hasan Al-Banna* (Prelude, 1997), pp. 129-140; Gudrun Krämer, *Hasan al-Banna* (Oneworld, 2010)
+
+## European philosophy and its readers (for the planned field)
+
+- ★ Yoav Di-Capua, *No Exit: Arab Existentialism, Jean-Paul Sartre, and Decolonization* (Chicago, 2018)
+- ★ Ali Mirsepassi, *Transnationalism in Iranian Political Thought: The Life and Times of Ahmad Fardid* (Cambridge, 2017)
+- Charles Taylor, *Sources of the Self* (Harvard, 1989)
+- Jerrold Seigel, *The Idea of the Self* (Cambridge, 2005)
+- Hanafi, *Muqaddima fi 'ilm al-istighrab* (Arabic), and al-Jabiri, *Naqd al-'aql al-'arabi* (Arabic), if UMD has them
