@@ -123,6 +123,7 @@ export const NODES = {
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
   'deep-arg-rundi': ['poetry', 4, 'al-Rundi: Elegy for al-Andalus'],
   'deep-essay-modernism': ['poetry', 2, 'Free verse'],
+  'deep-arg-rainsong': ['poetry', 4, 'al-Sayyab: Rain Song'],
   'deep-essay-mahjar': ['poetry', 2, 'The Mahjar'],
   'deep-essay-qabbani': ['poetry', 3, 'Qabbani'],
   'deep-essay-novel': ['poetry', 3, 'Mahfouz'],
@@ -380,5 +381,7 @@ export const LINKS = [
   ['deep-th-tahtawi', 'deep-essay-nationalism', 'Watan before qawmiyya: the territorial homeland Tahtawi taught, where Arab nationalism begins.'],
   ['deep-essay-bennabi', 'deep-arg-shurut', 'The book itself and its readers: colonizability in context, and how Cairo, Algiers, Ennahda and the developmentalists took it up.'],
   ['deep-essay-andalus', 'deep-arg-rundi', 'One elegy read line by line in Arabic: al-Rundi\'s lament for the fallen cities of al-Andalus, and its afterlife.'],
+  ['deep-essay-modernism', 'deep-arg-rainsong', 'The free-verse revolution\'s landmark poem, read closely in Arabic: rain, hunger, Tammuz and Iraq.'],
+  ['deep-country-iraq', 'deep-arg-rainsong', 'Iraq\'s hunger and the storm stored in its hills: the poem written in exile before the 1958 revolution.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
