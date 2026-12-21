@@ -1,70 +1,115 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { forceSimulation, forceLink, forceManyBody, forceCollide, forceX, forceY } from 'd3-force';
-import { Check, Lock, Minus, Plus, Maximize2 } from 'lucide-react';
+import { Check, Compass, Minus, Plus, Maximize2 } from 'lucide-react';
+import { LEVELS } from '../data/deepMap.js';
 
-// Rough footprint of each kind of node, for spacing.
-const RADIUS = { 1: 58, 2: 52, 3: 40, 4: 52 };
 const KIND = { 1: 'overview', 2: 'theme', 3: 'thinker', 4: 'argument' };
+// Arc length each kind of node needs on its ring, so neighbours never touch.
+const SPACE = { 2: 210, 3: 165, 4: 210 };
+const RING_GAP = 150;
+const RING_NAME = { 2: LEVELS[2], 3: 'Thinkers & countries', 4: 'Works & arguments' };
+const TAU = Math.PI * 2;
 
 const initials = (label = '') => {
   const words = label.replace(/^(al-|the |ibn )/i, '').split(/[\s-]+/).filter((w) => /^[A-Za-z]/.test(w));
   return (words.length > 1 ? words[0][0] + words[words.length - 1][0] : (words[0] || '?').slice(0, 2)).toUpperCase();
 };
+const circMean = (as) => Math.atan2(as.reduce((s, a) => s + Math.sin(a), 0), as.reduce((s, a) => s + Math.cos(a), 0));
+const norm = (a) => ((a % TAU) + TAU) % TAU;
 
-/** Lay the field out once, deterministically: links pull related readings together, everything else spreads out. */
-function useLayout(map, track) {
+/**
+ * Lay the field out as concentric rings: the overview at the centre, then themes, thinkers and works. Each reading
+ * is placed at the angle of the readings it builds on, then the ring is spaced evenly in that order, so links run as
+ * short arcs outward instead of crossing the map. Deterministic: the same field always draws the same way.
+ */
+function useLayout(map, track, aspect) {
   return useMemo(() => {
+    // Stretch the rings into ellipses that match the screen: wide on a desktop, tall on a phone.
+    const sx = Math.sqrt(aspect), sy = 1 / sx;
+    const place = (a, r) => ({ x: Math.cos(a) * r * sx, y: Math.sin(a) * r * sy });
     const ids = track.ids;
     const set = new Set(ids);
-    const nodes = ids.map((id, i) => {
-      const k = map.level.get(id);
-      const a = i * 2.39996; // golden-angle seed, so the layout is the same every time
-      return { id, kind: k, x: Math.cos(a) * 60 * k, y: Math.sin(a) * 60 * k };
+    const lv = (id) => map.level.get(id);
+    const levels = [...new Set(ids.map(lv))].sort((a, b) => a - b);
+    const pos = new Map();
+    const rings = [];
+    let prev = 0;
+    for (const l of levels) {
+      const here = ids.filter((id) => lv(id) === l);
+      if (l === 1) {
+        here.forEach((id, i) => pos.set(id, { id, kind: 1, a: 0, r: 0, ...place(i * 2.4, i ? 110 : 0) }));
+        continue;
+      }
+      const r = Math.max(prev + RING_GAP, (here.length * SPACE[l]) / TAU / Math.min(sx, sy), 175);
+      prev = r;
+      // Keep a quiet gap at the top of each ring for its name.
+      const gap = Math.min(0.55, 170 / r);
+      // Angle measured from the top of the ring (0 = 12 o'clock), so sorting runs clockwise from the gap.
+      const want = here.map((id, i) => {
+        const ps = (map.parents.get(id) || []).map((e) => pos.get(e.from)).filter((p) => p && p.r > 0);
+        return { id, d: ps.length ? norm(circMean(ps.map((p) => p.a)) + Math.PI / 2) : ((i + 0.5) / here.length) * TAU };
+      });
+      want.sort((x, y) => x.d - y.d);
+      const step = (TAU - gap) / here.length;
+      want.forEach((w, k) => {
+        const a = -Math.PI / 2 + gap / 2 + step * (k + 0.5);
+        pos.set(w.id, { id: w.id, kind: l, a, r, ...place(a, r) });
+      });
+      rings.push({ level: l, r });
+    }
+    const nodes = ids.map((id) => pos.get(id));
+    const links = map.edges.filter((e) => set.has(e.from) && set.has(e.to)).map((e) => {
+      const a = pos.get(e.from), b = pos.get(e.to);
+      let c;
+      if (!a.r || !b.r) c = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+      else c = place(circMean([a.a, b.a]), a.r === b.r ? a.r * 0.72 : (a.r + b.r) / 2);
+      return { e, d: `M${a.x},${a.y} Q${c.x},${c.y} ${b.x},${b.y}` };
     });
-    const links = map.edges.filter((e) => set.has(e.from) && set.has(e.to)).map((e) => ({ source: e.from, target: e.to, e }));
-    const sim = forceSimulation(nodes)
-      .force('link', forceLink(links).id((d) => d.id).distance((l) => 95 + 22 * l.target.kind).strength(0.55))
-      .force('charge', forceManyBody().strength((d) => -520 + 70 * d.kind))
-      .force('collide', forceCollide((d) => RADIUS[d.kind] + 22).iterations(3))
-      .force('x', forceX(0).strength(0.035))
-      .force('y', forceY((d) => (d.kind - 2) * 120).strength(0.09))
-      .stop();
-    for (let i = 0; i < 500; i++) sim.tick();
-    const xs = nodes.map((n) => n.x), ys = nodes.map((n) => n.y);
-    const pad = 110;
-    const box = { x: Math.min(...xs) - pad, y: Math.min(...ys) - pad, w: Math.max(...xs) - Math.min(...xs) + pad * 2, h: Math.max(...ys) - Math.min(...ys) + pad * 2 };
-    return { nodes, links, box, pos: new Map(nodes.map((n) => [n.id, n])) };
-  }, [map, track]);
+    const outer = rings[rings.length - 1]?.r || 120;
+    const ox = outer * sx + 120, oy = outer * sy + 90;
+    const box = { x: -ox, y: -oy, w: ox * 2, h: oy * 2 };
+    return { nodes, links, rings, box, sx, sy, centre: nodes.find((n) => n.kind === 1) || { x: 0, y: 0 } };
+  }, [map, track, aspect]);
 }
 
-/** Pan and pinch-zoom for a stage, with fit-to-view. */
-function usePanZoom(box, focus) {
+/** Pan and pinch-zoom for a stage, with fit-to-view and a smooth glide for programmatic moves. */
+function usePanZoom(box, centre) {
   const ref = useRef(null);
   const [t, setT] = useState({ k: 1, x: 0, y: 0 });
+  const [glide, setGlide] = useState(false);
   const pointers = useRef(new Map());
   const last = useRef(null);
+  const moved = useRef(0);
 
-  const fit = useCallback(() => {
-    const el = ref.current;
-    if (!el) return;
-    const { width, height } = el.getBoundingClientRect();
-    const k = Math.min(width / box.w, height / box.h, 1.15);
-    if (k < 0.72 && focus) {
-      // On a narrow screen, don't shrink the whole field to unreadable size: open at a readable zoom on the overview.
-      const k2 = 0.8;
-      setT({ k: k2, x: width / 2 - focus.x * k2, y: Math.min(height * 0.28, height / 2) - focus.y * k2 });
+  const size = () => ref.current?.getBoundingClientRect() || { width: 1, height: 1 };
+  const fit = useCallback((animate = true) => {
+    if (!ref.current) return;
+    const { width, height } = size();
+    const k = Math.min(width / box.w, height / box.h, 1.1);
+    setGlide(animate);
+    if (k < 0.55) {
+      // On a narrow screen, don't shrink the field to unreadable size: open on the centre at a readable zoom.
+      const k2 = 0.62;
+      setT({ k: k2, x: width / 2 - centre.x * k2, y: height / 2 - centre.y * k2 });
       return;
     }
     setT({ k, x: (width - box.w * k) / 2 - box.x * k, y: (height - box.h * k) / 2 - box.y * k });
-  }, [box, focus]);
-  useLayoutEffect(fit, [fit]);
+  }, [box, centre]);
+  useLayoutEffect(() => fit(false), [fit]);
 
   const zoomAt = (factor, cx, cy) => setT((p) => {
-    const k = Math.max(0.3, Math.min(2.5, p.k * factor));
+    const k = Math.max(0.25, Math.min(2.5, p.k * factor));
     const f = k / p.k;
     return { k, x: cx - (cx - p.x) * f, y: cy - (cy - p.y) * f };
   });
-  const center = () => { const r = ref.current.getBoundingClientRect(); return [r.width / 2, r.height / 2]; };
+  const mid = () => { const r = size(); return [r.width / 2, r.height / 2]; };
+  const focusOn = useCallback((n) => {
+    if (!n || !ref.current) return;
+    const { width, height } = size();
+    setGlide(true);
+    // On a phone the preview sheet covers the lower part of the screen, so bring the reading up above it.
+    const fy = width < 700 ? 0.3 : 0.5;
+    setT((p) => { const k = Math.max(p.k, 0.85); return { k, x: width / 2 - n.x * k, y: height * fy - n.y * k }; });
+  }, []);
 
   useEffect(() => {
     const el = ref.current;
@@ -72,6 +117,7 @@ function usePanZoom(box, focus) {
     const onWheel = (e) => {
       if (!e.ctrlKey && Math.abs(e.deltaY) < 1) return;
       e.preventDefault();
+      setGlide(false);
       const r = el.getBoundingClientRect();
       zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top);
     };
@@ -81,16 +127,20 @@ function usePanZoom(box, focus) {
 
   const handlers = {
     onPointerDown: (e) => {
-      if (e.target.closest('.rg-node, .rg-controls')) return;
-      ref.current.setPointerCapture(e.pointerId);
+      if (e.target.closest('.rg-controls')) return;
       pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
       last.current = null;
+      moved.current = 0;
+      setGlide(false);
     },
     onPointerMove: (e) => {
       if (!pointers.current.has(e.pointerId)) return;
       const prev = pointers.current.get(e.pointerId);
       pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
       const pts = [...pointers.current.values()];
+      moved.current += Math.abs(e.clientX - prev.x) + Math.abs(e.clientY - prev.y);
+      if (moved.current <= 6) return;
+      if (!ref.current.hasPointerCapture(e.pointerId)) ref.current.setPointerCapture(e.pointerId);
       if (pts.length === 1) {
         setT((p) => ({ ...p, x: p.x + e.clientX - prev.x, y: p.y + e.clientY - prev.y }));
       } else if (pts.length === 2) {
@@ -103,62 +153,129 @@ function usePanZoom(box, focus) {
     onPointerUp: (e) => { pointers.current.delete(e.pointerId); last.current = null; },
     onPointerCancel: (e) => { pointers.current.delete(e.pointerId); last.current = null; },
   };
-  return { ref, t, fit, zoomIn: () => zoomAt(1.25, ...center()), zoomOut: () => zoomAt(0.8, ...center()), handlers };
+  return {
+    ref, t, glide, fit, focusOn, handlers,
+    dragged: () => moved.current > 6,
+    zoomIn: () => { setGlide(true); zoomAt(1.3, ...mid()); },
+    zoomOut: () => { setGlide(true); zoomAt(1 / 1.3, ...mid()); },
+  };
+}
+
+function ProgressOrb({ value }) {
+  const r = 52, c = TAU * r;
+  return (
+    <span className="rg-orb">
+      <svg className="rg-orb-ring" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r={r} className="rg-orb-track" />
+        {value > 0 && <circle cx="60" cy="60" r={r} className="rg-orb-fill" strokeDasharray={`${c * value} ${c}`} transform="rotate(-90 60 60)" />}
+      </svg>
+      <span className="rg-orb-core">{value >= 1 ? <Check size={30} strokeWidth={3} /> : <Compass size={32} strokeWidth={1.6} />}</span>
+    </span>
+  );
 }
 
 /**
- * One field of the reading map as a free-flowing graph. Overviews sit near the top, themes branch from them,
- * thinkers gather around the themes they speak to, and each thinker's arguments sit beside them.
+ * One field of the reading map as a radial constellation. The overview sits at the centre; themes, thinkers and
+ * works fan out on rings around it, each near what it builds on. Hover or tap a reading to light up its paths.
  */
 export default function ReadingGraph({ map, track, read, statusOf, label, foreignColor, selected, onSelect }) {
-  const { nodes, links, box } = useLayout(map, track);
-  const focus = useMemo(() => nodes.find((n) => n.kind === 1) || nodes[0], [nodes]);
-  const { ref, t, fit, zoomIn, zoomOut, handlers } = usePanZoom(box, focus);
+  const [aspect, setAspect] = useState(1.3);
+  const { nodes, links, rings, box, sx, sy, centre } = useLayout(map, track, aspect);
+  const { ref, t, glide, fit, focusOn, dragged, zoomIn, zoomOut, handlers } = usePanZoom(box, centre);
+  const [hover, setHover] = useState(null);
+  const focus = selected || hover;
   const near = useMemo(() => {
-    if (!selected) return null;
-    const s = new Set([selected]);
-    for (const e of map.parents.get(selected) || []) s.add(e.from);
-    for (const e of map.children.get(selected) || []) s.add(e.to);
+    if (!focus) return null;
+    const s = new Set([focus]);
+    for (const e of map.parents.get(focus) || []) s.add(e.from);
+    for (const e of map.children.get(focus) || []) s.add(e.to);
     return s;
-  }, [selected, map]);
+  }, [focus, map]);
+  const done = track.ids.filter((x) => read.has(x)).length;
+
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return undefined;
+    const measure = () => {
+      const { width, height } = el.getBoundingClientRect();
+      if (width && height) setAspect((old) => { const v = Math.max(0.6, Math.min(1.6, width / height)); return Math.abs(v - old) > 0.08 ? v : old; });
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ref]);
+
+  useEffect(() => {
+    if (selected) focusOn(nodes.find((n) => n.id === selected));
+  }, [selected, nodes, focusOn]);
 
   return (
-    <div className="rg" ref={ref} {...handlers} style={{ '--track': track.color }}>
-      <div className="rg-stage" style={{ transform: `translate(${t.x}px, ${t.y}px) scale(${t.k})` }}>
+    <div className={`rg ${focus ? 'focusing' : ''}`} ref={ref} {...handlers} style={{ '--track': track.color }}>
+      <div className={`rg-stage ${glide ? 'glide' : ''}`} style={{ transform: `translate(${t.x}px, ${t.y}px) scale(${t.k})` }}>
         <svg className="rg-edges" style={{ left: box.x, top: box.y, width: box.w, height: box.h }} viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`} aria-hidden="true">
-          {links.map(({ source: a, target: b, e }) => {
-            const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
-            const dx = b.x - a.x, dy = b.y - a.y;
-            const bend = 0.12;
-            const cx = mx - dy * bend, cy = my + dx * bend;
-            const lit = read.has(e.from);
-            const dim = near && !(near.has(e.from) && near.has(e.to) && (e.from === selected || e.to === selected));
-            return <path key={`${e.from}>${e.to}`} d={`M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`} className={`rg-edge ${lit ? 'lit' : ''} ${dim ? 'dim' : ''}`} />;
+          <defs>
+            <radialGradient id={`rg-halo-${track.id}`}>
+              <stop offset="0%" stopColor={track.color} stopOpacity="0.18" />
+              <stop offset="100%" stopColor={track.color} stopOpacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse cx="0" cy="0" rx={(rings[0]?.r || 200) * 1.05 * sx} ry={(rings[0]?.r || 200) * 1.05 * sy} fill={`url(#rg-halo-${track.id})`} />
+          {rings.map((g) => (
+            <g key={g.level} className="rg-ring">
+              <ellipse cx="0" cy="0" rx={g.r * sx} ry={g.r * sy} />
+              <text x="0" y={-g.r * sy} dy="0.35em" textAnchor="middle">{(RING_NAME[g.level] || '').toUpperCase()}</text>
+            </g>
+          ))}
+          {links.map(({ e, d }) => {
+            const walked = read.has(e.from) && read.has(e.to);
+            const open = read.has(e.from) && !read.has(e.to);
+            const on = focus && (e.from === focus || e.to === focus);
+            const cls = ['rg-edge', walked && 'walked', open && 'open', on && 'on', focus && !on && 'dim'].filter(Boolean).join(' ');
+            return <path key={`${e.from}>${e.to}`} d={d} className={cls} />;
           })}
         </svg>
-        {nodes.map((n) => {
+        {nodes.map((n, i) => {
           const st = statusOf(n.id);
           const kind = KIND[n.kind];
-          const foreign = (map.parents.get(n.id) || []).filter((e) => map.trackOf(e.from) !== track.id);
-          const dim = near && !near.has(n.id);
+          const foreign = [
+            ...(map.parents.get(n.id) || []).map((e) => e.from),
+            ...(map.children.get(n.id) || []).map((e) => e.to),
+          ].filter((x) => map.trackOf(x) !== track.id);
+          const colors = [...new Set(foreign.map(foreignColor))].slice(0, 4);
+          const dots = colors.length > 0 && (
+            <span className="rg-foreign" title="Also connects to readings in other fields">
+              {colors.map((c) => <i key={c} style={{ background: c }} />)}
+            </span>
+          );
+          const cls = [
+            'rg-node', kind, st,
+            selected === n.id && 'sel',
+            near && !near.has(n.id) && 'dim',
+            near && near.has(n.id) && focus !== n.id && 'kin',
+          ].filter(Boolean).join(' ');
           return (
             <button
               key={n.id}
-              className={`rg-node ${kind} ${st} ${selected === n.id ? 'sel' : ''} ${dim ? 'dim' : ''}`}
-              style={{ left: n.x, top: n.y }}
-              onClick={() => onSelect(n.id)}
-              aria-label={`${label(n.id)}: ${st === 'read' ? 'read' : st === 'next' ? 'ready to read' : 'later'}`}
+              className={cls}
+              style={{ left: n.x, top: n.y, '--d': `${n.kind * 90 + (i % 12) * 22}ms` }}
+              onClick={() => { if (!dragged()) onSelect(n.id); }}
+              onPointerEnter={(e) => { if (e.pointerType === 'mouse') setHover(n.id); }}
+              onPointerLeave={(e) => { if (e.pointerType === 'mouse') setHover(null); }}
+              aria-label={`${label(n.id)}: ${st === 'read' ? 'read' : st === 'next' ? 'ready to read' : 'later on the path'}`}
+              aria-pressed={selected === n.id}
             >
-              {kind === 'thinker' && <span className="rg-avatar">{st === 'read' ? <Check size={20} strokeWidth={3} /> : initials(label(n.id))}</span>}
-              {kind === 'overview' && <span className="rg-orb">{st === 'read' ? <Check size={26} strokeWidth={3} /> : <span className="rg-orb-dot" />}</span>}
-              <span className="rg-label">
-                {kind === 'argument' && <span className="rg-kicker">{st === 'later' ? <Lock size={10} /> : st === 'read' ? <Check size={11} strokeWidth={3} /> : null} Argument</span>}
-                {kind === 'theme' && st === 'read' && <Check size={13} strokeWidth={3} className="rg-tick" />}
-                {label(n.id)}
-              </span>
-              {foreign.length > 0 && (
-                <span className="rg-foreign" title="Also follows a reading in another field">{foreign.map((e) => <i key={e.from} style={{ background: foreignColor(e.from) }} />)}</span>
+              {kind === 'overview' && <ProgressOrb value={track.ids.length ? done / track.ids.length : 0} />}
+              {kind === 'thinker' && (
+                <span className="rg-avatar">{st === 'read' ? <Check size={20} strokeWidth={3} /> : initials(label(n.id))}{dots}</span>
               )}
+              <span className="rg-label">
+                {kind === 'overview' && <span className="rg-kicker">Start here · {done}/{track.ids.length} read</span>}
+                {kind === 'argument' && <span className="rg-kicker">{st === 'read' ? <><Check size={11} strokeWidth={3} /> Read</> : 'Work'}</span>}
+                {kind === 'theme' && st === 'read' && <Check size={13} strokeWidth={3} className="rg-tick" />}
+                <span className="rg-text">{label(n.id)}</span>
+                {(kind === 'theme' || kind === 'argument') && dots}
+              </span>
             </button>
           );
         })}
@@ -166,7 +283,7 @@ export default function ReadingGraph({ map, track, read, statusOf, label, foreig
       <div className="rg-controls">
         <button onClick={zoomIn} aria-label="Zoom in"><Plus size={16} /></button>
         <button onClick={zoomOut} aria-label="Zoom out"><Minus size={16} /></button>
-        <button onClick={fit} aria-label="Fit to view"><Maximize2 size={15} /></button>
+        <button onClick={() => fit(true)} aria-label="Fit to view"><Maximize2 size={15} /></button>
       </div>
     </div>
   );

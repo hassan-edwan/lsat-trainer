@@ -176,10 +176,11 @@ function SkillTree({ map, byId, read, setRead, next }) {
         <div className="st-legend small-text muted">
           <span><i className="lg lg-theme" /> Theme</span>
           <span><i className="lg lg-thinker" /> Thinker or country</span>
-          <span><i className="lg lg-arg" /> Argument</span>
+          <span><i className="lg lg-arg" /> Work or argument</span>
           <span><i className="lg lg-read" /> Read</span>
           <span><i className="lg lg-next" /> Ready</span>
-          <span className="st-hint">Drag to explore, pinch or scroll to zoom</span>
+          <span><i className="lg lg-foreign" /> Links to another field</span>
+          <span className="st-hint">Tap a reading to light up its paths · drag and pinch to explore</span>
         </div>
       </div>
 
