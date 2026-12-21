@@ -36,6 +36,7 @@ export const NODES = {
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
   'deep-country-saudi': ['states', 2, 'Saudi Arabia'],
+  'deep-th-odah': ['states', 3, 'Salman al-Odah'],
   'deep-country-lebanon': ['states', 2, 'Lebanon'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
   'deep-country-isis': ['states', 3, 'The Islamic State'],
@@ -383,5 +384,6 @@ export const LINKS = [
   ['deep-essay-andalus', 'deep-arg-rundi', 'One elegy read line by line in Arabic: al-Rundi\'s lament for the fallen cities of al-Andalus, and its afterlife.'],
   ['deep-essay-modernism', 'deep-arg-rainsong', 'The free-verse revolution\'s landmark poem, read closely in Arabic: rain, hunger, Tammuz and Iraq.'],
   ['deep-country-iraq', 'deep-arg-rainsong', 'Iraq\'s hunger and the storm stored in its hills: the poem written in exile before the 1958 revolution.'],
+  ['deep-country-saudi', 'deep-th-odah', 'The Awakening cleric: from 1990s dissident to the "middle way", then prison in 2017. One life through the kingdom\'s changes.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
