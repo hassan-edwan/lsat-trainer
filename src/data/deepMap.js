@@ -81,6 +81,7 @@ export const NODES = {
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
   'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
+  'deep-arg-fusus': ['tradition', 4, 'Ibn Arabi: the Bezel of Adam'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
   'deep-ph-hanafi': ['tradition', 4, 'Husserl in Cairo'],
@@ -406,5 +407,6 @@ export const LINKS = [
   ['deep-hub-self', 'deep-ph-heidegger', 'Heidegger on being, death and technology, and how Cairo, Tehran and Tunis read him.'],
   ['deep-ph-heidegger', 'deep-ph-hanafi', 'Phenomenology in Cairo: Husserl\'s student\'s method turned on Islamic heritage.'],
   ['deep-ph-nietzsche', 'deep-ph-heidegger', 'Badawi named Nietzsche and Heidegger his two masters: from the will to power to the question of being.'],
+  ['deep-th-ibnarabi', 'deep-arg-fusus', 'The first chapter of the Bezels of Wisdom read line by line in Arabic: the mirror, Adam, the perfect human, with the commentators.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
