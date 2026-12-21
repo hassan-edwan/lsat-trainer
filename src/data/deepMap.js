@@ -69,6 +69,7 @@ export const NODES = {
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
   'deep-th-jabiri': ['tradition', 3, 'al-Jabiri'],
   'deep-ph-nietzsche': ['tradition', 3, 'Nietzsche'],
+  'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -372,5 +373,8 @@ export const LINKS = [
   ['deep-ph-nietzsche', 'deep-essay-modernism', 'Adonis read Nietzsche in Paris and made his Mihyar a Zarathustra: Nietzsche in modern Arabic poetry.'],
   ['deep-essay-kanafani', 'deep-arg-haifa', 'The novella read closely, in Arabic: the five feathers, the son raised as Dov, and its films, plays and an Israeli reply.'],
   ['deep-essay-exile', 'deep-arg-haifa', 'Homeland as memory or as future: the hinge of exile writing, argued from Kanafani\'s text.'],
+  ['deep-essay-reform', 'deep-th-tahtawi', 'The precursor Abduh\'s reform assumed: a sheikh from Tahta in Paris, 1826-31, and the first Arab account of Europe.'],
+  ['deep-th-tahtawi', 'deep-p41', 'The gaze reversed: Tahtawi\'s de Sacy set beside Said\'s, and the debate over Orientalism in reverse.'],
+  ['deep-th-tahtawi', 'deep-essay-nationalism', 'Watan before qawmiyya: the territorial homeland Tahtawi taught, where Arab nationalism begins.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
