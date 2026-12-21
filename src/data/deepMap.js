@@ -347,6 +347,5 @@ export const LINKS = [
   ['deep-hub-states', 'deep-country-lebanon', 'A state that shares its monopoly of arms: sects, militias and the 2026 ban on Hezbollah\'s arms.'],
   ['deep-hub-states', 'deep-country-algeria', 'A state born from a war of liberation, ruled by the army that won it.'],
   ['deep-hub-states', 'deep-arg-rentier', 'The political-economy branch of the argument: states that live on rent need not tax or represent.'],
-  ['deep-hub-politics', 'deep-hub-states', 'One nation, many states: the ideas side of the century, then the states that outlived them.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
