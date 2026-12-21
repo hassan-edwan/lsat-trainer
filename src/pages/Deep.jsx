@@ -16,7 +16,7 @@ const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch 
 const keepTrack = (v) => { try { localStorage.setItem(TRACK_KEY, v); } catch { /* private mode */ } };
 const splitTitle = (title = '') => { const m = title.match(/^(.+?)(: |\? )(.+)$/); return m ? [m[2] === '? ' ? `${m[1]}?` : m[1], m[3]] : [title, '']; };
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
-const isHub = (id) => id.startsWith('deep-hub-') && id !== 'deep-hub-islam';
+const isHub = (id) => /^deep-(sa-)?hub-/.test(id) && id !== 'deep-hub-islam';
 
 /**
  * Deep reading: long essays built from one thesis or book each, arranged as a map. Each track starts broad and
