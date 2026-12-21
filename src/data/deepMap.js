@@ -80,6 +80,7 @@ export const NODES = {
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
   'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
+  'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
 
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
@@ -393,5 +394,7 @@ export const LINKS = [
   ['deep-country-saudi', 'deep-th-abdulwahhab', 'The doctrine half of the 1744 pact: Kitab al-Tawhid in Arabic, his brother\'s refutation, and the quarrel over his heirs.'],
   ['deep-th-ibntaymiyya', 'deep-th-abdulwahhab', 'The Najdi preacher who claimed Ibn Taymiyya, and the brother who used Ibn Taymiyya against him.'],
   ['deep-th-abdulwahhab', 'deep-th-odah', 'From the founder\'s doctrine to the Awakening clerics who inherited and contested it.'],
+  ['deep-ph-kant', 'deep-ph-soroush', 'Kant in Tehran: Soroush\'s line between religion and the knowledge of religion, and the critics who called it Kantian.'],
+  ['deep-essay-shariati', 'deep-ph-soroush', 'Shariati\'s successor and critic: Soroush\'s Popperian case against religion as ideology.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
