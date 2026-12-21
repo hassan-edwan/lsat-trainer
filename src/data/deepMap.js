@@ -95,6 +95,7 @@ export const NODES = {
   // Poetry and literature
   'deep-essay-love': ['tradition', 3, 'Ibn Hazm'],
   'deep-essay-bennabi': ['colonial', 3, 'Bennabi'],
+  'deep-arg-shurut': ['colonial', 4, 'Bennabi: The Conditions of the Renaissance'],
   'deep-sa-hub-partition': ['southasia', 1, 'Partition'],
   'deep-sa-partitionlit': ['southasia', 2, 'Partition fiction'],
   'deep-sa-jinnah': ['southasia', 3, 'Jinnah'],
@@ -376,5 +377,6 @@ export const LINKS = [
   ['deep-essay-reform', 'deep-th-tahtawi', 'The precursor Abduh\'s reform assumed: a sheikh from Tahta in Paris, 1826-31, and the first Arab account of Europe.'],
   ['deep-th-tahtawi', 'deep-p41', 'The gaze reversed: Tahtawi\'s de Sacy set beside Said\'s, and the debate over Orientalism in reverse.'],
   ['deep-th-tahtawi', 'deep-essay-nationalism', 'Watan before qawmiyya: the territorial homeland Tahtawi taught, where Arab nationalism begins.'],
+  ['deep-essay-bennabi', 'deep-arg-shurut', 'The book itself and its readers: colonizability in context, and how Cairo, Algiers, Ennahda and the developmentalists took it up.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
