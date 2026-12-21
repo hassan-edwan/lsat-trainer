@@ -22,6 +22,12 @@ test('the map has no cycles, and each track has a starting point', () => {
   for (const t of map.tracks) assert.ok(t.ids.some((x) => !map.parents.get(x).length || map.depth.get(x) === Math.min(...t.ids.map((y) => map.depth.get(y)))), t.id);
 });
 
+test('each field overview is a starting point: nothing links into it', () => {
+  for (const [id, v] of Object.entries(NODES)) {
+    if (Array.isArray(v) && v[1] === 1) assert.deepEqual(LINKS.filter((l) => l[1] === id).map((l) => l[0]), [], id);
+  }
+});
+
 test('with nothing read, Start here offers one starting point per track', () => {
   const next = readNext(map, new Set(), 6);
   assert.ok(next.length >= 4);

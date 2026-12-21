@@ -281,8 +281,6 @@ export const LINKS = [
   ['deep-sa-hub-partition', 'deep-sa-partitionlit', 'What 1947 looked like from the ground, in the stories that recorded it.'],
   ['deep-sa-hub-partition', 'deep-sa-sufism', 'Before the Raj: how Bengal became one of the great Muslim regions, and why the line ran through it.'],
   ['deep-sa-hub-partition', 'deep-sa-ghazal', 'The Urdu poetry that both new nations claimed, and the colonial critics who turned on it.'],
-  ['deep-hub-exile', 'deep-sa-hub-partition', 'Two partitions under one empire, 1947 and 1948, each making refugees.'],
-  ['deep-hub-colonial', 'deep-sa-hub-partition', 'How empire ended in its largest colony: the hurried British exit and the line it left.'],
   ['deep-sa-hub-partition', 'deep-sa-jinnah', 'The man at the centre of Partition: did he want the state he got, or play it as a bargaining counter?'],
   ['deep-sa-jinnah', 'deep-sa-thirdway', 'The Muslim alternative to Jinnah: the men who argued for one India.'],
   ['deep-essay-iqbal', 'deep-sa-jinnah', 'Iqbal\'s 1930 address and his 1937 letters to Jinnah on Muslim nationhood, and what Jinnah made of them.'],
