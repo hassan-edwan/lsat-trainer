@@ -118,6 +118,8 @@
 
 - ★ William L. Cleveland, *The Making of an Arab Nationalist: Ottomanism and Arabism in the Life and Thought of Sati' al-Husri* (Princeton, 1971; reissued 2015), for the al-Husri reading
 - Bassam Tibi, *Arab Nationalism: Between Islam and the Nation-State* (3rd ed., Palgrave, 1997), its al-Husri chapters
+- ★ Hana Sleiman, *History Writing and History Making in Twentieth Century Beirut* (PhD, Cambridge, 2021), for the Zurayk reading: embargoed until May 2027, but "request a copy" works at https://www.repository.cam.ac.uk/items/372ecb4e-f010-4b1a-87e0-1414aa00e1da
+- Aziz al-Azmeh, *Qustantin Zurayq: ʿArabi lil-qarn al-ʿishrin* (Institute for Palestine Studies, 2003; Arabic), for the Zurayk reading
 
 ## South Asia (still needed)
 
