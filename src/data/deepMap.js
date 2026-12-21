@@ -81,6 +81,7 @@ export const NODES = {
   'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
+  'deep-ph-hanafi': ['tradition', 4, 'Husserl in Cairo'],
 
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
@@ -396,5 +397,7 @@ export const LINKS = [
   ['deep-th-abdulwahhab', 'deep-th-odah', 'From the founder\'s doctrine to the Awakening clerics who inherited and contested it.'],
   ['deep-ph-kant', 'deep-ph-soroush', 'Kant in Tehran: Soroush\'s line between religion and the knowledge of religion, and the critics who called it Kantian.'],
   ['deep-essay-shariati', 'deep-ph-soroush', 'Shariati\'s successor and critic: Soroush\'s Popperian case against religion as ideology.'],
+  ['deep-th-jabiri', 'deep-ph-hanafi', 'al-Jabiri\'s partner in the Mashriq-Maghrib dialogue: Hanafi\'s phenomenology of heritage and his science of the West.'],
+  ['deep-th-tahtawi', 'deep-ph-hanafi', 'The "first Occidentalist" and the man who made Occidentalism a science, and judged Tahtawi\'s gaze.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
