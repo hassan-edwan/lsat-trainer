@@ -73,6 +73,7 @@ export const NODES = {
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
   'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
+  'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
 
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
@@ -362,5 +363,7 @@ export const LINKS = [
   ['deep-p159', 'deep-arg-asabiyya', 'From who reads Ibn Khaldun to what he actually argued: asabiyya, the four generations and the tax curve, in Arabic.'],
   ['deep-hub-states', 'deep-arg-asabiyya', 'The Khaldunian vocabulary that theorists of the Arab state still borrow: solidarity, dynasty and decline.'],
   ['deep-arg-asabiyya', 'deep-country-syria', 'asabiyya used to explain the Asads\' rule: the Alawite case as political scientists read it.'],
+  ['deep-essay-iqbal', 'deep-ph-iqbal-europe', 'How Iqbal read Nietzsche, Bergson and Kant: the Superman against the Perfect Man, and time as God.'],
+  ['deep-th-rumi', 'deep-ph-iqbal-europe', 'Rumi guides Iqbal through the heavens of the Javid Nama, where they meet Nietzsche.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
