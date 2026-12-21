@@ -70,6 +70,7 @@ export const NODES = {
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
   'deep-th-jabiri': ['tradition', 3, 'al-Jabiri'],
   'deep-ph-nietzsche': ['tradition', 3, 'Nietzsche'],
+  'deep-ph-kant': ['tradition', 3, 'Kant'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
@@ -385,5 +386,8 @@ export const LINKS = [
   ['deep-essay-modernism', 'deep-arg-rainsong', 'The free-verse revolution\'s landmark poem, read closely in Arabic: rain, hunger, Tammuz and Iraq.'],
   ['deep-country-iraq', 'deep-arg-rainsong', 'Iraq\'s hunger and the storm stored in its hills: the poem written in exile before the 1958 revolution.'],
   ['deep-country-saudi', 'deep-th-odah', 'The Awakening cleric: from 1990s dissident to the "middle way", then prison in 2017. One life through the kingdom\'s changes.'],
+  ['deep-hub-self', 'deep-ph-kant', 'Kant on the limits of reason and the moral law, and how Cairo, Lahore and Tehran read him.'],
+  ['deep-ph-kant', 'deep-ph-iqbal-europe', 'Iqbal answered Kant\'s limit on knowledge with religious experience: read how in Nietzsche in Lahore.'],
+  ['deep-arg-tahafut', 'deep-ph-kant', 'al-Ghazali\'s argument against an eternal world set beside Kant\'s first antinomy, and the two on causation.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
