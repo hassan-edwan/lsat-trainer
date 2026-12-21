@@ -14,9 +14,11 @@ export function VerseBlock({ lines, lang = 'ar' }) {
     <figure className={`ar-verse lang-${lang}`}>
       {lines.map((l, i) => (
         <div className="ar-line" key={i}>
-          <div className="ar-bayt" lang={lang} dir="rtl">
-            {l.ar.map((h, j) => <span className="ar-hemi" key={j}>{h}</span>)}
-          </div>
+          {l.ar.length > 0 && (
+            <div className="ar-bayt" lang={lang} dir="rtl">
+              {l.ar.map((h, j) => <span className="ar-hemi" key={j}>{h}</span>)}
+            </div>
+          )}
           {l.tr && <div className="ar-tr">{l.tr}</div>}
           {l.en && <div className="ar-en"><WithArabic text={l.en} /></div>}
           {l.note && <div className="ar-note"><WithArabic text={l.note} /></div>}

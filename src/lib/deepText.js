@@ -2,7 +2,8 @@
 //
 // Paragraphs are separated by blank lines. Besides plain paragraphs there are:
 //   ## Heading
-//   :::verse [lang]     one or more lines of poetry, each started by "ar:" (lang: ar default, ur, fa, pa)
+//   :::verse [lang]     one or more lines of poetry, each started by "ar:" (lang: ar default, ur, fa, pa);
+//                       a line may omit "ar:" and start with "tr:" when only a transliteration is sourced
 //   ar: first half-line / second half-line
 //   tr: transliteration (optional)
 //   en: translation (optional)
@@ -46,6 +47,10 @@ function parseVerse(body, lang = 'ar') {
     if (key === 'ar') {
       cur = { ar: val.split(/\s+\/\s+/).map((h) => h.trim()).filter(Boolean) };
       lines.push(cur);
+    } else if (key === 'tr' && (!cur || cur.tr || cur.en)) {
+      // A line given only in transliteration (no script line): start it here.
+      cur = { ar: [], tr: val };
+      lines.push(cur);
     } else if (cur) {
       cur[key] = val;
     }
@@ -77,7 +82,7 @@ export function parseDeepText(text) {
 export function plainDeepText(text) {
   if (!(text || '').includes(':::')) return text || '';
   return parseDeepText(text).map((b) => {
-    if (b.type === 'verse') return b.lines.map((l) => [l.ar.join('  /  '), l.tr, l.en, l.note].filter(Boolean).join('\n')).join('\n\n');
+    if (b.type === 'verse') return b.lines.map((l) => [l.ar.length ? l.ar.join('  /  ') : '', l.tr, l.en, l.note].filter(Boolean).join('\n')).join('\n\n');
     if (b.type === 'words') return b.words.map((w) => [w.ar, w.tr && `(${w.tr})`, w.root && `root ${w.root}`, w.meaning && `: ${w.meaning}`, w.note && `. ${w.note}`].filter(Boolean).join(' ')).join('\n');
     return b.type === 'h2' ? `## ${b.text}` : b.text;
   }).join('\n\n');

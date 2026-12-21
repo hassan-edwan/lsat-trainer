@@ -50,3 +50,11 @@ test('verse and word blocks carry a language, and Urdu runs are detected', () =>
   const runs = arabicRuns('Ghalib: کاغذی ہے پیرہن and Imru al-Qays: قفا نبك');
   assert.deepEqual(runs.filter((r) => r.ar).map((r) => r.lang), ['ur', 'ar']);
 });
+
+test('a verse line may be given in transliteration only', () => {
+  const [v] = parseDeepText(':::verse ur\nar:\ntr: first line\nen: one\ntr: second line\nen: two\n:::');
+  assert.equal(v.lines.length, 2);
+  assert.deepEqual(v.lines[0].ar, []);
+  assert.equal(v.lines[1].tr, 'second line');
+  assert.ok(!plainDeepText(':::verse ur\ntr: only this\nen: x\n:::').includes('/'));
+});
