@@ -3,18 +3,18 @@ import { arabicRuns } from '../lib/deepText.js';
 // Renders text with any Arabic runs isolated, right-to-left, in the Arabic face.
 export function WithArabic({ text }) {
   return arabicRuns(text).map((r, i) => (r.ar
-    ? <bdi key={i} lang="ar" dir="rtl" className="ar">{r.text}</bdi>
+    ? <bdi key={i} lang={r.lang} dir="rtl" className={`ar lang-${r.lang}`}>{r.text}</bdi>
     : <span key={i}>{r.text}</span>));
 }
 
 // A couplet or several: each line shows its two half-lines right-to-left, then
 // the transliteration and the translation beneath.
-export function VerseBlock({ lines }) {
+export function VerseBlock({ lines, lang = 'ar' }) {
   return (
-    <figure className="ar-verse">
+    <figure className={`ar-verse lang-${lang}`}>
       {lines.map((l, i) => (
         <div className="ar-line" key={i}>
-          <div className="ar-bayt" lang="ar" dir="rtl">
+          <div className="ar-bayt" lang={lang} dir="rtl">
             {l.ar.map((h, j) => <span className="ar-hemi" key={j}>{h}</span>)}
           </div>
           {l.tr && <div className="ar-tr">{l.tr}</div>}
@@ -27,15 +27,15 @@ export function VerseBlock({ lines }) {
 }
 
 // A small word study: the word, how it sounds, its root letters and meaning.
-export function WordsBlock({ words }) {
+export function WordsBlock({ words, lang = 'ar' }) {
   return (
-    <div className="ar-words" role="list">
+    <div className={`ar-words lang-${lang}`} role="list">
       {words.map((w, i) => (
         <div className="ar-word" role="listitem" key={i}>
           <div className="ar-word-head">
-            <span className="ar-word-ar" lang="ar" dir="rtl">{w.ar}</span>
+            <span className="ar-word-ar" lang={lang} dir="rtl">{w.ar}</span>
             {w.tr && <span className="ar-word-tr">{w.tr}</span>}
-            {w.root && <span className="ar-word-root" title="Root letters"><span className="ar-root-label">root</span> <bdi lang="ar" dir="rtl">{w.root}</bdi></span>}
+            {w.root && <span className="ar-word-root" title="Root letters"><span className="ar-root-label">root</span> <bdi lang={lang} dir="rtl">{w.root}</bdi></span>}
           </div>
           {w.meaning && <div className="ar-word-meaning"><WithArabic text={w.meaning} /></div>}
           {w.note && <div className="ar-word-note"><WithArabic text={w.note} /></div>}

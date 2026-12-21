@@ -1045,6 +1045,11 @@ details.fold-inline[open] > summary { margin-bottom: 0.5rem; }
 .ar-root-label { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.68rem; color: var(--muted); }
 .ar-word-meaning { font-family: var(--font-reading); font-size: 0.98rem; line-height: 1.5; margin-top: 0.25rem; }
 .ar-word-note { font-size: 0.86rem; color: var(--muted); line-height: 1.45; margin-top: 0.3rem; }
+/* Urdu, Punjabi (Shahmukhi) and Persian: Nastaliq, which needs more vertical room */
+.ar.lang-ur, .lang-ur .ar-bayt, .lang-ur .ar-word-ar, .lang-ur .ar-word-root bdi, .lang-fa .ar-bayt, .lang-fa .ar-word-ar, .lang-pa .ar-bayt, .lang-pa .ar-word-ar { font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Amiri', serif; }
+.lang-ur .ar-bayt, .lang-fa .ar-bayt, .lang-pa .ar-bayt { font-size: 1.3rem; line-height: 2.6; }
+.lang-ur .ar-word-ar, .lang-fa .ar-word-ar, .lang-pa .ar-word-ar { font-size: 1.35rem; line-height: 2.2; }
+.ar.lang-ur { font-size: 1em; line-height: 1.9; }
 @media (max-width: 800px) {
   .ar-verse { padding: 0.9rem 0.95rem; margin-inline: -0.35rem; }
   .ar-bayt { font-size: 1.32rem; flex-direction: column; gap: 0; }

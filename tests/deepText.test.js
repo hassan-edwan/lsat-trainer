@@ -40,3 +40,13 @@ test('splits Arabic runs out of mixed text', () => {
   assert.deepEqual(r.map((x) => x.ar), [false, true, false]);
   assert.equal(r[1].text, 'قفا نبك');
 });
+
+test('verse and word blocks carry a language, and Urdu runs are detected', () => {
+  const b = parseDeepText(':::verse ur\nar: نقش فریادی ہے کس کی شوخیٔ تحریر کا / کاغذی ہے پیرہن ہر پیکر تصویر کا\nen: x\n:::\n\n:::words ur\nکاغذ | kāġhaz | | paper |\n:::\n\n:::verse\nar: قفا نبك / بسقط اللوى\n:::');
+  assert.equal(b[0].lang, 'ur');
+  assert.equal(b[0].lines[0].ar.length, 2);
+  assert.equal(b[1].lang, 'ur');
+  assert.equal(b[2].lang, 'ar');
+  const runs = arabicRuns('Ghalib: کاغذی ہے پیرہن and Imru al-Qays: قفا نبك');
+  assert.deepEqual(runs.filter((r) => r.ar).map((r) => r.lang), ['ur', 'ar']);
+});

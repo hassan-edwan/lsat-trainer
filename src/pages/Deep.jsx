@@ -303,8 +303,8 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
       <div className="deep-body">
         {blocks.map((b, i) => {
           if (b.type === 'h2') return <h2 key={i} id={`sec-${i}`} className="deep-h2">{b.text}</h2>;
-          if (b.type === 'verse') return <VerseBlock key={i} lines={b.lines} />;
-          if (b.type === 'words') return <WordsBlock key={i} words={b.words} />;
+          if (b.type === 'verse') return <VerseBlock key={i} lines={b.lines} lang={b.lang} />;
+          if (b.type === 'words') return <WordsBlock key={i} words={b.words} lang={b.lang} />;
           return <p key={i} className={b.lines ? 'verse' : undefined}><WithArabic text={b.text} /></p>;
         })}
       </div>
