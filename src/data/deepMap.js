@@ -66,6 +66,7 @@ export const NODES = {
   'deep-th-rumi': ['tradition', 3, 'Rumi'],
   'deep-th-ibnarabi': ['tradition', 3, 'Ibn Arabi'],
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
+  'deep-th-jabiri': ['tradition', 3, 'al-Jabiri'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -351,5 +352,9 @@ export const LINKS = [
   ['deep-th-qutb', 'deep-arg-socialjustice', 'Qutb\'s first Islamist book (1949): the three foundations of social justice, and six editions that moved toward Milestones.'],
   ['deep-arg-socialjustice', 'deep-arg-milestones', 'Continuity or rupture: from the 1949 book on social justice to the vanguard and jahiliyya of Milestones.'],
   ['deep-country-egypt', 'deep-arg-socialjustice', 'The 1940s social question in Egypt (strikes, the left, land) and an Islamist answer to it.'],
+  ['deep-hub-islam', 'deep-th-jabiri', 'From taqlid and ijtihad to turath: al-Jabiri\'s critique of how Arab reason was formed.'],
+  ['deep-th-jabiri', 'deep-arg-faslmaqal', 'al-Jabiri\'s Averroism: why he made Ibn Rushd the hero of the rational West, and edited the Decisive Treatise.'],
+  ['deep-arg-azm', 'deep-th-jabiri', 'After 1967, a second self-critique: from al-Azm\'s politics to al-Jabiri\'s epistemology.'],
+  ['deep-p159', 'deep-th-jabiri', 'al-Jabiri began with Ibn Khaldun (his 1970 thesis) and kept tribe and spoils at the centre of his political reason.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
