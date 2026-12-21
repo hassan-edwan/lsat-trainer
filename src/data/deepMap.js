@@ -72,6 +72,7 @@ export const NODES = {
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
+  'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
 
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
@@ -358,5 +359,8 @@ export const LINKS = [
   ['deep-essay-nationalism', 'deep-arg-tabai', 'Before the nation, the first Arabist diagnosis of tyranny: al-Kawakibi\'s book read chapter by chapter, in Arabic.'],
   ['deep-hub-states', 'deep-arg-tabai', 'A century before these states, an Arab theory of the unaccountable ruler: al-Kawakibi on despotism.'],
   ['deep-essay-reform', 'deep-arg-tabai', 'The Cairo circle of Abduh and Rida, where al-Kawakibi published and died in 1902.'],
+  ['deep-p159', 'deep-arg-asabiyya', 'From who reads Ibn Khaldun to what he actually argued: asabiyya, the four generations and the tax curve, in Arabic.'],
+  ['deep-hub-states', 'deep-arg-asabiyya', 'The Khaldunian vocabulary that theorists of the Arab state still borrow: solidarity, dynasty and decline.'],
+  ['deep-arg-asabiyya', 'deep-country-syria', 'asabiyya used to explain the Asads\' rule: the Alawite case as political scientists read it.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
