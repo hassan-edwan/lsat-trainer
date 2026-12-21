@@ -118,6 +118,7 @@ export const NODES = {
   'deep-essay-craft': ['poetry', 4, 'Coleridge'],
   'deep-poem-imrulqays': ['poetry', 3, 'Imru\' al-Qays'],
   'deep-poem-rumi': ['poetry', 3, 'The Song of the Reed'],
+  'deep-novel-salih': ['poetry', 4, 'Salih: Season of Migration to the North'],
   'deep-poem-ibnfarid': ['poetry', 3, 'Ibn al-Farid'],
   'deep-poem-khansa': ['poetry', 3, 'al-Khansa\''],
   'deep-poem-mutanabbi': ['poetry', 3, 'al-Mutanabbi'],
@@ -333,5 +334,9 @@ export const LINKS = [
   ['deep-th-nasser', 'deep-arg-philrev', 'The one book Nasser put his name to: a role in search of a hero, the three circles, and how it was read.'],
   ['deep-th-banna', 'deep-arg-talim', 'The short tract every Brother studied: the ten pillars, the twenty principles, and the oath read as a sale.'],
   ['deep-arg-talim', 'deep-arg-milestones', 'Principle twenty forbade judging fellow Muslims unbelievers; Qutb\'s critics inside the Brotherhood held him to it.'],
+  ['deep-essay-novel', 'deep-novel-salih', 'From Mahfouz\'s Cairo to the other great Arabic novel of the century: a Sudanese village and a stranger back from London.'],
+  ['deep-essay-fanon', 'deep-novel-salih', 'Black skin, white masks in fiction: a colonized man who acts out Europe\'s fantasies of him in his London bedroom.'],
+  ['deep-arg-memmi', 'deep-novel-salih', 'The colonized man\'s borrowed self-image and the return home as a stranger, told as a novel.'],
+  ['deep-p41', 'deep-novel-salih', 'Said read the novel as a "voyage in": the colonized writer entering the metropolis and its stories.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
