@@ -358,7 +358,7 @@ export const LINKS = [
   ['deep-arg-azm', 'deep-th-jabiri', 'After 1967, a second self-critique: from al-Azm\'s politics to al-Jabiri\'s epistemology.'],
   ['deep-p159', 'deep-th-jabiri', 'al-Jabiri began with Ibn Khaldun (his 1970 thesis) and kept tribe and spoils at the centre of his political reason.'],
   ['deep-essay-nationalism', 'deep-arg-tabai', 'Before the nation, the first Arabist diagnosis of tyranny: al-Kawakibi\'s book read chapter by chapter, in Arabic.'],
-  ['deep-arg-tabai', 'deep-hub-states', 'An Arab theory of the unaccountable state, a century before the states it describes.'],
+  ['deep-hub-states', 'deep-arg-tabai', 'A century before these states, an Arab theory of the unaccountable ruler: al-Kawakibi on despotism.'],
   ['deep-essay-reform', 'deep-arg-tabai', 'The Cairo circle of Abduh and Rida, where al-Kawakibi published and died in 1902.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
