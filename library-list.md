@@ -113,3 +113,17 @@
 **Ibn Sina's floating man**
 - Peter Adamson and Fedor Benevich, "The Thought Experimental Method: Avicenna's Flying Man Argument," *Journal of the American Philosophical Association* 4:2 (2018)
 - Jari Kaukua, *Self-Awareness in Islamic Philosophy* (Cambridge UP, 2015)
+
+## Arab political ideas: thinker level
+
+- ★ William L. Cleveland, *The Making of an Arab Nationalist: Ottomanism and Arabism in the Life and Thought of Sati' al-Husri* (Princeton, 1971; reissued 2015), for the al-Husri reading
+- Bassam Tibi, *Arab Nationalism: Between Islam and the Nation-State* (3rd ed., Palgrave, 1997), its al-Husri chapters
+
+## South Asia (still needed)
+
+- ★ The full Willem van Schendel, *A History of Bangladesh* (Cambridge, 2nd ed. 2020); the file received was only 54 pages
+- ★ Vali Nasr, *Mawdudi and the Making of Islamic Revivalism* (Oxford, 1996); the file received was a 24-page preview
+- Christopher Shackle, *Bullhe Shah: Sufi Lyrics* (Harvard, 2015), as a UMD e-book
+- V. G. Kiernan, *Poems by Faiz* (1971), from UMD
+- Ralph Russell, *The Oxford India Ghalib* (2003), from UMD
+- The other South Asia titles are in the plan's list (Metcalf, Aishwary Kumar, Jaffrelot, Dhulipala, Aqil Shah and others)
