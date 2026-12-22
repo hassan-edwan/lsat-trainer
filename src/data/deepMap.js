@@ -182,6 +182,7 @@ export const NODES = {
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
   'deep-cv-aristotle': ['civs', 3, 'Aristotle\'s Ethics'],
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
+  'deep-cv-gita': ['civs', 3, 'The Bhagavad Gita'],
   'deep-cv-mencius': ['civs', 3, 'Mencius and Xunzi'],
   'deep-cv-daodejing': ['civs', 3, 'The Daodejing'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
@@ -774,5 +775,7 @@ export const LINKS = [
   ['deep-cv-aristotle', 'deep-cv-mencius', 'Another ethics of cultivation: is goodness grown or made?'],
   ['deep-law-nature', 'deep-law-austin', 'Law as the sovereign\'s command, set beside al-Ghazali\'s account of the Lawgiver\'s address.'],
   ['deep-tr-kalam', 'deep-law-austin', 'The jurisprudence of the kalam quarrel: is an Ash\'ari a legal positivist?'],
+  ['deep-cv-atman', 'deep-cv-gita', 'The self that cannot be slain, put to work on a battlefield: Arjuna, Krishna, Gandhi and Tilak.'],
+  ['deep-cv-daodejing', 'deep-cv-gita', 'Another teaching of action without grasping: act, but not for the fruit.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
