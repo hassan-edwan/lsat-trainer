@@ -173,6 +173,7 @@ export const NODES = {
   'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
   'deep-mind-conversion': ['reason', 3, 'Conversion and leaving a faith'],
   'deep-logic-bayes': ['reason', 3, 'Bayes and the weighing of evidence'],
+  'deep-logic-conditional': ['reason', 3, 'The logic of "if"'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
@@ -709,5 +710,7 @@ export const LINKS = [
   ['deep-country-sudan', 'deep-th-mmtaha', 'The Republican Brothers, the September Laws and the execution of 1985.'],
   ['deep-country-iraq', 'deep-db-arabjews', 'The Farhud, the 1950 law, the airlift and the disputed Baghdad bombings.'],
   ['deep-db-copts', 'deep-db-arabjews', 'Another minority\'s story: the Jews of Egypt, Iraq, Yemen and the Maghrib, and the argument over why they left.'],
+  ['deep-logic-syllogism', 'deep-logic-conditional', 'From all/some to if/then: the Stoics, Ibn Sina and the LSAT conditional.'],
+  ['deep-logic-conditional', 'deep-logic-bayes', 'From certain inference to probable, and the danger of turning a conditional around.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
