@@ -266,7 +266,7 @@ export const NODES = {
   'deep-lang-majaz': ['lang', 4, 'Literal and figurative'],
 
   // Knowledge, science and reasoning
-  'deep-reason-hub': ['reason', 1, 'Reasoning and its limits'],  // not yet written
+  'deep-reason-hub': ['reason', 1, 'Reasoning and its limits'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-logic-conditional': ['reason', 2, 'The logic of "if"'],
   'deep-logic-frege': ['reason', 2, 'Frege and Russell\'s paradox'],
