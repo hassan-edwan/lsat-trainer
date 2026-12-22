@@ -86,6 +86,7 @@ export const NODES = {
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
   'deep-wt-biruni': ['tradition', 3, 'al-Biruni and India'],
   'deep-pm-taha': ['tradition', 3, 'Taha Abd al-Rahman'],
+  'deep-pm-elmessiri': ['tradition', 3, 'Abdelwahab Elmessiri'],
   'deep-lang-zhuangzi': ['tradition', 3, 'Forgetting the words'],
   'deep-lang-jurjani': ['tradition', 4, 'al-Jurjani: meaning in the arrangement'],
   'deep-lang-farabi': ['tradition', 3, 'Grammar against logic: al-Farabi'],
@@ -603,5 +604,6 @@ export const LINKS = [
   ['deep-cv-antigone', 'deep-cv-melian', '"The strong do what they can and the weak suffer what they must": power against justice in Thucydides.'],
   ['deep-p159', 'deep-sci-history', 'Ibn Khaldun\'s test of reports, and the modern quarrel between archives and oral history.'],
   ['deep-essay-revolt1936', 'deep-sci-history', 'The archive against the villagers\' memory: how historians weigh evidence.'],
+  ['deep-pm-taha', 'deep-pm-elmessiri', 'The other great Arab critic of modernity: partial against comprehensive secularism, and the Encyclopedia of Zionism.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
