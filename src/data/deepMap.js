@@ -44,6 +44,7 @@ export const NODES = {
   'deep-pre-sham': ['states', 2, 'Ottoman Bilad al-Sham'],
   'deep-pre-iraq': ['states', 2, 'Iraq before 1920'],
   'deep-pre-arabia': ['states', 2, 'Arabia before 1932'],
+  'deep-pre-yemen': ['states', 2, 'Yemen before 1918'],
   'deep-pre-gulf': ['states', 2, 'The Gulf before the treaties'],
   'deep-pre-maghrib': ['states', 2, 'The Maghrib before the French'],
   'deep-pre-lines': ['states', 3, 'Drawing the lines, 1920-26'],
@@ -687,5 +688,8 @@ export const LINKS = [
   ['deep-sci-isnad', 'deep-logic-bayes', 'Hume against Price on the probability of miracles.'],
   ['deep-arg-milestones', 'deep-essay-jihadism', 'After Qutb: Faraj\'s "neglected duty", Azzam, al-Zawahiri and al-Suri read as arguments, and the Egyptian recantations.'],
   ['deep-essay-salafism', 'deep-essay-jihadism', 'The jihadist current and the groups that renounced it.'],
+  ['deep-hub-states', 'deep-pre-yemen', 'Before the two Yemens: Zaydi imams, two Ottoman conquests and British Aden, 1597 to 1918.'],
+  ['deep-pre-yemen', 'deep-country-yemen', 'From the imams and the Ottomans to the modern state.'],
+  ['deep-pre-arabia', 'deep-pre-yemen', 'The south of the peninsula: imams, coffee and Aden.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
