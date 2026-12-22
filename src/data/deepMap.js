@@ -40,6 +40,7 @@ export const NODES = {
   'deep-th-abdulwahhab': ['states', 3, 'Ibn \'Abd al-Wahhab'],
   'deep-th-odah': ['states', 3, 'Salman al-Odah'],
   'deep-country-lebanon': ['states', 2, 'Lebanon'],
+  'deep-arg-lebwar': ['states', 3, 'The Lebanese civil war'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
   'deep-country-isis': ['states', 3, 'The Islamic State'],
   'deep-essay-2011': ['states', 3, 'Egypt 2011'],
@@ -496,5 +497,7 @@ export const LINKS = [
   ['deep-th-aflaq', 'deep-ldr-saddam', 'The Ba\'th\'s "eternal message" in the hands of the party\'s most ruthless organiser.'],
   ['deep-hub-states', 'deep-ldr-qadhafi', 'The "state of the masses": a ruler who said he held no office, the Green Book and the committees.'],
   ['deep-th-nasser', 'deep-ldr-qadhafi', 'Nasser\'s self-declared heir: the young officer who took Libya in 1969 in his name.'],
+  ['deep-country-lebanon', 'deep-arg-lebwar', 'The war of 1975-90 up close: the Cairo Agreement, the militias, and whether it was a religious war.'],
+  ['deep-arg-lebwar', 'deep-essay-khoury', 'Shatila and the novel of the war: Khoury\'s Gate of the Sun.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
