@@ -76,6 +76,7 @@ export const NODES = {
   // The Islamic intellectual tradition
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
   'deep-wt-biruni': ['tradition', 3, 'al-Biruni and India'],
+  'deep-lang-zhuangzi': ['tradition', 3, 'Forgetting the words'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
@@ -530,5 +531,7 @@ export const LINKS = [
   ['deep-hub-states', 'deep-country-morocco', 'The oldest throne in the Arab world: the makhzen, the oath of allegiance and the constitutions of 1962 and 2011.'],
   ['deep-country-morocco', 'deep-arg-maghreb', 'Makhzen and siba in colonial eyes, and the Sahara.'],
   ['deep-hub-states', 'deep-country-tunisia', 'From the 1857 Pledge of Security to the constitutions of 2014 and 2022: Tunisia\'s long argument over rules.'],
+  ['deep-hub-self', 'deep-lang-zhuangzi', 'Zhuangzi\'s fish trap, the Sufis\' silence and Whorf: does language shape what we can see, or should we forget the words once we have the meaning?'],
+  ['deep-lang-zhuangzi', 'deep-essay-sufilove', 'Al-Niffari\'s "the wider the vision, the narrower the expression" and the Sufi language of love.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
