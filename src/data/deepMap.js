@@ -171,6 +171,7 @@ export const NODES = {
   'deep-arg-siyasa': ['tradition', 4, 'Ibn Taymiyya: Governance by God\'s Law'],
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
+  'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
@@ -744,5 +745,7 @@ export const LINKS = [
   ['deep-wt-christarabic', 'deep-wt-maimonides', 'Jewish thought in Arabic: Halevi\'s Kuzari and Maimonides\'s Guide of the Perplexed.'],
   ['deep-tr-kalam', 'deep-wt-maimonides', 'Maimonides against the mutakallimun, and the creation of the world.'],
   ['deep-db-arabjews', 'deep-wt-maimonides', 'Before the modern story: the medieval Jewish philosophers who wrote in Arabic.'],
+  ['deep-tr-kalam', 'deep-law-nature', 'Can reason know good and evil? The same question asked by jurists: Aquinas, Hart, Fuller and the Ash\'aris.'],
+  ['deep-god-morality', 'deep-law-nature', 'From morality without God to law without morality.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
