@@ -119,6 +119,7 @@ export const NODES = {
   'deep-db-pharaonism': ['tradition', 2, 'Pharaonism and Phoenicianism'],
   'deep-db-secularism': ['tradition', 3, 'The secularism debate'],
   'deep-db-language': ['tradition', 3, 'The fight over Arabic'],
+  'deep-db-shuubiyya': ['tradition', 3, 'The Shu\'ubiyya'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
@@ -801,5 +802,7 @@ export const LINKS = [
   ['deep-ir-constitution', 'deep-ir-pahlavi', 'The constitution that survived and decided nothing.'],
   ['deep-ph-heidegger', 'deep-pm-derrida', 'From Destruktion to deconstruction: Derrida, an Algerian-born Jew writing in French, and his Arab readers.'],
   ['deep-pm-derrida', 'deep-ph-arkoun', 'Deconstruction turned on Islamic reason.'],
+  ['deep-poem-abunuwas', 'deep-db-shuubiyya', 'Arabs and non-Arabs in Abbasid letters: al-Jahiz\'s staff, Ibn Qutayba, and the Andalusian epistle.'],
+  ['deep-essay-nationalism', 'deep-db-shuubiyya', 'An Abbasid quarrel turned into a modern accusation: the "new Shu\'ubis".'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
