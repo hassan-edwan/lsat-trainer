@@ -144,6 +144,7 @@ export const NODES = {
   'deep-ph-sartre': ['tradition', 3, 'Sartre'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
+  'deep-th-nasr': ['tradition', 4, 'Seyyed Hossein Nasr'],
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
@@ -777,5 +778,7 @@ export const LINKS = [
   ['deep-tr-kalam', 'deep-law-austin', 'The jurisprudence of the kalam quarrel: is an Ash\'ari a legal positivist?'],
   ['deep-cv-atman', 'deep-cv-gita', 'The self that cannot be slain, put to work on a battlefield: Arjuna, Krishna, Gandhi and Tilak.'],
   ['deep-cv-daodejing', 'deep-cv-gita', 'Another teaching of action without grasping: act, but not for the fruit.'],
+  ['deep-th-sadra', 'deep-th-nasr', 'A sacred science built on Mulla Sadra: Nasr, the Traditionalists, and al-Attas against al-Faruqi.'],
+  ['deep-sci-paradigms', 'deep-th-nasr', 'A critic of modern science who read Kuhn: the case for a sacred science.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
