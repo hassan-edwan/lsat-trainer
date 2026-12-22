@@ -290,7 +290,7 @@ export const NODES = {
   'deep-mind-moral': ['reason', 4, 'Moral intuition and reasoning'],
   'deep-mind-conversion': ['reason', 4, 'Conversion and leaving a faith'],
   'deep-sci-isnad': ['reason', 4, 'The isnad and testimony'],
-  'deep-god-unbelief': ['reason', 4, 'Adham: why I am an atheist'],  // not yet written
+  'deep-god-unbelief': ['reason', 4, 'Adham: why I am an atheist'],
 
   // Other civilisations on their own terms
   'deep-cv-hub': ['civs', 1, 'Other civilisations'],
