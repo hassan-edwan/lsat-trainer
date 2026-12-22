@@ -158,6 +158,7 @@ export const NODES = {
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
   'deep-ir-mossadegh': ['iran', 3, 'Mossadegh and the 1953 coup'],
+  'deep-ir-aleahmad': ['iran', 3, 'Jalal Al-e Ahmad'],
   'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
   'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
   'deep-ir-hafez': ['iran', 4, 'Hafez of Shiraz'],
@@ -830,5 +831,6 @@ export const LINKS = [
   ['deep-tr-kalam', 'deep-god-prophecy', 'The theologians\' proof of prophecy and the sceptics it answered, from the Barahima to Spinoza.'],
   ['deep-god-proofs', 'deep-god-prophecy', 'From whether God exists to whether God has spoken.'],
   ['deep-sci-causation', 'deep-db-decline', 'Did al-Ghazali end science in Islam? The decline thesis against Maragha and Ibn al-Shatir.'],
+  ['deep-ir-pahlavi', 'deep-ir-aleahmad', 'The writer who turned against the Shah\'s state: Al-e Ahmad\'s life, fiction and quarrel with the intellectuals.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
