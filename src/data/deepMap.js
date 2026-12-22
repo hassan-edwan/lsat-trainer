@@ -186,6 +186,7 @@ export const NODES = {
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-austin': ['law', 3, 'Austin\'s command theory'],
+  'deep-law-hart': ['law', 3, 'Hart, Fuller and Dworkin'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
@@ -810,5 +811,7 @@ export const LINKS = [
   ['deep-country-tunisia', 'deep-th-ghannushi', 'The ideas behind Ennahda, and the 2016 separation of preaching from politics.'],
   ['deep-pe-oil', 'deep-pe-kafala', 'Who does the work oil pays for: the kafala sponsorship system and its reforms.'],
   ['deep-country-uae', 'deep-pe-kafala', 'Citizens and migrants: the sponsor, the visa and the reforms to 2026.'],
+  ['deep-law-austin', 'deep-law-hart', 'Beyond the gunman: Hart\'s rules, the rule of recognition, open texture, and Dworkin\'s poisoned will.'],
+  ['deep-law-nature', 'deep-law-hart', 'The Hart-Fuller debate in full, and Riggs v Palmer.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
