@@ -116,6 +116,7 @@ export const NODES = {
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
+  'deep-sci-causation': ['tradition', 4, 'al-Ghazali, Hume and induction'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
   'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
@@ -564,5 +565,6 @@ export const LINKS = [
   ['deep-hub-islam', 'deep-db-slavery', 'Slavery in law and history, the Zanj revolt, and the Arabic books written in praise of Black people.'],
   ['deep-ir-safavid', 'deep-ir-revolution', 'From the shahs who made Iran Shi\'i to the clerics who overthrew the last shah, 1979 to 2026.'],
   ['deep-arg-wilaya', 'deep-ir-revolution', 'The doctrine in power: what the Islamic Republic became.'],
+  ['deep-arg-tahafut', 'deep-sci-causation', 'Fire, cotton and the problem of induction: did al-Ghazali anticipate Hume?'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
