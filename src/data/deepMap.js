@@ -59,6 +59,7 @@ export const NODES = {
   'deep-arg-pessoptimist': ['palestine', 4, 'The Pessoptimist'],
   'deep-arg-memory': ['palestine', 4, 'Memory for Forgetfulness'],
   'deep-arg-haifa': ['palestine', 4, 'Kanafani: Returning to Haifa'],
+  'deep-arg-oslo': ['palestine', 4, 'The Oslo Accords'],
 
   // The Islamic intellectual tradition
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
@@ -460,5 +461,7 @@ export const LINKS = [
   ['deep-tr-quran', 'deep-th-wadud', 'The whole Qur\'an read from a woman\'s perspective: the double movement applied, and refused.'],
   ['deep-hub-exile', 'deep-essay-citizens48', 'The ones who stayed: from military rule and Land Day to the Nation-State Law, and what kind of state Israel is.'],
   ['deep-essay-citizens48', 'deep-arg-pessoptimist', 'Military rule as satire: Habiby\'s Saeed the Pessoptimist, a citizen who stayed.'],
+  ['deep-essay-plo', 'deep-arg-oslo', 'The Declaration of Principles read in Arabic, the delegation from the territories against Tunis, and the critics and defenders.'],
+  ['deep-arg-oslo', 'deep-essay-barghouti', 'The return Oslo opened: Barghouti crosses the Allenby Bridge in 1996.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
