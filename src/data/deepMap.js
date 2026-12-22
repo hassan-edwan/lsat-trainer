@@ -54,6 +54,7 @@ export const NODES = {
   'deep-ldr-arafat': ['palestine', 3, 'Yasser Arafat'],
   'deep-essay-hamas': ['palestine', 3, 'Hamas, 1987-2023'],
   'deep-essay-landlaw': ['palestine', 3, 'Land and law, 1948 to Oslo'],
+  'deep-essay-revolt1936': ['palestine', 3, 'The Great Revolt, 1936-39'],
   'deep-essay-darwish': ['palestine', 3, 'Darwish'],
   'deep-essay-barghouti': ['palestine', 3, 'Barghouti'],
   'deep-essay-khoury': ['palestine', 3, 'Elias Khoury'],
@@ -478,5 +479,8 @@ export const LINKS = [
   ['deep-p135', 'deep-essay-landlaw', 'From the Ottoman register to the absentee laws, "state land" after 1967, and Oslo\'s Areas A, B and C.'],
   ['deep-essay-citizens48', 'deep-essay-landlaw', 'The legal machinery behind the "present absentees": keeper or owner of the land left behind.'],
   ['deep-essay-landlaw', 'deep-arg-oslo', 'Oslo\'s three areas and one register: land in the interim agreements.'],
+  ['deep-hub-exile', 'deep-essay-revolt1936', 'The strike, the Peel partition plan and the second revolt: whose revolt was it, the peasants\' or the notables\'?'],
+  ['deep-p135', 'deep-essay-revolt1936', 'From land and debt under the Mandate to the revolt that grew out of them.'],
+  ['deep-essay-revolt1936', 'deep-essay-hamas', 'al-Qassam\'s name, taken up by the fedayeen and later by Hamas\'s brigades.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
