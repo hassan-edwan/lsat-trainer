@@ -167,6 +167,7 @@ export const NODES = {
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
+  'deep-mind-conversion': ['reason', 3, 'Conversion and leaving a faith'],
   'deep-logic-bayes': ['reason', 3, 'Bayes and the weighing of evidence'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
@@ -694,5 +695,7 @@ export const LINKS = [
   ['deep-pre-arabia', 'deep-pre-yemen', 'The south of the peninsula: imams, coffee and Aden.'],
   ['deep-sci-causation', 'deep-sci-causal', 'From the philosophers\' problem of induction to the statistician\'s problem of confounding.'],
   ['deep-arg-rentier', 'deep-sci-causal', 'Oil and autocracy: a correlation, and what it would take to show a cause.'],
+  ['deep-mind-motivated', 'deep-mind-conversion', 'From the will to believe to The Varieties: how a whole worldview changes.'],
+  ['deep-essay-ghazali', 'deep-mind-conversion', 'The Munqidh read as a conversion, in William James\'s terms.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
