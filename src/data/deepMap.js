@@ -214,6 +214,7 @@ export const NODES = {
   'deep-th-nasser': ['arabideas', 3, 'Nasser'],
   'deep-th-rida': ['arabideas', 3, 'Rashid Rida'],
   'deep-essay-salafism': ['arabideas', 2, 'Modern Salafism'],
+  'deep-essay-jihadism': ['arabideas', 4, 'The jihadist argument and its recantations'],
   'deep-ldr-qadhafi': ['states', 3, 'Muammar al-Qadhafi'],
   'deep-arg-philrev': ['arabideas', 4, 'Nasser: The Philosophy of the Revolution'],
   'deep-arg-talim': ['arabideas', 4, 'al-Banna: Message of the Teachings'],
@@ -684,5 +685,7 @@ export const LINKS = [
   ['deep-mind-biases', 'deep-logic-bayes', 'The arithmetic of base rates: Bayes\'s theorem, the prosecutor\'s fallacy and a British murder trial.'],
   ['deep-logic-syllogism', 'deep-logic-bayes', 'From certain inference to probable: weighing evidence.'],
   ['deep-sci-isnad', 'deep-logic-bayes', 'Hume against Price on the probability of miracles.'],
+  ['deep-arg-milestones', 'deep-essay-jihadism', 'After Qutb: Faraj\'s "neglected duty", Azzam, al-Zawahiri and al-Suri read as arguments, and the Egyptian recantations.'],
+  ['deep-essay-salafism', 'deep-essay-jihadism', 'The jihadist current and the groups that renounced it.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
