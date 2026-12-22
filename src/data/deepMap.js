@@ -156,6 +156,7 @@ export const NODES = {
   'deep-sci-history': ['tradition', 3, 'How historians weigh evidence'],
   'deep-sci-isnad': ['tradition', 4, 'The isnad and testimony'],
   'deep-sci-causal': ['tradition', 4, 'Correlation and cause'],
+  'deep-sci-paradigms': ['tradition', 4, 'Popper, Kuhn and their Arab readers'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
@@ -712,5 +713,7 @@ export const LINKS = [
   ['deep-db-copts', 'deep-db-arabjews', 'Another minority\'s story: the Jews of Egypt, Iraq, Yemen and the Maghrib, and the argument over why they left.'],
   ['deep-logic-syllogism', 'deep-logic-conditional', 'From all/some to if/then: the Stoics, Ibn Sina and the LSAT conditional.'],
   ['deep-logic-conditional', 'deep-logic-bayes', 'From certain inference to probable, and the danger of turning a conditional around.'],
+  ['deep-sci-causation', 'deep-sci-paradigms', 'Popper\'s answer to induction, Kuhn\'s paradigms, Lakatos and Feyerabend, and how Arabic translated them.'],
+  ['deep-ph-soroush', 'deep-sci-paradigms', 'The philosophers of science Soroush drew on.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
