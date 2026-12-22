@@ -1,3 +1,5 @@
+/** Greek and other left-to-right scripts render left to right; Arabic, Persian and Urdu right to left. */
+export const dirOf = (lang) => (['grc', 'el', 'zh', 'sa', 'pi', 'en'].includes(lang) ? 'ltr' : 'rtl');
 import { arabicRuns } from '../lib/deepText.js';
 
 // Renders text with any Arabic runs isolated, right-to-left, in the Arabic face.
@@ -15,7 +17,7 @@ export function VerseBlock({ lines, lang = 'ar' }) {
       {lines.map((l, i) => (
         <div className="ar-line" key={i}>
           {l.ar.length > 0 && (
-            <div className="ar-bayt" lang={lang} dir="rtl">
+            <div className="ar-bayt" lang={lang} dir={dirOf(lang)}>
               {l.ar.map((h, j) => <span className="ar-hemi" key={j}>{h}</span>)}
             </div>
           )}
@@ -35,9 +37,9 @@ export function WordsBlock({ words, lang = 'ar' }) {
       {words.map((w, i) => (
         <div className="ar-word" role="listitem" key={i}>
           <div className="ar-word-head">
-            <span className="ar-word-ar" lang={lang} dir="rtl">{w.ar}</span>
+            <span className="ar-word-ar" lang={lang} dir={dirOf(lang)}>{w.ar}</span>
             {w.tr && <span className="ar-word-tr">{w.tr}</span>}
-            {w.root && <span className="ar-word-root" title="Root letters"><span className="ar-root-label">root</span> <bdi lang={lang} dir="rtl">{w.root}</bdi></span>}
+            {w.root && <span className="ar-word-root" title="Root letters"><span className="ar-root-label">root</span> <bdi lang={lang} dir={dirOf(lang)}>{w.root}</bdi></span>}
           </div>
           {w.meaning && <div className="ar-word-meaning"><WithArabic text={w.meaning} /></div>}
           {w.note && <div className="ar-word-note"><WithArabic text={w.note} /></div>}

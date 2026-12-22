@@ -3,9 +3,9 @@ import { useStore } from '../store.jsx';
 import { deepReadings } from '../lib/deep.js';
 import { collectWords, groupByRoot, matches, reviewQueue, schedule, stage } from '../lib/wordbank.js';
 import { PageHeader } from '../components/Layout.jsx';
-import { WithArabic } from '../components/ArabicText.jsx';
+import { WithArabic, dirOf } from '../components/ArabicText.jsx';
 
-const LANGS = { ar: 'Arabic', fa: 'Persian', ur: 'Urdu', pa: 'Punjabi' };
+const LANGS = { ar: 'Arabic', fa: 'Persian', ur: 'Urdu', pa: 'Punjabi', grc: 'Greek' };
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
 
 /** Every word the deep readings study, by root, with spaced-repetition review. */
@@ -82,7 +82,7 @@ function Browse({ lang, entries, q, setQ, review }) {
         {groups.map((g) => (
           <section key={g.rootKey || '_'} className="wb-root card">
             <h2 className="wb-root-head">
-              {g.rootKey ? <><span className="ar-root-label">root</span> <bdi lang={lang} dir="rtl">{g.root}</bdi></> : <span className="muted">No root given</span>}
+              {g.rootKey ? <><span className="ar-root-label">root</span> <bdi lang={lang} dir={dirOf(lang)}>{g.root}</bdi></> : <span className="muted">No root given</span>}
               {g.entries.length > 1 && <span className="small-text muted"> · {g.entries.length} words</span>}
             </h2>
             {g.entries.map((e) => <Entry key={e.key} e={e} lang={lang} st={stage(review[e.key])} />)}
@@ -97,7 +97,7 @@ function Entry({ e, lang, st, bare }) {
   return (
     <div className={`wb-entry${bare ? ' bare' : ''}`}>
       {!bare && <div className="ar-word-head">
-        <span className="ar-word-ar" lang={lang} dir="rtl">{e.ar}</span>
+        <span className="ar-word-ar" lang={lang} dir={dirOf(lang)}>{e.ar}</span>
         {e.tr && <span className="ar-word-tr">{e.tr}</span>}
         {st && <span className={`wb-stage wb-${st}`}>{st}</span>}
       </div>}
@@ -142,8 +142,8 @@ function Review({ lang, due, fresh, grade }) {
     <section className="card wb-card">
       <div className="small-text muted">{i + 1} of {all.length}{i < due.length ? ' · due' : ' · new'}</div>
       <div className="wb-front">
-        <span className="wb-big" lang={lang} dir="rtl">{e.ar}</span>
-        {e.root && <div className="small-text muted"><span className="ar-root-label">root</span> <bdi lang={lang} dir="rtl">{e.root}</bdi></div>}
+        <span className="wb-big" lang={lang} dir={dirOf(lang)}>{e.ar}</span>
+        {e.root && <div className="small-text muted"><span className="ar-root-label">root</span> <bdi lang={lang} dir={dirOf(lang)}>{e.root}</bdi></div>}
       </div>
       {shown ? (
         <>

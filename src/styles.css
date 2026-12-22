@@ -1354,3 +1354,8 @@ details.fold-inline[open] > summary { margin-bottom: 0.5rem; }
 .db-readings ul { margin: .3rem 0 0; padding-left: 1.1rem; }
 @media (max-width: 640px) { .wb-roots { grid-template-columns: 1fr; } .wb-big { font-size: 2.2rem; } }
 .wb-entry.bare { border-top: 1px solid var(--border); padding-top: .8rem; }
+
+/* Greek (and other left-to-right originals) in verse and word blocks */
+.lang-grc .ar-bayt, .lang-grc .ar-word-ar, .ar.lang-grc { font-family: 'Gentium Plus', 'GFS Didot', 'Noto Serif', Georgia, serif; }
+.lang-grc .ar-bayt { font-size: 1.2rem; line-height: 1.7; }
+.lang-grc .ar-word-ar, .wb-big[lang="grc"] { font-size: 1.3rem; }
