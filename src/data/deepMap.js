@@ -16,6 +16,7 @@ export const TRACKS = [
   { id: 'tradition', title: 'The Islamic intellectual tradition', blurb: 'Philosophy, theology, Sufism and law: what can be known, what the self is, and how reason meets revelation.', color: '#5a8f5c' },
   { id: 'colonial', title: 'Colonialism and its critics', blurb: 'How colonial rule shaped knowledge and the self, and the thinkers who answered it.', color: '#b08a2e' },
   { id: 'southasia', title: 'South Asia: empire, partition, nations', blurb: 'From the Raj to Partition and after: the nationalists, the Muslim League, and the arguments over 1947.', color: '#c45a7a' },
+  { id: 'law', title: 'Law: what it is and what makes it binding', blurb: 'Command or conscience, rule or principle, code or jurist: what law is, why it binds, and how Islamic law answers the same questions.', color: '#7d5a44' },
   { id: 'poetry', title: 'Poetry and literature of the Islamic world', blurb: 'From the desert ode to free verse and the modern novel.', color: '#8a6db8' },
 ];
 
@@ -113,6 +114,7 @@ export const NODES = {
   'deep-arg-fusus': ['tradition', 4, 'Ibn Arabi: the Bezel of Adam'],
   'deep-arg-siyasa': ['tradition', 4, 'Ibn Taymiyya: Governance by God\'s Law'],
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
+  'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
@@ -533,5 +535,7 @@ export const LINKS = [
   ['deep-hub-states', 'deep-country-tunisia', 'From the 1857 Pledge of Security to the constitutions of 2014 and 2022: Tunisia\'s long argument over rules.'],
   ['deep-hub-self', 'deep-lang-zhuangzi', 'Zhuangzi\'s fish trap, the Sufis\' silence and Whorf: does language shape what we can see, or should we forget the words once we have the meaning?'],
   ['deep-lang-zhuangzi', 'deep-essay-sufilove', 'Al-Niffari\'s "the wider the vision, the narrower the expression" and the Sufi language of love.'],
+  ['deep-arg-risala', 'deep-law-shaybani', 'Al-Shafi\'i\'s Hanafi teacher and rival, on the law of war and peace.'],
+  ['deep-arg-siyasa', 'deep-law-shaybani', 'The classical law of war Ibn Taymiyya inherited: non-combatants, safe-conduct and the abodes.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
