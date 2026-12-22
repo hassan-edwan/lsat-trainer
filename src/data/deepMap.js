@@ -147,6 +147,7 @@ export const NODES = {
   'deep-th-banna': ['arabideas', 3, 'Hasan al-Banna'],
   'deep-th-qutb': ['arabideas', 3, 'Sayyid Qutb'],
   'deep-th-nasser': ['arabideas', 3, 'Nasser'],
+  'deep-ldr-qadhafi': ['states', 3, 'Muammar al-Qadhafi'],
   'deep-arg-philrev': ['arabideas', 4, 'Nasser: The Philosophy of the Revolution'],
   'deep-arg-talim': ['arabideas', 4, 'al-Banna: Message of the Teachings'],
   'deep-arg-socialjustice': ['arabideas', 4, 'Qutb: Social Justice in Islam'],
@@ -493,5 +494,7 @@ export const LINKS = [
   ['deep-sa-allahabad', 'deep-sa-jinnah', 'Did Allahabad conceive Pakistan? From a federal "Muslim India within India" to the 1937 letters and Lahore 1940.'],
   ['deep-country-iraq', 'deep-ldr-saddam', 'The man behind the state: the 1979 purge, the cult, the wars, the trial and the last letter, in Arabic.'],
   ['deep-th-aflaq', 'deep-ldr-saddam', 'The Ba\'th\'s "eternal message" in the hands of the party\'s most ruthless organiser.'],
+  ['deep-hub-states', 'deep-ldr-qadhafi', 'The "state of the masses": a ruler who said he held no office, the Green Book and the committees.'],
+  ['deep-th-nasser', 'deep-ldr-qadhafi', 'Nasser\'s self-declared heir: the young officer who took Libya in 1969 in his name.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
