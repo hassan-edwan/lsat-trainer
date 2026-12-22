@@ -181,6 +181,7 @@ export const NODES = {
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
   'deep-mind-conversion': ['reason', 3, 'Conversion and leaving a faith'],
+  'deep-mind-replication': ['reason', 3, 'The replication crisis'],
   'deep-logic-bayes': ['reason', 3, 'Bayes and the weighing of evidence'],
   'deep-logic-conditional': ['reason', 3, 'The logic of "if"'],
   'deep-logic-frege': ['reason', 3, 'Frege and Russell\'s paradox'],
@@ -747,5 +748,7 @@ export const LINKS = [
   ['deep-db-arabjews', 'deep-wt-maimonides', 'Before the modern story: the medieval Jewish philosophers who wrote in Arabic.'],
   ['deep-tr-kalam', 'deep-law-nature', 'Can reason know good and evil? The same question asked by jurists: Aquinas, Hart, Fuller and the Ash\'aris.'],
   ['deep-god-morality', 'deep-law-nature', 'From morality without God to law without morality.'],
+  ['deep-mind-biases', 'deep-mind-replication', 'Which findings held: Bem\'s precognition paper, p-values, forking paths and the replication crisis.'],
+  ['deep-logic-bayes', 'deep-mind-replication', 'Priors and p-values: why many significant results are false.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
