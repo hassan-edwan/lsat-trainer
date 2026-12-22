@@ -153,6 +153,7 @@ export const NODES = {
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
   'deep-th-mernissi': ['tradition', 3, 'Fatima Mernissi'],
+  'deep-th-saadawi': ['tradition', 3, 'Nawal El Saadawi'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -731,5 +732,7 @@ export const LINKS = [
   ['deep-hub-states', 'deep-country-libya', 'From the Sanusi lodges and the Italian conquest to the kingdom, oil, 2011 and the divided state.'],
   ['deep-pre-maghrib', 'deep-country-libya', 'From Ottoman Tripoli to the Italian Fourth Shore and the 1951 kingdom.'],
   ['deep-country-libya', 'deep-ldr-qadhafi', 'The country before and after the colonel.'],
+  ['deep-tr-gender', 'deep-th-saadawi', 'A doctor\'s case against the state and the clergy: the body, the prison and the quarrels over Nawal El Saadawi.'],
+  ['deep-country-egypt', 'deep-th-saadawi', 'The 1972 dismissal, the 1981 arrests and the writer who came out of prison.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
