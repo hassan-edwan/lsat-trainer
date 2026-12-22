@@ -198,6 +198,7 @@ export const NODES = {
   'deep-cv-daodejing': ['civs', 3, 'The Daodejing'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
+  'deep-mind-moral': ['reason', 3, 'Moral intuition and reasoning'],
   'deep-mind-conversion': ['reason', 3, 'Conversion and leaving a faith'],
   'deep-mind-replication': ['reason', 3, 'The replication crisis'],
   'deep-logic-bayes': ['reason', 3, 'Bayes and the weighing of evidence'],
@@ -813,5 +814,8 @@ export const LINKS = [
   ['deep-country-uae', 'deep-pe-kafala', 'Citizens and migrants: the sponsor, the visa and the reforms to 2026.'],
   ['deep-law-austin', 'deep-law-hart', 'Beyond the gunman: Hart\'s rules, the rule of recognition, open texture, and Dworkin\'s poisoned will.'],
   ['deep-law-nature', 'deep-law-hart', 'The Hart-Fuller debate in full, and Riggs v Palmer.'],
+  ['deep-mind-motivated', 'deep-mind-moral', 'The emotional dog and its rational tail: Haidt, Greene\'s trolleys, and whether moral reasoning changes minds.'],
+  ['deep-god-morality', 'deep-mind-moral', 'What the psychology of moral judgement adds to the argument.'],
+  ['deep-mind-moral', 'deep-mind-conversion', 'How whole worldviews change.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
