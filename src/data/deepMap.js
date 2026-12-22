@@ -69,7 +69,7 @@ export const NODES = {
   'deep-country-uae': ['states', 2, 'The United Arab Emirates'],
   'deep-country-libya': ['states', 2, 'Libya'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
-  'deep-pre-hub': ['states', 2, 'Before the borders, 1516-1918'],  // not yet written
+  'deep-pre-hub': ['states', 2, 'Before the borders, 1516-1918'],
   'deep-pre-egypt': ['states', 2, 'Egypt before the British'],
   'deep-pre-nile': ['states', 2, 'The Nile valley before 1899'],
   'deep-pre-sham': ['states', 2, 'Ottoman Bilad al-Sham'],
