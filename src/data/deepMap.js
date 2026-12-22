@@ -35,6 +35,7 @@ export const NODES = {
   'deep-country-egypt': ['states', 2, 'Egypt'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
+  'deep-ldr-saddam': ['states', 3, 'Saddam Hussein'],
   'deep-country-saudi': ['states', 2, 'Saudi Arabia'],
   'deep-th-abdulwahhab': ['states', 3, 'Ibn \'Abd al-Wahhab'],
   'deep-th-odah': ['states', 3, 'Salman al-Odah'],
@@ -490,5 +491,7 @@ export const LINKS = [
   ['deep-sa-deoband', 'deep-sa-thirdway', 'Madani and the Jam\'iyyat \'Ulama-i Hind: the Deobandis who opposed Partition.'],
   ['deep-essay-iqbal', 'deep-sa-allahabad', 'The philosopher of the self as a politician: the 1930 address read closely, and the "collective ego" of a people.'],
   ['deep-sa-allahabad', 'deep-sa-jinnah', 'Did Allahabad conceive Pakistan? From a federal "Muslim India within India" to the 1937 letters and Lahore 1940.'],
+  ['deep-country-iraq', 'deep-ldr-saddam', 'The man behind the state: the 1979 purge, the cult, the wars, the trial and the last letter, in Arabic.'],
+  ['deep-th-aflaq', 'deep-ldr-saddam', 'The Ba\'th\'s "eternal message" in the hands of the party\'s most ruthless organiser.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
