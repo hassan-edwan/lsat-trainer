@@ -77,6 +77,7 @@ export const NODES = {
   'deep-ph-heidegger': ['tradition', 3, 'Heidegger'],
   'deep-ph-sartre': ['tradition', 3, 'Sartre'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
+  'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -422,5 +423,8 @@ export const LINKS = [
   ['deep-hub-self', 'deep-ph-sartre', 'Sartre on freedom, bad faith and commitment, and how Cairo and Beirut took up iltizam until 1967.'],
   ['deep-ph-heidegger', 'deep-ph-sartre', 'From being and time to being and nothingness: the Frenchman who made Heidegger a humanism, and was rebuked for it.'],
   ['deep-ph-sartre', 'deep-essay-1967', 'Sartre\'s stance in June 1967 broke his Arab readership: "his aura crumbled".'],
+  ['deep-hub-self', 'deep-th-sadra', 'Existence before essence, the world in constant substantial motion, and a soul bodily in origin and spiritual in survival.'],
+  ['deep-arg-floatingman', 'deep-th-sadra', 'Sadra reworks Ibn Sina\'s soul: not a fixed substance but a self that becomes.'],
+  ['deep-th-sadra', 'deep-ph-soroush', 'The Asfar in Soroush\'s suitcase, and the Sadrian realists of Qom he argued against.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
