@@ -115,6 +115,7 @@ export const NODES = {
   'deep-lang-distrib': ['tradition', 3, 'From Firth to language models'],
   'deep-lang-farabi': ['tradition', 3, 'Grammar against logic: al-Farabi'],
   'deep-lang-sibawayh': ['tradition', 3, 'Sibawayh and the grammarians'],
+  'deep-lang-modern': ['tradition', 3, 'Tammam Hassan and the root'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
   'deep-db-slavery': ['tradition', 2, 'Slavery and race'],
@@ -823,5 +824,6 @@ export const LINKS = [
   ['deep-cv-atman', 'deep-cv-nagarjuna', 'From not-self to emptiness: Nagarjuna\'s middle way.'],
   ['deep-logic-frege', 'deep-logic-liar', 'The other self-referential paradox: the Liar, from al-Taftazani\'s "deaf root" to Tarski and Kripke.'],
   ['deep-hub-states', 'deep-db-amazighkurd', 'Arabism and its others: the Amazigh and Kurdish questions.'],
+  ['deep-lang-sibawayh', 'deep-lang-modern', 'Modern Arab linguistics: Tammam Hassan\'s clues in place of governors, and computing the Arabic root.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
