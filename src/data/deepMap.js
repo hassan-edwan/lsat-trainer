@@ -100,6 +100,7 @@ export const NODES = {
   'deep-wt-biruni': ['tradition', 3, 'al-Biruni and India'],
   'deep-wt-christarabic': ['tradition', 3, 'Christian theology in Arabic'],
   'deep-pm-taha': ['tradition', 3, 'Taha Abd al-Rahman'],
+  'deep-pm-postsecular': ['tradition', 4, 'Habermas and Asad on the secular'],
   'deep-pm-elmessiri': ['tradition', 3, 'Abdelwahab Elmessiri'],
   'deep-lang-zhuangzi': ['tradition', 3, 'Forgetting the words'],
   'deep-lang-jurjani': ['tradition', 4, 'al-Jurjani: meaning in the arrangement'],
@@ -700,5 +701,7 @@ export const LINKS = [
   ['deep-essay-ghazali', 'deep-mind-conversion', 'The Munqidh read as a conversion, in William James\'s terms.'],
   ['deep-lang-zhuangzi', 'deep-cv-mencius', 'Zhuangzi\'s Confucian rivals: is human nature good, or is goodness made?'],
   ['deep-cv-antigone', 'deep-cv-mencius', 'Family against state again: Confucius\'s upright son and Xunzi\'s filial disobedience.'],
+  ['deep-pm-taha', 'deep-pm-postsecular', 'Habermas\'s translation proviso against Talal Asad\'s genealogy of the secular, with Taha read beside Asad.'],
+  ['deep-pm-elmessiri', 'deep-pm-postsecular', 'The secular as a historical formation: Asad, Habermas and their Arab readers.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
