@@ -17,6 +17,7 @@ export const TRACKS = [
   { id: 'colonial', title: 'Colonialism and its critics', blurb: 'How colonial rule shaped knowledge and the self, and the thinkers who answered it.', color: '#b08a2e' },
   { id: 'southasia', title: 'South Asia: empire, partition, nations', blurb: 'From the Raj to Partition and after: the nationalists, the Muslim League, and the arguments over 1947.', color: '#c45a7a' },
   { id: 'law', title: 'Law: what it is and what makes it binding', blurb: 'Command or conscience, rule or principle, code or jurist: what law is, why it binds, and how Islamic law answers the same questions.', color: '#7d5a44' },
+  { id: 'iran', title: 'Iran: empire, revolution and Persian letters', blurb: 'Shahs, clerics and constitutions from the Safavids to 2026, and the Persian poets every Iranian still quotes.', color: '#a63d40' },
   { id: 'poetry', title: 'Poetry and literature of the Islamic world', blurb: 'From the desert ode to free verse and the modern novel.', color: '#8a6db8' },
 ];
 
@@ -100,6 +101,7 @@ export const NODES = {
   'deep-ph-sartre': ['tradition', 3, 'Sartre'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
+  'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
@@ -537,5 +539,6 @@ export const LINKS = [
   ['deep-lang-zhuangzi', 'deep-essay-sufilove', 'Al-Niffari\'s "the wider the vision, the narrower the expression" and the Sufi language of love.'],
   ['deep-arg-risala', 'deep-law-shaybani', 'Al-Shafi\'i\'s Hanafi teacher and rival, on the law of war and peace.'],
   ['deep-arg-siyasa', 'deep-law-shaybani', 'The classical law of war Ibn Taymiyya inherited: non-combatants, safe-conduct and the abodes.'],
+  ['deep-th-sadra', 'deep-ir-safavid', 'The state behind the School of Isfahan: how the Safavid shahs made Iran Shi\'i, 1501-1722.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
