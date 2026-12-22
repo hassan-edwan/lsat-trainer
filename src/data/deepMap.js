@@ -163,7 +163,7 @@ export const NODES = {
   'deep-tr-quran': ['modern', 2, 'Reading the Qur\'an in history'],
   'deep-tr-gender': ['modern', 2, 'Women, gender and the tradition'],
   'deep-mod-hub': ['modern', 1, 'Modern Muslim thought'],
-  'deep-ph-hub': ['modern', 2, 'Europe\'s philosophers and their Muslim readers'],  // not yet written
+  'deep-ph-hub': ['modern', 2, 'Europe\'s philosophers and their Muslim readers'],
   'deep-pm-hub': ['modern', 2, 'Postmodernism and after'],
   'deep-th-tahtawi': ['modern', 3, 'al-Tahtawi'],
   'deep-essay-reform': ['modern', 3, 'Muhammad Abduh'],
