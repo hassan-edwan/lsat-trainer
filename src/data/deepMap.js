@@ -152,6 +152,7 @@ export const NODES = {
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
+  'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
@@ -641,5 +642,7 @@ export const LINKS = [
   ['deep-country-lebanon', 'deep-ldr-hizbullah', 'The Party of God from 1982 to 2024: resistance, Iranian ally, Lebanese party or sectarian militia?'],
   ['deep-arg-wilaya', 'deep-ldr-hizbullah', 'The guardianship of the jurist across a border, in Beirut.'],
   ['deep-ph-nietzsche', 'deep-ph-foucault', 'Genealogy continued: power, knowledge and the self, and Foucault\'s Arab and Muslim readers.'],
+  ['deep-cv-antigone', 'deep-cv-plato', 'Another defiance of the city for a higher command: Socrates on trial, and the city of the Republic.'],
+  ['deep-cv-plato', 'deep-cv-melian', 'Thrasymachus\' "advantage of the stronger" and Athens at Melos.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
