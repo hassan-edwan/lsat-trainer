@@ -251,6 +251,7 @@ export const NODES = {
   'deep-poem-khansa': ['poetry', 3, 'al-Khansa\''],
   'deep-poem-mutanabbi': ['poetry', 3, 'al-Mutanabbi'],
   'deep-poem-maarri': ['poetry', 3, 'al-Ma\'arri\'s Luzumiyyat'],
+  'deep-poem-ibnrumi': ['poetry', 3, "Ibn al-Rumi's elegies"],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -724,5 +725,7 @@ export const LINKS = [
   ['deep-country-egypt', 'deep-db-pharaonism', 'Mukhtar\'s statue, Salama Musa and Taha Husayn\'s Future of Culture in Egypt.'],
   ['deep-ir-attar', 'deep-ir-hafez', 'The ghazal at its height: Hafez\'s wine, tavern and beloved, read as mystical, worldly or both.'],
   ['deep-ir-khayyam', 'deep-ir-hafez', 'Another Persian poet of wine whom the West read one way and Iran another.'],
+  ['deep-poem-khansa', 'deep-poem-ibnrumi', "Elegy after al-Khansa's: Ibn al-Rumi mourns a sacked city and a dead son."],
+  ['deep-poem-ibnrumi', 'deep-arg-rundi', 'An earlier elegy for a fallen city: Basra, sacked by the Zanj in 871.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
