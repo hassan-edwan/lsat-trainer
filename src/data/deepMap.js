@@ -83,6 +83,7 @@ export const NODES = {
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
+  'deep-th-mernissi': ['tradition', 3, 'Fatima Mernissi'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -446,5 +447,7 @@ export const LINKS = [
   ['deep-tr-gender', 'deep-th-wadud', 'The Qur\'an read from a woman\'s perspective: one soul, a degree, a guardian, and the verse she said no to.'],
   ['deep-th-ashari', 'deep-th-juwayni', 'The school\'s great systematiser: proofs, power without effect, the untying of knots, and a world without an imam.'],
   ['deep-th-juwayni', 'deep-essay-ghazali', 'The teacher in the student: how much al-Ghazali owed Imam al-Haramayn.'],
+  ['deep-tr-gender', 'deep-th-mernissi', 'The isnad turned on its makers: Mernissi on Abu Bakra and Abu Hurayra, set beside \'A\'isha\'s own corrections in Arabic.'],
+  ['deep-th-mernissi', 'deep-th-wadud', 'From the hadith to the Qur\'an: two feminist readers, two methods.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
