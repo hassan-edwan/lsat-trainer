@@ -65,6 +65,7 @@ export const NODES = {
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
+  'deep-tr-usul': ['tradition', 2, 'How the law can be known'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
@@ -449,5 +450,8 @@ export const LINKS = [
   ['deep-th-juwayni', 'deep-essay-ghazali', 'The teacher in the student: how much al-Ghazali owed Imam al-Haramayn.'],
   ['deep-tr-gender', 'deep-th-mernissi', 'The isnad turned on its makers: Mernissi on Abu Bakra and Abu Hurayra, set beside \'A\'isha\'s own corrections in Arabic.'],
   ['deep-th-mernissi', 'deep-th-wadud', 'From the hadith to the Qur\'an: two feminist readers, two methods.'],
+  ['deep-hub-self', 'deep-tr-usul', 'Legal theory as a theory of knowledge: certainty and probability, from the Risala to the purposes of the law.'],
+  ['deep-tr-usul', 'deep-arg-risala', 'The founding text, read closely in Arabic: al-Shafi\'i\'s Risala.'],
+  ['deep-tr-usul', 'deep-th-juwayni', 'The Burhan: how kalam\'s theory of knowledge entered legal theory.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
