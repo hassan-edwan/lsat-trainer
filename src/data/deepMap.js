@@ -97,6 +97,7 @@ export const NODES = {
   'deep-pe-khaldun': ['states', 4, 'Ibn Khaldun and Adam Smith'],
 
   // Arab debates: identity, minorities, memory
+  'deep-db-hub': ['debates', 1, 'Arab debates'],
   'deep-db-pharaonism': ['debates', 2, 'Pharaonism and Phoenicianism'],
   'deep-db-language': ['debates', 2, 'The fight over Arabic'],
   'deep-db-shuubiyya': ['debates', 2, 'The Shu\'ubiyya'],
@@ -331,6 +332,16 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-db-hub', 'deep-db-pharaonism', 'The first rival to Arabism: was Egypt\'s Pharaonic nation a European costume or something made at home?'],
+  ['deep-db-hub', 'deep-db-language', 'The belonging question taken down to the alphabet: if a nation is its language, which language, written how?'],
+  ['deep-db-hub', 'deep-db-shuubiyya', 'Where the Qur\'anic "peoples" became a party name, later used as an accusation against nearly every other movement.'],
+  ['deep-db-hub', 'deep-db-copts', 'The oldest and most detailed case of minority or citizen, from the dhimma to Shenouda.'],
+  ['deep-db-hub', 'deep-db-arabjews', 'A belonging question settled by departure, still argued as pushed or pulled, Arab Jews or not.'],
+  ['deep-db-hub', 'deep-db-amazighkurd', 'The clearest test of whether an Arabism defined by language can include citizens who speak another.'],
+  ['deep-db-hub', 'deep-db-sectarian', 'A line inside Islam both very old and constantly remade: ancient hatreds or modern making?'],
+  ['deep-db-hub', 'deep-db-slavery', 'Belonging in its hardest form, and whether colour shaped it when the law said it should not.'],
+  ['deep-db-hub', 'deep-db-secularism', 'The most direct modern confrontation over religion and the state: Foda, Zakariyya and their opponents.'],
+  ['deep-db-hub', 'deep-db-decline', 'How the past is told: what counts as science, when anything declined, and who wrote the story.'],
   ['deep-mod-hub', 'deep-db-nahdaorigins', 'The field\'s door: every later reading inherits one of the two stories of where the Nahda came from.'],
   ['deep-mod-hub', 'deep-tr-quran', 'The method quarrel at its most exact: historical reading and its critics, tested verse by verse.'],
   ['deep-mod-hub', 'deep-tr-gender', 'Who has the standing to read the Qur\'an and hadith: the question every argument over ijtihad meets on women.'],
