@@ -65,6 +65,7 @@ export const NODES = {
   'deep-country-morocco': ['states', 2, 'Morocco'],
   'deep-country-tunisia': ['states', 2, 'Tunisia'],
   'deep-country-uae': ['states', 2, 'The United Arab Emirates'],
+  'deep-country-libya': ['states', 2, 'Libya'],
   'deep-arg-lebwar': ['states', 3, 'The Lebanese civil war'],
   'deep-arg-taif': ['states', 3, 'The Ta\'if Agreement'],
   'deep-ldr-hizbullah': ['states', 3, 'Hizbullah'],
@@ -727,5 +728,8 @@ export const LINKS = [
   ['deep-ir-khayyam', 'deep-ir-hafez', 'Another Persian poet of wine whom the West read one way and Iran another.'],
   ['deep-poem-khansa', 'deep-poem-ibnrumi', "Elegy after al-Khansa's: Ibn al-Rumi mourns a sacked city and a dead son."],
   ['deep-poem-ibnrumi', 'deep-arg-rundi', 'An earlier elegy for a fallen city: Basra, sacked by the Zanj in 871.'],
+  ['deep-hub-states', 'deep-country-libya', 'From the Sanusi lodges and the Italian conquest to the kingdom, oil, 2011 and the divided state.'],
+  ['deep-pre-maghrib', 'deep-country-libya', 'From Ottoman Tripoli to the Italian Fourth Shore and the 1951 kingdom.'],
+  ['deep-country-libya', 'deep-ldr-qadhafi', 'The country before and after the colonel.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
