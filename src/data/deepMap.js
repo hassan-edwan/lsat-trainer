@@ -82,6 +82,7 @@ export const NODES = {
   'deep-wt-biruni': ['tradition', 3, 'al-Biruni and India'],
   'deep-pm-taha': ['tradition', 3, 'Taha Abd al-Rahman'],
   'deep-lang-zhuangzi': ['tradition', 3, 'Forgetting the words'],
+  'deep-lang-jurjani': ['tradition', 4, 'al-Jurjani: meaning in the arrangement'],
   'deep-lang-farabi': ['tradition', 3, 'Grammar against logic: al-Farabi'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
@@ -566,5 +567,6 @@ export const LINKS = [
   ['deep-ir-safavid', 'deep-ir-revolution', 'From the shahs who made Iran Shi\'i to the clerics who overthrew the last shah, 1979 to 2026.'],
   ['deep-arg-wilaya', 'deep-ir-revolution', 'The doctrine in power: what the Islamic Republic became.'],
   ['deep-arg-tahafut', 'deep-sci-causation', 'Fire, cotton and the problem of induction: did al-Ghazali anticipate Hume?'],
+  ['deep-lang-zhuangzi', 'deep-lang-jurjani', 'The full answer to "meanings lie in the road": meaning lives in how words are arranged.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
