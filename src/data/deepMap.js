@@ -158,6 +158,7 @@ export const NODES = {
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-ph-arkoun': ['tradition', 3, 'Mohammed Arkoun'],
+  'deep-pm-derrida': ['tradition', 3, 'Derrida and his Arab readers'],
   'deep-th-mmtaha': ['tradition', 3, 'Mahmud Muhammad Taha'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
@@ -798,5 +799,7 @@ export const LINKS = [
   ['deep-lang-sibawayh', 'deep-db-language', 'The grammarians\' Arabic, and the modern quarrel over who speaks it.'],
   ['deep-ir-safavid', 'deep-ir-constitution', 'Merchants, clerics and poets force a parliament on the Qajar shah, 1905-11.'],
   ['deep-ir-constitution', 'deep-ir-pahlavi', 'The constitution that survived and decided nothing.'],
+  ['deep-ph-heidegger', 'deep-pm-derrida', 'From Destruktion to deconstruction: Derrida, an Algerian-born Jew writing in French, and his Arab readers.'],
+  ['deep-pm-derrida', 'deep-ph-arkoun', 'Deconstruction turned on Islamic reason.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
