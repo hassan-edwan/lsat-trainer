@@ -50,6 +50,7 @@ export const NODES = {
   'deep-essay-exile': ['palestine', 2, 'Memory and homeland'],
   'deep-essay-plo': ['palestine', 2, 'The PLO and the state'],
   'deep-essay-kanafani': ['palestine', 3, 'Kanafani'],
+  'deep-essay-citizens48': ['palestine', 3, 'Palestinian citizens of Israel'],
   'deep-essay-darwish': ['palestine', 3, 'Darwish'],
   'deep-essay-barghouti': ['palestine', 3, 'Barghouti'],
   'deep-essay-khoury': ['palestine', 3, 'Elias Khoury'],
@@ -457,5 +458,7 @@ export const LINKS = [
   ['deep-hub-self', 'deep-tr-quran', 'What the Qur\'an came down about: occasions of revelation, abrogation, Fazlur Rahman\'s double movement, and its critics.'],
   ['deep-tr-quran', 'deep-th-abuzayd', 'The text as cultural product: the boldest historical reading, and the trial that followed.'],
   ['deep-tr-quran', 'deep-th-wadud', 'The whole Qur\'an read from a woman\'s perspective: the double movement applied, and refused.'],
+  ['deep-hub-exile', 'deep-essay-citizens48', 'The ones who stayed: from military rule and Land Day to the Nation-State Law, and what kind of state Israel is.'],
+  ['deep-essay-citizens48', 'deep-arg-pessoptimist', 'Military rule as satire: Habiby\'s Saeed the Pessoptimist, a citizen who stayed.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
