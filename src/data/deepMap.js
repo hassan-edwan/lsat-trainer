@@ -38,6 +38,7 @@ export const NODES = {
   // Arab states
   'deep-hub-states': ['states', 1, 'The Arab state'],
   'deep-country-egypt': ['states', 2, 'Egypt'],
+  'deep-pre-egypt': ['states', 2, 'Egypt before the British'],
   'deep-db-copts': ['states', 3, 'The Copts'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
@@ -605,5 +606,7 @@ export const LINKS = [
   ['deep-p159', 'deep-sci-history', 'Ibn Khaldun\'s test of reports, and the modern quarrel between archives and oral history.'],
   ['deep-essay-revolt1936', 'deep-sci-history', 'The archive against the villagers\' memory: how historians weigh evidence.'],
   ['deep-pm-taha', 'deep-pm-elmessiri', 'The other great Arab critic of modernity: partial against comprehensive secularism, and the Encyclopedia of Zionism.'],
+  ['deep-hub-states', 'deep-pre-egypt', 'Before the borders: Egypt from the Mamluk beys to Muhammad Ali and the khedives, 1760-1882.'],
+  ['deep-pre-egypt', 'deep-country-egypt', 'What the khedives left behind, and the state the Free Officers took over in 1952.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
