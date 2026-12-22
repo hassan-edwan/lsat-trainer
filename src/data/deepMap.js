@@ -100,6 +100,7 @@ export const NODES = {
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-god-evil': ['tradition', 4, 'The problem of evil'],
   'deep-god-proofs': ['tradition', 4, 'Arguments for God\'s existence'],
+  'deep-god-belief': ['tradition', 4, 'Belief without proof'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
   'deep-db-raziq': ['tradition', 4, '\'Abd al-Raziq and the caliphate'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
@@ -588,5 +589,6 @@ export const LINKS = [
   ['deep-th-ibntaymiyya', 'deep-god-evil', 'Wise purpose in every evil: Ibn Taymiyya and Ibn al-Qayyim\'s answer.'],
   ['deep-arg-floatingman', 'deep-god-proofs', 'Ibn Sina\'s proof from contingency, and the kalam argument that the world began, against Hume and Russell.'],
   ['deep-arg-tahafut', 'deep-god-proofs', 'Did the world have a beginning? The kalam argument from al-Ghazali to Craig, and its critics.'],
+  ['deep-th-ibntaymiyya', 'deep-god-belief', 'The innate disposition (fitra) against Freud and Marx, and beside Plantinga\'s properly basic belief.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
