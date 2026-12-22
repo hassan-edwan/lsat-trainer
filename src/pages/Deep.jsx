@@ -224,6 +224,9 @@ function Preview({ id, map, byId, read, setRead, onClose }) {
         {outs.length > 0 && (
           <div className="st-rel small-text"><span className="muted">Opens</span> {outs.map((e) => <a key={e.to} href={href(e.to)} className="st-chip" style={{ '--c': trackOf(map, e.to).color }}>{splitTitle(byId.get(e.to).passage.title)[0]}</a>)}</div>
         )}
+        {(map.related?.get(id) || []).length > 0 && (
+          <div className="st-rel small-text"><span className="muted">Related</span> {map.related.get(id).map((r) => <a key={r.other} href={href(r.other)} className="st-chip" style={{ '--c': trackOf(map, r.other).color }}>{splitTitle(byId.get(r.other).passage.title)[0]}</a>)}</div>
+        )}
         <div className="st-actions">
           <a className="button primary" href={href(id)}>{st === 'read' ? 'Read again' : 'Read'}</a>
           <button className="ghost small" onClick={() => setRead(id, st !== 'read')}>{st === 'read' ? 'Mark unread' : 'Mark as read'}</button>
@@ -241,7 +244,7 @@ function Links({ title, items, byId, map, read, dir }) {
       <h2>{title}</h2>
       <ul>
         {items.map((e) => {
-          const other = dir === 'out' ? e.to : e.from;
+          const other = dir === 'rel' ? e.other : dir === 'out' ? e.to : e.from;
           const t = trackOf(map, other);
           return (
             <li key={other} style={{ '--track': t.color }}>
@@ -343,6 +346,7 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
       )}
       <Links title="Where this leads" items={outs} byId={byId} map={map} read={read} dir="out" />
       <Links title="Builds on" items={ins} byId={byId} map={map} read={read} dir="in" />
+      <Links title="Related readings" items={map.related?.get(d.id) || []} byId={byId} map={map} read={read} dir="rel" />
     </article>
   );
 }
