@@ -136,6 +136,7 @@ export const NODES = {
   'deep-sa-maududi': ['southasia', 3, 'Maududi'],
   'deep-sa-darashikoh': ['southasia', 4, 'Dara Shikoh'],
   'deep-sa-sufism': ['southasia', 2, 'Sufis and the Bengal frontier'],
+  'deep-sa-deoband': ['southasia', 2, 'Deoband and Muslim reform'],
   'deep-sa-qawwali': ['southasia', 3, 'Qawwali and Khusrau'],
   'deep-sa-ghazal': ['southasia', 2, 'The Urdu ghazal'],
   'deep-sa-tobateksingh': ['southasia', 4, 'Toba Tek Singh'],
@@ -482,5 +483,9 @@ export const LINKS = [
   ['deep-hub-exile', 'deep-essay-revolt1936', 'The strike, the Peel partition plan and the second revolt: whose revolt was it, the peasants\' or the notables\'?'],
   ['deep-p135', 'deep-essay-revolt1936', 'From land and debt under the Mandate to the revolt that grew out of them.'],
   ['deep-essay-revolt1936', 'deep-essay-hamas', 'al-Qassam\'s name, taken up by the fedayeen and later by Hamas\'s brigades.'],
+  ['deep-sa-hub-partition', 'deep-sa-deoband', 'The scholars after 1857: Deoband\'s madrasa, its rivals at Aligarh, Bareilly and among the Ahl-i Hadith, and the ulama split over Pakistan.'],
+  ['deep-sa-deoband', 'deep-sa-sayyidahmad', 'Deoband\'s modernist rival: Aligarh and the "naturalist" Sayyid Ahmad Khan.'],
+  ['deep-sa-deoband', 'deep-sa-maududi', 'The Islamist who was neither Deobandi nor Barelwi, and the ulama\'s fatwas against him.'],
+  ['deep-sa-deoband', 'deep-sa-thirdway', 'Madani and the Jam\'iyyat \'Ulama-i Hind: the Deobandis who opposed Partition.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
