@@ -126,6 +126,7 @@ export const NODES = {
   'deep-sa-hub-partition': ['southasia', 1, 'Partition'],
   'deep-sa-partitionlit': ['southasia', 2, 'Partition fiction'],
   'deep-sa-jinnah': ['southasia', 3, 'Jinnah'],
+  'deep-sa-sayyidahmad': ['southasia', 3, 'Sayyid Ahmad Khan'],
   'deep-sa-gandhi': ['southasia', 3, 'Gandhi'],
   'deep-sa-pakistan': ['southasia', 2, 'Pakistan'],
   'deep-sa-kashmir': ['southasia', 4, 'Kashmir'],
@@ -470,5 +471,8 @@ export const LINKS = [
   ['deep-essay-plo', 'deep-essay-hamas', 'The Islamist rival: Hamas\'s 1988 charter and 2017 document compared in Arabic, the ballot and the split.'],
   ['deep-essay-brotherhood', 'deep-essay-hamas', '"A wing of the Muslim Brotherhood in Palestine": how the Brotherhood in Gaza became Hamas in 1987.'],
   ['deep-essay-hamas', 'deep-arg-oslo', 'The rejection and the ballot question: Hamas against Oslo, and the internal fight over the 1996 elections.'],
+  ['deep-sa-hub-partition', 'deep-sa-sayyidahmad', 'The 1880s roots of separate Muslim politics: Sayyid Ahmad Khan, Aligarh, and whether he meant two nations.'],
+  ['deep-sa-sayyidahmad', 'deep-sa-jinnah', 'From "two nations" at Meerut in 1888 to the Muslim League at Dacca in 1906 and Jinnah\'s Lahore.'],
+  ['deep-essay-reform', 'deep-sa-sayyidahmad', 'The "naturalist" al-Afghani attacked by name: reform in India, answered from Paris.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
