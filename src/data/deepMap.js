@@ -102,6 +102,7 @@ export const NODES = {
   'deep-pm-elmessiri': ['tradition', 3, 'Abdelwahab Elmessiri'],
   'deep-lang-zhuangzi': ['tradition', 3, 'Forgetting the words'],
   'deep-lang-jurjani': ['tradition', 4, 'al-Jurjani: meaning in the arrangement'],
+  'deep-lang-majaz': ['tradition', 4, 'Literal and figurative'],
   'deep-lang-distrib': ['tradition', 3, 'From Firth to language models'],
   'deep-lang-farabi': ['tradition', 3, 'Grammar against logic: al-Farabi'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
@@ -674,5 +675,7 @@ export const LINKS = [
   ['deep-sa-darashikoh', 'deep-cv-atman', 'The Upanishads in their own terms, and the Buddha\'s reply.'],
   ['deep-mind-biases', 'deep-mind-motivated', 'Why arguments don\'t end: motivated reasoning, Clifford against James, and Ibn Hazm on disputes that never settle.'],
   ['deep-god-belief', 'deep-mind-motivated', 'James\'s reply to Clifford: the will to believe.'],
+  ['deep-lang-jurjani', 'deep-lang-majaz', '"Ask the town": Ibn Taymiyya\'s denial that the Qur\'an or Arabic has metaphor at all, against the rhetoricians.'],
+  ['deep-th-ibntaymiyya', 'deep-lang-majaz', 'His theory of language: no literal or figurative, only use in context.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
