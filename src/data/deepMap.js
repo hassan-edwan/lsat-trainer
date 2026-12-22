@@ -87,6 +87,7 @@ export const NODES = {
   'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
   'deep-arg-fusus': ['tradition', 4, 'Ibn Arabi: the Bezel of Adam'],
   'deep-arg-siyasa': ['tradition', 4, 'Ibn Taymiyya: Governance by God\'s Law'],
+  'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
   'deep-ph-hanafi': ['tradition', 4, 'Husserl in Cairo'],
@@ -428,5 +429,7 @@ export const LINKS = [
   ['deep-arg-floatingman', 'deep-th-sadra', 'Sadra reworks Ibn Sina\'s soul: not a fixed substance but a self that becomes.'],
   ['deep-th-sadra', 'deep-ph-soroush', 'The Asfar in Soroush\'s suitcase, and the Sadrian realists of Qom he argued against.'],
   ['deep-tr-kalam', 'deep-th-ashari', 'al-Ash\'ari\'s own books read in Arabic: without asking how, the vision of God, and the long quarrel over acquisition.'],
+  ['deep-hub-islam', 'deep-arg-risala', 'The founding text of Islamic legal theory read closely in Arabic: how a jurist can know the law with the qibla out of sight.'],
+  ['deep-tr-kalam', 'deep-arg-risala', 'Written against the theologians: al-Shafi\'i\'s case for the Prophet\'s sunna and the single report.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
