@@ -98,6 +98,7 @@ export const NODES = {
   'deep-tr-usul': ['tradition', 2, 'How the law can be known'],
   'deep-tr-quran': ['tradition', 2, 'Reading the Qur\'an in history'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
+  'deep-god-evil': ['tradition', 4, 'The problem of evil'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
   'deep-db-raziq': ['tradition', 4, '\'Abd al-Raziq and the caliphate'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
@@ -582,5 +583,7 @@ export const LINKS = [
   ['deep-th-qutb', 'deep-arg-zilal', 'The commentary written over a column, a cell and thirty parts: jahiliyya, God\'s sovereignty and jihad as an exegete argues them.'],
   ['deep-essay-reform', 'deep-pe-riba', 'Abduh\'s post-office fatwa and the century-long quarrel over interest, from al-Manar to Islamic banks.'],
   ['deep-arg-rentier', 'deep-pe-riba', 'Oil money and the rise of Islamic banking: real alternative or relabelling?'],
+  ['deep-essay-ghazali', 'deep-god-evil', '"There is nothing more wondrous than what is": the problem of evil, from Epicurus and Hume to al-Ghazali and Plantinga.'],
+  ['deep-th-ibntaymiyya', 'deep-god-evil', 'Wise purpose in every evil: Ibn Taymiyya and Ibn al-Qayyim\'s answer.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
