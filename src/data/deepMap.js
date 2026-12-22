@@ -32,6 +32,7 @@ export const NODES = {
   'deep-essay-1967': ['arabideas', 2, 'The 1967 defeat'],
   'deep-arg-aflaq': ['arabideas', 4, 'Aflaq: "Memory of the Arab Prophet"'],
   'deep-arg-milestones': ['arabideas', 4, 'Qutb: Milestones'],
+  'deep-arg-zilal': ['arabideas', 4, 'Qutb\'s In the Shade of the Qur\'an'],
   'deep-arg-azm': ['arabideas', 4, 'al-Azm: Self-Criticism'],
 
   // Arab states
@@ -577,5 +578,6 @@ export const LINKS = [
   ['deep-essay-nationalism', 'deep-db-arabrevolt', 'The revolt of 1916, the Husayn-McMahon letters and Sykes-Picot: betrayal or ambiguity?'],
   ['deep-ph-hegel', 'deep-cv-antigone', 'Hegel\'s favourite tragedy read in full: two rights in collision, and the "unwritten laws".'],
   ['deep-country-egypt', 'deep-db-copts', 'Egypt\'s Christians from the conquest to 2026: covenant, the crescent and the cross, and the argument over minority and citizen.'],
+  ['deep-th-qutb', 'deep-arg-zilal', 'The commentary written over a column, a cell and thirty parts: jahiliyya, God\'s sovereignty and jihad as an exegete argues them.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
