@@ -125,6 +125,7 @@ export const NODES = {
   'deep-ph-kant': ['tradition', 3, 'Kant'],
   'deep-ph-descartes': ['tradition', 3, 'Descartes'],
   'deep-ph-foucault': ['tradition', 3, 'Foucault'],
+  'deep-pm-foucaultiran': ['tradition', 4, 'Foucault in Iran'],
   'deep-ph-hegel': ['tradition', 3, 'Hegel'],
   'deep-ph-heidegger': ['tradition', 3, 'Heidegger'],
   'deep-ph-sartre': ['tradition', 3, 'Sartre'],
@@ -655,5 +656,7 @@ export const LINKS = [
   ['deep-pre-maghrib', 'deep-country-morocco', 'The sultanate the Ottomans never ruled, to the oath of 1908.'],
   ['deep-poem-maarri', 'deep-ir-khayyam', 'The other great medieval sceptic-poet: Khayyam, FitzGerald and the wandering quatrains.'],
   ['deep-ir-khayyam', 'deep-ir-attar', 'Two of FitzGerald\'s "Omar" quatrains came from Attar\'s Conference of the Birds.'],
+  ['deep-ph-foucault', 'deep-pm-foucaultiran', 'The philosopher as reporter: "political spirituality" in revolutionary Iran, and the quarrel over it.'],
+  ['deep-ir-revolution', 'deep-pm-foucaultiran', 'How a French philosopher read the revolution as it happened.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
