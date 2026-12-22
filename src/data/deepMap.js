@@ -41,6 +41,7 @@ export const NODES = {
   'deep-pre-egypt': ['states', 2, 'Egypt before the British'],
   'deep-pre-nile': ['states', 2, 'The Nile valley before 1899'],
   'deep-pre-sham': ['states', 2, 'Ottoman Bilad al-Sham'],
+  'deep-pre-iraq': ['states', 2, 'Iraq before 1920'],
   'deep-db-copts': ['states', 3, 'The Copts'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
@@ -617,5 +618,7 @@ export const LINKS = [
   ['deep-pre-sham', 'deep-country-syria', 'What the province became after 1918.'],
   ['deep-pre-sham', 'deep-country-lebanon', 'From the 1861 mountain council to Greater Lebanon.'],
   ['deep-pre-sham', 'deep-country-jordan', 'Karak and the Hawran before the emirate.'],
+  ['deep-hub-states', 'deep-pre-iraq', 'Before the borders: Baghdad, Basra and Mosul as Ottoman provinces, and whether "Iraq" existed before 1920.'],
+  ['deep-pre-iraq', 'deep-country-iraq', 'The kingdom made from three provinces, and what came after.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
