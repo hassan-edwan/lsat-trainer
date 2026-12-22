@@ -293,7 +293,7 @@ export const NODES = {
   'deep-god-unbelief': ['reason', 4, 'Adham: why I am an atheist'],  // not yet written
 
   // Other civilisations on their own terms
-  'deep-cv-hub': ['civs', 1, 'Other civilisations'],  // not yet written
+  'deep-cv-hub': ['civs', 1, 'Other civilisations'],
   'deep-cv-china': ['civs', 2, 'Classical China'],  // not yet written
   'deep-cv-india': ['civs', 2, 'Classical India'],  // not yet written
   'deep-cv-atman': ['civs', 2, 'The self and the not-self'],
