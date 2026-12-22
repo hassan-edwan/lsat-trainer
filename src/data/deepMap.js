@@ -53,6 +53,7 @@ export const NODES = {
   'deep-essay-citizens48': ['palestine', 3, 'Palestinian citizens of Israel'],
   'deep-ldr-arafat': ['palestine', 3, 'Yasser Arafat'],
   'deep-essay-hamas': ['palestine', 3, 'Hamas, 1987-2023'],
+  'deep-essay-landlaw': ['palestine', 3, 'Land and law, 1948 to Oslo'],
   'deep-essay-darwish': ['palestine', 3, 'Darwish'],
   'deep-essay-barghouti': ['palestine', 3, 'Barghouti'],
   'deep-essay-khoury': ['palestine', 3, 'Elias Khoury'],
@@ -474,5 +475,8 @@ export const LINKS = [
   ['deep-sa-hub-partition', 'deep-sa-sayyidahmad', 'The 1880s roots of separate Muslim politics: Sayyid Ahmad Khan, Aligarh, and whether he meant two nations.'],
   ['deep-sa-sayyidahmad', 'deep-sa-jinnah', 'From "two nations" at Meerut in 1888 to the Muslim League at Dacca in 1906 and Jinnah\'s Lahore.'],
   ['deep-essay-reform', 'deep-sa-sayyidahmad', 'The "naturalist" al-Afghani attacked by name: reform in India, answered from Paris.'],
+  ['deep-p135', 'deep-essay-landlaw', 'From the Ottoman register to the absentee laws, "state land" after 1967, and Oslo\'s Areas A, B and C.'],
+  ['deep-essay-citizens48', 'deep-essay-landlaw', 'The legal machinery behind the "present absentees": keeper or owner of the land left behind.'],
+  ['deep-essay-landlaw', 'deep-arg-oslo', 'Oslo\'s three areas and one register: land in the interim agreements.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
