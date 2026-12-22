@@ -149,6 +149,7 @@ export const NODES = {
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
+  'deep-ir-mossadegh': ['iran', 3, 'Mossadegh and the 1953 coup'],
   'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
   'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
   'deep-ir-hafez': ['iran', 4, 'Hafez of Shiraz'],
@@ -789,5 +790,7 @@ export const LINKS = [
   ['deep-essay-arableft', 'deep-db-secularism', 'The secular left after Nasser: Tagammu\' and the argument over \'ilmaniyya.'],
   ['deep-arg-socialjustice', 'deep-law-justice', 'Qutb\'s social justice beside Rawls, Nozick, the capabilities approach and Miskawayh.'],
   ['deep-law-nature', 'deep-law-justice', 'After what law is, what justice requires: the veil of ignorance and Wilt Chamberlain.'],
+  ['deep-ir-pahlavi', 'deep-ir-mossadegh', 'The prime minister between the two Pahlavi reigns: oil nationalisation and the coup of 1953.'],
+  ['deep-pe-oil', 'deep-ir-mossadegh', 'The first great nationalisation fight: Iran\'s oil, 1951-53.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
