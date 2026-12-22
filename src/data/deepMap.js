@@ -80,6 +80,7 @@ export const NODES = {
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
+  'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -438,5 +439,7 @@ export const LINKS = [
   ['deep-arg-wilaya', 'deep-ph-soroush', '"How must one rule?": Soroush\'s Popperian answer to the guardianship of the jurist.'],
   ['deep-hub-islam', 'deep-tr-gender', 'Ijtihad and women: the verses, the hadith and the law read again, by Islamic feminists and their critics.'],
   ['deep-tr-gender', 'deep-sa-maududi', 'Purdah\'s author: Mawdudi\'s system of seclusion, which the feminist readers answered.'],
+  ['deep-tr-kalam', 'deep-th-abuzayd', 'A modern heir of the created Qur\'an: Abu Zayd\'s text as cultural product, his trial for apostasy, and exile.'],
+  ['deep-th-abuzayd', 'deep-ph-hanafi', 'Abu Zayd\'s critique of the Islamic Left: a heritage known to be historical, whose consequences Hanafi never drew.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
