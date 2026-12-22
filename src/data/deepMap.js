@@ -111,6 +111,7 @@ export const NODES = {
   'deep-th-jabiri': ['tradition', 3, 'al-Jabiri'],
   'deep-ph-nietzsche': ['tradition', 3, 'Nietzsche'],
   'deep-ph-kant': ['tradition', 3, 'Kant'],
+  'deep-ph-descartes': ['tradition', 3, 'Descartes'],
   'deep-ph-hegel': ['tradition', 3, 'Hegel'],
   'deep-ph-heidegger': ['tradition', 3, 'Heidegger'],
   'deep-ph-sartre': ['tradition', 3, 'Sartre'],
@@ -595,5 +596,7 @@ export const LINKS = [
   ['deep-poem-rumi', 'deep-ir-attar', 'The poem whose metre the Masnavi borrowed: thirty birds, seven valleys and the Simurgh in the mirror.'],
   ['deep-essay-sufilove', 'deep-ir-attar', 'The Sufi path told as an allegory of birds, in Persian.'],
   ['deep-tr-kalam', 'deep-god-morality', 'The Euthyphro dilemma, divine command and ethics without God: the old quarrel in its modern form.'],
+  ['deep-essay-ghazali', 'deep-ph-descartes', 'Two rooms five centuries apart: al-Ghazali\'s doubt and Descartes\'s, and the argument over borrowing.'],
+  ['deep-ph-descartes', 'deep-ph-kant', 'From the thinking self to the limits of reason.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
