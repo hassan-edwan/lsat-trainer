@@ -112,6 +112,7 @@ export const NODES = {
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
   'deep-db-slavery': ['tradition', 2, 'Slavery and race'],
   'deep-db-nahdaorigins': ['tradition', 2, 'Where the Nahda came from'],
+  'deep-db-pharaonism': ['tradition', 2, 'Pharaonism and Phoenicianism'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
@@ -718,5 +719,7 @@ export const LINKS = [
   ['deep-ph-soroush', 'deep-sci-paradigms', 'The philosophers of science Soroush drew on.'],
   ['deep-tr-quran', 'deep-ph-arkoun', 'Mohammed Arkoun\'s "critique of Islamic reason": applied Islamology, the unthought and emerging reason.'],
   ['deep-ph-foucault', 'deep-ph-arkoun', 'An Algerian historian puts Islamic thought under Foucault\'s kind of critique.'],
+  ['deep-essay-nationalism', 'deep-db-pharaonism', 'Before Arabism won: Egypt\'s pharaonic and Mediterranean nationalism, Lebanon\'s Phoenicians, and al-Husri\'s reply.'],
+  ['deep-country-egypt', 'deep-db-pharaonism', 'Mukhtar\'s statue, Salama Musa and Taha Husayn\'s Future of Culture in Egypt.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
