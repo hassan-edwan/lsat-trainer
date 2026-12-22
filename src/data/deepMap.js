@@ -230,7 +230,7 @@ export const NODES = {
   'deep-sa-tobateksingh': ['southasia', 4, 'Toba Tek Singh'],
 
   // Iran: empire, revolution and Persian letters
-  'deep-ir-hub': ['iran', 1, 'Iran'],  // not yet written
+  'deep-ir-hub': ['iran', 1, 'Iran'],
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-ir-constitution': ['iran', 2, 'The Constitutional Revolution'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
