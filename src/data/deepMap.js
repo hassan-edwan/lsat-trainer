@@ -19,6 +19,7 @@ export const TRACKS = [
   { id: 'law', title: 'Law: what it is and what makes it binding', blurb: 'Command or conscience, rule or principle, code or jurist: what law is, why it binds, and how Islamic law answers the same questions.', color: '#7d5a44' },
   { id: 'iran', title: 'Iran: empire, revolution and Persian letters', blurb: 'Shahs, clerics and constitutions from the Safavids to 2026, and the Persian poets every Iranian still quotes.', color: '#a63d40' },
   { id: 'civs', title: 'Other civilisations on their own terms', blurb: 'China, India and Greece in their own words: what is human nature, what is the self, what does justice demand, and how the classics answered.', color: '#4b4fa6' },
+  { id: 'reason', title: 'Reasoning: the mind, logic and their limits', blurb: 'How belief forms and fails, how valid argument works, and where logic and mathematics reach their limits.', color: '#6b7a2e' },
   { id: 'poetry', title: 'Poetry and literature of the Islamic world', blurb: 'From the desert ode to free verse and the modern novel.', color: '#8a6db8' },
 ];
 
@@ -147,6 +148,7 @@ export const NODES = {
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
+  'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
@@ -626,5 +628,7 @@ export const LINKS = [
   ['deep-pre-arabia', 'deep-country-saudi', 'From Ibn Saud\'s Riyadh in 1902 to the kingdom of 1932 and after.'],
   ['deep-db-arabrevolt', 'deep-pre-lines', 'After San Remo: Uqair, Mosul at Geneva, Greater Lebanon and the Hijaz war. Pencil or pasture?'],
   ['deep-pre-arabia', 'deep-pre-lines', 'How the Najd, Kuwait and Iraq borders were drawn at Uqair in 1922.'],
+  ['deep-sci-causation', 'deep-mind-biases', 'How minds actually reason under uncertainty: Kahneman and Tversky\'s biases and Gigerenzer\'s reply.'],
+  ['deep-sci-history', 'deep-mind-biases', 'The errors that bend reports and judgements, from Ibn Khaldun to Linda the bank teller.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
