@@ -123,6 +123,7 @@ export const NODES = {
   'deep-ph-nietzsche': ['tradition', 3, 'Nietzsche'],
   'deep-ph-kant': ['tradition', 3, 'Kant'],
   'deep-ph-descartes': ['tradition', 3, 'Descartes'],
+  'deep-ph-foucault': ['tradition', 3, 'Foucault'],
   'deep-ph-hegel': ['tradition', 3, 'Hegel'],
   'deep-ph-heidegger': ['tradition', 3, 'Heidegger'],
   'deep-ph-sartre': ['tradition', 3, 'Sartre'],
@@ -639,5 +640,6 @@ export const LINKS = [
   ['deep-db-nahdaorigins', 'deep-th-tahtawi', 'The scholar who went to Paris, read against both stories of the awakening.'],
   ['deep-country-lebanon', 'deep-ldr-hizbullah', 'The Party of God from 1982 to 2024: resistance, Iranian ally, Lebanese party or sectarian militia?'],
   ['deep-arg-wilaya', 'deep-ldr-hizbullah', 'The guardianship of the jurist across a border, in Beirut.'],
+  ['deep-ph-nietzsche', 'deep-ph-foucault', 'Genealogy continued: power, knowledge and the self, and Foucault\'s Arab and Muslim readers.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
