@@ -88,6 +88,7 @@ export const NODES = {
   'deep-arg-fusus': ['tradition', 4, 'Ibn Arabi: the Bezel of Adam'],
   'deep-arg-siyasa': ['tradition', 4, 'Ibn Taymiyya: Governance by God\'s Law'],
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
+  'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
   'deep-ph-hanafi': ['tradition', 4, 'Husserl in Cairo'],
@@ -431,5 +432,8 @@ export const LINKS = [
   ['deep-tr-kalam', 'deep-th-ashari', 'al-Ash\'ari\'s own books read in Arabic: without asking how, the vision of God, and the long quarrel over acquisition.'],
   ['deep-hub-islam', 'deep-arg-risala', 'The founding text of Islamic legal theory read closely in Arabic: how a jurist can know the law with the qibla out of sight.'],
   ['deep-tr-kalam', 'deep-arg-risala', 'Written against the theologians: al-Shafi\'i\'s case for the Prophet\'s sunna and the single report.'],
+  ['deep-th-sadra', 'deep-arg-wilaya', 'Sadra\'s philosopher-ruler in Khomeini\'s Najaf lectures: the jurist\'s guardianship extended from orphans to the state.'],
+  ['deep-hub-islam', 'deep-arg-wilaya', 'The Shi\'i jurists\' authority and how far it reaches: from Ansari\'s doubts to Khomeini\'s absolute guardianship and its critics.'],
+  ['deep-arg-wilaya', 'deep-ph-soroush', '"How must one rule?": Soroush\'s Popperian answer to the guardianship of the jurist.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
