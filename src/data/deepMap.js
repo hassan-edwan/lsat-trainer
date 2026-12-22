@@ -111,6 +111,7 @@ export const NODES = {
   'deep-lang-majaz': ['tradition', 4, 'Literal and figurative'],
   'deep-lang-distrib': ['tradition', 3, 'From Firth to language models'],
   'deep-lang-farabi': ['tradition', 3, 'Grammar against logic: al-Farabi'],
+  'deep-lang-sibawayh': ['tradition', 3, 'Sibawayh and the grammarians'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
   'deep-db-slavery': ['tradition', 2, 'Slavery and race'],
@@ -764,5 +765,7 @@ export const LINKS = [
   ['deep-pe-oil', 'deep-country-uae', 'An oil federation that left OPEC in 2026.'],
   ['deep-sci-causation', 'deep-sci-darwin', 'Evolution in Arabic: the 1882 Beirut crisis, Shumayyil, al-Afghani\'s flea and elephant, and the debate over Adam.'],
   ['deep-sa-sayyidahmad', 'deep-sci-darwin', 'Al-Afghani\'s Refutation, read for its pages on Darwin.'],
+  ['deep-lang-sibawayh', 'deep-lang-farabi', 'The grammarians\' science that al-Sirafi defended against the logicians.'],
+  ['deep-lang-sibawayh', 'deep-lang-jurjani', 'From case endings and governors to al-Jurjani\'s theory of construction.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
