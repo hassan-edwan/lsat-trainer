@@ -144,6 +144,7 @@ export const NODES = {
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
+  'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
   'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
   'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
   'deep-ir-hafez': ['iran', 4, 'Hafez of Shiraz'],
@@ -750,5 +751,8 @@ export const LINKS = [
   ['deep-god-morality', 'deep-law-nature', 'From morality without God to law without morality.'],
   ['deep-mind-biases', 'deep-mind-replication', 'Which findings held: Bem\'s precognition paper, p-values, forking paths and the replication crisis.'],
   ['deep-logic-bayes', 'deep-mind-replication', 'Priors and p-values: why many significant results are false.'],
+  ['deep-ir-safavid', 'deep-ir-pahlavi', 'From the Qajars\' fall to the two Pahlavi shahs: the state built from above, 1921-1979.'],
+  ['deep-ir-pahlavi', 'deep-ir-revolution', 'The state the revolution overthrew.'],
+  ['deep-arg-rentier', 'deep-ir-pahlavi', 'The oil monarchy Mahdavy first called a rentier state.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
