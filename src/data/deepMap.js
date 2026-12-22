@@ -244,7 +244,7 @@ export const NODES = {
   'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
   'deep-poem-rumi': ['iran', 4, 'The Song of the Reed'],
   'deep-ir-shahnameh': ['iran', 4, 'Ferdowsi\'s Shahnameh'],
-  'deep-ir-saadi': ['iran', 4, 'Sa\'di\'s Gulistan'],  // not yet written
+  'deep-ir-saadi': ['iran', 4, 'Sa\'di\'s Gulistan'],
 
   // Law: what it is and what makes it binding
   'deep-law-hub': ['law', 1, 'What law is'],
