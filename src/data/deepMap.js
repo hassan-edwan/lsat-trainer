@@ -175,6 +175,7 @@ export const NODES = {
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
   'deep-cv-mencius': ['civs', 3, 'Mencius and Xunzi'],
+  'deep-cv-daodejing': ['civs', 3, 'The Daodejing'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
   'deep-mind-conversion': ['reason', 3, 'Conversion and leaving a faith'],
@@ -734,5 +735,7 @@ export const LINKS = [
   ['deep-country-libya', 'deep-ldr-qadhafi', 'The country before and after the colonel.'],
   ['deep-tr-gender', 'deep-th-saadawi', 'A doctor\'s case against the state and the clergy: the body, the prison and the quarrels over Nawal El Saadawi.'],
   ['deep-country-egypt', 'deep-th-saadawi', 'The 1972 dismissal, the 1981 arrests and the writer who came out of prison.'],
+  ['deep-lang-zhuangzi', 'deep-cv-daodejing', 'The other Daoist classic: the Way that cannot be told, read as mysticism, statecraft or anarchism.'],
+  ['deep-cv-mencius', 'deep-cv-daodejing', 'The Confucians\' rival: doing nothing and leaving nothing undone.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
