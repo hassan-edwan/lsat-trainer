@@ -290,7 +290,7 @@ export const NODES = {
   'deep-mind-moral': ['reason', 4, 'Moral intuition and reasoning'],
   'deep-mind-conversion': ['reason', 4, 'Conversion and leaving a faith'],
   'deep-sci-isnad': ['reason', 4, 'The isnad and testimony'],
-  'deep-god-unbelief': ['reason', 4, 'Adham: why I am an atheist'],
+  'deep-god-unbelief': ['reason', 4, 'The case for unbelief'],
 
   // Other civilisations on their own terms
   'deep-cv-hub': ['civs', 1, 'Other civilisations'],
@@ -327,7 +327,7 @@ export const NODES = {
   'deep-arg-rundi': ['poetry', 4, 'al-Rundi: Elegy for al-Andalus'],
   'deep-arg-rainsong': ['poetry', 4, 'al-Sayyab: Rain Song'],
   'deep-novel-salih': ['poetry', 4, 'Salih: Season of Migration to the North'],
-  'deep-poem-qabbani': ['poetry', 4, 'Qabbani, line by line'],  // not yet written
+  'deep-poem-qabbani': ['poetry', 4, 'Qabbani, line by line'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
