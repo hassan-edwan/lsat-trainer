@@ -101,6 +101,7 @@ export const NODES = {
   'deep-god-evil': ['tradition', 4, 'The problem of evil'],
   'deep-god-proofs': ['tradition', 4, 'Arguments for God\'s existence'],
   'deep-god-belief': ['tradition', 4, 'Belief without proof'],
+  'deep-god-morality': ['tradition', 4, 'Morality without God'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
   'deep-db-raziq': ['tradition', 4, '\'Abd al-Raziq and the caliphate'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
@@ -593,5 +594,6 @@ export const LINKS = [
   ['deep-th-ibntaymiyya', 'deep-god-belief', 'The innate disposition (fitra) against Freud and Marx, and beside Plantinga\'s properly basic belief.'],
   ['deep-poem-rumi', 'deep-ir-attar', 'The poem whose metre the Masnavi borrowed: thirty birds, seven valleys and the Simurgh in the mirror.'],
   ['deep-essay-sufilove', 'deep-ir-attar', 'The Sufi path told as an allegory of birds, in Persian.'],
+  ['deep-tr-kalam', 'deep-god-morality', 'The Euthyphro dilemma, divine command and ethics without God: the old quarrel in its modern form.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
