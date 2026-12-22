@@ -237,7 +237,7 @@ export const NODES = {
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-mossadegh': ['iran', 3, 'Mossadegh and the 1953 coup'],
   'deep-ir-aleahmad': ['iran', 3, 'Jalal Al-e Ahmad'],
-  'deep-ir-farrokhzad': ['iran', 3, 'Forugh Farrokhzad'],  // not yet written
+  'deep-ir-farrokhzad': ['iran', 3, 'Forugh Farrokhzad'],
   'deep-ir-khayyam': ['iran', 3, 'Omar Khayyam\'s quatrains'],
   'deep-ir-hafez': ['iran', 3, 'Hafez of Shiraz'],
   'deep-arg-wilaya': ['iran', 4, 'Khomeini: the guardianship of the jurist'],
