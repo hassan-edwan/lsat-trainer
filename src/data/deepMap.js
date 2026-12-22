@@ -176,6 +176,7 @@ export const NODES = {
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
+  'deep-law-austin': ['law', 3, 'Austin\'s command theory'],
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
@@ -771,5 +772,7 @@ export const LINKS = [
   ['deep-tr-usul', 'deep-lang-sibawayh', 'Analogy and hearing: the grammarians\' method beside the jurists\'.'],
   ['deep-cv-plato', 'deep-cv-aristotle', 'Plato\'s student breaks with the Form of the Good: happiness, habit and the mean.'],
   ['deep-cv-aristotle', 'deep-cv-mencius', 'Another ethics of cultivation: is goodness grown or made?'],
+  ['deep-law-nature', 'deep-law-austin', 'Law as the sovereign\'s command, set beside al-Ghazali\'s account of the Lawgiver\'s address.'],
+  ['deep-tr-kalam', 'deep-law-austin', 'The jurisprudence of the kalam quarrel: is an Ash\'ari a legal positivist?'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
