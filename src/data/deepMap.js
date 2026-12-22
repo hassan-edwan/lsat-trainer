@@ -79,6 +79,7 @@ export const NODES = {
   'deep-pe-khaldun': ['states', 4, 'Ibn Khaldun and Adam Smith'],
   'deep-pe-oil': ['states', 3, 'The economics of oil'],
   'deep-pe-kafala': ['states', 3, 'The kafala system'],
+  'deep-pe-infitah': ['states', 3, 'Infitah and the bread riots'],
 
   // Palestine
   'deep-hub-exile': ['palestine', 1, 'Palestinian exile'],
@@ -835,5 +836,7 @@ export const LINKS = [
   ['deep-ir-pahlavi', 'deep-ir-aleahmad', 'The writer who turned against the Shah\'s state: Al-e Ahmad\'s life, fiction and quarrel with the intellectuals.'],
   ['deep-poem-imrulqays', 'deep-ir-shahnameh', 'Persian\'s founding poem: Rostam and Sohrab, Siyavash, and the memory of Iran.'],
   ['deep-ir-shahnameh', 'deep-ir-attar', 'From the epic\'s Simurgh, who raised Rostam\'s father, to Attar\'s.'],
+  ['deep-pe-oil', 'deep-pe-infitah', 'Rent without oil wells: Sadat\'s opening, the 1977 bread riots and structural adjustment.'],
+  ['deep-country-egypt', 'deep-pe-infitah', 'The open door of 1974 and the loaf that shrank.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
