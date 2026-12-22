@@ -40,6 +40,7 @@ export const NODES = {
   'deep-th-abdulwahhab': ['states', 3, 'Ibn \'Abd al-Wahhab'],
   'deep-th-odah': ['states', 3, 'Salman al-Odah'],
   'deep-country-lebanon': ['states', 2, 'Lebanon'],
+  'deep-country-jordan': ['states', 2, 'Jordan'],
   'deep-arg-lebwar': ['states', 3, 'The Lebanese civil war'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
   'deep-country-isis': ['states', 3, 'The Islamic State'],
@@ -499,5 +500,7 @@ export const LINKS = [
   ['deep-th-nasser', 'deep-ldr-qadhafi', 'Nasser\'s self-declared heir: the young officer who took Libya in 1969 in his name.'],
   ['deep-country-lebanon', 'deep-arg-lebwar', 'The war of 1975-90 up close: the Cairo Agreement, the militias, and whether it was a religious war.'],
   ['deep-arg-lebwar', 'deep-essay-khoury', 'Shatila and the novel of the war: Khoury\'s Gate of the Sun.'],
+  ['deep-hub-states', 'deep-country-jordan', 'A kingdom built on a subsidy and a desert army: how the Hashemite monarchy has survived, and the argument over why.'],
+  ['deep-country-jordan', 'deep-essay-plo', 'The other wing: 1967, Karameh, the war of 1970 and the PLO\'s exit from Jordan.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
