@@ -102,6 +102,7 @@ export const NODES = {
   'deep-pm-elmessiri': ['tradition', 3, 'Abdelwahab Elmessiri'],
   'deep-lang-zhuangzi': ['tradition', 3, 'Forgetting the words'],
   'deep-lang-jurjani': ['tradition', 4, 'al-Jurjani: meaning in the arrangement'],
+  'deep-lang-distrib': ['tradition', 3, 'From Firth to language models'],
   'deep-lang-farabi': ['tradition', 3, 'Grammar against logic: al-Farabi'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
@@ -666,5 +667,6 @@ export const LINKS = [
   ['deep-db-copts', 'deep-wt-christarabic', 'The theology behind the church: Abu Qurra, \'Ammar al-Basri and the Awlad al-\'Assal.'],
   ['deep-hub-states', 'deep-country-uae', 'From the Trucial States to the federation of 1971 and the security state since 2011.'],
   ['deep-pre-gulf', 'deep-country-uae', 'From the 1892 treaties to the federation of seven emirates.'],
+  ['deep-lang-zhuangzi', 'deep-lang-distrib', '"You shall know a word by the company it keeps": Saussure, Wittgenstein, Firth, and the word vectors behind language models.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
