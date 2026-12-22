@@ -62,6 +62,7 @@ export const NODES = {
   'deep-country-kuwait': ['states', 2, 'Kuwait'],
   'deep-country-morocco': ['states', 2, 'Morocco'],
   'deep-country-tunisia': ['states', 2, 'Tunisia'],
+  'deep-country-uae': ['states', 2, 'The United Arab Emirates'],
   'deep-arg-lebwar': ['states', 3, 'The Lebanese civil war'],
   'deep-arg-taif': ['states', 3, 'The Ta\'if Agreement'],
   'deep-ldr-hizbullah': ['states', 3, 'Hizbullah'],
@@ -96,6 +97,7 @@ export const NODES = {
   // The Islamic intellectual tradition
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
   'deep-wt-biruni': ['tradition', 3, 'al-Biruni and India'],
+  'deep-wt-christarabic': ['tradition', 3, 'Christian theology in Arabic'],
   'deep-pm-taha': ['tradition', 3, 'Taha Abd al-Rahman'],
   'deep-pm-elmessiri': ['tradition', 3, 'Abdelwahab Elmessiri'],
   'deep-lang-zhuangzi': ['tradition', 3, 'Forgetting the words'],
@@ -660,5 +662,9 @@ export const LINKS = [
   ['deep-ph-foucault', 'deep-pm-foucaultiran', 'The philosopher as reporter: "political spirituality" in revolutionary Iran, and the quarrel over it.'],
   ['deep-ir-revolution', 'deep-pm-foucaultiran', 'How a French philosopher read the revolution as it happened.'],
   ['deep-arg-asabiyya', 'deep-pe-khaldun', 'Ibn Khaldun\'s economics: labour as value, the division of labour, and the needle against Adam Smith\'s pin.'],
+  ['deep-tr-kalam', 'deep-wt-christarabic', 'The Trinity argued in the language of kalam: Christian theologians writing in Arabic.'],
+  ['deep-db-copts', 'deep-wt-christarabic', 'The theology behind the church: Abu Qurra, \'Ammar al-Basri and the Awlad al-\'Assal.'],
+  ['deep-hub-states', 'deep-country-uae', 'From the Trucial States to the federation of 1971 and the security state since 2011.'],
+  ['deep-pre-gulf', 'deep-country-uae', 'From the 1892 treaties to the federation of seven emirates.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
