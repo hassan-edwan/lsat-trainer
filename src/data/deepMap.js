@@ -107,6 +107,7 @@ export const NODES = {
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
+  'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
@@ -561,5 +562,7 @@ export const LINKS = [
   ['deep-hub-self', 'deep-lang-farabi', 'Is Greek logic universal, or only Greek grammar? The Baghdad debate of 932 and al-Farabi\'s Book of Letters.'],
   ['deep-lang-farabi', 'deep-lang-zhuangzi', 'From grammar and logic to words and meaning: what language can and cannot carry.'],
   ['deep-hub-islam', 'deep-db-slavery', 'Slavery in law and history, the Zanj revolt, and the Arabic books written in praise of Black people.'],
+  ['deep-ir-safavid', 'deep-ir-revolution', 'From the shahs who made Iran Shi\'i to the clerics who overthrew the last shah, 1979 to 2026.'],
+  ['deep-arg-wilaya', 'deep-ir-revolution', 'The doctrine in power: what the Islamic Republic became.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
