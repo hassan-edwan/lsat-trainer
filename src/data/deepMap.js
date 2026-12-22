@@ -79,6 +79,7 @@ export const NODES = {
   'deep-tr-quran': ['tradition', 2, 'Reading the Qur\'an in history'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
+  'deep-db-raziq': ['tradition', 4, '\'Abd al-Raziq and the caliphate'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
   'deep-th-rumi': ['tradition', 3, 'Rumi'],
   'deep-th-ibnarabi': ['tradition', 3, 'Ibn Arabi'],
@@ -508,5 +509,6 @@ export const LINKS = [
   ['deep-poem-imrulqays', 'deep-poem-shanfara', 'The ode turned inside out: no ruined camp, no beloved, only the open desert.'],
   ['deep-hub-islam', 'deep-db-sectarian', 'The succession, Karbala and the making of two communities, and the modern argument over whether sectarianism is ancient or made.'],
   ['deep-db-sectarian', 'deep-arg-wilaya', 'From the imamate of \'Ali to the guardianship of the jurist.'],
+  ['deep-essay-reform', 'deep-db-raziq', 'The reformers split over the caliphate: \'Abd al-Raziq\'s 1925 book, Rida\'s answer and al-Azhar\'s verdict.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
