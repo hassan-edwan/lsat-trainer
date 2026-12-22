@@ -64,6 +64,7 @@ export const NODES = {
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
+  'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
@@ -435,5 +436,7 @@ export const LINKS = [
   ['deep-th-sadra', 'deep-arg-wilaya', 'Sadra\'s philosopher-ruler in Khomeini\'s Najaf lectures: the jurist\'s guardianship extended from orphans to the state.'],
   ['deep-hub-islam', 'deep-arg-wilaya', 'The Shi\'i jurists\' authority and how far it reaches: from Ansari\'s doubts to Khomeini\'s absolute guardianship and its critics.'],
   ['deep-arg-wilaya', 'deep-ph-soroush', '"How must one rule?": Soroush\'s Popperian answer to the guardianship of the jurist.'],
+  ['deep-hub-islam', 'deep-tr-gender', 'Ijtihad and women: the verses, the hadith and the law read again, by Islamic feminists and their critics.'],
+  ['deep-tr-gender', 'deep-sa-maududi', 'Purdah\'s author: Mawdudi\'s system of seclusion, which the feminist readers answered.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
