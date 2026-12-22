@@ -45,6 +45,7 @@ export const NODES = {
   'deep-pre-iraq': ['states', 2, 'Iraq before 1920'],
   'deep-pre-arabia': ['states', 2, 'Arabia before 1932'],
   'deep-pre-gulf': ['states', 2, 'The Gulf before the treaties'],
+  'deep-pre-maghrib': ['states', 2, 'The Maghrib before the French'],
   'deep-pre-lines': ['states', 3, 'Drawing the lines, 1920-26'],
   'deep-db-copts': ['states', 3, 'The Copts'],
   'deep-country-syria': ['states', 2, 'Syria'],
@@ -647,5 +648,9 @@ export const LINKS = [
   ['deep-cv-plato', 'deep-cv-melian', 'Thrasymachus\' "advantage of the stronger" and Athens at Melos.'],
   ['deep-lang-farabi', 'deep-logic-syllogism', 'Aristotle\'s syllogism in Arabic: valid forms, the classic fallacies, and al-Ghazali\'s case for logic as a neutral tool.'],
   ['deep-logic-syllogism', 'deep-mind-biases', 'From valid form to how real minds actually reason.'],
+  ['deep-hub-states', 'deep-pre-maghrib', 'Before the borders: Algiers, Tunis, Tripoli and the Moroccan sultanate. Corsairs or a navy, occupation or presence?'],
+  ['deep-pre-maghrib', 'deep-country-algeria', 'From the regency to the French conquest of 1830.'],
+  ['deep-pre-maghrib', 'deep-country-tunisia', 'From the beylik to the Pledge of Security of 1857.'],
+  ['deep-pre-maghrib', 'deep-country-morocco', 'The sultanate the Ottomans never ruled, to the oath of 1908.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
