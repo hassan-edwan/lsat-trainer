@@ -72,6 +72,7 @@ export const NODES = {
 
   // The Islamic intellectual tradition
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
+  'deep-wt-biruni': ['tradition', 3, 'al-Biruni and India'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
@@ -520,5 +521,7 @@ export const LINKS = [
   ['deep-poem-mutanabbi', 'deep-poem-maarri', 'Al-Mutanabbi\'s greatest admirer and commentator, who wrote a darker poetry of his own.'],
   ['deep-hub-states', 'deep-country-sudan', 'A provisional constitution, two armies and al-Turabi: Sudan from 1956 to the war of 2026.'],
   ['deep-hub-states', 'deep-country-yemen', 'From the imamate to two republics, a forced union and the war since 2014.'],
+  ['deep-hub-self', 'deep-wt-biruni', 'A Muslim scholar reports India in its own terms and translates Patanjali\'s Yoga into Arabic.'],
+  ['deep-wt-biruni', 'deep-sa-darashikoh', 'Six centuries later, a Mughal prince reads the Upanishads in Persian.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
