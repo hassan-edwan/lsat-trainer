@@ -179,6 +179,7 @@ export const NODES = {
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-austin': ['law', 3, 'Austin\'s command theory'],
+  'deep-law-justice': ['law', 2, 'Theories of justice'],
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
@@ -786,5 +787,7 @@ export const LINKS = [
   ['deep-country-egypt', 'deep-db-secularism', 'The 1992 book-fair debate and Farag Foda\'s assassination.'],
   ['deep-essay-nationalism', 'deep-essay-arableft', 'Nationalism\'s rival and sometime ally: the communist parties and Marxist thinkers, from the Nahda to the 1970s.'],
   ['deep-essay-arableft', 'deep-db-secularism', 'The secular left after Nasser: Tagammu\' and the argument over \'ilmaniyya.'],
+  ['deep-arg-socialjustice', 'deep-law-justice', 'Qutb\'s social justice beside Rawls, Nozick, the capabilities approach and Miskawayh.'],
+  ['deep-law-nature', 'deep-law-justice', 'After what law is, what justice requires: the veil of ignorance and Wilt Chamberlain.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
