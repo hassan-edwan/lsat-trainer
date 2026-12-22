@@ -165,6 +165,7 @@ export const NODES = {
   'deep-sci-isnad': ['tradition', 4, 'The isnad and testimony'],
   'deep-sci-causal': ['tradition', 4, 'Correlation and cause'],
   'deep-sci-paradigms': ['tradition', 4, 'Popper, Kuhn and their Arab readers'],
+  'deep-sci-darwin': ['tradition', 4, 'Darwin in Arabic'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
@@ -761,5 +762,7 @@ export const LINKS = [
   ['deep-hub-states', 'deep-pe-oil', 'From concessions to OPEC, the 1973 embargo, Dutch disease, sovereign funds and diversification.'],
   ['deep-pe-oil', 'deep-arg-rentier', 'From the economics of oil to its politics.'],
   ['deep-pe-oil', 'deep-country-uae', 'An oil federation that left OPEC in 2026.'],
+  ['deep-sci-causation', 'deep-sci-darwin', 'Evolution in Arabic: the 1882 Beirut crisis, Shumayyil, al-Afghani\'s flea and elephant, and the debate over Adam.'],
+  ['deep-sa-sayyidahmad', 'deep-sci-darwin', 'Al-Afghani\'s Refutation, read for its pages on Darwin.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
