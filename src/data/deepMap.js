@@ -274,7 +274,7 @@ export const NODES = {
   'deep-logic-bayes': ['reason', 2, 'Bayes and the weighing of evidence'],
   'deep-mind-biases': ['reason', 2, 'Cognitive biases'],
   'deep-mind-motivated': ['reason', 2, 'Motivated reasoning'],
-  'deep-sci-hub': ['reason', 2, 'Science in Islam'],  // not yet written
+  'deep-sci-hub': ['reason', 2, 'Science in Islam'],
   'deep-sci-history': ['reason', 2, 'How historians weigh evidence'],
   'deep-sci-causation': ['reason', 2, 'al-Ghazali, Hume and induction'],
   'deep-sci-causal': ['reason', 2, 'Correlation and cause'],
