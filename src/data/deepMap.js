@@ -44,6 +44,7 @@ export const NODES = {
   'deep-country-sudan': ['states', 2, 'Sudan'],
   'deep-country-yemen': ['states', 2, 'Yemen'],
   'deep-country-kuwait': ['states', 2, 'Kuwait'],
+  'deep-country-morocco': ['states', 2, 'Morocco'],
   'deep-arg-lebwar': ['states', 3, 'The Lebanese civil war'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
   'deep-country-isis': ['states', 3, 'The Islamic State'],
@@ -525,5 +526,7 @@ export const LINKS = [
   ['deep-hub-self', 'deep-wt-biruni', 'A Muslim scholar reports India in its own terms and translates Patanjali\'s Yoga into Arabic.'],
   ['deep-wt-biruni', 'deep-sa-darashikoh', 'Six centuries later, a Mughal prince reads the Upanishads in Persian.'],
   ['deep-hub-states', 'deep-country-kuwait', 'The Gulf\'s one elected parliament with teeth: Kuwait\'s constitution, its suspensions and its citizens.'],
+  ['deep-hub-states', 'deep-country-morocco', 'The oldest throne in the Arab world: the makhzen, the oath of allegiance and the constitutions of 1962 and 2011.'],
+  ['deep-country-morocco', 'deep-arg-maghreb', 'Makhzen and siba in colonial eyes, and the Sahara.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
