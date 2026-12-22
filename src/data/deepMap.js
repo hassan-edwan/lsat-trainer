@@ -158,6 +158,7 @@ export const NODES = {
   'deep-arg-tabai': ['arabideas', 4, 'al-Kawakibi: The Nature of Despotism'],
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
+  'deep-db-jahili': ['poetry', 4, 'Taha Husayn\'s On Pre-Islamic Poetry'],
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
   'deep-arg-rundi': ['poetry', 4, 'al-Rundi: Elegy for al-Andalus'],
   'deep-essay-modernism': ['poetry', 2, 'Free verse'],
@@ -173,6 +174,7 @@ export const NODES = {
   'deep-poem-ibnfarid': ['poetry', 3, 'Ibn al-Farid'],
   'deep-poem-khansa': ['poetry', 3, 'al-Khansa\''],
   'deep-poem-mutanabbi': ['poetry', 3, 'al-Mutanabbi'],
+  'deep-poem-maarri': ['poetry', 3, 'al-Ma\'arri\'s Luzumiyyat'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -510,5 +512,9 @@ export const LINKS = [
   ['deep-hub-islam', 'deep-db-sectarian', 'The succession, Karbala and the making of two communities, and the modern argument over whether sectarianism is ancient or made.'],
   ['deep-db-sectarian', 'deep-arg-wilaya', 'From the imamate of \'Ali to the guardianship of the jurist.'],
   ['deep-essay-reform', 'deep-db-raziq', 'The reformers split over the caliphate: \'Abd al-Raziq\'s 1925 book, Rida\'s answer and al-Azhar\'s verdict.'],
+  ['deep-p9', 'deep-db-jahili', 'Were the old odes forged after Islam? Taha Husayn\'s 1926 book, the parliament storm and the rebuttals.'],
+  ['deep-db-jahili', 'deep-db-raziq', 'The twin scandal of 1925-26: one refuter answered both books.'],
+  ['deep-hub-poetry', 'deep-poem-maarri', 'The blind recluse of Ma\'arra: a doubled rhyme, reason as the only imam, and the long trial for heresy.'],
+  ['deep-poem-mutanabbi', 'deep-poem-maarri', 'Al-Mutanabbi\'s greatest admirer and commentator, who wrote a darker poetry of his own.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
