@@ -160,6 +160,7 @@ export const NODES = {
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
+  'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
@@ -668,5 +669,7 @@ export const LINKS = [
   ['deep-hub-states', 'deep-country-uae', 'From the Trucial States to the federation of 1971 and the security state since 2011.'],
   ['deep-pre-gulf', 'deep-country-uae', 'From the 1892 treaties to the federation of seven emirates.'],
   ['deep-lang-zhuangzi', 'deep-lang-distrib', '"You shall know a word by the company it keeps": Saussure, Wittgenstein, Firth, and the word vectors behind language models.'],
+  ['deep-cv-plato', 'deep-cv-atman', 'Another argument about the soul: the Upanishads\' self against the Buddha\'s not-self.'],
+  ['deep-sa-darashikoh', 'deep-cv-atman', 'The Upanishads in their own terms, and the Buddha\'s reply.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
