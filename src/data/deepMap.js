@@ -119,6 +119,7 @@ export const NODES = {
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
   'deep-sci-causation': ['tradition', 4, 'al-Ghazali, Hume and induction'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
+  'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
   'deep-arg-asabiyya': ['tradition', 4, 'Ibn Khaldun: asabiyya'],
   'deep-arg-fusus': ['tradition', 4, 'Ibn Arabi: the Bezel of Adam'],
@@ -568,5 +569,6 @@ export const LINKS = [
   ['deep-arg-wilaya', 'deep-ir-revolution', 'The doctrine in power: what the Islamic Republic became.'],
   ['deep-arg-tahafut', 'deep-sci-causation', 'Fire, cotton and the problem of induction: did al-Ghazali anticipate Hume?'],
   ['deep-lang-zhuangzi', 'deep-lang-jurjani', 'The full answer to "meanings lie in the road": meaning lives in how words are arranged.'],
+  ['deep-arg-faslmaqal', 'deep-wt-averroism', 'Ibn Rushd\'s afterlife: the Latin Averroists, Renan, and the Antun-Abduh debate of 1902-03.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
