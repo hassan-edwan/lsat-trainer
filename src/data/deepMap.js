@@ -129,6 +129,7 @@ export const NODES = {
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
   'deep-sci-causation': ['tradition', 4, 'al-Ghazali, Hume and induction'],
+  'deep-sci-history': ['tradition', 3, 'How historians weigh evidence'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
@@ -600,5 +601,7 @@ export const LINKS = [
   ['deep-essay-ghazali', 'deep-ph-descartes', 'Two rooms five centuries apart: al-Ghazali\'s doubt and Descartes\'s, and the argument over borrowing.'],
   ['deep-ph-descartes', 'deep-ph-kant', 'From the thinking self to the limits of reason.'],
   ['deep-cv-antigone', 'deep-cv-melian', '"The strong do what they can and the weak suffer what they must": power against justice in Thucydides.'],
+  ['deep-p159', 'deep-sci-history', 'Ibn Khaldun\'s test of reports, and the modern quarrel between archives and oral history.'],
+  ['deep-essay-revolt1936', 'deep-sci-history', 'The archive against the villagers\' memory: how historians weigh evidence.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
