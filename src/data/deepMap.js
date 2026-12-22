@@ -49,6 +49,7 @@ export const NODES = {
   'deep-pre-maghrib': ['states', 2, 'The Maghrib before the French'],
   'deep-pre-lines': ['states', 3, 'Drawing the lines, 1920-26'],
   'deep-db-copts': ['states', 3, 'The Copts'],
+  'deep-db-arabjews': ['states', 3, 'The Jews of the Arab world'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
   'deep-ldr-saddam': ['states', 3, 'Saddam Hussein'],
@@ -706,5 +707,7 @@ export const LINKS = [
   ['deep-pm-elmessiri', 'deep-pm-postsecular', 'The secular as a historical formation: Asad, Habermas and their Arab readers.'],
   ['deep-tr-quran', 'deep-th-mmtaha', 'The Meccan message over the Medinan: Mahmud Muhammad Taha\'s Second Message of Islam, and the gallows of 1985.'],
   ['deep-country-sudan', 'deep-th-mmtaha', 'The Republican Brothers, the September Laws and the execution of 1985.'],
+  ['deep-country-iraq', 'deep-db-arabjews', 'The Farhud, the 1950 law, the airlift and the disputed Baghdad bombings.'],
+  ['deep-db-copts', 'deep-db-arabjews', 'Another minority\'s story: the Jews of Egypt, Iraq, Yemen and the Maghrib, and the argument over why they left.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
