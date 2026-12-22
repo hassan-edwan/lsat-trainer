@@ -133,6 +133,7 @@ export const NODES = {
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
+  'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
@@ -652,5 +653,7 @@ export const LINKS = [
   ['deep-pre-maghrib', 'deep-country-algeria', 'From the regency to the French conquest of 1830.'],
   ['deep-pre-maghrib', 'deep-country-tunisia', 'From the beylik to the Pledge of Security of 1857.'],
   ['deep-pre-maghrib', 'deep-country-morocco', 'The sultanate the Ottomans never ruled, to the oath of 1908.'],
+  ['deep-poem-maarri', 'deep-ir-khayyam', 'The other great medieval sceptic-poet: Khayyam, FitzGerald and the wandering quatrains.'],
+  ['deep-ir-khayyam', 'deep-ir-attar', 'Two of FitzGerald\'s "Omar" quatrains came from Attar\'s Conference of the Birds.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
