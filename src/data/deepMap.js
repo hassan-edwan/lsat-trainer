@@ -117,6 +117,7 @@ export const NODES = {
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
+  'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
@@ -590,5 +591,7 @@ export const LINKS = [
   ['deep-arg-floatingman', 'deep-god-proofs', 'Ibn Sina\'s proof from contingency, and the kalam argument that the world began, against Hume and Russell.'],
   ['deep-arg-tahafut', 'deep-god-proofs', 'Did the world have a beginning? The kalam argument from al-Ghazali to Craig, and its critics.'],
   ['deep-th-ibntaymiyya', 'deep-god-belief', 'The innate disposition (fitra) against Freud and Marx, and beside Plantinga\'s properly basic belief.'],
+  ['deep-poem-rumi', 'deep-ir-attar', 'The poem whose metre the Masnavi borrowed: thirty birds, seven valleys and the Simurgh in the mirror.'],
+  ['deep-essay-sufilove', 'deep-ir-attar', 'The Sufi path told as an allegory of birds, in Persian.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
