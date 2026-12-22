@@ -243,6 +243,7 @@ export const NODES = {
   'deep-th-rida': ['arabideas', 3, 'Rashid Rida'],
   'deep-essay-salafism': ['arabideas', 2, 'Modern Salafism'],
   'deep-essay-jihadism': ['arabideas', 4, 'The jihadist argument and its recantations'],
+  'deep-essay-arableft': ['arabideas', 3, 'The Arab left'],
   'deep-ldr-qadhafi': ['states', 3, 'Muammar al-Qadhafi'],
   'deep-arg-philrev': ['arabideas', 4, 'Nasser: The Philosophy of the Revolution'],
   'deep-arg-talim': ['arabideas', 4, 'al-Banna: Message of the Teachings'],
@@ -783,5 +784,7 @@ export const LINKS = [
   ['deep-sci-paradigms', 'deep-th-nasr', 'A critic of modern science who read Kuhn: the case for a sacred science.'],
   ['deep-pm-postsecular', 'deep-db-secularism', 'The Egyptian argument over \'ilmaniyya: Farag Foda, Fu\'ad Zakariyya, al-Ghazali and the 1992 debate.'],
   ['deep-country-egypt', 'deep-db-secularism', 'The 1992 book-fair debate and Farag Foda\'s assassination.'],
+  ['deep-essay-nationalism', 'deep-essay-arableft', 'Nationalism\'s rival and sometime ally: the communist parties and Marxist thinkers, from the Nahda to the 1970s.'],
+  ['deep-essay-arableft', 'deep-db-secularism', 'The secular left after Nasser: Tagammu\' and the argument over \'ilmaniyya.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
