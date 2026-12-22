@@ -250,7 +250,7 @@ export const NODES = {
   'deep-law-hub': ['law', 1, 'What law is'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
-  'deep-law-intl': ['law', 2, 'International law and self-determination'],  // not yet written
+  'deep-law-intl': ['law', 2, 'International law and self-determination'],
   'deep-law-constitution': ['law', 2, 'Constitutions and judicial review'],
   'deep-law-austin': ['law', 3, 'Austin\'s command theory'],
   'deep-law-hart': ['law', 3, 'Hart, Fuller and Dworkin'],
