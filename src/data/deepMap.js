@@ -162,6 +162,7 @@ export const NODES = {
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
+  'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
@@ -671,5 +672,7 @@ export const LINKS = [
   ['deep-lang-zhuangzi', 'deep-lang-distrib', '"You shall know a word by the company it keeps": Saussure, Wittgenstein, Firth, and the word vectors behind language models.'],
   ['deep-cv-plato', 'deep-cv-atman', 'Another argument about the soul: the Upanishads\' self against the Buddha\'s not-self.'],
   ['deep-sa-darashikoh', 'deep-cv-atman', 'The Upanishads in their own terms, and the Buddha\'s reply.'],
+  ['deep-mind-biases', 'deep-mind-motivated', 'Why arguments don\'t end: motivated reasoning, Clifford against James, and Ibn Hazm on disputes that never settle.'],
+  ['deep-god-belief', 'deep-mind-motivated', 'James\'s reply to Clifford: the will to believe.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
