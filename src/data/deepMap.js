@@ -161,6 +161,7 @@ export const NODES = {
   'deep-db-nahdaorigins': ['modern', 2, 'Where the Nahda came from'],
   'deep-tr-quran': ['modern', 2, 'Reading the Qur\'an in history'],
   'deep-tr-gender': ['modern', 2, 'Women, gender and the tradition'],
+  'deep-mod-hub': ['modern', 1, 'Modern Muslim thought'],
   'deep-ph-hub': ['modern', 2, 'Europe\'s philosophers and their Muslim readers'],  // not yet written
   'deep-pm-hub': ['modern', 2, 'Postmodernism and after'],  // not yet written
   'deep-th-tahtawi': ['modern', 3, 'al-Tahtawi'],
@@ -330,6 +331,11 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-mod-hub', 'deep-db-nahdaorigins', 'The field\'s door: every later reading inherits one of the two stories of where the Nahda came from.'],
+  ['deep-mod-hub', 'deep-tr-quran', 'The method quarrel at its most exact: historical reading and its critics, tested verse by verse.'],
+  ['deep-mod-hub', 'deep-tr-gender', 'Who has the standing to read the Qur\'an and hadith: the question every argument over ijtihad meets on women.'],
+  ['deep-mod-hub', 'deep-ph-hub', 'The heart of the field: Europe\'s philosophers read, translated and answered from inside the Islamic tradition.'],
+  ['deep-mod-hub', 'deep-pm-hub', 'The critics who used postmodern tools on the heritage, and those who turned critique back on modernity.'],
   // Arab politics: ideas and movements: each reading's parent
   ['deep-hub-politics', 'deep-essay-nationalism', 'From one nation and many states to the idea of the one nation itself, as its founders imagined it.'],
   ['deep-hub-politics', 'deep-db-arabrevolt', 'Where the century begins: the Arab Revolt, the Husayn-McMahon letters and the Sykes-Picot lines.'],
