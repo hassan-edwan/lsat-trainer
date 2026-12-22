@@ -26,6 +26,7 @@ export const NODES = {
   // Arab politics: ideas and movements
   'deep-hub-politics': ['arabideas', 1, 'The Arab century'],
   'deep-essay-nationalism': ['arabideas', 2, 'Arab nationalism'],
+  'deep-db-arabrevolt': ['arabideas', 3, 'The Arab Revolt and Sykes-Picot'],
   'deep-essay-brotherhood': ['arabideas', 2, 'The Muslim Brotherhood'],
   'deep-essay-1967': ['arabideas', 2, 'The 1967 defeat'],
   'deep-arg-aflaq': ['arabideas', 4, 'Aflaq: "Memory of the Arab Prophet"'],
@@ -570,5 +571,6 @@ export const LINKS = [
   ['deep-arg-tahafut', 'deep-sci-causation', 'Fire, cotton and the problem of induction: did al-Ghazali anticipate Hume?'],
   ['deep-lang-zhuangzi', 'deep-lang-jurjani', 'The full answer to "meanings lie in the road": meaning lives in how words are arranged.'],
   ['deep-arg-faslmaqal', 'deep-wt-averroism', 'Ibn Rushd\'s afterlife: the Latin Averroists, Renan, and the Antun-Abduh debate of 1902-03.'],
+  ['deep-essay-nationalism', 'deep-db-arabrevolt', 'The revolt of 1916, the Husayn-McMahon letters and Sykes-Picot: betrayal or ambiguity?'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
