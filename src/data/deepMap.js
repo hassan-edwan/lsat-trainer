@@ -59,6 +59,7 @@ export const NODES = {
   'deep-country-isis': ['states', 3, 'The Islamic State'],
   'deep-essay-2011': ['states', 3, 'Egypt 2011'],
   'deep-arg-rentier': ['states', 4, 'The rentier state'],
+  'deep-pe-riba': ['states', 3, 'Riba and Islamic banking'],
 
   // Palestine
   'deep-hub-exile': ['palestine', 1, 'Palestinian exile'],
@@ -579,5 +580,7 @@ export const LINKS = [
   ['deep-ph-hegel', 'deep-cv-antigone', 'Hegel\'s favourite tragedy read in full: two rights in collision, and the "unwritten laws".'],
   ['deep-country-egypt', 'deep-db-copts', 'Egypt\'s Christians from the conquest to 2026: covenant, the crescent and the cross, and the argument over minority and citizen.'],
   ['deep-th-qutb', 'deep-arg-zilal', 'The commentary written over a column, a cell and thirty parts: jahiliyya, God\'s sovereignty and jihad as an exegete argues them.'],
+  ['deep-essay-reform', 'deep-pe-riba', 'Abduh\'s post-office fatwa and the century-long quarrel over interest, from al-Manar to Islamic banks.'],
+  ['deep-arg-rentier', 'deep-pe-riba', 'Oil money and the rise of Islamic banking: real alternative or relabelling?'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
