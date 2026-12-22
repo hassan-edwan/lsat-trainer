@@ -51,6 +51,7 @@ export const NODES = {
   'deep-pre-lines': ['states', 3, 'Drawing the lines, 1920-26'],
   'deep-db-copts': ['states', 3, 'The Copts'],
   'deep-db-arabjews': ['states', 3, 'The Jews of the Arab world'],
+  'deep-db-amazighkurd': ['states', 3, 'The Amazigh and the Kurds'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
   'deep-ldr-saddam': ['states', 3, 'Saddam Hussein'],
@@ -821,5 +822,6 @@ export const LINKS = [
   ['deep-mind-moral', 'deep-mind-conversion', 'How whole worldviews change.'],
   ['deep-cv-atman', 'deep-cv-nagarjuna', 'From not-self to emptiness: Nagarjuna\'s middle way.'],
   ['deep-logic-frege', 'deep-logic-liar', 'The other self-referential paradox: the Liar, from al-Taftazani\'s "deaf root" to Tarski and Kripke.'],
+  ['deep-hub-states', 'deep-db-amazighkurd', 'Arabism and its others: the Amazigh and Kurdish questions.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
