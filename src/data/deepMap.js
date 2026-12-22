@@ -138,6 +138,7 @@ export const NODES = {
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
+  'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
@@ -598,5 +599,6 @@ export const LINKS = [
   ['deep-tr-kalam', 'deep-god-morality', 'The Euthyphro dilemma, divine command and ethics without God: the old quarrel in its modern form.'],
   ['deep-essay-ghazali', 'deep-ph-descartes', 'Two rooms five centuries apart: al-Ghazali\'s doubt and Descartes\'s, and the argument over borrowing.'],
   ['deep-ph-descartes', 'deep-ph-kant', 'From the thinking self to the limits of reason.'],
+  ['deep-cv-antigone', 'deep-cv-melian', '"The strong do what they can and the weak suffer what they must": power against justice in Thucydides.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
