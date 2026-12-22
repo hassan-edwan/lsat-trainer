@@ -145,6 +145,7 @@ export const NODES = {
   'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
+  'deep-ph-arkoun': ['tradition', 3, 'Mohammed Arkoun'],
   'deep-th-mmtaha': ['tradition', 3, 'Mahmud Muhammad Taha'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
@@ -715,5 +716,7 @@ export const LINKS = [
   ['deep-logic-conditional', 'deep-logic-bayes', 'From certain inference to probable, and the danger of turning a conditional around.'],
   ['deep-sci-causation', 'deep-sci-paradigms', 'Popper\'s answer to induction, Kuhn\'s paradigms, Lakatos and Feyerabend, and how Arabic translated them.'],
   ['deep-ph-soroush', 'deep-sci-paradigms', 'The philosophers of science Soroush drew on.'],
+  ['deep-tr-quran', 'deep-ph-arkoun', 'Mohammed Arkoun\'s "critique of Islamic reason": applied Islamology, the unthought and emerging reason.'],
+  ['deep-ph-foucault', 'deep-ph-arkoun', 'An Algerian historian puts Islamic thought under Foucault\'s kind of critique.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
