@@ -160,6 +160,7 @@ export const NODES = {
   'deep-ir-mossadegh': ['iran', 3, 'Mossadegh and the 1953 coup'],
   'deep-ir-aleahmad': ['iran', 3, 'Jalal Al-e Ahmad'],
   'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
+  'deep-ir-shahnameh': ['iran', 4, 'Ferdowsi\'s Shahnameh'],
   'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
   'deep-ir-hafez': ['iran', 4, 'Hafez of Shiraz'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
@@ -832,5 +833,7 @@ export const LINKS = [
   ['deep-god-proofs', 'deep-god-prophecy', 'From whether God exists to whether God has spoken.'],
   ['deep-sci-causation', 'deep-db-decline', 'Did al-Ghazali end science in Islam? The decline thesis against Maragha and Ibn al-Shatir.'],
   ['deep-ir-pahlavi', 'deep-ir-aleahmad', 'The writer who turned against the Shah\'s state: Al-e Ahmad\'s life, fiction and quarrel with the intellectuals.'],
+  ['deep-poem-imrulqays', 'deep-ir-shahnameh', 'Persian\'s founding poem: Rostam and Sohrab, Siyavash, and the memory of Iran.'],
+  ['deep-ir-shahnameh', 'deep-ir-attar', 'From the epic\'s Simurgh, who raised Rostam\'s father, to Attar\'s.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
