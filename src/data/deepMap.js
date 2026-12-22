@@ -129,6 +129,7 @@ export const NODES = {
   'deep-sa-partitionlit': ['southasia', 2, 'Partition fiction'],
   'deep-sa-jinnah': ['southasia', 3, 'Jinnah'],
   'deep-sa-sayyidahmad': ['southasia', 3, 'Sayyid Ahmad Khan'],
+  'deep-sa-allahabad': ['southasia', 4, 'Iqbal at Allahabad, 1930'],
   'deep-sa-gandhi': ['southasia', 3, 'Gandhi'],
   'deep-sa-pakistan': ['southasia', 2, 'Pakistan'],
   'deep-sa-kashmir': ['southasia', 4, 'Kashmir'],
@@ -487,5 +488,7 @@ export const LINKS = [
   ['deep-sa-deoband', 'deep-sa-sayyidahmad', 'Deoband\'s modernist rival: Aligarh and the "naturalist" Sayyid Ahmad Khan.'],
   ['deep-sa-deoband', 'deep-sa-maududi', 'The Islamist who was neither Deobandi nor Barelwi, and the ulama\'s fatwas against him.'],
   ['deep-sa-deoband', 'deep-sa-thirdway', 'Madani and the Jam\'iyyat \'Ulama-i Hind: the Deobandis who opposed Partition.'],
+  ['deep-essay-iqbal', 'deep-sa-allahabad', 'The philosopher of the self as a politician: the 1930 address read closely, and the "collective ego" of a people.'],
+  ['deep-sa-allahabad', 'deep-sa-jinnah', 'Did Allahabad conceive Pakistan? From a federal "Muslim India within India" to the 1937 letters and Lahore 1940.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
