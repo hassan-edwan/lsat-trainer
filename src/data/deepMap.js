@@ -132,6 +132,7 @@ export const NODES = {
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-god-evil': ['tradition', 4, 'The problem of evil'],
   'deep-god-proofs': ['tradition', 4, 'Arguments for God\'s existence'],
+  'deep-god-prophecy': ['tradition', 4, 'Prophecy and its sceptics'],
   'deep-god-belief': ['tradition', 4, 'Belief without proof'],
   'deep-god-morality': ['tradition', 4, 'Morality without God'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
@@ -825,5 +826,7 @@ export const LINKS = [
   ['deep-logic-frege', 'deep-logic-liar', 'The other self-referential paradox: the Liar, from al-Taftazani\'s "deaf root" to Tarski and Kripke.'],
   ['deep-hub-states', 'deep-db-amazighkurd', 'Arabism and its others: the Amazigh and Kurdish questions.'],
   ['deep-lang-sibawayh', 'deep-lang-modern', 'Modern Arab linguistics: Tammam Hassan\'s clues in place of governors, and computing the Arabic root.'],
+  ['deep-tr-kalam', 'deep-god-prophecy', 'The theologians\' proof of prophecy and the sceptics it answered, from the Barahima to Spinoza.'],
+  ['deep-god-proofs', 'deep-god-prophecy', 'From whether God exists to whether God has spoken.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
