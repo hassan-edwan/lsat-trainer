@@ -165,6 +165,7 @@ export const NODES = {
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
+  'deep-cv-mencius': ['civs', 3, 'Mencius and Xunzi'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
   'deep-mind-conversion': ['reason', 3, 'Conversion and leaving a faith'],
@@ -697,5 +698,7 @@ export const LINKS = [
   ['deep-arg-rentier', 'deep-sci-causal', 'Oil and autocracy: a correlation, and what it would take to show a cause.'],
   ['deep-mind-motivated', 'deep-mind-conversion', 'From the will to believe to The Varieties: how a whole worldview changes.'],
   ['deep-essay-ghazali', 'deep-mind-conversion', 'The Munqidh read as a conversion, in William James\'s terms.'],
+  ['deep-lang-zhuangzi', 'deep-cv-mencius', 'Zhuangzi\'s Confucian rivals: is human nature good, or is goodness made?'],
+  ['deep-cv-antigone', 'deep-cv-mencius', 'Family against state again: Confucius\'s upright son and Xunzi\'s filial disobedience.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
