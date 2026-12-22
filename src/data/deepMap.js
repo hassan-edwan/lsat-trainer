@@ -144,6 +144,7 @@ export const NODES = {
   'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
+  'deep-th-mmtaha': ['tradition', 3, 'Mahmud Muhammad Taha'],
   'deep-th-wadud': ['tradition', 3, 'Amina Wadud'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
   'deep-th-mernissi': ['tradition', 3, 'Fatima Mernissi'],
@@ -703,5 +704,7 @@ export const LINKS = [
   ['deep-cv-antigone', 'deep-cv-mencius', 'Family against state again: Confucius\'s upright son and Xunzi\'s filial disobedience.'],
   ['deep-pm-taha', 'deep-pm-postsecular', 'Habermas\'s translation proviso against Talal Asad\'s genealogy of the secular, with Taha read beside Asad.'],
   ['deep-pm-elmessiri', 'deep-pm-postsecular', 'The secular as a historical formation: Asad, Habermas and their Arab readers.'],
+  ['deep-tr-quran', 'deep-th-mmtaha', 'The Meccan message over the Medinan: Mahmud Muhammad Taha\'s Second Message of Islam, and the gallows of 1985.'],
+  ['deep-country-sudan', 'deep-th-mmtaha', 'The Republican Brothers, the September Laws and the execution of 1985.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
