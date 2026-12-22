@@ -78,6 +78,7 @@ export const NODES = {
   'deep-ph-sartre': ['tradition', 3, 'Sartre'],
   'deep-th-tahtawi': ['tradition', 3, 'al-Tahtawi'],
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
+  'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-p69': ['tradition', 4, 'Iqbal on ijtihad'],
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
@@ -426,5 +427,6 @@ export const LINKS = [
   ['deep-hub-self', 'deep-th-sadra', 'Existence before essence, the world in constant substantial motion, and a soul bodily in origin and spiritual in survival.'],
   ['deep-arg-floatingman', 'deep-th-sadra', 'Sadra reworks Ibn Sina\'s soul: not a fixed substance but a self that becomes.'],
   ['deep-th-sadra', 'deep-ph-soroush', 'The Asfar in Soroush\'s suitcase, and the Sadrian realists of Qom he argued against.'],
+  ['deep-tr-kalam', 'deep-th-ashari', 'al-Ash\'ari\'s own books read in Arabic: without asking how, the vision of God, and the long quarrel over acquisition.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
