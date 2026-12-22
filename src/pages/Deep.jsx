@@ -8,6 +8,7 @@ import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import ReadingGraph from '../components/ReadingGraph.jsx';
 import { X } from 'lucide-react';
+import { debatesFor } from './Debates.jsx';
 import { parseDeepText } from '../lib/deepText.js';
 import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';
 
@@ -80,6 +81,10 @@ function MapPage({ all, map, byId, read, setRead }) {
         title="Deep reading"
         subtitle="Long essays, each built on one thesis or book, arranged as a map. Every track starts broad and leads on to narrower, harder readings; each link says why it comes next."
       />
+      <nav className="dm-tools" aria-label="More ways in">
+        <a className="dm-tool" href="#/debates"><strong>Debates</strong><span className="small-text muted">The arguments the readings stage, side by side</span></a>
+        <a className="dm-tool" href="#/words"><strong>Word bank</strong><span className="small-text muted">Every word studied, by root, with review</span></a>
+      </nav>
       <div className="dm-progress">
         <div className="dm-progress-bar"><span style={{ width: `${(count / map.ids.length) * 100}%` }} /></div>
         <span className="small-text muted">{count} of {map.ids.length} read</span>
@@ -330,6 +335,12 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
         <button className="ghost small" onClick={() => setRead(d.id, !isRead)}>{isRead ? '✓ Read · mark unread' : 'Mark as read'}</button>
         <span className="small-text muted">Untimed. Not part of your score.</span>
       </div>
+      {debatesFor(d.id).length > 0 && (
+        <section className="deep-debates">
+          <h2>Part of these debates</h2>
+          <ul>{debatesFor(d.id).map((x) => <li key={x.id}><a href={`#/debates#debate-${x.id}`} onClick={(e) => { e.preventDefault(); window.location.hash = '/debates'; setTimeout(() => document.getElementById(`debate-${x.id}`)?.scrollIntoView({ block: 'start' }), 80); }}>{x.question}</a></li>)}</ul>
+        </section>
+      )}
       <Links title="Where this leads" items={outs} byId={byId} map={map} read={read} dir="out" />
       <Links title="Builds on" items={ins} byId={byId} map={map} read={read} dir="in" />
     </article>
