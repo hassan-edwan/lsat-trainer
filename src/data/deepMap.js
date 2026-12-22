@@ -44,6 +44,7 @@ export const NODES = {
   'deep-pre-sham': ['states', 2, 'Ottoman Bilad al-Sham'],
   'deep-pre-iraq': ['states', 2, 'Iraq before 1920'],
   'deep-pre-arabia': ['states', 2, 'Arabia before 1932'],
+  'deep-pre-gulf': ['states', 2, 'The Gulf before the treaties'],
   'deep-pre-lines': ['states', 3, 'Drawing the lines, 1920-26'],
   'deep-db-copts': ['states', 3, 'The Copts'],
   'deep-country-syria': ['states', 2, 'Syria'],
@@ -630,5 +631,7 @@ export const LINKS = [
   ['deep-pre-arabia', 'deep-pre-lines', 'How the Najd, Kuwait and Iraq borders were drawn at Uqair in 1922.'],
   ['deep-sci-causation', 'deep-mind-biases', 'How minds actually reason under uncertainty: Kahneman and Tversky\'s biases and Gigerenzer\'s reply.'],
   ['deep-sci-history', 'deep-mind-biases', 'The errors that bend reports and judgements, from Ibn Khaldun to Linda the bank teller.'],
+  ['deep-hub-states', 'deep-pre-gulf', 'Before the borders: the Qawasim, Bahrain, Muscat and the British truce. Piracy or politics?'],
+  ['deep-pre-gulf', 'deep-country-kuwait', 'The 1899 bond and the emirate that followed.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
