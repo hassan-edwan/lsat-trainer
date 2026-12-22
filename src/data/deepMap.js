@@ -179,6 +179,7 @@ export const NODES = {
   'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
+  'deep-cv-aristotle': ['civs', 3, 'Aristotle\'s Ethics'],
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
   'deep-cv-mencius': ['civs', 3, 'Mencius and Xunzi'],
   'deep-cv-daodejing': ['civs', 3, 'The Daodejing'],
@@ -767,5 +768,8 @@ export const LINKS = [
   ['deep-sa-sayyidahmad', 'deep-sci-darwin', 'Al-Afghani\'s Refutation, read for its pages on Darwin.'],
   ['deep-lang-sibawayh', 'deep-lang-farabi', 'The grammarians\' science that al-Sirafi defended against the logicians.'],
   ['deep-lang-sibawayh', 'deep-lang-jurjani', 'From case endings and governors to al-Jurjani\'s theory of construction.'],
+  ['deep-tr-usul', 'deep-lang-sibawayh', 'Analogy and hearing: the grammarians\' method beside the jurists\'.'],
+  ['deep-cv-plato', 'deep-cv-aristotle', 'Plato\'s student breaks with the Form of the Good: happiness, habit and the mean.'],
+  ['deep-cv-aristotle', 'deep-cv-mencius', 'Another ethics of cultivation: is goodness grown or made?'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
