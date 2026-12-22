@@ -66,6 +66,7 @@ export const NODES = {
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
   'deep-tr-usul': ['tradition', 2, 'How the law can be known'],
+  'deep-tr-quran': ['tradition', 2, 'Reading the Qur\'an in history'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-essay-reform': ['tradition', 3, 'Muhammad Abduh'],
   'deep-essay-iqbal': ['tradition', 3, 'Iqbal'],
@@ -453,5 +454,8 @@ export const LINKS = [
   ['deep-hub-self', 'deep-tr-usul', 'Legal theory as a theory of knowledge: certainty and probability, from the Risala to the purposes of the law.'],
   ['deep-tr-usul', 'deep-arg-risala', 'The founding text, read closely in Arabic: al-Shafi\'i\'s Risala.'],
   ['deep-tr-usul', 'deep-th-juwayni', 'The Burhan: how kalam\'s theory of knowledge entered legal theory.'],
+  ['deep-hub-self', 'deep-tr-quran', 'What the Qur\'an came down about: occasions of revelation, abrogation, Fazlur Rahman\'s double movement, and its critics.'],
+  ['deep-tr-quran', 'deep-th-abuzayd', 'The text as cultural product: the boldest historical reading, and the trial that followed.'],
+  ['deep-tr-quran', 'deep-th-wadud', 'The whole Qur\'an read from a woman\'s perspective: the double movement applied, and refused.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
