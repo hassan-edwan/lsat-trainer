@@ -256,7 +256,7 @@ export const NODES = {
   'deep-law-shaybani': ['law', 4, 'al-Shaybani: the law of war'],
 
   // Language and meaning
-  'deep-lang-hub': ['lang', 1, 'Language and meaning'],  // not yet written
+  'deep-lang-hub': ['lang', 1, 'Language and meaning'],
   'deep-lang-sibawayh': ['lang', 2, 'Sibawayh and the grammarians'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
