@@ -260,6 +260,7 @@ export const NODES = {
   'deep-poem-mutanabbi': ['poetry', 3, 'al-Mutanabbi'],
   'deep-poem-maarri': ['poetry', 3, 'al-Ma\'arri\'s Luzumiyyat'],
   'deep-poem-ibnrumi': ['poetry', 3, "Ibn al-Rumi's elegies"],
+  'deep-poem-abunuwas': ['poetry', 3, 'Abu Nuwas\'s wine songs'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -754,5 +755,7 @@ export const LINKS = [
   ['deep-ir-safavid', 'deep-ir-pahlavi', 'From the Qajars\' fall to the two Pahlavi shahs: the state built from above, 1921-1979.'],
   ['deep-ir-pahlavi', 'deep-ir-revolution', 'The state the revolution overthrew.'],
   ['deep-arg-rentier', 'deep-ir-pahlavi', 'The oil monarchy Mahdavy first called a rentier state.'],
+  ['deep-poem-abunuwas', 'deep-poem-ibnrumi', 'Two Abbasid poets of Baghdad: the wine song, then the elegy.'],
+  ['deep-poem-imrulqays', 'deep-poem-abunuwas', 'The poet who mocked the halt at the ruins: Abu Nuwas and the Abbasid wine song.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
