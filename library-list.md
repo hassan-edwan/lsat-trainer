@@ -150,3 +150,23 @@
 - Charles Taylor, *Sources of the Self* (Harvard, 1989)
 - Jerrold Seigel, *The Idea of the Self* (Cambridge, 2005)
 - Hanafi, *Muqaddima fi 'ilm al-istighrab* (Arabic), and al-Jabiri, *Naqd al-'aql al-'arabi* (Arabic), if UMD has them
+
+## Islamic intellectual tradition: theology, law, Shi'i thought, Qur'an, gender (readings are live; these would let them quote the originals)
+
+- ★ Fazlur Rahman, *Islam and Modernity* (Chicago, 1982) and *Major Themes of the Qur'an*; also *The Philosophy of Mulla Sadra* (SUNY, 1975)
+- ★ Nasr Hamid Abu Zayd, *Mafhum al-nass* and *Naqd al-khitab al-dini* (Arabic), or *Critique of Religious Discourse*, trans. Wright (Yale, 2018)
+- ★ Fatima Mernissi, *The Veil and the Male Elite* (1991) and *Beyond the Veil* (1975)
+- ★ Amina Wadud, *Qur'an and Woman* (OUP, 1999) and *Inside the Gender Jihad* (Oneworld, 2006)
+- Leila Ahmed, *Women and Gender in Islam* (Yale, 1992); Kecia Ali, *Sexual Ethics and Islam* (2006) and *Marriage and Slavery in Early Islam* (2010); Saba Mahmood, *Politics of Piety* (2005)
+- Khomeini, *Islam and Revolution*, trans. Algar (Mizan, 1981); Kadivar, *Nazariyyat al-hukm fi al-fiqh al-Shi'i* (Arabic)
+- Joseph Lowry, *Early Islamic Legal Theory* (Brill, 2007) and his *Risala* translation (NYU Press, 2013); Ahmed El Shamsy, *The Canonization of Islamic Law* (CUP, 2013)
+- Aron Zysow, *The Economy of Certainty* (2013); Wael Hallaq, *A History of Islamic Legal Theories* (1997); Ibn 'Ashur, *Maqasid al-shari'a* (Arabic)
+- George Hourani, *Islamic Rationalism* (1971); al-Juwayni, *al-'Aqida al-Nizamiyya* and *al-Irshad* (Arabic)
+- Dagli or Austin, the *Fusus al-hikam* in English; Izutsu, *Sufism and Taoism*
+- Mustafa Sabri, *Mawqif al-bashar*; al-Buti, *al-Insan musayyar am mukhayyar* (Arabic)
+
+## European philosophy (more)
+
+- Lorella Ventura, *Hegel in the Arab World* (Palgrave, 2018)
+- Musa Wahba's Arabic *Critique of Pure Reason*; Badawi, *al-Zaman al-wujudi*; Meskini's Arabic *Being and Time*
+- Mirsepassi on Fardid (also listed above) is the one book holding back the Heidegger-in-Tehran reading
