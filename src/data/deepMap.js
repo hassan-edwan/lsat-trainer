@@ -165,6 +165,7 @@ export const NODES = {
   'deep-essay-novel': ['poetry', 3, 'Mahfouz'],
   'deep-essay-craft': ['poetry', 4, 'Coleridge'],
   'deep-poem-imrulqays': ['poetry', 3, 'Imru\' al-Qays'],
+  'deep-poem-shanfara': ['poetry', 3, 'al-Shanfara\'s Lamiyya'],
   'deep-poem-rumi': ['poetry', 3, 'The Song of the Reed'],
   'deep-novel-salih': ['poetry', 4, 'Salih: Season of Migration to the North'],
   'deep-poem-ibnfarid': ['poetry', 3, 'Ibn al-Farid'],
@@ -502,5 +503,7 @@ export const LINKS = [
   ['deep-arg-lebwar', 'deep-essay-khoury', 'Shatila and the novel of the war: Khoury\'s Gate of the Sun.'],
   ['deep-hub-states', 'deep-country-jordan', 'A kingdom built on a subsidy and a desert army: how the Hashemite monarchy has survived, and the argument over why.'],
   ['deep-country-jordan', 'deep-essay-plo', 'The other wing: 1967, Karameh, the war of 1970 and the PLO\'s exit from Jordan.'],
+  ['deep-hub-poetry', 'deep-poem-shanfara', 'The outlaw\'s ode: the poet who leaves his tribe for the wolf and the hyena, and the argument over whether he wrote it.'],
+  ['deep-poem-imrulqays', 'deep-poem-shanfara', 'The ode turned inside out: no ruined camp, no beloved, only the open desert.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
