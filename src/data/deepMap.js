@@ -117,6 +117,7 @@ export const NODES = {
   'deep-db-slavery': ['tradition', 2, 'Slavery and race'],
   'deep-db-nahdaorigins': ['tradition', 2, 'Where the Nahda came from'],
   'deep-db-pharaonism': ['tradition', 2, 'Pharaonism and Phoenicianism'],
+  'deep-db-secularism': ['tradition', 3, 'The secularism debate'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
@@ -780,5 +781,7 @@ export const LINKS = [
   ['deep-cv-daodejing', 'deep-cv-gita', 'Another teaching of action without grasping: act, but not for the fruit.'],
   ['deep-th-sadra', 'deep-th-nasr', 'A sacred science built on Mulla Sadra: Nasr, the Traditionalists, and al-Attas against al-Faruqi.'],
   ['deep-sci-paradigms', 'deep-th-nasr', 'A critic of modern science who read Kuhn: the case for a sacred science.'],
+  ['deep-pm-postsecular', 'deep-db-secularism', 'The Egyptian argument over \'ilmaniyya: Farag Foda, Fu\'ad Zakariyya, al-Ghazali and the 1992 debate.'],
+  ['deep-country-egypt', 'deep-db-secularism', 'The 1992 book-fair debate and Farag Foda\'s assassination.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
