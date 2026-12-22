@@ -41,6 +41,7 @@ export const NODES = {
   'deep-th-odah': ['states', 3, 'Salman al-Odah'],
   'deep-country-lebanon': ['states', 2, 'Lebanon'],
   'deep-country-jordan': ['states', 2, 'Jordan'],
+  'deep-country-sudan': ['states', 2, 'Sudan'],
   'deep-arg-lebwar': ['states', 3, 'The Lebanese civil war'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
   'deep-country-isis': ['states', 3, 'The Islamic State'],
@@ -516,5 +517,6 @@ export const LINKS = [
   ['deep-db-jahili', 'deep-db-raziq', 'The twin scandal of 1925-26: one refuter answered both books.'],
   ['deep-hub-poetry', 'deep-poem-maarri', 'The blind recluse of Ma\'arra: a doubled rhyme, reason as the only imam, and the long trial for heresy.'],
   ['deep-poem-mutanabbi', 'deep-poem-maarri', 'Al-Mutanabbi\'s greatest admirer and commentator, who wrote a darker poetry of his own.'],
+  ['deep-hub-states', 'deep-country-sudan', 'A provisional constitution, two armies and al-Turabi: Sudan from 1956 to the war of 2026.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
