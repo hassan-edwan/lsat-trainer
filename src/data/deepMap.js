@@ -165,6 +165,7 @@ export const NODES = {
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
   'deep-mind-motivated': ['reason', 3, 'Motivated reasoning'],
+  'deep-logic-bayes': ['reason', 3, 'Bayes and the weighing of evidence'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
@@ -680,5 +681,8 @@ export const LINKS = [
   ['deep-th-ibntaymiyya', 'deep-lang-majaz', 'His theory of language: no literal or figurative, only use in context.'],
   ['deep-arg-risala', 'deep-sci-isnad', 'Al-Shafi\'i\'s rule for transmitters, judged by the modern philosophy of testimony.'],
   ['deep-sci-history', 'deep-sci-isnad', 'Testimony before the archive: the hadith critics\' chains, Hume, Reid and the dating debate.'],
+  ['deep-mind-biases', 'deep-logic-bayes', 'The arithmetic of base rates: Bayes\'s theorem, the prosecutor\'s fallacy and a British murder trial.'],
+  ['deep-logic-syllogism', 'deep-logic-bayes', 'From certain inference to probable: weighing evidence.'],
+  ['deep-sci-isnad', 'deep-logic-bayes', 'Hume against Price on the probability of miracles.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
