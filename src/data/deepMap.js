@@ -39,6 +39,7 @@ export const NODES = {
   'deep-hub-states': ['states', 1, 'The Arab state'],
   'deep-country-egypt': ['states', 2, 'Egypt'],
   'deep-pre-egypt': ['states', 2, 'Egypt before the British'],
+  'deep-pre-nile': ['states', 2, 'The Nile valley before 1899'],
   'deep-db-copts': ['states', 3, 'The Copts'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
@@ -608,5 +609,8 @@ export const LINKS = [
   ['deep-pm-taha', 'deep-pm-elmessiri', 'The other great Arab critic of modernity: partial against comprehensive secularism, and the Encyclopedia of Zionism.'],
   ['deep-hub-states', 'deep-pre-egypt', 'Before the borders: Egypt from the Mamluk beys to Muhammad Ali and the khedives, 1760-1882.'],
   ['deep-pre-egypt', 'deep-country-egypt', 'What the khedives left behind, and the state the Free Officers took over in 1952.'],
+  ['deep-hub-states', 'deep-pre-nile', 'Before the borders: Sennar, Darfur, the Turkiyya and the Mahdist state.'],
+  ['deep-pre-nile', 'deep-country-sudan', 'From the Condominium of 1899 to independence and the wars after.'],
+  ['deep-pre-egypt', 'deep-pre-nile', 'Muhammad Ali\'s conquest of 1820 and Egypt\'s claim to the Sudan.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
