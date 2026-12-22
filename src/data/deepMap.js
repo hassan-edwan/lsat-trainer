@@ -101,6 +101,7 @@ export const NODES = {
   'deep-hub-self': ['tradition', 1, 'Philosophy in Islam'],
   'deep-wt-biruni': ['tradition', 3, 'al-Biruni and India'],
   'deep-wt-christarabic': ['tradition', 3, 'Christian theology in Arabic'],
+  'deep-wt-maimonides': ['tradition', 3, 'Maimonides and Judah Halevi'],
   'deep-pm-taha': ['tradition', 3, 'Taha Abd al-Rahman'],
   'deep-pm-postsecular': ['tradition', 4, 'Habermas and Asad on the secular'],
   'deep-pm-elmessiri': ['tradition', 3, 'Abdelwahab Elmessiri'],
@@ -740,5 +741,8 @@ export const LINKS = [
   ['deep-cv-mencius', 'deep-cv-daodejing', 'The Confucians\' rival: doing nothing and leaving nothing undone.'],
   ['deep-logic-syllogism', 'deep-logic-frege', 'From Aristotle\'s terms to Frege\'s quantifiers, and the paradox that broke logicism.'],
   ['deep-logic-conditional', 'deep-logic-frege', 'Frege\'s truth-functional "if", and the foundations crisis that followed.'],
+  ['deep-wt-christarabic', 'deep-wt-maimonides', 'Jewish thought in Arabic: Halevi\'s Kuzari and Maimonides\'s Guide of the Perplexed.'],
+  ['deep-tr-kalam', 'deep-wt-maimonides', 'Maimonides against the mutakallimun, and the creation of the world.'],
+  ['deep-db-arabjews', 'deep-wt-maimonides', 'Before the modern story: the medieval Jewish philosophers who wrote in Arabic.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
