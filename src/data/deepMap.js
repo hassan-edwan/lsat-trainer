@@ -70,6 +70,7 @@ export const NODES = {
   'deep-essay-2011': ['states', 3, 'Egypt 2011'],
   'deep-arg-rentier': ['states', 4, 'The rentier state'],
   'deep-pe-riba': ['states', 3, 'Riba and Islamic banking'],
+  'deep-pe-khaldun': ['states', 4, 'Ibn Khaldun and Adam Smith'],
 
   // Palestine
   'deep-hub-exile': ['palestine', 1, 'Palestinian exile'],
@@ -658,5 +659,6 @@ export const LINKS = [
   ['deep-ir-khayyam', 'deep-ir-attar', 'Two of FitzGerald\'s "Omar" quatrains came from Attar\'s Conference of the Birds.'],
   ['deep-ph-foucault', 'deep-pm-foucaultiran', 'The philosopher as reporter: "political spirituality" in revolutionary Iran, and the quarrel over it.'],
   ['deep-ir-revolution', 'deep-pm-foucaultiran', 'How a French philosopher read the revolution as it happened.'],
+  ['deep-arg-asabiyya', 'deep-pe-khaldun', 'Ibn Khaldun\'s economics: labour as value, the division of labour, and the needle against Adam Smith\'s pin.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
