@@ -51,6 +51,7 @@ export const NODES = {
   'deep-essay-plo': ['palestine', 2, 'The PLO and the state'],
   'deep-essay-kanafani': ['palestine', 3, 'Kanafani'],
   'deep-essay-citizens48': ['palestine', 3, 'Palestinian citizens of Israel'],
+  'deep-ldr-arafat': ['palestine', 3, 'Yasser Arafat'],
   'deep-essay-darwish': ['palestine', 3, 'Darwish'],
   'deep-essay-barghouti': ['palestine', 3, 'Barghouti'],
   'deep-essay-khoury': ['palestine', 3, 'Elias Khoury'],
@@ -463,5 +464,7 @@ export const LINKS = [
   ['deep-essay-citizens48', 'deep-arg-pessoptimist', 'Military rule as satire: Habiby\'s Saeed the Pessoptimist, a citizen who stayed.'],
   ['deep-essay-plo', 'deep-arg-oslo', 'The Declaration of Principles read in Arabic, the delegation from the territories against Tunis, and the critics and defenders.'],
   ['deep-arg-oslo', 'deep-essay-barghouti', 'The return Oslo opened: Barghouti crosses the Allenby Bridge in 1996.'],
+  ['deep-essay-plo', 'deep-ldr-arafat', 'The man at the centre: from Fatah\'s founding and Karameh to the Authority, Camp David and the siege.'],
+  ['deep-ldr-arafat', 'deep-arg-oslo', 'The red pen: the agreement Arafat signed, read in Arabic, and the room it was made in.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
