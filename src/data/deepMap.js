@@ -37,6 +37,7 @@ export const NODES = {
   // Arab states
   'deep-hub-states': ['states', 1, 'The Arab state'],
   'deep-country-egypt': ['states', 2, 'Egypt'],
+  'deep-db-copts': ['states', 3, 'The Copts'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
   'deep-ldr-saddam': ['states', 3, 'Saddam Hussein'],
@@ -575,5 +576,6 @@ export const LINKS = [
   ['deep-arg-faslmaqal', 'deep-wt-averroism', 'Ibn Rushd\'s afterlife: the Latin Averroists, Renan, and the Antun-Abduh debate of 1902-03.'],
   ['deep-essay-nationalism', 'deep-db-arabrevolt', 'The revolt of 1916, the Husayn-McMahon letters and Sykes-Picot: betrayal or ambiguity?'],
   ['deep-ph-hegel', 'deep-cv-antigone', 'Hegel\'s favourite tragedy read in full: two rights in collision, and the "unwritten laws".'],
+  ['deep-country-egypt', 'deep-db-copts', 'Egypt\'s Christians from the conquest to 2026: covenant, the crescent and the cross, and the argument over minority and citizen.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
