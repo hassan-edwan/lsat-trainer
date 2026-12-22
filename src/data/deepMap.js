@@ -18,6 +18,7 @@ export const TRACKS = [
   { id: 'southasia', title: 'South Asia: empire, partition, nations', blurb: 'From the Raj to Partition and after: the nationalists, the Muslim League, and the arguments over 1947.', color: '#c45a7a' },
   { id: 'law', title: 'Law: what it is and what makes it binding', blurb: 'Command or conscience, rule or principle, code or jurist: what law is, why it binds, and how Islamic law answers the same questions.', color: '#7d5a44' },
   { id: 'iran', title: 'Iran: empire, revolution and Persian letters', blurb: 'Shahs, clerics and constitutions from the Safavids to 2026, and the Persian poets every Iranian still quotes.', color: '#a63d40' },
+  { id: 'civs', title: 'Other civilisations on their own terms', blurb: 'China, India and Greece in their own words: what is human nature, what is the self, what does justice demand, and how the classics answered.', color: '#4b4fa6' },
   { id: 'poetry', title: 'Poetry and literature of the Islamic world', blurb: 'From the desert ode to free verse and the modern novel.', color: '#8a6db8' },
 ];
 
@@ -127,6 +128,7 @@ export const NODES = {
   'deep-arg-siyasa': ['tradition', 4, 'Ibn Taymiyya: Governance by God\'s Law'],
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
   'deep-law-shaybani': ['law', 3, 'al-Shaybani: the law of war'],
+  'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
   'deep-ph-soroush': ['tradition', 4, 'Kant and Popper in Tehran'],
@@ -572,5 +574,6 @@ export const LINKS = [
   ['deep-lang-zhuangzi', 'deep-lang-jurjani', 'The full answer to "meanings lie in the road": meaning lives in how words are arranged.'],
   ['deep-arg-faslmaqal', 'deep-wt-averroism', 'Ibn Rushd\'s afterlife: the Latin Averroists, Renan, and the Antun-Abduh debate of 1902-03.'],
   ['deep-essay-nationalism', 'deep-db-arabrevolt', 'The revolt of 1916, the Husayn-McMahon letters and Sykes-Picot: betrayal or ambiguity?'],
+  ['deep-ph-hegel', 'deep-cv-antigone', 'Hegel\'s favourite tragedy read in full: two rights in collision, and the "unwritten laws".'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
