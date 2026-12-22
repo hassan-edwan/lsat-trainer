@@ -118,6 +118,7 @@ export const NODES = {
   'deep-db-nahdaorigins': ['tradition', 2, 'Where the Nahda came from'],
   'deep-db-pharaonism': ['tradition', 2, 'Pharaonism and Phoenicianism'],
   'deep-db-secularism': ['tradition', 3, 'The secularism debate'],
+  'deep-db-language': ['tradition', 3, 'The fight over Arabic'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
@@ -792,5 +793,7 @@ export const LINKS = [
   ['deep-law-nature', 'deep-law-justice', 'After what law is, what justice requires: the veil of ignorance and Wilt Chamberlain.'],
   ['deep-ir-pahlavi', 'deep-ir-mossadegh', 'The prime minister between the two Pahlavi reigns: oil nationalisation and the coup of 1953.'],
   ['deep-pe-oil', 'deep-ir-mossadegh', 'The first great nationalisation fight: Iran\'s oil, 1951-53.'],
+  ['deep-db-pharaonism', 'deep-db-language', 'The fight over Arabic itself: fusha and the dialects, Latin letters, and Sa\'id \'Aql\'s alphabet.'],
+  ['deep-lang-sibawayh', 'deep-db-language', 'The grammarians\' Arabic, and the modern quarrel over who speaks it.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
