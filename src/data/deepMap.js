@@ -181,6 +181,7 @@ export const NODES = {
   'deep-mind-conversion': ['reason', 3, 'Conversion and leaving a faith'],
   'deep-logic-bayes': ['reason', 3, 'Bayes and the weighing of evidence'],
   'deep-logic-conditional': ['reason', 3, 'The logic of "if"'],
+  'deep-logic-frege': ['reason', 3, 'Frege and Russell\'s paradox'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
@@ -737,5 +738,7 @@ export const LINKS = [
   ['deep-country-egypt', 'deep-th-saadawi', 'The 1972 dismissal, the 1981 arrests and the writer who came out of prison.'],
   ['deep-lang-zhuangzi', 'deep-cv-daodejing', 'The other Daoist classic: the Way that cannot be told, read as mysticism, statecraft or anarchism.'],
   ['deep-cv-mencius', 'deep-cv-daodejing', 'The Confucians\' rival: doing nothing and leaving nothing undone.'],
+  ['deep-logic-syllogism', 'deep-logic-frege', 'From Aristotle\'s terms to Frege\'s quantifiers, and the paradox that broke logicism.'],
+  ['deep-logic-conditional', 'deep-logic-frege', 'Frege\'s truth-functional "if", and the foundations crisis that followed.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
