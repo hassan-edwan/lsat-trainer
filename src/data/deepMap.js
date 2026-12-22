@@ -77,6 +77,7 @@ export const NODES = {
   'deep-pe-riba': ['states', 3, 'Riba and Islamic banking'],
   'deep-pe-khaldun': ['states', 4, 'Ibn Khaldun and Adam Smith'],
   'deep-pe-oil': ['states', 3, 'The economics of oil'],
+  'deep-pe-kafala': ['states', 3, 'The kafala system'],
 
   // Palestine
   'deep-hub-exile': ['palestine', 1, 'Palestinian exile'],
@@ -807,5 +808,7 @@ export const LINKS = [
   ['deep-essay-nationalism', 'deep-db-shuubiyya', 'An Abbasid quarrel turned into a modern accusation: the "new Shu\'ubis".'],
   ['deep-essay-brotherhood', 'deep-th-ghannushi', 'From public freedoms in the Islamic state to "Muslim democrats": Rached Ghannouchi\'s ideas.'],
   ['deep-country-tunisia', 'deep-th-ghannushi', 'The ideas behind Ennahda, and the 2016 separation of preaching from politics.'],
+  ['deep-pe-oil', 'deep-pe-kafala', 'Who does the work oil pays for: the kafala sponsorship system and its reforms.'],
+  ['deep-country-uae', 'deep-pe-kafala', 'Citizens and migrants: the sponsor, the visa and the reforms to 2026.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
