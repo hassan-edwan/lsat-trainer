@@ -179,6 +179,7 @@ export const NODES = {
   'deep-sci-causal': ['tradition', 4, 'Correlation and cause'],
   'deep-sci-paradigms': ['tradition', 4, 'Popper, Kuhn and their Arab readers'],
   'deep-sci-darwin': ['tradition', 4, 'Darwin in Arabic'],
+  'deep-db-decline': ['tradition', 2, 'The "decline" of science'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
@@ -828,5 +829,6 @@ export const LINKS = [
   ['deep-lang-sibawayh', 'deep-lang-modern', 'Modern Arab linguistics: Tammam Hassan\'s clues in place of governors, and computing the Arabic root.'],
   ['deep-tr-kalam', 'deep-god-prophecy', 'The theologians\' proof of prophecy and the sceptics it answered, from the Barahima to Spinoza.'],
   ['deep-god-proofs', 'deep-god-prophecy', 'From whether God exists to whether God has spoken.'],
+  ['deep-sci-causation', 'deep-db-decline', 'Did al-Ghazali end science in Islam? The decline thesis against Maragha and Ibn al-Shatir.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
