@@ -150,6 +150,7 @@ export const NODES = {
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
   'deep-sci-causation': ['tradition', 4, 'al-Ghazali, Hume and induction'],
   'deep-sci-history': ['tradition', 3, 'How historians weigh evidence'],
+  'deep-sci-isnad': ['tradition', 4, 'The isnad and testimony'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
@@ -677,5 +678,7 @@ export const LINKS = [
   ['deep-god-belief', 'deep-mind-motivated', 'James\'s reply to Clifford: the will to believe.'],
   ['deep-lang-jurjani', 'deep-lang-majaz', '"Ask the town": Ibn Taymiyya\'s denial that the Qur\'an or Arabic has metaphor at all, against the rhetoricians.'],
   ['deep-th-ibntaymiyya', 'deep-lang-majaz', 'His theory of language: no literal or figurative, only use in context.'],
+  ['deep-arg-risala', 'deep-sci-isnad', 'Al-Shafi\'i\'s rule for transmitters, judged by the modern philosophy of testimony.'],
+  ['deep-sci-history', 'deep-sci-isnad', 'Testimony before the archive: the hadith critics\' chains, Hume, Reid and the dating debate.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
