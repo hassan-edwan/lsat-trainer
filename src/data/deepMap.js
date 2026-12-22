@@ -75,6 +75,7 @@ export const NODES = {
   'deep-arg-rentier': ['states', 4, 'The rentier state'],
   'deep-pe-riba': ['states', 3, 'Riba and Islamic banking'],
   'deep-pe-khaldun': ['states', 4, 'Ibn Khaldun and Adam Smith'],
+  'deep-pe-oil': ['states', 3, 'The economics of oil'],
 
   // Palestine
   'deep-hub-exile': ['palestine', 1, 'Palestinian exile'],
@@ -757,5 +758,8 @@ export const LINKS = [
   ['deep-arg-rentier', 'deep-ir-pahlavi', 'The oil monarchy Mahdavy first called a rentier state.'],
   ['deep-poem-abunuwas', 'deep-poem-ibnrumi', 'Two Abbasid poets of Baghdad: the wine song, then the elegy.'],
   ['deep-poem-imrulqays', 'deep-poem-abunuwas', 'The poet who mocked the halt at the ruins: Abu Nuwas and the Abbasid wine song.'],
+  ['deep-hub-states', 'deep-pe-oil', 'From concessions to OPEC, the 1973 embargo, Dutch disease, sovereign funds and diversification.'],
+  ['deep-pe-oil', 'deep-arg-rentier', 'From the economics of oil to its politics.'],
+  ['deep-pe-oil', 'deep-country-uae', 'An oil federation that left OPEC in 2026.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
