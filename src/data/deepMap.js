@@ -30,6 +30,7 @@ export const NODES = {
   'deep-essay-nationalism': ['arabideas', 2, 'Arab nationalism'],
   'deep-db-arabrevolt': ['arabideas', 3, 'The Arab Revolt and Sykes-Picot'],
   'deep-essay-brotherhood': ['arabideas', 2, 'The Muslim Brotherhood'],
+  'deep-th-ghannushi': ['arabideas', 3, 'Rached Ghannouchi'],
   'deep-essay-1967': ['arabideas', 2, 'The 1967 defeat'],
   'deep-arg-aflaq': ['arabideas', 4, 'Aflaq: "Memory of the Arab Prophet"'],
   'deep-arg-milestones': ['arabideas', 4, 'Qutb: Milestones'],
@@ -804,5 +805,7 @@ export const LINKS = [
   ['deep-pm-derrida', 'deep-ph-arkoun', 'Deconstruction turned on Islamic reason.'],
   ['deep-poem-abunuwas', 'deep-db-shuubiyya', 'Arabs and non-Arabs in Abbasid letters: al-Jahiz\'s staff, Ibn Qutayba, and the Andalusian epistle.'],
   ['deep-essay-nationalism', 'deep-db-shuubiyya', 'An Abbasid quarrel turned into a modern accusation: the "new Shu\'ubis".'],
+  ['deep-essay-brotherhood', 'deep-th-ghannushi', 'From public freedoms in the Islamic state to "Muslim democrats": Rached Ghannouchi\'s ideas.'],
+  ['deep-country-tunisia', 'deep-th-ghannushi', 'The ideas behind Ennahda, and the 2016 separation of preaching from politics.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
