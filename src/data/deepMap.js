@@ -148,6 +148,7 @@ export const NODES = {
   'deep-th-sadra': ['tradition', 3, 'Mulla Sadra'],
   'deep-th-nasr': ['tradition', 4, 'Seyyed Hossein Nasr'],
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
+  'deep-ir-constitution': ['iran', 3, 'The Constitutional Revolution'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
   'deep-ir-mossadegh': ['iran', 3, 'Mossadegh and the 1953 coup'],
@@ -795,5 +796,7 @@ export const LINKS = [
   ['deep-pe-oil', 'deep-ir-mossadegh', 'The first great nationalisation fight: Iran\'s oil, 1951-53.'],
   ['deep-db-pharaonism', 'deep-db-language', 'The fight over Arabic itself: fusha and the dialects, Latin letters, and Sa\'id \'Aql\'s alphabet.'],
   ['deep-lang-sibawayh', 'deep-db-language', 'The grammarians\' Arabic, and the modern quarrel over who speaks it.'],
+  ['deep-ir-safavid', 'deep-ir-constitution', 'Merchants, clerics and poets force a parliament on the Qajar shah, 1905-11.'],
+  ['deep-ir-constitution', 'deep-ir-pahlavi', 'The constitution that survived and decided nothing.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
