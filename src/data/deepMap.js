@@ -152,6 +152,7 @@ export const NODES = {
   'deep-sci-causation': ['tradition', 4, 'al-Ghazali, Hume and induction'],
   'deep-sci-history': ['tradition', 3, 'How historians weigh evidence'],
   'deep-sci-isnad': ['tradition', 4, 'The isnad and testimony'],
+  'deep-sci-causal': ['tradition', 4, 'Correlation and cause'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
@@ -691,5 +692,7 @@ export const LINKS = [
   ['deep-hub-states', 'deep-pre-yemen', 'Before the two Yemens: Zaydi imams, two Ottoman conquests and British Aden, 1597 to 1918.'],
   ['deep-pre-yemen', 'deep-country-yemen', 'From the imams and the Ottomans to the modern state.'],
   ['deep-pre-arabia', 'deep-pre-yemen', 'The south of the peninsula: imams, coffee and Aden.'],
+  ['deep-sci-causation', 'deep-sci-causal', 'From the philosophers\' problem of induction to the statistician\'s problem of confounding.'],
+  ['deep-arg-rentier', 'deep-sci-causal', 'Oil and autocracy: a correlation, and what it would take to show a cause.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
