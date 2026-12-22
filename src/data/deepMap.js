@@ -194,6 +194,7 @@ export const NODES = {
   'deep-cv-aristotle': ['civs', 3, 'Aristotle\'s Ethics'],
   'deep-cv-atman': ['civs', 3, 'The self and the not-self'],
   'deep-cv-gita': ['civs', 3, 'The Bhagavad Gita'],
+  'deep-cv-nagarjuna': ['civs', 3, 'Nagarjuna and emptiness'],
   'deep-cv-mencius': ['civs', 3, 'Mencius and Xunzi'],
   'deep-cv-daodejing': ['civs', 3, 'The Daodejing'],
   'deep-mind-biases': ['reason', 3, 'Cognitive biases'],
@@ -204,6 +205,7 @@ export const NODES = {
   'deep-logic-bayes': ['reason', 3, 'Bayes and the weighing of evidence'],
   'deep-logic-conditional': ['reason', 3, 'The logic of "if"'],
   'deep-logic-frege': ['reason', 3, 'Frege and Russell\'s paradox'],
+  'deep-logic-liar': ['reason', 3, 'The Liar paradox'],
   'deep-logic-syllogism': ['reason', 2, 'The syllogism in Arabic'],
   'deep-arg-wilaya': ['tradition', 4, 'Khomeini: the guardianship of the jurist'],
   'deep-ph-iqbal-europe': ['tradition', 4, 'Nietzsche in Lahore'],
@@ -817,5 +819,7 @@ export const LINKS = [
   ['deep-mind-motivated', 'deep-mind-moral', 'The emotional dog and its rational tail: Haidt, Greene\'s trolleys, and whether moral reasoning changes minds.'],
   ['deep-god-morality', 'deep-mind-moral', 'What the psychology of moral judgement adds to the argument.'],
   ['deep-mind-moral', 'deep-mind-conversion', 'How whole worldviews change.'],
+  ['deep-cv-atman', 'deep-cv-nagarjuna', 'From not-self to emptiness: Nagarjuna\'s middle way.'],
+  ['deep-logic-frege', 'deep-logic-liar', 'The other self-referential paradox: the Liar, from al-Taftazani\'s "deaf root" to Tarski and Kripke.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
