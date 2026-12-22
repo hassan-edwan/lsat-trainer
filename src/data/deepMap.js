@@ -245,7 +245,7 @@ export const NODES = {
   'deep-ir-saadi': ['iran', 4, 'Sa\'di\'s Gulistan'],  // not yet written
 
   // Law: what it is and what makes it binding
-  'deep-law-hub': ['law', 1, 'What law is'],  // not yet written
+  'deep-law-hub': ['law', 1, 'What law is'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
   'deep-law-intl': ['law', 2, 'International law and self-determination'],  // not yet written
