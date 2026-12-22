@@ -63,6 +63,7 @@ export const NODES = {
   'deep-country-tunisia': ['states', 2, 'Tunisia'],
   'deep-arg-lebwar': ['states', 3, 'The Lebanese civil war'],
   'deep-arg-taif': ['states', 3, 'The Ta\'if Agreement'],
+  'deep-ldr-hizbullah': ['states', 3, 'Hizbullah'],
   'deep-country-algeria': ['states', 2, 'Algeria'],
   'deep-country-isis': ['states', 3, 'The Islamic State'],
   'deep-essay-2011': ['states', 3, 'Egypt 2011'],
@@ -636,5 +637,7 @@ export const LINKS = [
   ['deep-pre-gulf', 'deep-country-kuwait', 'The 1899 bond and the emirate that followed.'],
   ['deep-hub-islam', 'deep-db-nahdaorigins', 'Borrowed from Europe after 1798, or rooted in an eighteenth-century Islamic renewal?'],
   ['deep-db-nahdaorigins', 'deep-th-tahtawi', 'The scholar who went to Paris, read against both stories of the awakening.'],
+  ['deep-country-lebanon', 'deep-ldr-hizbullah', 'The Party of God from 1982 to 2024: resistance, Iranian ally, Lebanese party or sectarian militia?'],
+  ['deep-arg-wilaya', 'deep-ldr-hizbullah', 'The guardianship of the jurist across a border, in Beirut.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
