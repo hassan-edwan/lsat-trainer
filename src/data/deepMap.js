@@ -294,7 +294,7 @@ export const NODES = {
 
   // Other civilisations on their own terms
   'deep-cv-hub': ['civs', 1, 'Other civilisations'],
-  'deep-cv-china': ['civs', 2, 'Classical China'],  // not yet written
+  'deep-cv-china': ['civs', 2, 'Classical China'],
   'deep-cv-india': ['civs', 2, 'Classical India'],  // not yet written
   'deep-cv-atman': ['civs', 2, 'The self and the not-self'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
