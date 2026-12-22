@@ -101,6 +101,7 @@ export const NODES = {
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
   'deep-db-sectarian': ['tradition', 2, 'Sunni and Shi\'i'],
   'deep-db-slavery': ['tradition', 2, 'Slavery and race'],
+  'deep-db-nahdaorigins': ['tradition', 2, 'Where the Nahda came from'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-gender': ['tradition', 2, 'Women, gender and the tradition'],
@@ -633,5 +634,7 @@ export const LINKS = [
   ['deep-sci-history', 'deep-mind-biases', 'The errors that bend reports and judgements, from Ibn Khaldun to Linda the bank teller.'],
   ['deep-hub-states', 'deep-pre-gulf', 'Before the borders: the Qawasim, Bahrain, Muscat and the British truce. Piracy or politics?'],
   ['deep-pre-gulf', 'deep-country-kuwait', 'The 1899 bond and the emirate that followed.'],
+  ['deep-hub-islam', 'deep-db-nahdaorigins', 'Borrowed from Europe after 1798, or rooted in an eighteenth-century Islamic renewal?'],
+  ['deep-db-nahdaorigins', 'deep-th-tahtawi', 'The scholar who went to Paris, read against both stories of the awakening.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
