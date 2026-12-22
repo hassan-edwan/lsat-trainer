@@ -144,6 +144,7 @@ export const NODES = {
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-attar': ['iran', 4, '\'Attar\'s Conference of the Birds'],
   'deep-ir-khayyam': ['iran', 4, 'Omar Khayyam\'s quatrains'],
+  'deep-ir-hafez': ['iran', 4, 'Hafez of Shiraz'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-abuzayd': ['tradition', 3, 'Nasr Hamid Abu Zayd'],
   'deep-ph-arkoun': ['tradition', 3, 'Mohammed Arkoun'],
@@ -721,5 +722,7 @@ export const LINKS = [
   ['deep-ph-foucault', 'deep-ph-arkoun', 'An Algerian historian puts Islamic thought under Foucault\'s kind of critique.'],
   ['deep-essay-nationalism', 'deep-db-pharaonism', 'Before Arabism won: Egypt\'s pharaonic and Mediterranean nationalism, Lebanon\'s Phoenicians, and al-Husri\'s reply.'],
   ['deep-country-egypt', 'deep-db-pharaonism', 'Mukhtar\'s statue, Salama Musa and Taha Husayn\'s Future of Culture in Egypt.'],
+  ['deep-ir-attar', 'deep-ir-hafez', 'The ghazal at its height: Hafez\'s wine, tavern and beloved, read as mystical, worldly or both.'],
+  ['deep-ir-khayyam', 'deep-ir-hafez', 'Another Persian poet of wine whom the West read one way and Iran another.'],
   ['deep-arg-philrev', 'deep-essay-qabbani', 'Qabbani\'s elegy for Nasser swore to keep faith with The Philosophy of the Revolution.'],
 ];
