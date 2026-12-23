@@ -170,6 +170,7 @@ export const NODES = {
   'deep-tr-gender': ['modern', 2, 'Women, gender and the tradition'],
   'deep-mod-hub': ['modern', 1, 'Modern Muslim thought'],
   'deep-ph-hub': ['modern', 2, 'Europe\'s philosophers and their Muslim readers'],
+  'deep-ph-weber': ['modern', 3, 'Max Weber'],
   'deep-pm-hub': ['modern', 2, 'Postmodernism and after'],
   'deep-th-tahtawi': ['modern', 3, 'al-Tahtawi'],
   'deep-essay-reform': ['modern', 3, 'Muhammad Abduh'],
@@ -341,6 +342,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-ph-hub', 'deep-ph-weber', 'Disenchantment, the Protestant ethic and the iron cage, and the book on Islam Weber never wrote.'],
+  ['deep-ph-weber', 'deep-th-nasser', 'Weber\'s charismatic authority, seen in power in Cairo.', 'related'],
+  ['deep-ph-weber', 'deep-p159', 'Alatas against the Marx-Weber-Durkheim canon.', 'related'],
   ['deep-lang-sibawayh', 'deep-lang-ishtiqaq', 'Does a root carry one meaning? Ibn Jinni\'s six orders of q-w-l, Ibn Faris\'s measures, and their critics.'],
   ['deep-lang-ishtiqaq', 'deep-lang-distrib', 'The same root seen by word vectors.', 'related'],
   ['deep-lang-ishtiqaq', 'deep-lang-modern', 'Computing the Arabic root.', 'related'],
