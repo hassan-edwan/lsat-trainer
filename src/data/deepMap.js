@@ -259,6 +259,7 @@ export const NODES = {
   // Law: what it is and what makes it binding
   'deep-law-hub': ['law', 1, 'What law is'],
   'deep-law-codes': ['law', 2, 'Codifying Islamic law'],
+  'deep-law-punish': ['law', 2, 'Why punish?'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
   'deep-law-intl': ['law', 2, 'International law and self-determination'],
@@ -346,6 +347,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-law-hub', 'deep-law-punish', 'Retribution, deterrence and the hudud: what justifies punishment, and why doubt averts it.'],
+  ['deep-law-punish', 'deep-arg-siyasa', 'Ibn Taymiyya on the hudud as the rights of God.', 'related'],
+  ['deep-law-punish', 'deep-law-austin', 'Law as a command backed by sanction.', 'related'],
   ['deep-law-hub', 'deep-law-codes', 'From the Ottoman Mecelle to al-Sanhuri\'s civil codes: can the shari\'a be written as a code?'],
   ['deep-law-codes', 'deep-p1', 'Hallaq on what codification did to the shari\'a.', 'related'],
   ['deep-law-codes', 'deep-law-constitution', 'Article 2 and the shari\'a as a source of legislation.', 'related'],
