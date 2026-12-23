@@ -173,6 +173,7 @@ export const NODES = {
   'deep-tr-quran': ['modern', 2, 'Reading the Qur\'an in history'],
   'deep-tr-gender': ['modern', 2, 'Women, gender and the tradition'],
   'deep-mod-hub': ['modern', 1, 'Modern Muslim thought'],
+  'deep-pol-despotism': ['modern', 2, 'Oriental despotism'],
   'deep-ph-hub': ['modern', 2, 'Europe\'s philosophers and their Muslim readers'],
   'deep-ph-weber': ['modern', 3, 'Max Weber'],
   'deep-ph-arendt': ['modern', 3, 'Hannah Arendt'],
@@ -373,6 +374,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-mod-hub', 'deep-pol-despotism', 'Montesquieu, James Mill and Marx\'s Asiatic mode on the despot who owns everything, and the Arab and Ottoman evidence against it.'],
+  ['deep-pol-despotism', 'deep-pol-aqwam', 'Khayr al-Din reads Montesquieu.', 'related'],
+  ['deep-pol-despotism', 'deep-ph-weber', 'Weber\'s own thread on Oriental despotism.', 'related'],
   ['deep-lang-hub', 'deep-lang-script', 'Plato\'s case against writing, the pen as one of the two tongues, the dotting of the Qur\'an and Ibn Muqla\'s measured script.'],
   ['deep-lang-script', 'deep-db-language', 'The modern quarrel over Arabic and its letters.', 'related'],
   ['deep-lang-script', 'deep-sci-isnad', 'Written books trusted through oral chains.', 'related'],
