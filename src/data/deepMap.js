@@ -279,7 +279,8 @@ export const NODES = {
   'deep-lang-ambiguity': ['lang', 2, 'Vagueness and ambiguity'],
   'deep-lang-speech': ['lang', 2, 'Speech acts'],
   'deep-lang-implicature': ['lang', 2, 'Implicature'],
-  'deep-lang-loanwords': ['lang', 2, 'Words that travelled'],
+  'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
+  'deep-lang-loanwords': ['lang', 3, 'Words that travelled'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
@@ -358,7 +359,10 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
-  ['deep-lang-hub', 'deep-lang-loanwords', 'Diwan to douane, the Qur\'an\'s foreign words, and the Turkish purge: how words cross between Arabic, Persian, Turkish and Europe.'],
+  ['deep-lang-hub', 'deep-lang-etymology', 'The comparative method from Sir William Jones to Proto-Semitic, and the old claim that Arabic was the first language.'],
+  ['deep-lang-etymology', 'deep-lang-ishtiqaq', 'The Arabic grammarians\' own etymology: the root and its permutations.', 'related'],
+  ['deep-lang-etymology', 'deep-ir-hafez', 'Sir William Jones as translator of Hafez.', 'related'],
+  ['deep-lang-etymology', 'deep-lang-loanwords', 'Diwan to douane, the Qur\'an\'s foreign words, and the Turkish purge: how words cross between Arabic, Persian, Turkish and Europe.'],
   ['deep-lang-loanwords', 'deep-db-shuubiyya', 'Arabs and Persians quarrel over whose culture came first.', 'related'],
   ['deep-lang-loanwords', 'deep-lang-ishtiqaq', 'Can a foreign word have an Arabic root?', 'related'],
   ['deep-hub-states', 'deep-pol-prince', 'Machiavelli beside the Muslim mirrors for princes: is justice a means to power or its condition?'],
