@@ -362,6 +362,7 @@ export const NODES = {
   'deep-lit-womenwest': ['poetry', 2, 'Arab women\'s novels in English'],
   'deep-lit-algeria': ['poetry', 2, 'Algerian women novelists'],
   'deep-novel-memory': ['poetry', 3, 'Memory in the Flesh'],
+  'deep-lit-djebar': ['poetry', 3, 'Assia Djebar'],
   'deep-lit-iraqwar': ['poetry', 2, 'Iraqi women novelists and war'],
   'deep-novel-frankenstein': ['poetry', 3, 'Frankenstein in Baghdad'],
   'deep-lit-saudinovel': ['poetry', 2, 'The Saudi novel'],
@@ -392,6 +393,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lit-algeria', 'deep-lit-djebar', 'Far from Medina, Fantasia and Women of Algiers: Djebar\'s novels in dialogue with feminism, the chroniclers and the enemy\'s language.'],
+  ['deep-lit-djebar', 'deep-tr-gender', 'Leila Ahmed and Islamic feminism.', 'related'],
+  ['deep-lit-djebar', 'deep-th-tabari', 'The chronicler whose silences she wrote into.', 'related'],
   ['deep-hub-colonial', 'deep-col-subaltern', 'Guha, Chatterjee and Spivak on history from below: can the subaltern speak, or be heard?'],
   ['deep-col-subaltern', 'deep-p41', 'Orientalism and the charge of rebuilding the Orient.', 'related'],
   ['deep-col-subaltern', 'deep-sci-history', 'Oral history and the Nakba.', 'related'],
