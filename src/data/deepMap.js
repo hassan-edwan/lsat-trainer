@@ -36,6 +36,7 @@ export const NODES = {
   'deep-th-qaradawi': ['arabideas', 3, 'Yusuf al-Qaradawi'],
   'deep-essay-salafism': ['arabideas', 2, 'Modern Salafism'],
   'deep-th-arslan': ['arabideas', 3, 'Shakib Arslan'],
+  'deep-th-ibnbadis': ['arabideas', 3, 'Ibn Badis'],
   'deep-essay-arableft': ['arabideas', 2, 'The Arab left'],
   'deep-essay-1967': ['arabideas', 2, 'The 1967 defeat'],
   'deep-country-isis': ['arabideas', 2, 'The Islamic State'],
@@ -387,6 +388,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-essay-salafism', 'deep-th-ibnbadis', 'Islam our religion, Arabic our language, Algeria our homeland: the Association of Algerian Muslim \'Ulama and its founder.'],
+  ['deep-th-ibnbadis', 'deep-country-algeria', 'Algeria under France and after.', 'related'],
+  ['deep-th-ibnbadis', 'deep-th-arslan', 'His reply to Arslan on Arab unity.', 'related'],
   ['deep-essay-salafism', 'deep-th-arslan', 'Why did the Muslims fall behind? Arslan\'s 1930 answer, sacrifice as the root, and his politics from Geneva to Rome and Berlin.'],
   ['deep-th-arslan', 'deep-th-rida', 'Al-Manar and the friendship.', 'related'],
   ['deep-th-arslan', 'deep-db-decline', 'The wider debate over decline.', 'related'],
