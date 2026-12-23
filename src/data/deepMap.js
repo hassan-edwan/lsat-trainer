@@ -136,6 +136,7 @@ export const NODES = {
   'deep-tr-kalam': ['tradition', 2, 'Reason and revelation: kalam'],
   'deep-tr-usul': ['tradition', 2, 'How the law can be known'],
   'deep-hub-islam': ['tradition', 2, 'Law and ijtihad'],
+  'deep-th-tabari': ['tradition', 3, 'al-Tabari'],
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-wt-christarabic': ['tradition', 2, 'Christian theology in Arabic'],
   'deep-wt-maimonides': ['tradition', 2, 'Maimonides, Halevi: Jewish thought in Arabic'],
@@ -342,6 +343,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-islam', 'deep-th-tabari', 'The historian and Qur\'an commentator who passed reports on as they were delivered, and the stones at his door.'],
+  ['deep-th-tabari', 'deep-sci-history', 'How historians weigh the reports al-Tabari gathered.', 'related'],
+  ['deep-th-tabari', 'deep-db-sectarian', 'The saqifa and the charge of Shi\'ism.', 'related'],
   ['deep-ph-hub', 'deep-ph-weber', 'Disenchantment, the Protestant ethic and the iron cage, and the book on Islam Weber never wrote.'],
   ['deep-ph-weber', 'deep-th-nasser', 'Weber\'s charismatic authority, seen in power in Cairo.', 'related'],
   ['deep-ph-weber', 'deep-p159', 'Alatas against the Marx-Weber-Durkheim canon.', 'related'],
