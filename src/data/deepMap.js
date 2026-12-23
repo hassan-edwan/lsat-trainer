@@ -146,6 +146,7 @@ export const NODES = {
   'deep-th-jahiz': ['tradition', 3, 'al-Jahiz'],
   'deep-th-razi': ['tradition', 3, 'Fakhr al-Din al-Razi'],
   'deep-th-suhrawardi': ['tradition', 3, 'Suhrawardi'],
+  'deep-th-kindi': ['tradition', 3, 'al-Kindi'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
@@ -344,6 +345,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-self', 'deep-th-kindi', 'The philosopher of the Arabs: truth from wherever it comes, a world with a beginning, and a confiscated library.'],
+  ['deep-th-kindi', 'deep-god-proofs', 'Al-Kindi\'s argument that the past cannot be infinite.', 'related'],
+  ['deep-th-kindi', 'deep-wt-christarabic', 'His refutation of the Trinity and the Christian reply.', 'related'],
   ['deep-ph-hub', 'deep-ph-arendt', 'Totalitarianism, the human condition and the banality of evil, and what Arendt wrote about Palestine and the Arabs.'],
   ['deep-ph-arendt', 'deep-arg-onviolence', 'Power against violence: Arendt answers Fanon and Sartre.', 'related'],
   ['deep-ph-arendt', 'deep-ph-heidegger', 'Her teacher, and natality set against being-towards-death.', 'related'],
