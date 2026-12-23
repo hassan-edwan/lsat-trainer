@@ -178,6 +178,7 @@ export const NODES = {
   'deep-ph-arendt': ['modern', 3, 'Hannah Arendt'],
   'deep-pm-hub': ['modern', 2, 'Postmodernism and after'],
   'deep-th-tahtawi': ['modern', 3, 'al-Tahtawi'],
+  'deep-pol-aqwam': ['modern', 4, 'Khayr al-Din: The Surest Path'],
   'deep-th-afghani': ['modern', 3, 'Jamal al-Din al-Afghani'],
   'deep-essay-reform': ['modern', 3, 'Muhammad Abduh'],
   'deep-essay-iqbal': ['modern', 3, 'Iqbal'],
@@ -361,6 +362,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-th-tahtawi', 'deep-pol-aqwam', 'Khayr al-Din\'s case that Europe grew strong on justice and liberty, and that Muslims could borrow its institutions.'],
+  ['deep-pol-aqwam', 'deep-country-tunisia', 'The Tunisia he governed.', 'related'],
+  ['deep-pol-aqwam', 'deep-law-liberty', 'Mill\'s harm principle and the muhtasib.', 'related'],
   ['deep-essay-brotherhood', 'deep-th-qaradawi', 'The Brotherhood\'s best-known jurist: the middle way, Shari\'a and Life on al-Jazeera, and the fatwas that drew fire.'],
   ['deep-th-qaradawi', 'deep-th-ghannushi', 'Another Islamist case for the civil state.', 'related'],
   ['deep-hub-poetry', 'deep-lit-saudinovel', 'How Saudi Arabia got a novel, from the Hijaz in the 1930s to Girls of Riyadh, and who was left out of its canon.'],
