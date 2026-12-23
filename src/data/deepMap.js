@@ -35,6 +35,7 @@ export const NODES = {
   'deep-essay-brotherhood': ['arabideas', 2, 'The Muslim Brotherhood'],
   'deep-th-qaradawi': ['arabideas', 3, 'Yusuf al-Qaradawi'],
   'deep-essay-salafism': ['arabideas', 2, 'Modern Salafism'],
+  'deep-th-arslan': ['arabideas', 3, 'Shakib Arslan'],
   'deep-essay-arableft': ['arabideas', 2, 'The Arab left'],
   'deep-essay-1967': ['arabideas', 2, 'The 1967 defeat'],
   'deep-country-isis': ['arabideas', 2, 'The Islamic State'],
@@ -256,6 +257,7 @@ export const NODES = {
   'deep-ir-constitution': ['iran', 2, 'The Constitutional Revolution'],
   'deep-ir-yekkalameh': ['iran', 3, 'One Word: law and the first modernists'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
+  'deep-ir-kasravi': ['iran', 3, 'Ahmad Kasravi'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-motahhari': ['iran', 3, 'Morteza Motahhari'],
   'deep-ir-bazargan': ['iran', 3, 'Bazargan and Taleqani'],
@@ -385,6 +387,12 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-essay-salafism', 'deep-th-arslan', 'Why did the Muslims fall behind? Arslan\'s 1930 answer, sacrifice as the root, and his politics from Geneva to Rome and Berlin.'],
+  ['deep-th-arslan', 'deep-th-rida', 'Al-Manar and the friendship.', 'related'],
+  ['deep-th-arslan', 'deep-db-decline', 'The wider debate over decline.', 'related'],
+  ['deep-ir-pahlavi', 'deep-ir-kasravi', 'Pure religion and pure Persian: the historian who attacked Shi\'ism, Sufism and Hafez, and was killed in court in 1946.'],
+  ['deep-ir-kasravi', 'deep-ir-hafez', 'The poet he put on trial.', 'related'],
+  ['deep-ir-kasravi', 'deep-arg-wilaya', 'Kashf al-asrar as a reply to his circle.', 'related'],
   ['deep-col-negritude', 'deep-col-nkrumah', 'Independence without economic control: Nkrumah\'s neo-colonialism, Cabral\'s weapon of theory, and the 1966 coup.'],
   ['deep-col-nkrumah', 'deep-pe-amin', 'Samir Amin on centre and periphery.', 'related'],
   ['deep-col-nkrumah', 'deep-arg-maghreb', 'Nasser, Casablanca and the Arab north of pan-Africanism.', 'related'],
