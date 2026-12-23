@@ -284,6 +284,7 @@ export const NODES = {
   'deep-lang-implicature': ['lang', 2, 'Implicature'],
   'deep-lang-definition': ['lang', 2, 'Definition'],
   'deep-lang-translation': ['lang', 2, 'The translator\'s problem'],
+  'deep-lang-script': ['lang', 2, 'The letter and the voice'],
   'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
   'deep-lang-loanwords': ['lang', 3, 'Words that travelled'],
   'deep-lang-semchange': ['lang', 3, 'How meanings move'],
@@ -372,6 +373,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-hub', 'deep-lang-script', 'Plato\'s case against writing, the pen as one of the two tongues, the dotting of the Qur\'an and Ibn Muqla\'s measured script.'],
+  ['deep-lang-script', 'deep-db-language', 'The modern quarrel over Arabic and its letters.', 'related'],
+  ['deep-lang-script', 'deep-sci-isnad', 'Written books trusted through oral chains.', 'related'],
   ['deep-lang-etymology', 'deep-lang-semchange', 'Words Islam gave new meanings, Trench\'s fossil poetry and Bréal\'s semantics: how meanings narrow, widen and shift.'],
   ['deep-lang-semchange', 'deep-lang-majaz', 'Ibn Taymiyya\'s wider case against literal and figurative.', 'related'],
   ['deep-lang-semchange', 'deep-lang-distrib', 'Measuring meaning change with word vectors.', 'related'],
