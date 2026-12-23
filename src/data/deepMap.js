@@ -322,6 +322,7 @@ export const NODES = {
   'deep-essay-qabbani': ['poetry', 3, 'Qabbani'],
   'deep-essay-novel': ['poetry', 3, 'Mahfouz'],
   'deep-novel-children': ['poetry', 4, 'Children of the Alley in English'],
+  'deep-novel-midaq': ['poetry', 4, 'Midaq Alley'],
   'deep-poem-imrulqays': ['poetry', 4, 'Imru\' al-Qays\'s Mu\'allaqa'],
   'deep-poem-shanfara': ['poetry', 4, 'al-Shanfara\'s Lamiyya'],
   'deep-poem-mutanabbi': ['poetry', 4, 'al-Mutanabbi\'s reproach'],
@@ -338,6 +339,8 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-essay-novel', 'deep-novel-midaq', 'Mahfouz\'s realist Cairo: Hamida leaves the alley, two English versions, and a Mexican film.'],
+  ['deep-novel-midaq', 'deep-novel-children', 'Another Mahfouz novel read through its translators.', 'related'],
   ['deep-wt-hub', 'deep-ph-augustine', 'A North African theologian on evil, grace and the two cities, and the quarrel over whose he is.'],
   ['deep-ph-augustine', 'deep-god-evil', 'Evil as privation, before and after Augustine.', 'related'],
   ['deep-ph-augustine', 'deep-th-ashari', 'Grace and acquisition: the same quarrel over the will in Basra.', 'related'],
