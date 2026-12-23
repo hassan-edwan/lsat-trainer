@@ -277,6 +277,7 @@ export const NODES = {
   'deep-lang-sibawayh': ['lang', 2, 'Sibawayh and the grammarians'],
   'deep-lang-ambiguity': ['lang', 2, 'Vagueness and ambiguity'],
   'deep-lang-speech': ['lang', 2, 'Speech acts'],
+  'deep-lang-implicature': ['lang', 2, 'Implicature'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
@@ -355,6 +356,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-hub', 'deep-lang-implicature', 'What a statement implies without saying it: Grice\'s maxims, the LSAT\'s \'some\', and the jurists\' a fortiori and a contrario.'],
+  ['deep-lang-implicature', 'deep-logic-conditional', 'The logic of \'if\' and denying the antecedent.', 'related'],
+  ['deep-lang-implicature', 'deep-lang-speech', 'Speech acts: the other half of pragmatics.', 'related'],
   ['deep-hub-colonial', 'deep-col-negritude', 'Senghor, Césaire and Damas from Paris to Dakar: emotion, reason and the charge of essentialism.'],
   ['deep-col-negritude', 'deep-essay-fanon', 'Fanon\'s answer to Négritude.', 'related'],
   ['deep-col-negritude', 'deep-arg-maghreb', 'Senghor in Cairo and the view from North Africa.', 'related'],
