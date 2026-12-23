@@ -336,6 +336,7 @@ export const NODES = {
   // Poetry and literature in Arabic
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
   'deep-lit-saudinovel': ['poetry', 2, 'The Saudi novel'],
+  'deep-lit-munif': ['poetry', 3, 'Abdelrahman Munif'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
   'deep-essay-mahjar': ['poetry', 2, 'The Mahjar'],
@@ -362,6 +363,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lit-saudinovel', 'deep-lit-munif', 'Cities of Salt and East of the Mediterranean: oil, exile and the prison cell.'],
+  ['deep-lit-munif', 'deep-pe-oil', 'The oil economy the novels dramatise.', 'related'],
+  ['deep-lit-munif', 'deep-th-aflaq', 'The Ba\'th party Munif belonged to and left.', 'related'],
   ['deep-th-tahtawi', 'deep-pol-aqwam', 'Khayr al-Din\'s case that Europe grew strong on justice and liberty, and that Muslims could borrow its institutions.'],
   ['deep-pol-aqwam', 'deep-country-tunisia', 'The Tunisia he governed.', 'related'],
   ['deep-pol-aqwam', 'deep-law-liberty', 'Mill\'s harm principle and the muhtasib.', 'related'],
