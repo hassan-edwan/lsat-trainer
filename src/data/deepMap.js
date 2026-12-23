@@ -172,6 +172,7 @@ export const NODES = {
   'deep-mod-hub': ['modern', 1, 'Modern Muslim thought'],
   'deep-ph-hub': ['modern', 2, 'Europe\'s philosophers and their Muslim readers'],
   'deep-ph-weber': ['modern', 3, 'Max Weber'],
+  'deep-ph-arendt': ['modern', 3, 'Hannah Arendt'],
   'deep-pm-hub': ['modern', 2, 'Postmodernism and after'],
   'deep-th-tahtawi': ['modern', 3, 'al-Tahtawi'],
   'deep-essay-reform': ['modern', 3, 'Muhammad Abduh'],
@@ -343,6 +344,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-ph-hub', 'deep-ph-arendt', 'Totalitarianism, the human condition and the banality of evil, and what Arendt wrote about Palestine and the Arabs.'],
+  ['deep-ph-arendt', 'deep-arg-onviolence', 'Power against violence: Arendt answers Fanon and Sartre.', 'related'],
+  ['deep-ph-arendt', 'deep-ph-heidegger', 'Her teacher, and natality set against being-towards-death.', 'related'],
   ['deep-hub-islam', 'deep-th-tabari', 'The historian and Qur\'an commentator who passed reports on as they were delivered, and the stones at his door.'],
   ['deep-th-tabari', 'deep-sci-history', 'How historians weigh the reports al-Tabari gathered.', 'related'],
   ['deep-th-tabari', 'deep-db-sectarian', 'The saqifa and the charge of Shi\'ism.', 'related'],
