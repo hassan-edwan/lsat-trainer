@@ -143,6 +143,7 @@ export const NODES = {
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-jahiz': ['tradition', 3, 'al-Jahiz'],
   'deep-th-razi': ['tradition', 3, 'Fakhr al-Din al-Razi'],
+  'deep-th-suhrawardi': ['tradition', 3, 'Suhrawardi'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
@@ -336,6 +337,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-self', 'deep-th-suhrawardi', 'The Philosophy of Illumination: knowledge by presence, a world made of light, and the execution at Aleppo.'],
+  ['deep-th-suhrawardi', 'deep-th-sadra', 'The illuminationist school that Mulla Sadra inherited and remade.', 'related'],
+  ['deep-th-suhrawardi', 'deep-arg-hayy', 'His Western Exile opens by naming Hayy ibn Yaqzan.', 'related'],
   ['deep-tr-kalam', 'deep-th-razi', 'The great doubter of the theologians: reason over report, the universal rule, and a commentary that contains everything.'],
   ['deep-th-razi', 'deep-th-ibntaymiyya', 'The rule Ibn Taymiyya wrote his longest book to refute.', 'related'],
   ['deep-th-razi', 'deep-tr-usul', 'Why words never give certainty: the legal theorist\'s side.', 'related'],
