@@ -152,6 +152,7 @@ export const NODES = {
   'deep-arg-tahafut': ['tradition', 4, 'The Incoherence'],
   'deep-arg-faslmaqal': ['tradition', 4, 'The Decisive Treatise'],
   'deep-arg-floatingman': ['tradition', 4, 'The floating man'],
+  'deep-arg-hayy': ['tradition', 4, 'Hayy ibn Yaqzan'],
   'deep-arg-fusus': ['tradition', 4, 'Ibn Arabi: the Bezel of Adam'],
   'deep-arg-siyasa': ['tradition', 4, 'Ibn Taymiyya: Governance by God\'s Law'],
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
@@ -334,6 +335,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-self', 'deep-arg-hayy', 'A philosophical novel: a child raised by a gazelle on an island reasons his way to God, then meets the law.'],
+  ['deep-arg-hayy', 'deep-arg-faslmaqal', 'Ibn Rushd\'s answer to the same question: philosophy and revelation.', 'related'],
+  ['deep-arg-hayy', 'deep-essay-ghazali', 'Al-Ghazali\'s cloak or the philosophers\' robe?', 'related'],
   ['deep-essay-novel', 'deep-novel-children', 'Mahfouz\'s banned allegory, read through its ban and its rival English translations.'],
   ['deep-novel-children', 'deep-country-egypt', 'The ban, the Nobel and the 1994 stabbing.', 'related'],
   ['deep-tr-kalam', 'deep-th-jahiz', 'The Mu\'tazili essayist at the caliph\'s court: the imamate, the inquisition and the art of arguing both sides.'],
