@@ -139,6 +139,7 @@ export const NODES = {
   'deep-essay-sufilove': ['tradition', 2, 'Sufi love'],
   'deep-wt-christarabic': ['tradition', 2, 'Christian theology in Arabic'],
   'deep-wt-maimonides': ['tradition', 2, 'Maimonides, Halevi: Jewish thought in Arabic'],
+  'deep-ph-augustine': ['tradition', 3, 'Augustine of Hippo'],
   'deep-wt-hub': ['tradition', 2, 'Islam and the world\'s traditions'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-jahiz': ['tradition', 3, 'al-Jahiz'],
@@ -337,6 +338,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-wt-hub', 'deep-ph-augustine', 'A North African theologian on evil, grace and the two cities, and the quarrel over whose he is.'],
+  ['deep-ph-augustine', 'deep-god-evil', 'Evil as privation, before and after Augustine.', 'related'],
+  ['deep-ph-augustine', 'deep-th-ashari', 'Grace and acquisition: the same quarrel over the will in Basra.', 'related'],
   ['deep-hub-self', 'deep-th-suhrawardi', 'The Philosophy of Illumination: knowledge by presence, a world made of light, and the execution at Aleppo.'],
   ['deep-th-suhrawardi', 'deep-th-sadra', 'The illuminationist school that Mulla Sadra inherited and remade.', 'related'],
   ['deep-th-suhrawardi', 'deep-arg-hayy', 'His Western Exile opens by naming Hayy ibn Yaqzan.', 'related'],
