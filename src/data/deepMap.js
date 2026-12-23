@@ -86,6 +86,7 @@ export const NODES = {
   'deep-essay-2011': ['states', 2, 'Egypt 2011'],
   'deep-ldr-hizbullah': ['states', 2, 'Hizbullah'],
   'deep-pe-oil': ['states', 2, 'The economics of oil'],
+  'deep-pe-amin': ['states', 3, 'Samir Amin'],
   'deep-pe-riba': ['states', 2, 'Riba and Islamic banking'],
   'deep-pe-kafala': ['states', 2, 'The kafala system'],
   'deep-pe-infitah': ['states', 2, 'Infitah and the bread riots'],
@@ -380,6 +381,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-pe-oil', 'deep-pe-amin', 'Centre and periphery: Samir Amin\'s unequal exchange, accumulation on a world scale and the case for delinking, with its critics.'],
+  ['deep-pe-amin', 'deep-pol-despotism', 'The Asiatic mode and the tributary mode.', 'related'],
+  ['deep-pe-amin', 'deep-pe-infitah', 'Opening up, and unemployment, in Egypt and Algeria.', 'related'],
   ['deep-ir-revolution', 'deep-ir-bazargan', 'Engineers of faith: the Freedom Movement, the provisional government of 1979, and Bazargan\'s late case that the prophets came for God, not government.'],
   ['deep-ir-bazargan', 'deep-ir-mossadegh', 'The nationalist movement they came out of.', 'related'],
   ['deep-ir-bazargan', 'deep-ph-soroush', 'Soroush takes up the late Bazargan.', 'related'],
