@@ -258,6 +258,7 @@ export const NODES = {
 
   // Law: what it is and what makes it binding
   'deep-law-hub': ['law', 1, 'What law is'],
+  'deep-law-codes': ['law', 2, 'Codifying Islamic law'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
   'deep-law-intl': ['law', 2, 'International law and self-determination'],
@@ -345,6 +346,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-law-hub', 'deep-law-codes', 'From the Ottoman Mecelle to al-Sanhuri\'s civil codes: can the shari\'a be written as a code?'],
+  ['deep-law-codes', 'deep-p1', 'Hallaq on what codification did to the shari\'a.', 'related'],
+  ['deep-law-codes', 'deep-law-constitution', 'Article 2 and the shari\'a as a source of legislation.', 'related'],
   ['deep-hub-self', 'deep-th-kindi', 'The philosopher of the Arabs: truth from wherever it comes, a world with a beginning, and a confiscated library.'],
   ['deep-th-kindi', 'deep-god-proofs', 'Al-Kindi\'s argument that the past cannot be infinite.', 'related'],
   ['deep-th-kindi', 'deep-wt-christarabic', 'His refutation of the Trinity and the Christian reply.', 'related'],
