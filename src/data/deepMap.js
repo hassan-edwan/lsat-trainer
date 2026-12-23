@@ -159,6 +159,7 @@ export const NODES = {
   'deep-arg-fusus': ['tradition', 4, 'Ibn Arabi: the Bezel of Adam'],
   'deep-arg-siyasa': ['tradition', 4, 'Ibn Taymiyya: Governance by God\'s Law'],
   'deep-arg-risala': ['tradition', 4, 'al-Shafi\'i: the Risala'],
+  'deep-arg-muwafaqat': ['tradition', 4, 'al-Shatibi\'s Muwafaqat'],
   'deep-p1': ['tradition', 4, 'The closed gate'],
   'deep-essay-love': ['tradition', 4, 'Ibn Hazm\'s Ring of the Dove'],
   'deep-wt-averroism': ['tradition', 4, 'Averroism: Paris to Alexandria'],
@@ -339,6 +340,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-tr-usul', 'deep-arg-muwafaqat', 'The purposes of the law: al-Shatibi\'s five necessities, where acts lead, and the innovator\'s door.'],
+  ['deep-arg-muwafaqat', 'deep-p69', 'Iqbal\'s use of the purposes of the law.', 'related'],
+  ['deep-arg-muwafaqat', 'deep-th-ghannushi', 'A modern Islamist who builds on al-Shatibi\'s tiers.', 'related'],
   ['deep-essay-novel', 'deep-novel-midaq', 'Mahfouz\'s realist Cairo: Hamida leaves the alley, two English versions, and a Mexican film.'],
   ['deep-novel-midaq', 'deep-novel-children', 'Another Mahfouz novel read through its translators.', 'related'],
   ['deep-wt-hub', 'deep-ph-augustine', 'A North African theologian on evil, grace and the two cities, and the quarrel over whose he is.'],
