@@ -279,6 +279,7 @@ export const NODES = {
   'deep-lang-ambiguity': ['lang', 2, 'Vagueness and ambiguity'],
   'deep-lang-speech': ['lang', 2, 'Speech acts'],
   'deep-lang-implicature': ['lang', 2, 'Implicature'],
+  'deep-lang-loanwords': ['lang', 2, 'Words that travelled'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
@@ -357,6 +358,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-hub', 'deep-lang-loanwords', 'Diwan to douane, the Qur\'an\'s foreign words, and the Turkish purge: how words cross between Arabic, Persian, Turkish and Europe.'],
+  ['deep-lang-loanwords', 'deep-db-shuubiyya', 'Arabs and Persians quarrel over whose culture came first.', 'related'],
+  ['deep-lang-loanwords', 'deep-lang-ishtiqaq', 'Can a foreign word have an Arabic root?', 'related'],
   ['deep-hub-states', 'deep-pol-prince', 'Machiavelli beside the Muslim mirrors for princes: is justice a means to power or its condition?'],
   ['deep-pol-prince', 'deep-arg-asabiyya', 'Ibn Khaldun on why dynasties rise and fall.', 'related'],
   ['deep-pol-prince', 'deep-arg-siyasa', 'Ibn Taymiyya\'s governance by the shari\'a.', 'related'],
