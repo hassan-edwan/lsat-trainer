@@ -217,6 +217,7 @@ export const NODES = {
 
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
+  'deep-col-subaltern': ['colonial', 2, 'Subaltern Studies'],
   'deep-col-negritude': ['colonial', 2, 'Négritude'],
   'deep-col-nkrumah': ['colonial', 3, 'Nkrumah and neo-colonialism'],
   'deep-p41': ['colonial', 2, 'The Orientalism debate'],
@@ -391,6 +392,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-colonial', 'deep-col-subaltern', 'Guha, Chatterjee and Spivak on history from below: can the subaltern speak, or be heard?'],
+  ['deep-col-subaltern', 'deep-p41', 'Orientalism and the charge of rebuilding the Orient.', 'related'],
+  ['deep-col-subaltern', 'deep-sci-history', 'Oral history and the Nakba.', 'related'],
   ['deep-hub-poetry', 'deep-lit-womenwest', 'Veils on the cover: how Hanan al-Shaykh and Sahar Khalifa reached English readers, and the quarrel over what the market wanted.'],
   ['deep-lit-womenwest', 'deep-lang-translation', 'The translator\'s problem.', 'related'],
   ['deep-lit-womenwest', 'deep-th-saadawi', 'Nawal El Saadawi\'s reception in the West.', 'related'],
