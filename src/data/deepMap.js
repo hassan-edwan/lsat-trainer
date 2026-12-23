@@ -292,6 +292,7 @@ export const NODES = {
   'deep-lang-semchange': ['lang', 3, 'How meanings move'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-cratylus': ['lang', 4, 'Are names natural?'],
+  'deep-lang-lexicon': ['lang', 3, 'The Arabic dictionary'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
   'deep-lang-distrib': ['lang', 2, 'From Firth to language models'],
@@ -375,6 +376,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-sibawayh', 'deep-lang-lexicon', 'Al-Khalil\'s Kitab al-\'Ayn ordered from the throat to the lips, and the dictionaries that followed, down to Lane in Cairo.'],
+  ['deep-lang-lexicon', 'deep-lang-ishtiqaq', 'Al-Khalil\'s arithmetic of root permutations.', 'related'],
+  ['deep-lang-lexicon', 'deep-lang-loanwords', 'What the dictionaries said about foreign words.', 'related'],
   ['deep-law-justice', 'deep-pol-property', 'Locke\'s labour theory of property beside the hadith \'whoever revives dead land, it is his\', and the land codes that followed.'],
   ['deep-pol-property', 'deep-law-codes', 'The Mecelle\'s articles on dead land.', 'related'],
   ['deep-pol-property', 'deep-essay-landlaw', 'How the land law was used in Palestine.', 'related'],
