@@ -307,6 +307,7 @@ export const NODES = {
 
   // Other civilisations on their own terms
   'deep-cv-hub': ['civs', 1, 'Other civilisations'],
+  'deep-cv-greece': ['civs', 2, 'Classical Greece'],
   'deep-cv-china': ['civs', 2, 'Classical China'],
   'deep-cv-india': ['civs', 2, 'Classical India'],
   'deep-cv-atman': ['civs', 2, 'The self and the not-self'],
@@ -316,8 +317,8 @@ export const NODES = {
   'deep-cv-nagarjuna': ['civs', 3, 'Nagarjuna and emptiness'],
   'deep-cv-daodejing': ['civs', 4, 'The Daodejing'],
   'deep-cv-gita': ['civs', 4, 'The Bhagavad Gita'],
-  'deep-cv-antigone': ['civs', 4, 'Antigone (and Oedipus)'],
-  'deep-cv-melian': ['civs', 4, 'The Melian dialogue'],
+  'deep-cv-antigone': ['civs', 3, 'Antigone (and Oedipus)'],
+  'deep-cv-melian': ['civs', 3, 'The Melian dialogue'],
 
   // Poetry and literature in Arabic
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
@@ -347,6 +348,8 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-cv-hub', 'deep-cv-greece', 'Athens on law, nature and the city: democracy, its critics, the amnesty of 403 and Socrates in Arabic.'],
+  ['deep-cv-greece', 'deep-wt-hub', 'How Greek thought reached Arabic.', 'related'],
   ['deep-law-hub', 'deep-law-punish', 'Retribution, deterrence and the hudud: what justifies punishment, and why doubt averts it.'],
   ['deep-law-punish', 'deep-arg-siyasa', 'Ibn Taymiyya on the hudud as the rights of God.', 'related'],
   ['deep-law-punish', 'deep-law-austin', 'Law as a command backed by sanction.', 'related'],
@@ -634,14 +637,14 @@ export const LINKS = [
   ['deep-cv-hub', 'deep-cv-china', 'Classical China on its own terms: the Confucians, the Daoists, Mozi and the Legalists.'],
   ['deep-cv-hub', 'deep-cv-india', 'Classical India on its own terms: the Upanishads, the Gita, the Buddhists and the Carvaka sceptics.'],
   ['deep-cv-hub', 'deep-cv-atman', 'Is there a self? The Upanishads\' atman against the Buddha\'s not-self.'],
-  ['deep-cv-hub', 'deep-cv-plato', 'Greece in its own words: Socrates on trial and the just city of Plato\'s Republic.'],
-  ['deep-cv-hub', 'deep-cv-aristotle', 'Aristotle\'s ethics: happiness, habit and the mean.'],
+  ['deep-cv-greece', 'deep-cv-plato', 'Greece in its own words: Socrates on trial and the just city of Plato\'s Republic.'],
+  ['deep-cv-greece', 'deep-cv-aristotle', 'Aristotle\'s ethics: happiness, habit and the mean.'],
   ['deep-cv-china', 'deep-cv-mencius', 'Is human nature good? Mencius\'s bare mountain against Xunzi\'s crooked board.'],
   ['deep-cv-india', 'deep-cv-nagarjuna', 'The Buddhist middle way pushed to its limit: Nagarjuna and the emptiness of emptiness.'],
   ['deep-cv-china', 'deep-cv-daodejing', 'The Daoist classic itself: the Way that cannot be told, and its readers.'],
   ['deep-cv-india', 'deep-cv-gita', 'Duty without desire for its fruits: the Bhagavad Gita on a battlefield.'],
-  ['deep-cv-hub', 'deep-cv-antigone', 'Greek tragedy\'s great clash of laws: Antigone against Creon, and the unwritten laws.'],
-  ['deep-cv-hub', 'deep-cv-melian', 'Greek history\'s great clash of power and justice: Thucydides\' Melian Dialogue.'],
+  ['deep-cv-greece', 'deep-cv-antigone', 'Greek tragedy\'s great clash of laws: Antigone against Creon, and the unwritten laws.'],
+  ['deep-cv-greece', 'deep-cv-melian', 'Greek history\'s great clash of power and justice: Thucydides\' Melian Dialogue.'],
   // Poetry and literature in Arabic: each reading's parent
   ['deep-hub-poetry', 'deep-p9', 'The ode\'s necklace of loose pearls, taken up as a live scholarly argument about whether it is one poem.'],
   ['deep-hub-poetry', 'deep-essay-andalus', 'How al-Andalus was mourned in the language of the Arabian ode.'],
