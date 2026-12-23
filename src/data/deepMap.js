@@ -284,7 +284,8 @@ export const NODES = {
   'deep-lang-ambiguity': ['lang', 2, 'Vagueness and ambiguity'],
   'deep-lang-speech': ['lang', 2, 'Speech acts'],
   'deep-lang-implicature': ['lang', 2, 'Implicature'],
-  'deep-lang-definition': ['lang', 2, 'Definition'],
+  'deep-lang-reference': ['lang', 2, 'What a name points at'],
+  'deep-lang-definition': ['lang', 3, 'Definition'],
   'deep-lang-translation': ['lang', 2, 'The translator\'s problem'],
   'deep-lang-script': ['lang', 2, 'The letter and the voice'],
   'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
@@ -376,6 +377,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-hub', 'deep-lang-reference', 'Frege, Russell and Kripke on names, the Arabic logicians\' three kinds of signification, and whether the name is the named.'],
+  ['deep-lang-reference', 'deep-logic-frege', 'Frege\'s life and logic.', 'related'],
+  ['deep-lang-reference', 'deep-lang-implicature', 'What a word suggests against what it says.', 'related'],
   ['deep-lang-sibawayh', 'deep-lang-lexicon', 'Al-Khalil\'s Kitab al-\'Ayn ordered from the throat to the lips, and the dictionaries that followed, down to Lane in Cairo.'],
   ['deep-lang-lexicon', 'deep-lang-ishtiqaq', 'Al-Khalil\'s arithmetic of root permutations.', 'related'],
   ['deep-lang-lexicon', 'deep-lang-loanwords', 'What the dictionaries said about foreign words.', 'related'],
@@ -403,7 +407,7 @@ export const LINKS = [
   ['deep-cv-greece', 'deep-cv-epicurus', 'Death is nothing to us: atoms, the swerve, measured pleasure, and how Arabic writers named the materialist.'],
   ['deep-cv-epicurus', 'deep-god-evil', 'Lucretius\'s argument from the world\'s faults beside the problem of evil.', 'related'],
   ['deep-cv-epicurus', 'deep-god-unbelief', 'The dahriyya and the case for unbelief.', 'related'],
-  ['deep-lang-hub', 'deep-lang-definition', 'What a definition must do: hadd and rasm from Avicenna to Ibn Taymiyya, Wittgenstein\'s games, and arguments that move the fence.'],
+  ['deep-lang-reference', 'deep-lang-definition', 'What a definition must do: hadd and rasm from Avicenna to Ibn Taymiyya, Wittgenstein\'s games, and arguments that move the fence.'],
   ['deep-lang-definition', 'deep-th-ibntaymiyya', 'His attack on the logicians\' definitions.', 'related'],
   ['deep-lang-definition', 'deep-lang-ambiguity', 'Equivocation sits next to shifting definitions.', 'related'],
   ['deep-hub-poetry', 'deep-lit-iraqwar', 'Iraqi women novelists through the Iran-Iraq war, the sanctions and 2003: survivors, not victims.'],
