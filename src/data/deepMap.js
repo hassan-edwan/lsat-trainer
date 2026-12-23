@@ -57,6 +57,7 @@ export const NODES = {
   // Arab states: countries, leaders, economies
   'deep-hub-states': ['states', 1, 'The Arab state'],
   'deep-pol-prince': ['states', 2, 'The prince and the mirror'],
+  'deep-pe-zakat': ['states', 2, 'Zakat and the welfare state'],
   'deep-country-egypt': ['states', 2, 'Egypt'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
@@ -377,6 +378,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-states', 'deep-pe-zakat', 'The eight shares of Q 9:60, Abu Bakr\'s war on those who withheld, and the modern zakat states: alms, tax or social insurance?'],
+  ['deep-pe-zakat', 'deep-arg-socialjustice', 'Qutb on zakat and social justice.', 'related'],
+  ['deep-pe-zakat', 'deep-sa-pakistan', 'Zia\'s zakat ordinance and the Shi\'a exemption.', 'related'],
   ['deep-lang-hub', 'deep-lang-reference', 'Frege, Russell and Kripke on names, the Arabic logicians\' three kinds of signification, and whether the name is the named.'],
   ['deep-lang-reference', 'deep-logic-frege', 'Frege\'s life and logic.', 'related'],
   ['deep-lang-reference', 'deep-lang-implicature', 'What a word suggests against what it says.', 'related'],
