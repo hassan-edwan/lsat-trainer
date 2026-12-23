@@ -142,6 +142,7 @@ export const NODES = {
   'deep-wt-hub': ['tradition', 2, 'Islam and the world\'s traditions'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
   'deep-th-jahiz': ['tradition', 3, 'al-Jahiz'],
+  'deep-th-razi': ['tradition', 3, 'Fakhr al-Din al-Razi'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
@@ -335,6 +336,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-tr-kalam', 'deep-th-razi', 'The great doubter of the theologians: reason over report, the universal rule, and a commentary that contains everything.'],
+  ['deep-th-razi', 'deep-th-ibntaymiyya', 'The rule Ibn Taymiyya wrote his longest book to refute.', 'related'],
+  ['deep-th-razi', 'deep-tr-usul', 'Why words never give certainty: the legal theorist\'s side.', 'related'],
   ['deep-hub-self', 'deep-arg-hayy', 'A philosophical novel: a child raised by a gazelle on an island reasons his way to God, then meets the law.'],
   ['deep-arg-hayy', 'deep-arg-faslmaqal', 'Ibn Rushd\'s answer to the same question: philosophy and revelation.', 'related'],
   ['deep-arg-hayy', 'deep-essay-ghazali', 'Al-Ghazali\'s cloak or the philosophers\' robe?', 'related'],
