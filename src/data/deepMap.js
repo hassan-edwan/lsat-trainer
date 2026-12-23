@@ -216,6 +216,7 @@ export const NODES = {
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
   'deep-col-negritude': ['colonial', 2, 'Négritude'],
+  'deep-col-nkrumah': ['colonial', 3, 'Nkrumah and neo-colonialism'],
   'deep-p41': ['colonial', 2, 'The Orientalism debate'],
   'deep-p159': ['colonial', 2, 'The captive mind'],
   'deep-essay-said': ['colonial', 3, 'Edward Said'],
@@ -384,6 +385,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-col-negritude', 'deep-col-nkrumah', 'Independence without economic control: Nkrumah\'s neo-colonialism, Cabral\'s weapon of theory, and the 1966 coup.'],
+  ['deep-col-nkrumah', 'deep-pe-amin', 'Samir Amin on centre and periphery.', 'related'],
+  ['deep-col-nkrumah', 'deep-arg-maghreb', 'Nasser, Casablanca and the Arab north of pan-Africanism.', 'related'],
   ['deep-pe-riba', 'deep-pe-money', 'Al-Maqrizi\'s three causes of the Egyptian famines, copper coinage among them, beside Gresham, Hume and Adam Smith.'],
   ['deep-pe-money', 'deep-pe-khaldun', 'Ibn Khaldun\'s economics and Smith.', 'related'],
   ['deep-pe-money', 'deep-law-liberty', 'The muhtasib in the market.', 'related'],
