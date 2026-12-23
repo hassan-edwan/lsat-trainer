@@ -283,6 +283,7 @@ export const NODES = {
   'deep-lang-speech': ['lang', 2, 'Speech acts'],
   'deep-lang-implicature': ['lang', 2, 'Implicature'],
   'deep-lang-definition': ['lang', 2, 'Definition'],
+  'deep-lang-translation': ['lang', 2, 'The translator\'s problem'],
   'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
   'deep-lang-loanwords': ['lang', 3, 'Words that travelled'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
@@ -370,6 +371,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-hub', 'deep-lang-translation', 'Word for word or sense for sense: Hunayn, al-Jahiz\'s case against translating poetry, modern theory, and translating the Qur\'an.'],
+  ['deep-lang-translation', 'deep-wt-hub', 'The translation movement that made Greek thought Arabic.', 'related'],
+  ['deep-lang-translation', 'deep-novel-children', 'Rival English translations of one novel.', 'related'],
   ['deep-lang-ishtiqaq', 'deep-lang-cratylus', 'Plato\'s Cratylus, \'Abbad al-Saymari\'s natural link between sound and meaning, and the bouba/kiki experiments.'],
   ['deep-lang-cratylus', 'deep-cv-sophists', 'Protagoras inside the Cratylus.', 'related'],
   ['deep-lang-cratylus', 'deep-lang-ambiguity', 'Words that mean their own opposites: a counterexample.', 'related'],
