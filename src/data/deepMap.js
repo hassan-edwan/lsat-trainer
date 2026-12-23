@@ -141,6 +141,7 @@ export const NODES = {
   'deep-wt-maimonides': ['tradition', 2, 'Maimonides, Halevi: Jewish thought in Arabic'],
   'deep-wt-hub': ['tradition', 2, 'Islam and the world\'s traditions'],
   'deep-th-ashari': ['tradition', 3, 'al-Ash\'ari'],
+  'deep-th-jahiz': ['tradition', 3, 'al-Jahiz'],
   'deep-th-juwayni': ['tradition', 3, 'al-Juwayni'],
   'deep-essay-ghazali': ['tradition', 3, 'al-Ghazali'],
   'deep-th-ibntaymiyya': ['tradition', 3, 'Ibn Taymiyya'],
@@ -332,6 +333,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-tr-kalam', 'deep-th-jahiz', 'The Mu\'tazili essayist at the caliph\'s court: the imamate, the inquisition and the art of arguing both sides.'],
+  ['deep-th-jahiz', 'deep-db-shuubiyya', 'His staff and his quarrel with the Shu\'ubis.', 'related'],
+  ['deep-th-jahiz', 'deep-lang-jurjani', 'From al-Jahiz\'s eloquence to al-Jurjani\'s theory of construction.', 'related'],
   ['deep-db-hub', 'deep-db-pharaonism', 'The first rival to Arabism: was Egypt\'s Pharaonic nation a European costume or something made at home?'],
   ['deep-db-hub', 'deep-db-language', 'The belonging question taken down to the alphabet: if a nation is its language, which language, written how?'],
   ['deep-db-hub', 'deep-db-shuubiyya', 'Where the Qur\'anic "peoples" became a party name, later used as an accusation against nearly every other movement.'],
