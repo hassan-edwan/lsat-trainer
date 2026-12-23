@@ -253,6 +253,7 @@ export const NODES = {
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-motahhari': ['iran', 3, 'Morteza Motahhari'],
+  'deep-ir-bazargan': ['iran', 3, 'Bazargan and Taleqani'],
   'deep-ir-mossadegh': ['iran', 3, 'Mossadegh and the 1953 coup'],
   'deep-ir-aleahmad': ['iran', 3, 'Jalal Al-e Ahmad'],
   'deep-ir-farrokhzad': ['iran', 3, 'Forugh Farrokhzad'],
@@ -379,6 +380,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-ir-revolution', 'deep-ir-bazargan', 'Engineers of faith: the Freedom Movement, the provisional government of 1979, and Bazargan\'s late case that the prophets came for God, not government.'],
+  ['deep-ir-bazargan', 'deep-ir-mossadegh', 'The nationalist movement they came out of.', 'related'],
+  ['deep-ir-bazargan', 'deep-ph-soroush', 'Soroush takes up the late Bazargan.', 'related'],
   ['deep-lang-semchange', 'deep-lang-izutsu', 'Izutsu\'s semantic fields and the Qur\'an\'s world-view, beside al-Raghib\'s dictionary of Qur\'anic words.'],
   ['deep-lang-izutsu', 'deep-tr-quran', 'Fazlur Rahman and the reading of the Qur\'an.', 'related'],
   ['deep-lang-izutsu', 'deep-lang-zhuangzi', 'Language and world-view, east and west.', 'related'],
