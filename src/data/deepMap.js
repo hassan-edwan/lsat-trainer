@@ -271,6 +271,7 @@ export const NODES = {
   'deep-law-liberty': ['law', 3, 'Harm and hisba'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
+  'deep-pol-property': ['law', 3, 'Reviving dead land'],
   'deep-law-intl': ['law', 2, 'International law and self-determination'],
   'deep-law-constitution': ['law', 2, 'Constitutions and judicial review'],
   'deep-law-austin': ['law', 3, 'Austin\'s command theory'],
@@ -374,6 +375,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-law-justice', 'deep-pol-property', 'Locke\'s labour theory of property beside the hadith \'whoever revives dead land, it is his\', and the land codes that followed.'],
+  ['deep-pol-property', 'deep-law-codes', 'The Mecelle\'s articles on dead land.', 'related'],
+  ['deep-pol-property', 'deep-essay-landlaw', 'How the land law was used in Palestine.', 'related'],
   ['deep-mod-hub', 'deep-pol-despotism', 'Montesquieu, James Mill and Marx\'s Asiatic mode on the despot who owns everything, and the Arab and Ottoman evidence against it.'],
   ['deep-pol-despotism', 'deep-pol-aqwam', 'Khayr al-Din reads Montesquieu.', 'related'],
   ['deep-pol-despotism', 'deep-ph-weber', 'Weber\'s own thread on Oriental despotism.', 'related'],
