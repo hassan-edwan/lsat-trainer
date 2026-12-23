@@ -250,6 +250,7 @@ export const NODES = {
   'deep-ir-constitution': ['iran', 2, 'The Constitutional Revolution'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
+  'deep-ir-motahhari': ['iran', 3, 'Morteza Motahhari'],
   'deep-ir-mossadegh': ['iran', 3, 'Mossadegh and the 1953 coup'],
   'deep-ir-aleahmad': ['iran', 3, 'Jalal Al-e Ahmad'],
   'deep-ir-farrokhzad': ['iran', 3, 'Forugh Farrokhzad'],
@@ -363,6 +364,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-ir-revolution', 'deep-ir-motahhari', 'The cleric who answered the Marxists: realism, divine justice, women\'s rights, and his assassination in 1979.'],
+  ['deep-ir-motahhari', 'deep-essay-shariati', 'Two lecturers in one hall: the break with Shariati.', 'related'],
+  ['deep-ir-motahhari', 'deep-th-sadra', 'The philosophy he taught and defended.', 'related'],
   ['deep-lit-saudinovel', 'deep-lit-munif', 'Cities of Salt and East of the Mediterranean: oil, exile and the prison cell.'],
   ['deep-lit-munif', 'deep-pe-oil', 'The oil economy the novels dramatise.', 'related'],
   ['deep-lit-munif', 'deep-th-aflaq', 'The Ba\'th party Munif belonged to and left.', 'related'],
