@@ -358,6 +358,8 @@ export const NODES = {
 
   // Poetry and literature in Arabic
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
+  'deep-lit-algeria': ['poetry', 2, 'Algerian women novelists'],
+  'deep-novel-memory': ['poetry', 3, 'Memory in the Flesh'],
   'deep-lit-iraqwar': ['poetry', 2, 'Iraqi women novelists and war'],
   'deep-novel-frankenstein': ['poetry', 3, 'Frankenstein in Baghdad'],
   'deep-lit-saudinovel': ['poetry', 2, 'The Saudi novel'],
@@ -388,6 +390,10 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-poetry', 'deep-lit-algeria', 'Four models of womanhood in Algerian women\'s novels, 1962-1991, and the quarrel over writing in Arabic or French.'],
+  ['deep-lit-algeria', 'deep-novel-memory', 'Ahlam Mosteghanemi\'s one-armed painter, Constantine\'s bridges and the memory of the war.'],
+  ['deep-lit-algeria', 'deep-th-ibnbadis', 'The reformist schools Ounissi came from.', 'related'],
+  ['deep-novel-memory', 'deep-country-algeria', 'The war and October 1988.', 'related'],
   ['deep-essay-salafism', 'deep-th-ibnbadis', 'Islam our religion, Arabic our language, Algeria our homeland: the Association of Algerian Muslim \'Ulama and its founder.'],
   ['deep-th-ibnbadis', 'deep-country-algeria', 'Algeria under France and after.', 'related'],
   ['deep-th-ibnbadis', 'deep-th-arslan', 'His reply to Arslan on Arab unity.', 'related'],
