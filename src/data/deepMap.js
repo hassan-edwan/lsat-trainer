@@ -286,6 +286,7 @@ export const NODES = {
   'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
   'deep-lang-loanwords': ['lang', 3, 'Words that travelled'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
+  'deep-lang-cratylus': ['lang', 4, 'Are names natural?'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
   'deep-lang-distrib': ['lang', 2, 'From Firth to language models'],
@@ -369,6 +370,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-ishtiqaq', 'deep-lang-cratylus', 'Plato\'s Cratylus, \'Abbad al-Saymari\'s natural link between sound and meaning, and the bouba/kiki experiments.'],
+  ['deep-lang-cratylus', 'deep-cv-sophists', 'Protagoras inside the Cratylus.', 'related'],
+  ['deep-lang-cratylus', 'deep-lang-ambiguity', 'Words that mean their own opposites: a counterexample.', 'related'],
   ['deep-cv-greece', 'deep-cv-stoics', 'Living according to nature: virtue as the only good, what is up to us, fate and the lazy argument, and the Stoics in Arabic.'],
   ['deep-cv-stoics', 'deep-cv-epicurus', 'The rival Hellenistic school: pleasure against virtue.', 'related'],
   ['deep-cv-stoics', 'deep-law-nature', 'Stoic natural law behind the later tradition.', 'related'],
