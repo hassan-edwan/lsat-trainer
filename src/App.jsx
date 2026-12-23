@@ -32,6 +32,7 @@ function Shell() {
   const route = useHashRoute();
   const { loaded } = useStore();
   const [, section, id] = route.split('/');
+  useEffect(() => { if (section !== 'deep' || !id) window.scrollTo(0, 0); }, [section, id]);
 
   // The test interface takes over the whole screen, like test day.
   if (section === 'session' && id) {
@@ -55,7 +56,7 @@ function Shell() {
   else if (section === 'library') page = <Home />;
   else page = <Today />;
 
-  return <Layout section={section}>{page}</Layout>;
+  return <Layout section={section}><div key={`${section}/${id || ''}`} className="route-in">{page}</div></Layout>;
 }
 
 export default function App() {

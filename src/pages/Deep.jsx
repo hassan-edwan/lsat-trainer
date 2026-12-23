@@ -7,7 +7,10 @@ import { TRACKS, NODES, LINKS } from '../data/deepMap.js';
 import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import ReadingGraph from '../components/ReadingGraph.jsx';
-import { X } from 'lucide-react';
+import { X, Flame, BookOpen, Clock, ChevronRight, Sparkles, Lightbulb, Landmark, MessagesSquare, Sprout, BookMarked, Compass, Globe, Mountain, Flower2, Scale, Languages, Brain, Amphora, Feather } from 'lucide-react';
+
+const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSquare, palestine: Sprout, tradition: BookMarked, modern: Compass, colonial: Globe, southasia: Mountain, iran: Flower2, law: Scale, lang: Languages, reason: Brain, civs: Amphora, poetry: Feather };
+import { ReaderBar, SectionPill, TypeSheet, ContentsSheet, Ring as BigRing, useTypePrefs, useReadingClock, useReaderScroll, readingPositions, savePosition, readingTime, readingStreak, dayKey } from '../components/DeepReaderKit.jsx';
 import { debatesFor } from './Debates.jsx';
 import { parseDeepText } from '../lib/deepText.js';
 import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';
@@ -63,8 +66,31 @@ export default function Deep({ id }) {
 }
 
 function MapPage({ all, map, byId, read, setRead }) {
-  const next = useMemo(() => readNext(map, read, 3), [map, read]);
+  const next = useMemo(() => readNext(map, read, 8), [map, read]);
   const count = map.ids.filter((x) => read.has(x)).length;
+  const first = next[0] ? map.trackOf(next[0].id) : map.tracks[0]?.id;
+  const [tid, setTid] = useState(() => { const v = loadTrack(); return map.tracks.some((t) => t.id === v) ? v : first; });
+  const board = useRef(null);
+  useEffect(() => { window.scrollTo(0, 0); }, []);
+  const pickTrack = (v) => { setTid(v); keepTrack(v); setTimeout(() => board.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 30); };
+  // Read saved places after mount: the reader you just left saves its place as it unmounts, after this renders.
+  const [tick, setTick] = useState(0);
+  useEffect(() => { setTick(1); }, []);
+  const pos = useMemo(() => readingPositions(), [tick]); // eslint-disable-line react-hooks/exhaustive-deps
+  const time = useMemo(() => readingTime(), []);
+  const streak = readingStreak(time);
+  const todayMin = Math.round((time[dayKey()] || 0) / 60);
+  const reading = Object.entries(pos).filter(([x]) => byId.has(x) && !read.has(x)).sort((a, b) => b[1].at.localeCompare(a[1].at)).slice(0, 6);
+  // Today's picks: unread readings you can start now, one per field, in an order that changes each day.
+  const picks = useMemo(() => {
+    const seed = [...dayKey()].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const shown = new Set(next.map((x) => x.id));
+    const rnd = (id) => [...id].reduce((h, c) => (h * 33 + c.charCodeAt(0)) >>> 0, seed) % 10007;
+    const pool = map.ids.filter((x) => !read.has(x) && !shown.has(x) && !isHub(x) && statusOf(map, x, read) !== 'read').sort((a, b) => rnd(a) - rnd(b));
+    const seen = new Set(); const out = [];
+    for (const x of pool) { const tr = map.trackOf(x); if (seen.has(tr)) continue; seen.add(tr); out.push(byId.get(x)); if (out.length >= 8) break; }
+    return out.filter(Boolean);
+  }, [map, read, next, byId]);
 
   if (!all.length) {
     return (
@@ -76,30 +102,85 @@ function MapPage({ all, map, byId, read, setRead }) {
   }
 
   return (
-    <div className="stack">
-      <PageHeader
-        title="Deep reading"
-        subtitle="Long essays, each built on one thesis or book, arranged as a map. Every track starts broad and leads on to narrower, harder readings; each link says why it comes next."
-      />
-      <nav className="dm-tools" aria-label="More ways in">
-        <a className="dm-tool" href="#/debates"><strong>Debates</strong><span className="small-text muted">The arguments the readings stage, side by side</span></a>
-        <a className="dm-tool" href="#/words"><strong>Word bank</strong><span className="small-text muted">Every word studied, by root, with review</span></a>
-      </nav>
-      <div className="dm-progress">
-        <div className="dm-progress-bar"><span style={{ width: `${(count / map.ids.length) * 100}%` }} /></div>
-        <span className="small-text muted">{count} of {map.ids.length} read</span>
+    <div className="dx">
+      <header className="dx-head">
+        <h1>Deep reading</h1>
+        <div className="dx-stats">
+          <span className={`dx-stat ${streak ? 'lit' : ''}`}><Flame size={15} /> {streak ? `${streak}-day streak` : 'Read today to start a streak'}</span>
+          {todayMin > 0 && <span className="dx-stat"><Clock size={15} /> {todayMin} min today</span>}
+          <span className="dx-stat"><BookOpen size={15} /> {count}/{map.ids.length}</span>
+        </div>
+      </header>
+
+      <div className="dx-fields" role="tablist" aria-label="Fields">
+        {map.tracks.map((t) => {
+          const done = t.ids.filter((x) => read.has(x)).length;
+          const fresh2 = t.ids.some((x) => !read.has(x) && statusOf(map, x, read) === 'next');
+          return (
+            <button key={t.id} role="tab" aria-selected={t.id === tid} className={`dx-field ${t.id === tid ? 'on' : ''} ${fresh2 ? 'fresh' : ''}`} style={{ '--track': t.color }} onClick={() => pickTrack(t.id)}>
+              <BigRing value={done / t.ids.length} color={t.color} size={66} stroke={3.5}>
+                <span className="dx-field-mono">{(() => { const I = FIELD_ICON[t.id] || BookOpen; return <I size={24} strokeWidth={1.9} />; })()}</span>
+              </BigRing>
+              <span className="dx-field-name">{t.title.split(':')[0]}</span>
+            </button>
+          );
+        })}
       </div>
 
+      {reading.length > 0 && (
+        <section className="dx-shelf">
+          <h2>Continue reading</h2>
+          <div className="dx-rail">
+            {reading.map(([x, v]) => {
+              const d = byId.get(x); const t = trackOf(map, x);
+              return (
+                <a key={x} className="dx-cont" href={href(x)} style={{ '--track': t.color }}>
+                  <div className="dx-cont-track">{t.title.split(':')[0]}</div>
+                  <h3>{splitTitle(d.passage.title)[0]}</h3>
+                  <div className="dx-cont-bar"><span style={{ width: `${v.f * 100}%` }} /></div>
+                  <div className="dx-cont-meta">{Math.max(1, Math.round(d.minutes * (1 - v.f)))} min left</div>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       {next.length > 0 && (
-        <section className="stack">
-          <h2 className="deep-shelf">{read.size ? 'Read next' : 'Start here'}</h2>
-          <div className="dm-next">
+        <section className="dx-shelf">
+          <h2>{read.size ? 'Up next for you' : 'Start here'}</h2>
+          <div className="dx-rail">
             {next.map((x) => <NextCard key={x.id} x={x} d={byId.get(x.id)} map={map} byId={byId} />)}
           </div>
         </section>
       )}
 
-      <SkillTree map={map} byId={byId} read={read} setRead={setRead} next={next} />
+      {picks.length > 0 && (
+        <section className="dx-shelf">
+          <h2><Sparkles size={16} /> Today's picks</h2>
+          <div className="dx-rail">
+            {picks.map((d) => {
+              const t = trackOf(map, d.id); const [m, sub] = splitTitle(d.passage.title);
+              return (
+                <a key={d.id} className="dx-small" href={href(d.id)} style={{ '--track': t.color }}>
+                  <div className="dx-small-track">{t.title.split(':')[0]}</div>
+                  <h3>{m}</h3>
+                  {sub && <p>{sub}</p>}
+                  <div className="dx-small-meta">{d.minutes} min</div>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      <nav className="dx-tools" aria-label="More ways in">
+        <a href="#/debates">Debates <ChevronRight size={16} /></a>
+        <a href="#/words">Word bank <ChevronRight size={16} /></a>
+      </nav>
+
+      <div ref={board} className="dx-board-anchor" />
+      <SkillTree map={map} byId={byId} read={read} setRead={setRead} tid={tid} />
     </div>
   );
 }
@@ -108,33 +189,24 @@ function trackOf(map, id) { return map.tracks.find((t) => t.id === map.trackOf(i
 
 function NextCard({ x, d, map, byId }) {
   const t = trackOf(map, x.id);
+  const [main, sub] = splitTitle(d.passage.title);
   return (
-    <a className="dm-next-card" href={href(x.id)} style={{ '--track': t.color }}>
-      <div className="small-text dm-track-label">{t.title}</div>
-      <h3>{d.passage.title}</h3>
-      <p className="small-text">
-        {x.via ? <>After <i>{byId.get(x.via.from)?.passage.title}</i>: {x.via.why}</> : t.blurb}
+    <a className="dx-card" href={href(x.id)} style={{ '--track': t.color }}>
+      <div className="dx-card-top">
+        <span className="dx-card-track">{t.title.split(':')[0]}</span>
+        <span className="dx-card-min">{d.minutes} min</span>
+      </div>
+      <h3>{main}</h3>
+      {sub && <p className="dx-card-sub">{sub}</p>}
+      <p className="dx-card-why">
+        {x.via ? <>Because you read <i>{splitTitle(byId.get(x.via.from)?.passage.title || '')[0]}</i></> : isHub(x.id) ? 'The overview of this field' : 'A starting point'}
       </p>
-      <div className="small-text muted">{d.minutes} min{isHub(x.id) ? ' · the overview' : x.start ? ' · a starting point' : ''}</div>
     </a>
   );
 }
 
-function Ring({ value, color, size = 34 }) {
-  const r = size / 2 - 3, c = 2 * Math.PI * r;
-  return (
-    <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} className="st-ring" aria-hidden="true">
-      <circle cx={size / 2} cy={size / 2} r={r} className="st-ring-bg" />
-      <circle cx={size / 2} cy={size / 2} r={r} stroke={color} strokeDasharray={`${c * value} ${c}`} className="st-ring-fg" transform={`rotate(-90 ${size / 2} ${size / 2})`} />
-    </svg>
-  );
-}
-
-function SkillTree({ map, byId, read, setRead, next }) {
-  const first = next[0] ? map.trackOf(next[0].id) : map.tracks[0]?.id;
-  const [tid, setTid] = useState(() => { const v = loadTrack(); return map.tracks.some((t) => t.id === v) ? v : first; });
+function SkillTree({ map, byId, read, setRead, tid }) {
   const [open, setOpen] = useState(null);
-  const pick = (v) => { setTid(v); keepTrack(v); };
   const track = map.tracks.find((t) => t.id === tid) || map.tracks[0];
   const label = (x) => (NODES[x] && NODES[x][2]) || splitTitle(byId.get(x)?.passage.title || '')[0];
 
@@ -147,21 +219,6 @@ function SkillTree({ map, byId, read, setRead, next }) {
 
   return (
     <section className="st">
-      <div className="st-tracks" role="tablist" aria-label="Tracks">
-        {map.tracks.map((t) => {
-          const done = t.ids.filter((x) => read.has(x)).length;
-          return (
-            <button key={t.id} role="tab" aria-selected={t.id === track.id} className={`st-track ${t.id === track.id ? 'active' : ''}`} style={{ '--track': t.color }} onClick={() => pick(t.id)}>
-              <Ring value={done / t.ids.length} color={t.color} />
-              <span className="st-track-text">
-                <span className="st-track-title">{t.title}</span>
-                <span className="st-track-count">{done}/{t.ids.length}</span>
-              </span>
-            </button>
-          );
-        })}
-      </div>
-
       <div className="st-board" style={{ '--track': track.color }}>
         <div className="st-board-head">
           <h2 className="st-board-title">{track.title}</h2>
@@ -261,55 +318,129 @@ function Links({ title, items, byId, map, read, dir }) {
   );
 }
 
+/** What to read after this one: an unread reading it opens, then an unread related one, then the general next. */
+function upNext(map, id, read) {
+  const outs = (map.children.get(id) || []).map((e) => e.to).filter((x) => !read.has(x) && x !== id);
+  if (outs.length) return { id: outs[0], why: map.children.get(id).find((e) => e.to === outs[0]).why };
+  const rel = (map.related?.get(id) || []).filter((r) => !read.has(r.other));
+  if (rel.length) return { id: rel[0].other, why: rel[0].why };
+  const n = readNext(map, new Set([...read, id]), 1)[0];
+  return n ? { id: n.id, why: n.via?.why || '' } : null;
+}
+
 function Reader({ d, map, byId, read, setRead, original, start }) {
   const p = d.passage;
+  const article = useRef(null);
   const end = useRef(null);
   const isRead = read.has(d.id);
-  useEffect(() => { window.scrollTo(0, 0); }, [d.id]);
-  // Reaching the end of the text counts as having read it.
+  const [type, setType] = useTypePrefs();
+  const [sheet, setSheet] = useState(null);
+  const [finished, setFinished] = useState(false);
+  const [resumed, setResumed] = useState(null);
+  useReadingClock();
+
+  const blocks = useMemo(() => parseDeepText(p.text), [p.text]);
+  const heads = useMemo(() => blocks.map((b, i) => ({ id: `sec-${i}`, text: b.text, type: b.type })).filter((h) => h.type === 'h2'), [blocks]);
+  const headIds = useMemo(() => heads.map((h) => h.id), [heads]);
+  const [sc, toggleBar] = useReaderScroll(article, headIds);
+  const minutesLeft = Math.round(d.minutes * (1 - sc.progress));
+
+  // Full-screen reading: hide the app's own bars while a reading is open, and tint the page to the chosen paper.
+  useEffect(() => {
+    document.body.classList.add('reading-mode');
+    return () => { document.body.classList.remove('reading-mode'); delete document.body.dataset.readerTheme; };
+  }, []);
+  useEffect(() => { document.body.dataset.readerTheme = type.theme; }, [type.theme]);
+
+  // Pick up where you left off.
+  useEffect(() => {
+    const saved = readingPositions()[d.id];
+    window.scrollTo(0, 0);
+    setFinished(false);
+    if (saved && article.current) {
+      const go = () => {
+        const r = article.current.getBoundingClientRect();
+        const total = r.height - window.innerHeight * 0.6;
+        window.scrollTo({ top: window.scrollY + r.top + saved.f * total, behavior: 'instant' });
+        setResumed(Math.round(saved.f * 100));
+        setTimeout(() => setResumed(null), 3500);
+      };
+      requestAnimationFrame(() => requestAnimationFrame(go));
+    }
+  }, [d.id]);
+  // Remember the place every few seconds and on leaving.
+  const progRef = useRef(0);
+  progRef.current = sc.progress;
+  useEffect(() => {
+    const save = () => savePosition(d.id, progRef.current);
+    const iv = setInterval(save, 4000);
+    const vis = () => { if (document.visibilityState === 'hidden') save(); };
+    document.addEventListener('visibilitychange', vis);
+    return () => { clearInterval(iv); document.removeEventListener('visibilitychange', vis); save(); };
+  }, [d.id]);
+
+  // Reaching the end of the text counts as having read it, and opens the finish card.
   useEffect(() => {
     if (isRead) return undefined;
     let done = false;
     const check = () => {
       if (done || !end.current) return;
-      if (end.current.getBoundingClientRect().top < window.innerHeight) { done = true; setRead(d.id, true); }
+      if (end.current.getBoundingClientRect().top < window.innerHeight * 0.9) {
+        done = true;
+        setRead(d.id, true);
+        savePosition(d.id, 1);
+        setFinished(true);
+        try { navigator.vibrate?.(12); } catch { /* not supported */ }
+      }
     };
     window.addEventListener('scroll', check, { passive: true });
     return () => window.removeEventListener('scroll', check);
   }, [d.id, isRead]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const blocks = useMemo(() => parseDeepText(p.text), [p.text]);
-  const heads = blocks.map((b, i) => ({ i, text: b.text, type: b.type })).filter((h) => h.type === 'h2');
   const t = trackOf(map, d.id);
   const ins = map.parents.get(d.id) || [];
   const outs = map.children.get(d.id) || [];
+  const nx = upNext(map, d.id, read);
+  const nd = nx && byId.get(nx.id);
+  const trackDone = t.ids ? t.ids.filter((x) => read.has(x) || x === d.id).length : 0;
+  const [main, sub] = splitTitle(p.title);
+  const goto = (hid) => {
+    const el = document.getElementById(hid);
+    if (el) window.scrollTo({ top: window.scrollY + el.getBoundingClientRect().top - 70, behavior: 'smooth' });
+  };
+  const onTextTap = (e) => {
+    if (window.getSelection()?.toString()) return;
+    if (e.target.closest('a,button')) return;
+    toggleBar();
+  };
+
   return (
-    <article className="deep-reader" style={{ '--track': t.color }}>
-      <a className="small-text deep-back" href="#/deep">← The reading map</a>
-      <header className="deep-head">
-        <div className="small-text dm-track-label">{t.title}{isHub(d.id) ? ' · overview' : ins.length ? '' : ' · a starting point'}</div>
-        <div className="small-text muted">{(p.topics || []).slice(0, 3).map((x) => INTERESTS[x] || x).join(' · ')} · {d.minutes} min</div>
-        <h1>{p.title}</h1>
-        {original && <div className="small-text muted">Goes deeper on the Reading passage “{original}”</div>}
+    <article ref={article} className={`deep-reader rd rt-${type.theme} rs-${type.size}`} style={{ '--track': t.color }}>
+      <ReaderBar title={main} color={t.color} progress={sc.progress} hidden={sc.hidden} pastTitle={sc.pastTitle}
+        onType={() => setSheet('type')} onContents={heads.length > 1 ? () => setSheet('toc') : null} />
+      {resumed != null && <div className="rd-toast" role="status">Picked up at {resumed}% · <button onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); setResumed(null); }}>Start over</button></div>}
+
+      <header className="rd-cover">
+        <div className="rd-cover-track">{t.title}{isHub(d.id) ? ' · overview' : ins.length ? '' : ' · a starting point'}</div>
+        <h1>{main}</h1>
+        {sub && <p className="rd-cover-sub">{sub}</p>}
+        <div className="rd-cover-meta">
+          <span>{d.minutes} min</span>
+          {heads.length > 0 && <span>{heads.length} sections</span>}
+          {d.questions.length > 0 && <span>{d.questions.length} questions</span>}
+          {isRead && <span className="rd-done-tag">✓ Read</span>}
+        </div>
+        {original && <div className="rd-cover-note">Goes deeper on the Reading passage “{original}”</div>}
         {ins.length > 0 && (
-          <div className="small-text muted dm-builds">
+          <div className="rd-cover-note">
             Builds on {ins.map((e, i) => (
-              <span key={e.from}>{i > 0 && (i === ins.length - 1 ? ' and ' : ', ')}<a href={href(e.from)}>{byId.get(e.from)?.passage.title}</a></span>
+              <span key={e.from}>{i > 0 && (i === ins.length - 1 ? ' and ' : ', ')}<a href={href(e.from)}>{splitTitle(byId.get(e.from)?.passage.title || '')[0]}</a></span>
             ))}
           </div>
         )}
       </header>
-      {heads.length > 1 && (
-        <nav className="deep-toc" aria-label="In this reading">
-          <div className="deep-toc-title">In this reading</div>
-          <ol>
-            {heads.map((h) => (
-              <li key={h.i}><button className="deep-toc-link" onClick={() => document.getElementById(`sec-${h.i}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>{h.text}</button></li>
-            ))}
-          </ol>
-        </nav>
-      )}
-      <div className="deep-body">
+
+      <div className="deep-body" onClick={onTextTap}>
         {blocks.map((b, i) => {
           if (b.type === 'h2') return <h2 key={i} id={`sec-${i}`} className="deep-h2">{b.text}</h2>;
           if (b.type === 'verse') return <VerseBlock key={i} lines={b.lines} lang={b.lang} />;
@@ -317,7 +448,41 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
           return <p key={i} className={b.lines ? 'verse' : undefined}><WithArabic text={b.text} /></p>;
         })}
       </div>
+      <SectionPill heads={heads} section={sc.section} minutesLeft={minutesLeft} hidden={sc.hidden && sc.progress < 0.995} onOpen={() => setSheet('toc')} />
       <div ref={end} aria-hidden="true" />
+
+      <section className={`rd-end ${finished ? 'pop' : ''}`}>
+        <div className="rd-end-badge"><BigRing value={t.ids ? trackDone / t.ids.length : 1} color={t.color} size={84} stroke={5}><span className="rd-end-check">✓</span></BigRing></div>
+        <h2>{finished ? 'Finished' : isRead ? 'You have read this' : 'The end'}</h2>
+        {t.ids && <p className="rd-end-sub">{trackDone} of {t.ids.length} in {t.title.split(':')[0]}</p>}
+        <div className="rd-end-actions">
+          {d.questions.length > 0 && (
+            <button className="primary" onClick={() => start(d)}>
+              {d.open ? 'Continue the questions' : d.done ? `Answer the ${d.questions.length} questions again` : `Test yourself · ${d.questions.length} questions`}
+            </button>
+          )}
+          {d.done && <a className="button" href={`#/session/${d.done}`}>Review your answers</a>}
+        </div>
+        {nd && (
+          <a className="rd-next" href={href(nx.id)} style={{ '--track': trackOf(map, nx.id).color }}>
+            <span className="rd-next-label">Up next · {nd.minutes} min</span>
+            <span className="rd-next-title">{splitTitle(nd.passage.title)[0]}</span>
+            {nx.why && <span className="rd-next-why">{nx.why}</span>}
+            <span className="rd-next-go">Start reading <ChevronRight size={16} /></span>
+          </a>
+        )}
+        <button className="ghost small rd-mark" onClick={() => setRead(d.id, !isRead)}>{isRead ? 'Mark as unread' : 'Mark as read'}</button>
+      </section>
+
+      {debatesFor(d.id).length > 0 && (
+        <section className="deep-debates">
+          <h2>Part of these debates</h2>
+          <ul>{debatesFor(d.id).map((x) => <li key={x.id}><a href={`#/debates#debate-${x.id}`} onClick={(e) => { e.preventDefault(); window.location.hash = '/debates'; setTimeout(() => document.getElementById(`debate-${x.id}`)?.scrollIntoView({ block: 'start' }), 80); }}>{x.question}</a></li>)}</ul>
+        </section>
+      )}
+      <Links title="Where this leads" items={outs} byId={byId} map={map} read={read} dir="out" />
+      <Links title="Builds on" items={ins} byId={byId} map={map} read={read} dir="in" />
+      <Links title="Related readings" items={map.related?.get(d.id) || []} byId={byId} map={map} read={read} dir="rel" />
       {!!p.sources?.length && (
         <footer className="deep-sources">
           <h2>Sources</h2>
@@ -328,25 +493,39 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
           </ol>
         </footer>
       )}
-      <div className="deep-actions">
-        {d.questions.length > 0 && (
-          <button className="primary" onClick={() => start(d)}>
-            {d.open ? 'Continue the questions' : d.done ? `Answer the ${d.questions.length} questions again` : `Answer the ${d.questions.length} questions`}
-          </button>
-        )}
-        {d.done && <a className="button" href={`#/session/${d.done}`}>Review your answers</a>}
-        <button className="ghost small" onClick={() => setRead(d.id, !isRead)}>{isRead ? '✓ Read · mark unread' : 'Mark as read'}</button>
-        <span className="small-text muted">Untimed. Not part of your score.</span>
-      </div>
-      {debatesFor(d.id).length > 0 && (
-        <section className="deep-debates">
-          <h2>Part of these debates</h2>
-          <ul>{debatesFor(d.id).map((x) => <li key={x.id}><a href={`#/debates#debate-${x.id}`} onClick={(e) => { e.preventDefault(); window.location.hash = '/debates'; setTimeout(() => document.getElementById(`debate-${x.id}`)?.scrollIntoView({ block: 'start' }), 80); }}>{x.question}</a></li>)}</ul>
-        </section>
-      )}
-      <Links title="Where this leads" items={outs} byId={byId} map={map} read={read} dir="out" />
-      <Links title="Builds on" items={ins} byId={byId} map={map} read={read} dir="in" />
-      <Links title="Related readings" items={map.related?.get(d.id) || []} byId={byId} map={map} read={read} dir="rel" />
+
+      {sheet === 'type' && <TypeSheet type={type} setType={setType} onClose={() => setSheet(null)} />}
+      {sheet === 'toc' && <ContentsSheet heads={heads} section={sc.section} minutesLeft={minutesLeft} onPick={goto} onClose={() => setSheet(null)} />}
     </article>
+  );
+}
+
+/** For the Today page: the reading you left halfway, or else the next one on your path. */
+export function ContinueReading() {
+  const { tests, deepQuestions = [], sessions, prefs } = useStore();
+  const all = useMemo(() => deepReadings(tests, deepQuestions, sessions), [tests, deepQuestions, sessions]);
+  const [tick, setTick] = useState(0);
+  useEffect(() => { setTick(1); }, []);
+  const pick = useMemo(() => {
+    if (!all.length) return null;
+    const byId = new Map(all.map((d) => [d.id, d]));
+    const map = buildMap({ tracks: TRACKS, nodes: NODES, links: LINKS }, all.map((d) => d.id));
+    const marked = prefs.deepRead || {};
+    const read = new Set(all.filter((d) => marked[d.id] || (d.done && marked[d.id] !== false)).map((d) => d.id));
+    const open = Object.entries(readingPositions()).filter(([x]) => byId.has(x) && !read.has(x)).sort((a, b) => b[1].at.localeCompare(a[1].at))[0];
+    if (open) return { d: byId.get(open[0]), f: open[1].f, t: trackOf(map, open[0]) };
+    const n = readNext(map, read, 1)[0];
+    return n ? { d: byId.get(n.id), f: 0, t: trackOf(map, n.id) } : null;
+  }, [all, prefs.deepRead, tick]);
+  if (!pick) return null;
+  const [main, sub] = splitTitle(pick.d.passage.title);
+  return (
+    <a className="today-read" href={href(pick.d.id)} style={{ '--track': pick.t.color }}>
+      <div className="today-read-label">{pick.f ? 'Continue reading' : 'Your next deep reading'} · {pick.t.title.split(':')[0]}</div>
+      <div className="today-read-title">{main}</div>
+      {sub && <div className="today-read-sub">{sub}</div>}
+      {pick.f > 0 && <div className="dx-cont-bar"><span style={{ width: `${pick.f * 100}%` }} /></div>}
+      <div className="today-read-meta">{pick.f ? `${Math.max(1, Math.round(pick.d.minutes * (1 - pick.f)))} min left` : `${pick.d.minutes} min`} <ChevronRight size={16} /></div>
+    </a>
   );
 }
