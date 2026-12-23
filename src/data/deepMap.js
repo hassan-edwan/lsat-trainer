@@ -328,6 +328,7 @@ export const NODES = {
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
   'deep-cv-sophists': ['civs', 3, 'The Sophists'],
   'deep-cv-epicurus': ['civs', 3, 'Epicurus and Lucretius'],
+  'deep-cv-stoics': ['civs', 3, 'The Stoics'],
   'deep-cv-aristotle': ['civs', 3, 'Aristotle\'s Ethics'],
   'deep-cv-mencius': ['civs', 3, 'Mencius and Xunzi'],
   'deep-cv-nagarjuna': ['civs', 3, 'Nagarjuna and emptiness'],
@@ -368,6 +369,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-cv-greece', 'deep-cv-stoics', 'Living according to nature: virtue as the only good, what is up to us, fate and the lazy argument, and the Stoics in Arabic.'],
+  ['deep-cv-stoics', 'deep-cv-epicurus', 'The rival Hellenistic school: pleasure against virtue.', 'related'],
+  ['deep-cv-stoics', 'deep-law-nature', 'Stoic natural law behind the later tradition.', 'related'],
   ['deep-cv-greece', 'deep-cv-epicurus', 'Death is nothing to us: atoms, the swerve, measured pleasure, and how Arabic writers named the materialist.'],
   ['deep-cv-epicurus', 'deep-god-evil', 'Lucretius\'s argument from the world\'s faults beside the problem of evil.', 'related'],
   ['deep-cv-epicurus', 'deep-god-unbelief', 'The dahriyya and the case for unbelief.', 'related'],
