@@ -317,6 +317,7 @@ export const NODES = {
   'deep-poem-abunuwas': ['poetry', 3, 'Abu Nuwas\'s wine songs'],
   'deep-essay-qabbani': ['poetry', 3, 'Qabbani'],
   'deep-essay-novel': ['poetry', 3, 'Mahfouz'],
+  'deep-novel-children': ['poetry', 4, 'Children of the Alley in English'],
   'deep-poem-imrulqays': ['poetry', 4, 'Imru\' al-Qays\'s Mu\'allaqa'],
   'deep-poem-shanfara': ['poetry', 4, 'al-Shanfara\'s Lamiyya'],
   'deep-poem-mutanabbi': ['poetry', 4, 'al-Mutanabbi\'s reproach'],
@@ -333,6 +334,8 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-essay-novel', 'deep-novel-children', 'Mahfouz\'s banned allegory, read through its ban and its rival English translations.'],
+  ['deep-novel-children', 'deep-country-egypt', 'The ban, the Nobel and the 1994 stabbing.', 'related'],
   ['deep-tr-kalam', 'deep-th-jahiz', 'The Mu\'tazili essayist at the caliph\'s court: the imamate, the inquisition and the art of arguing both sides.'],
   ['deep-th-jahiz', 'deep-db-shuubiyya', 'His staff and his quarrel with the Shu\'ubis.', 'related'],
   ['deep-th-jahiz', 'deep-lang-jurjani', 'From al-Jahiz\'s eloquence to al-Jurjani\'s theory of construction.', 'related'],
