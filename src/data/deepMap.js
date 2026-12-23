@@ -207,6 +207,7 @@ export const NODES = {
 
   // Colonialism and its critics
   'deep-hub-colonial': ['colonial', 1, 'Colonial minds'],
+  'deep-col-negritude': ['colonial', 2, 'Négritude'],
   'deep-p41': ['colonial', 2, 'The Orientalism debate'],
   'deep-p159': ['colonial', 2, 'The captive mind'],
   'deep-essay-said': ['colonial', 3, 'Edward Said'],
@@ -214,7 +215,7 @@ export const NODES = {
   'deep-essay-eqbal': ['colonial', 3, 'Eqbal Ahmad'],
   'deep-essay-shariati': ['colonial', 3, 'Shariati'],
   'deep-essay-bennabi': ['colonial', 3, 'Bennabi'],
-  'deep-arg-cesaire': ['colonial', 4, 'Discourse on Colonialism'],
+  'deep-arg-cesaire': ['colonial', 3, 'Discourse on Colonialism'],
   'deep-arg-memmi': ['colonial', 4, 'Colonizer and Colonized'],
   'deep-arg-onviolence': ['colonial', 4, '"On Violence"'],
   'deep-arg-lazynative': ['colonial', 4, 'The Lazy Native'],
@@ -354,6 +355,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-colonial', 'deep-col-negritude', 'Senghor, Césaire and Damas from Paris to Dakar: emotion, reason and the charge of essentialism.'],
+  ['deep-col-negritude', 'deep-essay-fanon', 'Fanon\'s answer to Négritude.', 'related'],
+  ['deep-col-negritude', 'deep-arg-maghreb', 'Senghor in Cairo and the view from North Africa.', 'related'],
   ['deep-lang-hub', 'deep-lang-speech', 'J. L. Austin\'s speech acts beside the Arabic split between statement (khabar) and creation (insha\'): saying \'I divorce you\' is doing it.'],
   ['deep-lang-speech', 'deep-law-austin', 'The other Austin: the jurist\'s law as command.', 'related'],
   ['deep-lang-speech', 'deep-lang-jurjani', 'The rhetoricians\' science of meanings.', 'related'],
@@ -579,7 +583,7 @@ export const LINKS = [
   ['deep-hub-colonial', 'deep-essay-eqbal', 'An anti-colonial thinker of liberation movements: Eqbal Ahmad on legitimacy and the PLO.'],
   ['deep-p159', 'deep-essay-shariati', 'Another answer to the captive mind: Shariati\'s \'return to the self\' and an indigenous modernity.'],
   ['deep-p159', 'deep-essay-bennabi', 'Like the "captive mind", Bennabi\'s "colonizability" places part of the problem inside the colonized society.'],
-  ['deep-hub-colonial', 'deep-arg-cesaire', 'The founding indictment: Césaire\'s Discourse on Colonialism, step by step.'],
+  ['deep-col-negritude', 'deep-arg-cesaire', 'The founding indictment: Césaire\'s Discourse on Colonialism, step by step.'],
   ['deep-hub-colonial', 'deep-arg-memmi', 'Memmi\'s two portraits: what colonialism does to the colonizer and the colonized.'],
   ['deep-essay-fanon', 'deep-arg-onviolence', 'The most argued-over chapter Fanon wrote, read step by step.'],
   ['deep-p159', 'deep-arg-lazynative', 'Alatas\'s own book, read closely: how the "lazy native" was invented and what it served.'],
