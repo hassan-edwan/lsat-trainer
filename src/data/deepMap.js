@@ -282,6 +282,7 @@ export const NODES = {
   'deep-lang-ambiguity': ['lang', 2, 'Vagueness and ambiguity'],
   'deep-lang-speech': ['lang', 2, 'Speech acts'],
   'deep-lang-implicature': ['lang', 2, 'Implicature'],
+  'deep-lang-definition': ['lang', 2, 'Definition'],
   'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
   'deep-lang-loanwords': ['lang', 3, 'Words that travelled'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
@@ -366,6 +367,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-hub', 'deep-lang-definition', 'What a definition must do: hadd and rasm from Avicenna to Ibn Taymiyya, Wittgenstein\'s games, and arguments that move the fence.'],
+  ['deep-lang-definition', 'deep-th-ibntaymiyya', 'His attack on the logicians\' definitions.', 'related'],
+  ['deep-lang-definition', 'deep-lang-ambiguity', 'Equivocation sits next to shifting definitions.', 'related'],
   ['deep-hub-poetry', 'deep-lit-iraqwar', 'Iraqi women novelists through the Iran-Iraq war, the sanctions and 2003: survivors, not victims.'],
   ['deep-lit-iraqwar', 'deep-novel-frankenstein', 'Ahmed Saadawi\'s creature stitched from the bodies of Baghdad\'s bombing victims.'],
   ['deep-lit-iraqwar', 'deep-country-iraq', 'The wars the novels were written through.', 'related'],
