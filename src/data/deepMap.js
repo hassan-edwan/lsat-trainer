@@ -265,6 +265,7 @@ export const NODES = {
   // Language and meaning
   'deep-lang-hub': ['lang', 1, 'Language and meaning'],
   'deep-lang-sibawayh': ['lang', 2, 'Sibawayh and the grammarians'],
+  'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
   'deep-lang-distrib': ['lang', 2, 'From Firth to language models'],
@@ -340,6 +341,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-sibawayh', 'deep-lang-ishtiqaq', 'Does a root carry one meaning? Ibn Jinni\'s six orders of q-w-l, Ibn Faris\'s measures, and their critics.'],
+  ['deep-lang-ishtiqaq', 'deep-lang-distrib', 'The same root seen by word vectors.', 'related'],
+  ['deep-lang-ishtiqaq', 'deep-lang-modern', 'Computing the Arabic root.', 'related'],
   ['deep-tr-usul', 'deep-arg-muwafaqat', 'The purposes of the law: al-Shatibi\'s five necessities, where acts lead, and the innovator\'s door.'],
   ['deep-arg-muwafaqat', 'deep-p69', 'Iqbal\'s use of the purposes of the law.', 'related'],
   ['deep-arg-muwafaqat', 'deep-th-ghannushi', 'A modern Islamist who builds on al-Shatibi\'s tiers.', 'related'],
