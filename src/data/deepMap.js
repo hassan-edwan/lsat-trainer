@@ -33,6 +33,7 @@ export const NODES = {
   'deep-essay-nationalism': ['arabideas', 2, 'Arab nationalism'],
   'deep-db-arabrevolt': ['arabideas', 2, 'The Arab Revolt and Sykes-Picot'],
   'deep-essay-brotherhood': ['arabideas', 2, 'The Muslim Brotherhood'],
+  'deep-th-qaradawi': ['arabideas', 3, 'Yusuf al-Qaradawi'],
   'deep-essay-salafism': ['arabideas', 2, 'Modern Salafism'],
   'deep-essay-arableft': ['arabideas', 2, 'The Arab left'],
   'deep-essay-1967': ['arabideas', 2, 'The 1967 defeat'],
@@ -333,6 +334,7 @@ export const NODES = {
 
   // Poetry and literature in Arabic
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
+  'deep-lit-saudinovel': ['poetry', 2, 'The Saudi novel'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
   'deep-essay-andalus': ['poetry', 2, 'Lost al-Andalus'],
   'deep-essay-mahjar': ['poetry', 2, 'The Mahjar'],
@@ -359,6 +361,10 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-essay-brotherhood', 'deep-th-qaradawi', 'The Brotherhood\'s best-known jurist: the middle way, Shari\'a and Life on al-Jazeera, and the fatwas that drew fire.'],
+  ['deep-th-qaradawi', 'deep-th-ghannushi', 'Another Islamist case for the civil state.', 'related'],
+  ['deep-hub-poetry', 'deep-lit-saudinovel', 'How Saudi Arabia got a novel, from the Hijaz in the 1930s to Girls of Riyadh, and who was left out of its canon.'],
+  ['deep-lit-saudinovel', 'deep-country-saudi', 'The kingdom the novels were written in.', 'related'],
   ['deep-lang-hub', 'deep-lang-etymology', 'The comparative method from Sir William Jones to Proto-Semitic, and the old claim that Arabic was the first language.'],
   ['deep-lang-etymology', 'deep-lang-ishtiqaq', 'The Arabic grammarians\' own etymology: the root and its permutations.', 'related'],
   ['deep-lang-etymology', 'deep-ir-hafez', 'Sir William Jones as translator of Hafez.', 'related'],
