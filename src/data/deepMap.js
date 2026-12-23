@@ -286,6 +286,7 @@ export const NODES = {
   'deep-lang-translation': ['lang', 2, 'The translator\'s problem'],
   'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
   'deep-lang-loanwords': ['lang', 3, 'Words that travelled'],
+  'deep-lang-semchange': ['lang', 3, 'How meanings move'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-cratylus': ['lang', 4, 'Are names natural?'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
@@ -371,6 +372,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-etymology', 'deep-lang-semchange', 'Words Islam gave new meanings, Trench\'s fossil poetry and Bréal\'s semantics: how meanings narrow, widen and shift.'],
+  ['deep-lang-semchange', 'deep-lang-majaz', 'Ibn Taymiyya\'s wider case against literal and figurative.', 'related'],
+  ['deep-lang-semchange', 'deep-lang-distrib', 'Measuring meaning change with word vectors.', 'related'],
   ['deep-lang-hub', 'deep-lang-translation', 'Word for word or sense for sense: Hunayn, al-Jahiz\'s case against translating poetry, modern theory, and translating the Qur\'an.'],
   ['deep-lang-translation', 'deep-wt-hub', 'The translation movement that made Greek thought Arabic.', 'related'],
   ['deep-lang-translation', 'deep-novel-children', 'Rival English translations of one novel.', 'related'],
