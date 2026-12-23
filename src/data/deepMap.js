@@ -314,6 +314,7 @@ export const NODES = {
   'deep-cv-india': ['civs', 2, 'Classical India'],
   'deep-cv-atman': ['civs', 2, 'The self and the not-self'],
   'deep-cv-plato': ['civs', 3, 'Plato: the Apology and the Republic'],
+  'deep-cv-sophists': ['civs', 3, 'The Sophists'],
   'deep-cv-aristotle': ['civs', 3, 'Aristotle\'s Ethics'],
   'deep-cv-mencius': ['civs', 3, 'Mencius and Xunzi'],
   'deep-cv-nagarjuna': ['civs', 3, 'Nagarjuna and emptiness'],
@@ -350,6 +351,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-cv-greece', 'deep-cv-sophists', 'Man the measure: Protagoras, Gorgias and Callicles against Socrates, and the Arabic heresiographers\' three kinds of Sophist.'],
+  ['deep-cv-sophists', 'deep-cv-plato', 'Thrasymachus and the Republic\'s answer.', 'related'],
+  ['deep-cv-sophists', 'deep-logic-liar', 'Self-refuting claims, from Protagoras to the Liar.', 'related'],
   ['deep-law-hub', 'deep-law-liberty', 'Mill\'s harm principle beside the muhtasib: who may command right and forbid wrong, and where privacy begins.'],
   ['deep-law-liberty', 'deep-law-hart', 'Hart against Devlin on enforcing morals.', 'related'],
   ['deep-law-liberty', 'deep-th-abuzayd', 'The hisba suit that tried to divorce a scholar from his wife.', 'related'],
