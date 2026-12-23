@@ -87,6 +87,7 @@ export const NODES = {
   'deep-ldr-hizbullah': ['states', 2, 'Hizbullah'],
   'deep-pe-oil': ['states', 2, 'The economics of oil'],
   'deep-pe-amin': ['states', 3, 'Samir Amin'],
+  'deep-pe-debt': ['states', 3, 'Capitulations and the debt'],
   'deep-pe-riba': ['states', 2, 'Riba and Islamic banking'],
   'deep-pe-kafala': ['states', 2, 'The kafala system'],
   'deep-pe-infitah': ['states', 2, 'Infitah and the bread riots'],
@@ -251,6 +252,7 @@ export const NODES = {
   'deep-ir-hub': ['iran', 1, 'Iran'],
   'deep-ir-safavid': ['iran', 2, 'The Safavids make Iran Shi\'i'],
   'deep-ir-constitution': ['iran', 2, 'The Constitutional Revolution'],
+  'deep-ir-yekkalameh': ['iran', 3, 'One Word: law and the first modernists'],
   'deep-ir-pahlavi': ['iran', 2, 'The Pahlavi shahs'],
   'deep-ir-revolution': ['iran', 2, 'The revolution and the Islamic Republic'],
   'deep-ir-motahhari': ['iran', 3, 'Morteza Motahhari'],
@@ -381,6 +383,12 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-pe-oil', 'deep-pe-debt', 'Capitulations, the 1876 Egyptian bankruptcy and the Caisse de la Dette: did debt cause the occupation or serve as its pretext?'],
+  ['deep-pe-debt', 'deep-pol-aqwam', 'Khayr al-Din on borrowing and Tunisia\'s debt.', 'related'],
+  ['deep-pe-debt', 'deep-law-codes', 'The Mixed Courts and the codes.', 'related'],
+  ['deep-ir-constitution', 'deep-ir-yekkalameh', 'Mostashar al-Dowleh\'s case that qanun was the one word behind Europe\'s progress, with Malkum Khan and Akhundzadeh.'],
+  ['deep-ir-yekkalameh', 'deep-th-tahtawi', 'The Egyptian parallel.', 'related'],
+  ['deep-ir-yekkalameh', 'deep-th-afghani', 'Afghani\'s alliance with Malkum on Qanun.', 'related'],
   ['deep-pe-oil', 'deep-pe-amin', 'Centre and periphery: Samir Amin\'s unequal exchange, accumulation on a world scale and the case for delinking, with its critics.'],
   ['deep-pe-amin', 'deep-pol-despotism', 'The Asiatic mode and the tributary mode.', 'related'],
   ['deep-pe-amin', 'deep-pe-infitah', 'Opening up, and unemployment, in Egypt and Algeria.', 'related'],
