@@ -275,6 +275,7 @@ export const NODES = {
   'deep-lang-hub': ['lang', 1, 'Language and meaning'],
   'deep-lang-sibawayh': ['lang', 2, 'Sibawayh and the grammarians'],
   'deep-lang-ambiguity': ['lang', 2, 'Vagueness and ambiguity'],
+  'deep-lang-speech': ['lang', 2, 'Speech acts'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-farabi': ['lang', 2, 'Grammar against logic: al-Farabi'],
   'deep-lang-zhuangzi': ['lang', 2, 'Forgetting the words'],
@@ -353,6 +354,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-hub', 'deep-lang-speech', 'J. L. Austin\'s speech acts beside the Arabic split between statement (khabar) and creation (insha\'): saying \'I divorce you\' is doing it.'],
+  ['deep-lang-speech', 'deep-law-austin', 'The other Austin: the jurist\'s law as command.', 'related'],
+  ['deep-lang-speech', 'deep-lang-jurjani', 'The rhetoricians\' science of meanings.', 'related'],
   ['deep-lang-hub', 'deep-lang-ambiguity', 'Equivocation, the sorites and words that mean their own opposites: why qur\' decides a waiting period.'],
   ['deep-lang-ambiguity', 'deep-law-hart', 'Open texture: vagueness in the law.', 'related'],
   ['deep-lang-ambiguity', 'deep-logic-liar', 'The other classic paradox of language.', 'related'],
