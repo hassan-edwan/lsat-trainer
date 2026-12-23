@@ -261,7 +261,8 @@ export const NODES = {
   'deep-law-hub': ['law', 1, 'What law is'],
   'deep-law-codes': ['law', 2, 'Codifying Islamic law'],
   'deep-law-punish': ['law', 2, 'Why punish?'],
-  'deep-law-liberty': ['law', 2, 'Harm and hisba'],
+  'deep-law-contract': ['law', 2, 'Contract and consent'],
+  'deep-law-liberty': ['law', 3, 'Harm and hisba'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
   'deep-law-intl': ['law', 2, 'International law and self-determination'],
@@ -351,10 +352,13 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-law-hub', 'deep-law-contract', 'Hobbes, Locke and Rousseau beside the jurists\' contract of the imamate: consent, oath and the right to depose.'],
+  ['deep-law-contract', 'deep-law-justice', 'Rawls\'s modern social contract.', 'related'],
+  ['deep-law-contract', 'deep-db-raziq', 'Was the caliphate a religious duty at all?', 'related'],
   ['deep-cv-greece', 'deep-cv-sophists', 'Man the measure: Protagoras, Gorgias and Callicles against Socrates, and the Arabic heresiographers\' three kinds of Sophist.'],
   ['deep-cv-sophists', 'deep-cv-plato', 'Thrasymachus and the Republic\'s answer.', 'related'],
   ['deep-cv-sophists', 'deep-logic-liar', 'Self-refuting claims, from Protagoras to the Liar.', 'related'],
-  ['deep-law-hub', 'deep-law-liberty', 'Mill\'s harm principle beside the muhtasib: who may command right and forbid wrong, and where privacy begins.'],
+  ['deep-law-contract', 'deep-law-liberty', 'Mill\'s harm principle beside the muhtasib: who may command right and forbid wrong, and where privacy begins.'],
   ['deep-law-liberty', 'deep-law-hart', 'Hart against Devlin on enforcing morals.', 'related'],
   ['deep-law-liberty', 'deep-th-abuzayd', 'The hisba suit that tried to divorce a scholar from his wife.', 'related'],
   ['deep-db-nahdaorigins', 'deep-th-afghani', 'The man of many passports: pan-Islam, the answer to Renan, and the argument over who he was.'],
