@@ -55,6 +55,7 @@ export const NODES = {
 
   // Arab states: countries, leaders, economies
   'deep-hub-states': ['states', 1, 'The Arab state'],
+  'deep-pol-prince': ['states', 2, 'The prince and the mirror'],
   'deep-country-egypt': ['states', 2, 'Egypt'],
   'deep-country-syria': ['states', 2, 'Syria'],
   'deep-country-iraq': ['states', 2, 'Iraq'],
@@ -356,6 +357,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-states', 'deep-pol-prince', 'Machiavelli beside the Muslim mirrors for princes: is justice a means to power or its condition?'],
+  ['deep-pol-prince', 'deep-arg-asabiyya', 'Ibn Khaldun on why dynasties rise and fall.', 'related'],
+  ['deep-pol-prince', 'deep-arg-siyasa', 'Ibn Taymiyya\'s governance by the shari\'a.', 'related'],
   ['deep-lang-hub', 'deep-lang-implicature', 'What a statement implies without saying it: Grice\'s maxims, the LSAT\'s \'some\', and the jurists\' a fortiori and a contrario.'],
   ['deep-lang-implicature', 'deep-logic-conditional', 'The logic of \'if\' and denying the antecedent.', 'related'],
   ['deep-lang-implicature', 'deep-lang-speech', 'Speech acts: the other half of pragmatics.', 'related'],
