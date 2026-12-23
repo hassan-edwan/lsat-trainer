@@ -89,6 +89,7 @@ export const NODES = {
   'deep-pe-amin': ['states', 3, 'Samir Amin'],
   'deep-pe-debt': ['states', 3, 'Capitulations and the debt'],
   'deep-pe-riba': ['states', 2, 'Riba and Islamic banking'],
+  'deep-pe-money': ['states', 3, 'Al-Maqrizi on bad money'],
   'deep-pe-kafala': ['states', 2, 'The kafala system'],
   'deep-pe-infitah': ['states', 2, 'Infitah and the bread riots'],
   'deep-ldr-saddam': ['states', 3, 'Saddam Hussein'],
@@ -383,6 +384,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-pe-riba', 'deep-pe-money', 'Al-Maqrizi\'s three causes of the Egyptian famines, copper coinage among them, beside Gresham, Hume and Adam Smith.'],
+  ['deep-pe-money', 'deep-pe-khaldun', 'Ibn Khaldun\'s economics and Smith.', 'related'],
+  ['deep-pe-money', 'deep-law-liberty', 'The muhtasib in the market.', 'related'],
   ['deep-pe-oil', 'deep-pe-debt', 'Capitulations, the 1876 Egyptian bankruptcy and the Caisse de la Dette: did debt cause the occupation or serve as its pretext?'],
   ['deep-pe-debt', 'deep-pol-aqwam', 'Khayr al-Din on borrowing and Tunisia\'s debt.', 'related'],
   ['deep-pe-debt', 'deep-law-codes', 'The Mixed Courts and the codes.', 'related'],
