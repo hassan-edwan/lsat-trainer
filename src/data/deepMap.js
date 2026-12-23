@@ -176,6 +176,7 @@ export const NODES = {
   'deep-ph-arendt': ['modern', 3, 'Hannah Arendt'],
   'deep-pm-hub': ['modern', 2, 'Postmodernism and after'],
   'deep-th-tahtawi': ['modern', 3, 'al-Tahtawi'],
+  'deep-th-afghani': ['modern', 3, 'Jamal al-Din al-Afghani'],
   'deep-essay-reform': ['modern', 3, 'Muhammad Abduh'],
   'deep-essay-iqbal': ['modern', 3, 'Iqbal'],
   'deep-th-jabiri': ['modern', 3, 'al-Jabiri'],
@@ -348,6 +349,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-db-nahdaorigins', 'deep-th-afghani', 'The man of many passports: pan-Islam, the answer to Renan, and the argument over who he was.'],
+  ['deep-th-afghani', 'deep-essay-reform', 'His pupil and partner, Muhammad Abduh.', 'related'],
+  ['deep-th-afghani', 'deep-ir-constitution', 'The shahs, the tobacco boycott and Iran\'s revolution.', 'related'],
   ['deep-cv-hub', 'deep-cv-greece', 'Athens on law, nature and the city: democracy, its critics, the amnesty of 403 and Socrates in Arabic.'],
   ['deep-cv-greece', 'deep-wt-hub', 'How Greek thought reached Arabic.', 'related'],
   ['deep-law-hub', 'deep-law-punish', 'Retribution, deterrence and the hudud: what justifies punishment, and why doubt averts it.'],
