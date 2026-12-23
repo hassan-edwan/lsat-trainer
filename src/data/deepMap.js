@@ -336,6 +336,8 @@ export const NODES = {
 
   // Poetry and literature in Arabic
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
+  'deep-lit-iraqwar': ['poetry', 2, 'Iraqi women novelists and war'],
+  'deep-novel-frankenstein': ['poetry', 3, 'Frankenstein in Baghdad'],
   'deep-lit-saudinovel': ['poetry', 2, 'The Saudi novel'],
   'deep-lit-munif': ['poetry', 3, 'Abdelrahman Munif'],
   'deep-p9': ['poetry', 2, 'The ode\'s unity'],
@@ -364,6 +366,10 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-poetry', 'deep-lit-iraqwar', 'Iraqi women novelists through the Iran-Iraq war, the sanctions and 2003: survivors, not victims.'],
+  ['deep-lit-iraqwar', 'deep-novel-frankenstein', 'Ahmed Saadawi\'s creature stitched from the bodies of Baghdad\'s bombing victims.'],
+  ['deep-lit-iraqwar', 'deep-country-iraq', 'The wars the novels were written through.', 'related'],
+  ['deep-novel-frankenstein', 'deep-country-isis', 'The violence after 2003 that the novel was said to foretell.', 'related'],
   ['deep-ir-revolution', 'deep-ir-motahhari', 'The cleric who answered the Marxists: realism, divine justice, women\'s rights, and his assassination in 1979.'],
   ['deep-ir-motahhari', 'deep-essay-shariati', 'Two lecturers in one hall: the break with Shariati.', 'related'],
   ['deep-ir-motahhari', 'deep-th-sadra', 'The philosophy he taught and defended.', 'related'],
