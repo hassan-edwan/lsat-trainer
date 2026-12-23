@@ -261,6 +261,7 @@ export const NODES = {
   'deep-law-hub': ['law', 1, 'What law is'],
   'deep-law-codes': ['law', 2, 'Codifying Islamic law'],
   'deep-law-punish': ['law', 2, 'Why punish?'],
+  'deep-law-liberty': ['law', 2, 'Harm and hisba'],
   'deep-law-nature': ['law', 2, 'Natural law and positivism'],
   'deep-law-justice': ['law', 2, 'Theories of justice'],
   'deep-law-intl': ['law', 2, 'International law and self-determination'],
@@ -349,6 +350,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-law-hub', 'deep-law-liberty', 'Mill\'s harm principle beside the muhtasib: who may command right and forbid wrong, and where privacy begins.'],
+  ['deep-law-liberty', 'deep-law-hart', 'Hart against Devlin on enforcing morals.', 'related'],
+  ['deep-law-liberty', 'deep-th-abuzayd', 'The hisba suit that tried to divorce a scholar from his wife.', 'related'],
   ['deep-db-nahdaorigins', 'deep-th-afghani', 'The man of many passports: pan-Islam, the answer to Renan, and the argument over who he was.'],
   ['deep-th-afghani', 'deep-essay-reform', 'His pupil and partner, Muhammad Abduh.', 'related'],
   ['deep-th-afghani', 'deep-ir-constitution', 'The shahs, the tobacco boycott and Iran\'s revolution.', 'related'],
