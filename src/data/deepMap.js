@@ -292,6 +292,7 @@ export const NODES = {
   'deep-lang-etymology': ['lang', 2, 'How etymologists work'],
   'deep-lang-loanwords': ['lang', 3, 'Words that travelled'],
   'deep-lang-semchange': ['lang', 3, 'How meanings move'],
+  'deep-lang-izutsu': ['lang', 4, 'Izutsu and the words of the Qur\'an'],
   'deep-lang-ishtiqaq': ['lang', 3, 'The root and its permutations'],
   'deep-lang-cratylus': ['lang', 4, 'Are names natural?'],
   'deep-lang-lexicon': ['lang', 3, 'The Arabic dictionary'],
@@ -378,6 +379,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-lang-semchange', 'deep-lang-izutsu', 'Izutsu\'s semantic fields and the Qur\'an\'s world-view, beside al-Raghib\'s dictionary of Qur\'anic words.'],
+  ['deep-lang-izutsu', 'deep-tr-quran', 'Fazlur Rahman and the reading of the Qur\'an.', 'related'],
+  ['deep-lang-izutsu', 'deep-lang-zhuangzi', 'Language and world-view, east and west.', 'related'],
   ['deep-hub-states', 'deep-pe-zakat', 'The eight shares of Q 9:60, Abu Bakr\'s war on those who withheld, and the modern zakat states: alms, tax or social insurance?'],
   ['deep-pe-zakat', 'deep-arg-socialjustice', 'Qutb on zakat and social justice.', 'related'],
   ['deep-pe-zakat', 'deep-sa-pakistan', 'Zia\'s zakat ordinance and the Shi\'a exemption.', 'related'],
