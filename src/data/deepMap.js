@@ -358,6 +358,7 @@ export const NODES = {
 
   // Poetry and literature in Arabic
   'deep-hub-poetry': ['poetry', 1, 'Arabic literature'],
+  'deep-lit-womenwest': ['poetry', 2, 'Arab women\'s novels in English'],
   'deep-lit-algeria': ['poetry', 2, 'Algerian women novelists'],
   'deep-novel-memory': ['poetry', 3, 'Memory in the Flesh'],
   'deep-lit-iraqwar': ['poetry', 2, 'Iraqi women novelists and war'],
@@ -390,6 +391,9 @@ export const NODES = {
 
 // [from, to, why]: why you'd read `to` after `from`.
 export const LINKS = [
+  ['deep-hub-poetry', 'deep-lit-womenwest', 'Veils on the cover: how Hanan al-Shaykh and Sahar Khalifa reached English readers, and the quarrel over what the market wanted.'],
+  ['deep-lit-womenwest', 'deep-lang-translation', 'The translator\'s problem.', 'related'],
+  ['deep-lit-womenwest', 'deep-th-saadawi', 'Nawal El Saadawi\'s reception in the West.', 'related'],
   ['deep-hub-poetry', 'deep-lit-algeria', 'Four models of womanhood in Algerian women\'s novels, 1962-1991, and the quarrel over writing in Arabic or French.'],
   ['deep-lit-algeria', 'deep-novel-memory', 'Ahlam Mosteghanemi\'s one-armed painter, Constantine\'s bridges and the memory of the war.'],
   ['deep-lit-algeria', 'deep-th-ibnbadis', 'The reformist schools Ounissi came from.', 'related'],
