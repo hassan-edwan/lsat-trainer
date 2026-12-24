@@ -4,7 +4,7 @@ import { Plus, Minus, Maximize2, Search, X, ChevronRight, ArrowLeft } from 'luci
 import { useStore } from '../store.jsx';
 import { deepReadings } from '../lib/deep.js';
 import { buildMap, statusOf } from '../lib/deepMap.js';
-import { TRACKS, NODES, LINKS as HAND_LINKS } from '../data/deepMap.js';
+import { TRACKS, NODES, LINKS as HAND_LINKS, GROUPS } from '../data/deepMap.js';
 import { SEMANTIC_LINKS } from '../data/semanticLinks.js';
 import { usePanZoom, KIND, initials, ProgressOrb } from '../components/ReadingGraph.jsx';
 import { Check } from 'lucide-react';
@@ -13,7 +13,7 @@ const LINKS = [...HAND_LINKS, ...SEMANTIC_LINKS];
 const FOUND = new Set(SEMANTIC_LINKS.map(([a, b]) => `${a}|${b}`));
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
 const short = (t = '') => t.split(/:\s/)[0];
-const FIELD_SHORT = { 'Poetry and literature in Arabic': 'Arabic literature', 'Knowledge, science and reasoning': 'Knowledge & reasoning', "Modern Muslim thought and Europe's philosophers": 'Modern Muslim thought', 'Other civilisations on their own terms': 'Other civilisations', 'Colonialism and its critics': 'Colonialism' };
+const FIELD_SHORT = { 'How domination ends': 'Liberation', 'Economic, social and political theory': 'Theory', 'Poetry and literature in Arabic': 'Arabic literature', 'Knowledge, science and reasoning': 'Knowledge & reasoning', "Modern Muslim thought and Europe's philosophers": 'Modern Muslim thought', 'Other civilisations on their own terms': 'Other civilisations', 'Colonialism and its critics': 'Colonialism' };
 const fieldName = (t = '') => FIELD_SHORT[short(t)] || short(t);
 // a fixed jitter per reading, so the map comes out the same every time
 const jit = (id, k) => { let h = 2166136261 ^ k; for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return ((h >>> 0) / 4294967296 - 0.5) * 50; };
@@ -136,11 +136,19 @@ export default function Network() {
         </div>
       )}
       <div className="net-fields">
-        {map.tracks.map((t) => (
-          <button key={t.id} className={`net-chip ${field === t.id ? 'on' : ''}`} style={{ '--c': t.color }} onClick={() => pickField(field === t.id ? null : t.id)}>
-            <i />{fieldName(t.title)}
-          </button>
-        ))}
+        {GROUPS.map((g) => {
+          const ts = map.tracks.filter((t) => t.group === g.id);
+          return ts.length > 0 && (
+            <span key={g.id} className="net-chip-group">
+              <small>{g.title.split(':')[0]}</small>
+              {ts.map((t) => (
+                <button key={t.id} className={`net-chip ${field === t.id ? 'on' : ''}`} style={{ '--c': t.color }} onClick={() => pickField(field === t.id ? null : t.id)}>
+                  <i />{t.short || fieldName(t.title)}
+                </button>
+              ))}
+            </span>
+          );
+        })}
       </div>
 
       <div className="rg net-stage-wrap" ref={pz.ref} {...pz.handlers} style={{ '--track': field ? color[field] : 'var(--accent)' }}>
@@ -229,7 +237,7 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
           return (
             <button key={n.id} className={cls} style={style} onClick={() => onPick(n.id)} aria-label={label(n.id)}>
               {kind === 'overview'
-                ? <><ProgressOrb value={progress[n.f]} /><span className="rg-label nw-field" style={{ translate: `${n.x < L.centre.x - 300 ? 22 : n.x > L.centre.x + 300 ? -22 : 0}% 0` }}><span className="rg-text">{fieldName(tracks[n.f]?.title)}</span></span></>
+                ? <><ProgressOrb value={progress[n.f]} /><span className="rg-label nw-field" style={{ translate: `${n.x < L.centre.x - 300 ? 22 : n.x > L.centre.x + 300 ? -22 : 0}% 0` }}><span className="rg-text">{tracks[n.f]?.short || fieldName(tracks[n.f]?.title)}</span></span></>
                 : <span className="nw-dot" />}
             </button>
           );
@@ -239,7 +247,7 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
             {kind === 'overview' && <ProgressOrb value={progress[n.f]} />}
             {kind === 'thinker' && <span className="rg-avatar">{st === 'read' ? <Check size={20} strokeWidth={3} /> : initials(label(n.id))}</span>}
             <span className="rg-label">
-              {kind === 'overview' && <span className="rg-kicker">{fieldName(tracks[n.f]?.title)}</span>}
+              {kind === 'overview' && <span className="rg-kicker">{tracks[n.f]?.short || fieldName(tracks[n.f]?.title)}</span>}
               {kind === 'argument' && <span className="rg-kicker">{st === 'read' ? <><Check size={11} strokeWidth={3} /> Read</> : 'Work'}</span>}
               {kind === 'theme' && st === 'read' && <Check size={13} strokeWidth={3} className="rg-tick" />}
               <span className="rg-text">{label(n.id)}</span>

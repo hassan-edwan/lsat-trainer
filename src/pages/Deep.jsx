@@ -3,16 +3,16 @@ import { useStore } from '../store.jsx';
 import { navigate } from '../lib/nav.js';
 import { deepReadings, startDeepQuestions } from '../lib/deep.js';
 import { buildMap, statusOf, readNext } from '../lib/deepMap.js';
-import { TRACKS, NODES, LINKS as HAND_LINKS } from '../data/deepMap.js';
+import { TRACKS, NODES, LINKS as HAND_LINKS, GROUPS } from '../data/deepMap.js';
 import { SEMANTIC_LINKS } from '../data/semanticLinks.js';
 import { CrossLinks } from '../components/CrossLinks.jsx';
 const LINKS = [...HAND_LINKS, ...SEMANTIC_LINKS];
 import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import ReadingGraph from '../components/ReadingGraph.jsx';
-import { X, Flame, BookOpen, Clock, ChevronRight, Sparkles, Lightbulb, Landmark, MessagesSquare, Sprout, BookMarked, Compass, Globe, Mountain, Flower2, Scale, Languages, Brain, Amphora, Feather } from 'lucide-react';
+import { X, Flame, BookOpen, Clock, ChevronRight, Sparkles, Lightbulb, Landmark, MessagesSquare, Sprout, BookMarked, Compass, Globe, Mountain, Flower2, Scale, Languages, Brain, Amphora, Feather, Flag, Coins, Library } from 'lucide-react';
 
-const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSquare, palestine: Sprout, tradition: BookMarked, modern: Compass, colonial: Globe, southasia: Mountain, iran: Flower2, law: Scale, lang: Languages, reason: Brain, civs: Amphora, poetry: Feather };
+const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSquare, palestine: Sprout, tradition: BookMarked, modern: Compass, colonial: Globe, southasia: Mountain, iran: Flower2, law: Scale, lang: Languages, reason: Brain, civs: Amphora, poetry: Feather, liberation: Flag, empire: Coins, theory: Library };
 import { ReaderBar, SectionPill, TypeSheet, ContentsSheet, Ring as BigRing, useTypePrefs, useReadingClock, useReaderScroll, readingPositions, savePosition, readingTime, readingStreak, dayKey } from '../components/DeepReaderKit.jsx';
 import { parseDeepText } from '../lib/deepText.js';
 import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';
@@ -115,16 +115,27 @@ function MapPage({ all, map, byId, read, setRead }) {
       </header>
 
       <div className="dx-fields" role="tablist" aria-label="Fields">
-        {map.tracks.map((t) => {
-          const done = t.ids.filter((x) => read.has(x)).length;
-          const fresh2 = t.ids.some((x) => !read.has(x) && statusOf(map, x, read) === 'next');
+        {GROUPS.map((g) => {
+          const ts = map.tracks.filter((t) => (t.group || 'other') === g.id);
+          if (!ts.length) return null;
           return (
-            <button key={t.id} role="tab" aria-selected={t.id === tid} className={`dx-field ${t.id === tid ? 'on' : ''} ${fresh2 ? 'fresh' : ''}`} style={{ '--track': t.color }} onClick={() => pickTrack(t.id)}>
-              <BigRing value={done / t.ids.length} color={t.color} size={66} stroke={3.5}>
-                <span className="dx-field-mono">{(() => { const I = FIELD_ICON[t.id] || BookOpen; return <I size={24} strokeWidth={1.9} />; })()}</span>
-              </BigRing>
-              <span className="dx-field-name">{t.title.split(':')[0]}</span>
-            </button>
+            <div key={g.id} className="dx-group">
+              <span className="dx-group-name">{g.title}</span>
+              <div className="dx-group-row">
+                {ts.map((t) => {
+                  const done = t.ids.filter((x) => read.has(x)).length;
+                  const fresh2 = t.ids.some((x) => !read.has(x) && statusOf(map, x, read) === 'next');
+                  return (
+                    <button key={t.id} role="tab" aria-selected={t.id === tid} className={`dx-field ${t.id === tid ? 'on' : ''} ${fresh2 ? 'fresh' : ''}`} style={{ '--track': t.color }} onClick={() => pickTrack(t.id)}>
+                      <BigRing value={done / t.ids.length} color={t.color} size={66} stroke={3.5}>
+                        <span className="dx-field-mono">{(() => { const I = FIELD_ICON[t.id] || BookOpen; return <I size={24} strokeWidth={1.9} />; })()}</span>
+                      </BigRing>
+                      <span className="dx-field-name">{t.short || t.title.split(':')[0]}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           );
         })}
       </div>
