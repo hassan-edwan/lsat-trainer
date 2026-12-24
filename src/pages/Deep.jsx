@@ -11,9 +11,9 @@ import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import ReadingGraph from '../components/ReadingGraph.jsx';
 import FieldTree from '../components/FieldTree.jsx';
-import { X, Flame, BookOpen, Clock, ChevronRight, Sparkles, Lightbulb, Landmark, MessagesSquare, Sprout, BookMarked, Compass, Globe, Mountain, Flower2, Scale, Languages, Brain, Amphora, Feather, Flag, Coins, Library } from 'lucide-react';
+import { ScrollText, FlaskConical, Palette, Map as MapIcon, Hourglass, Radar, X, Flame, BookOpen, Clock, ChevronRight, Sparkles, Lightbulb, Landmark, MessagesSquare, Sprout, BookMarked, Compass, Globe, Mountain, Flower2, Scale, Languages, Brain, Amphora, Feather, Flag, Coins, Library } from 'lucide-react';
 
-const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSquare, palestine: Sprout, tradition: BookMarked, modern: Compass, colonial: Globe, southasia: Mountain, iran: Flower2, law: Scale, lang: Languages, reason: Brain, civs: Amphora, poetry: Feather, liberation: Flag, empire: Coins, theory: Library };
+const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSquare, palestine: Sprout, tradition: BookMarked, modern: Compass, colonial: Globe, southasia: Mountain, iran: Flower2, law: Scale, lang: Languages, reason: Brain, civs: Amphora, poetry: Feather, liberation: Flag, empire: Coins, theory: Library, scripture: ScrollText, science: FlaskConical, arts: Palette, muslimworld: MapIcon, history: Hourglass, now: Radar };
 import { ReaderBar, SectionPill, TypeSheet, ContentsSheet, Ring as BigRing, useTypePrefs, useReadingClock, useReaderScroll, readingPositions, savePosition, readingTime, readingStreak, dayKey } from '../components/DeepReaderKit.jsx';
 import { parseDeepText } from '../lib/deepText.js';
 import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';

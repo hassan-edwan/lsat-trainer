@@ -1890,7 +1890,7 @@ body.listening .rd { padding-bottom: 11rem !important; }
 .nw-shelf { z-index: 5; }
 .nw-shelf-pill { display: block; padding: .3rem .7rem; border-radius: 99px; background: var(--ink); color: var(--paper); font-family: var(--font-ui, inherit); font-size: .66rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 6px 16px -8px rgba(0,0,0,.4); }
 .nw-shelf.dim { opacity: .3; }
-.ft-leaf .ring svg, .ft-root .ring svg { width: 100% !important; height: 100% !important; margin: 0 !important; }
+.ft-leaf .ring > svg, .ft-root .ring > svg { width: 100% !important; height: 100% !important; margin: 0 !important; }
 .nw-trunk { stroke: color-mix(in srgb, var(--ink) 40%, transparent); stroke-width: 5; }
 .nw-bough { stroke: color-mix(in srgb, var(--track) 75%, transparent); stroke-width: 3; }
 .nw-shelf-pill { font-size: .72rem; padding: .32rem .75rem; }

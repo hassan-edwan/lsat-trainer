@@ -13,7 +13,7 @@ const LINKS = [...HAND_LINKS, ...SEMANTIC_LINKS];
 const FOUND = new Set(SEMANTIC_LINKS.map(([a, b]) => `${a}|${b}`));
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
 const short = (t = '') => t.split(/:\s/)[0];
-const FIELD_SHORT = { 'How domination ends': 'Liberation', 'Economic, social and political theory': 'Theory', 'Poetry and literature in Arabic': 'Arabic literature', 'Knowledge, science and reasoning': 'Knowledge & reasoning', "Modern Muslim thought and Europe's philosophers": 'Modern Muslim thought', 'Other civilisations on their own terms': 'Other civilisations', 'Colonialism and its critics': 'Colonialism' };
+const FIELD_SHORT = { 'How domination ends': 'Liberation', 'Economic, social and political theory': 'Theory', 'Poetry and literature in Arabic': 'Arabic literature', 'Knowledge, science and reasoning': 'Knowledge & reasoning', "Modern Muslim thought and Europe's philosophers": 'Modern Muslim thought', 'Other civilisations on their own terms': 'Other civilisations', 'Colonialism and its critics': 'Colonialism', 'Classical Arab and Islamic history': 'Classical history', 'The power you live inside': 'Power now', 'The wider Muslim world': 'Muslim world', 'Art, architecture and music': 'Art and music', 'Science, medicine and the House of Wisdom': 'Science' };
 const fieldName = (t = '') => FIELD_SHORT[short(t)] || short(t);
 // a fixed jitter per reading, so the map comes out the same every time
 const jit = (id, k) => { let h = 2166136261 ^ k; for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return ((h >>> 0) / 4294967296 - 0.5) * 50; };
