@@ -1,6 +1,6 @@
 {
-  "version": 401,
-  "notes": "Smoother, more readable prose (b-54 b-56 b-61)",
+  "version": 402,
+  "notes": "Smoother, more readable prose (b-63)",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
