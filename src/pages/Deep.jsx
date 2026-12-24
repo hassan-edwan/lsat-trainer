@@ -3,7 +3,10 @@ import { useStore } from '../store.jsx';
 import { navigate } from '../lib/nav.js';
 import { deepReadings, startDeepQuestions } from '../lib/deep.js';
 import { buildMap, statusOf, readNext } from '../lib/deepMap.js';
-import { TRACKS, NODES, LINKS } from '../data/deepMap.js';
+import { TRACKS, NODES, LINKS as HAND_LINKS } from '../data/deepMap.js';
+import { SEMANTIC_LINKS } from '../data/semanticLinks.js';
+import { CrossLinks } from '../components/CrossLinks.jsx';
+const LINKS = [...HAND_LINKS, ...SEMANTIC_LINKS];
 import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import ReadingGraph from '../components/ReadingGraph.jsx';
@@ -355,6 +358,17 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
     const saved = readingPositions()[d.id];
     window.scrollTo(0, 0);
     setFinished(false);
+    // Arriving from search: open at the section that matched.
+    let jump = null;
+    try { jump = JSON.parse(sessionStorage.getItem('deep-jump') || 'null'); } catch { /* ignore */ }
+    if (jump && jump.href === `#/deep/${encodeURIComponent(d.id)}`) {
+      sessionStorage.removeItem('deep-jump');
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        const el = document.getElementById(jump.sec);
+        if (el) { el.scrollIntoView({ block: 'start', behavior: 'instant' }); window.scrollBy(0, -70); el.classList.add('rd-flash'); setTimeout(() => el.classList.remove('rd-flash'), 2200); }
+      }));
+      return;
+    }
     if (saved && article.current) {
       const go = () => {
         const r = article.current.getBoundingClientRect();
@@ -475,6 +489,7 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
       <Links title="Where this leads" items={outs} byId={byId} map={map} read={read} dir="out" />
       <Links title="Builds on" items={ins} byId={byId} map={map} read={read} dir="in" />
       <Links title="Related readings" items={map.related?.get(d.id) || []} byId={byId} map={map} read={read} dir="rel" />
+      <CrossLinks id={d.id} />
       {!!p.sources?.length && (
         <footer className="deep-sources">
           <h2>Sources</h2>

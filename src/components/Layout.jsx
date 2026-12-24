@@ -1,4 +1,4 @@
-import { BarChart3, BookOpen, Dumbbell, Settings as SettingsIcon, Sun } from 'lucide-react';
+import { BarChart3, BookOpen, Dumbbell, Search, Settings as SettingsIcon, Sun } from 'lucide-react';
 import { useStore } from '../store.jsx';
 import { AchievementToaster, LevelBar } from './ProgressWidgets.jsx';
 
@@ -97,6 +97,7 @@ export default function Layout({ section, children }) {
     <div className="app">
       <aside className="sidebar" aria-label="Main navigation">
         <Brand />
+        <a className={`side-search ${section === 'search' ? 'active' : ''}`} href="#/search"><Search size={16} /> Search everything</a>
         <ProgressCard />
         <nav className="nav-group" aria-label="Main">
           {DESTINATIONS.map((d) => <NavLink key={d.id} dest={d} section={section} badge={d.id === 'progress' ? due : 0} />)}
@@ -106,6 +107,7 @@ export default function Layout({ section, children }) {
       <div className="main">
         <header className="mobile-top">
           <Brand />
+          <a className="top-search" href="#/search" aria-label="Search"><Search size={20} /></a>
           {prefs.gamification && (
             <span className={`streak-pill ${progress.streak.todayDone ? 'lit' : ''}`}><span className="flame">🔥</span>{progress.streak.current}</span>
           )}

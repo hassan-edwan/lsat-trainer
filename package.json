@@ -10,9 +10,11 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "node --test tests/*.test.js",
-    "parse-text": "node scripts/parse-text.mjs"
+    "parse-text": "node scripts/parse-text.mjs",
+    "search-index": "node scripts/export-search.mjs > /tmp/search-items.json && node scripts/embed-search.mjs /tmp/search-items.json ./models && python3 scripts/build-search.py /tmp/search-items.json"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "d3-force": "^3.0.0",
     "lucide-react": "^0.544.0",
     "react": "^19.1.1",

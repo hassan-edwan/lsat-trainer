@@ -25,11 +25,11 @@ const authors = (sources = []) => [...new Set(sources.map((s) => s.author).filte
  * The reading room: every passage written from real scholarship, by topic. Pick one and read it
  * with its questions, or start a timed drill of two unread passages from the topic you're on.
  */
-export default function Reading() {
+export default function Reading({ id }) {
   const store = useStore();
   const { tests, questions, deepQuestions = [], attempts, sessions, allTests, index, prefs, savePrefs, saveSession } = store;
   const topic = prefs.readingTopic || 'all';
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(id || '');
   const [unreadOnly, setUnreadOnly] = useState(false);
   const [deepOnly, setDeepOnly] = useState(false);
   const [timed, setTimed] = useState(true);

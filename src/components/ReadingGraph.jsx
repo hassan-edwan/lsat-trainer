@@ -64,10 +64,19 @@ function useLayout(map, track, aspect) {
       else c = place(circMean([a.a, b.a]), a.r === b.r ? a.r * 0.72 : (a.r + b.r) / 2);
       return { e, d: `M${a.x},${a.y} Q${c.x},${c.y} ${b.x},${b.y}` };
     });
+    // See-also links (hand-made and found by meaning), drawn only when one end is in focus.
+    const rel = [];
+    for (const id of ids) for (const r of map.related?.get(id) || []) {
+      if (id < r.other && set.has(r.other)) {
+        const a = pos.get(id), b = pos.get(r.other);
+        const c = { x: (a.x + b.x) / 2 * 0.55, y: (a.y + b.y) / 2 * 0.55 };
+        rel.push({ a: id, b: r.other, d: `M${a.x},${a.y} Q${c.x},${c.y} ${b.x},${b.y}` });
+      }
+    }
     const outer = rings[rings.length - 1]?.r || 120;
     const ox = outer * sx + 120, oy = outer * sy + 90;
     const box = { x: -ox, y: -oy, w: ox * 2, h: oy * 2 };
-    return { nodes, links, rings, box, sx, sy, centre: nodes.find((n) => n.kind === 1) || { x: 0, y: 0 } };
+    return { nodes, links, rel, rings, box, sx, sy, centre: nodes.find((n) => n.kind === 1) || { x: 0, y: 0 } };
   }, [map, track, aspect]);
 }
 
@@ -180,7 +189,7 @@ function ProgressOrb({ value }) {
  */
 export default function ReadingGraph({ map, track, read, statusOf, label, foreignColor, selected, onSelect }) {
   const [aspect, setAspect] = useState(1.3);
-  const { nodes, links, rings, box, sx, sy, centre } = useLayout(map, track, aspect);
+  const { nodes, links, rel, rings, box, sx, sy, centre } = useLayout(map, track, aspect);
   const { ref, t, glide, fit, focusOn, dragged, zoomIn, zoomOut, handlers } = usePanZoom(box, centre);
   const [hover, setHover] = useState(null);
   const focus = selected || hover;
@@ -189,6 +198,7 @@ export default function ReadingGraph({ map, track, read, statusOf, label, foreig
     const s = new Set([focus]);
     for (const e of map.parents.get(focus) || []) s.add(e.from);
     for (const e of map.children.get(focus) || []) s.add(e.to);
+    for (const r of map.related?.get(focus) || []) s.add(r.other);
     return s;
   }, [focus, map]);
   const done = track.ids.filter((x) => read.has(x)).length;
@@ -234,6 +244,7 @@ export default function ReadingGraph({ map, track, read, statusOf, label, foreig
             const cls = ['rg-edge', walked && 'walked', open && 'open', on && 'on', focus && !on && 'dim'].filter(Boolean).join(' ');
             return <path key={`${e.from}>${e.to}`} d={d} className={cls} />;
           })}
+          {focus && rel.filter((r) => r.a === focus || r.b === focus).map((r) => <path key={`${r.a}~${r.b}`} d={r.d} className="rg-rel" />)}
         </svg>
         {nodes.map((n, i) => {
           const st = statusOf(n.id);
@@ -241,6 +252,7 @@ export default function ReadingGraph({ map, track, read, statusOf, label, foreig
           const foreign = [
             ...(map.parents.get(n.id) || []).map((e) => e.from),
             ...(map.children.get(n.id) || []).map((e) => e.to),
+            ...(map.related?.get(n.id) || []).map((r) => r.other),
           ].filter((x) => map.trackOf(x) !== track.id);
           const colors = [...new Set(foreign.map(foreignColor))].slice(0, 4);
           const dots = colors.length > 0 && (

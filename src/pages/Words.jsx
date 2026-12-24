@@ -5,6 +5,8 @@ import { deepReadings } from '../lib/deep.js';
 import { collectWords, groupByRoot, matches, reviewQueue, schedule, stage } from '../lib/wordbank.js';
 import { WithArabic, dirOf } from '../components/ArabicText.jsx';
 import { Sheet, Ring } from '../components/DeepReaderKit.jsx';
+import { useCrossLinks } from '../components/CrossLinks.jsx';
+import { goToSection } from './Search.jsx';
 
 const LANGS = { ar: 'Arabic', fa: 'Persian', ur: 'Urdu', pa: 'Punjabi', grc: 'Greek', sa: 'Sanskrit', zh: 'Chinese', pi: 'Pali' };
 const VOICE = { ar: 'ar', fa: 'fa', ur: 'ur', pa: 'pa', grc: 'el', sa: 'hi', zh: 'zh', pi: 'hi' };
@@ -53,7 +55,7 @@ const glossOf = (e, notes) => notes.words[e.key]?.gloss || (e.senses[0]?.meaning
 const when = (i) => (i === 0 ? '10 min' : i === 1 ? '1 day' : i < 30 ? `${i} days` : `${Math.round(i / 30)} mo`);
 
 /** Every word studied in a deep reading, for learning: a daily review, a quiz, and a dictionary to browse. */
-export default function Words() {
+export default function Words({ id }) {
   const { tests, deepQuestions = [], sessions, prefs, savePrefs } = useStore();
   const readings = useMemo(() => deepReadings(tests, deepQuestions, sessions), [tests, deepQuestions, sessions]);
   const entries = useMemo(() => collectWords(readings), [readings]);
@@ -78,6 +80,11 @@ export default function Words() {
   const grade = useCallback((e, g) => savePrefs({ wordReview: { ...(prefs.wordReview || {}), [e.key]: schedule((prefs.wordReview || {})[e.key], g) } }), [prefs.wordReview, savePrefs]);
   const pickLang = (l) => { setLang(l); setMode('home'); savePrefs({ wordLang: l }); };
   useEffect(() => { window.scrollTo(0, 0); }, [mode]);
+  // Arriving from a link to one word (search, the foot of a reading): open it in its language.
+  useEffect(() => {
+    const e = id && entries.find((x) => x.key === id);
+    if (e) { setLang(e.lang); setOpen(e); }
+  }, [id, entries]);
 
   if (!entries.length) {
     return (
@@ -410,6 +417,7 @@ function WordSheet({ e, lang, notes, st, grade, onClose }) {
           </div>
         )}
         {(n?.history || r?.history) && <div className="wb2-sec"><h4>History</h4>{n?.history && <p><WithArabic text={n.history} /></p>}{r?.history && <p><WithArabic text={r.history} /></p>}</div>}
+        <Elsewhere k={e.key} sources={e.sources} />
         {e.senses.some((s) => s.note) && (
           <div className="wb2-sec"><h4>In the readings</h4>{e.senses.filter((s) => s.note).map((s, k) => <p key={k}><WithArabic text={s.note} /></p>)}</div>
         )}
@@ -425,5 +433,22 @@ function WordSheet({ e, lang, notes, st, grade, onClose }) {
         </div>
       </div>
     </Sheet>
+  );
+}
+
+/** Readings where the idea behind a word comes up, found by meaning, beyond the ones that study it. */
+function Elsewhere({ k, sources }) {
+  const d = useCrossLinks();
+  const own = new Set(sources.map((s) => s.id));
+  const xs = (d?.w?.[k] || []).filter(([pid]) => !own.has(pid));
+  if (!xs.length) return null;
+  return (
+    <div className="wb2-sec"><h4>Where the idea comes up</h4>
+      {xs.map(([pid, sec, title, sub]) => (
+        <a key={pid} className="wb2-else" href={href(pid)} onClick={(ev) => { ev.preventDefault(); goToSection(href(pid), sec); }}>
+          <b>{sub}</b><span>{title.split(/:\s/)[0]}</span>
+        </a>
+      ))}
+    </div>
   );
 }
