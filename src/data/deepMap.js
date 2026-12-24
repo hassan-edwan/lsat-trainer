@@ -11,11 +11,11 @@ export const LEVELS = { 1: 'Overview', 2: 'Themes', 3: 'Thinkers', 4: 'Arguments
 
 // Fields are shown in five shelves, in this order.
 export const GROUPS = [
-  { id: 'arab', title: 'The Arab world' },
-  { id: 'islam', title: 'Islam: faith, law and thought' },
-  { id: 'power', title: 'Power: empire, liberation and theory' },
-  { id: 'regions', title: 'Iran, South Asia and other civilisations' },
-  { id: 'mind', title: 'Letters, language and reasoning' },
+  { id: 'arab', short: 'Arab world', title: 'The Arab world' },
+  { id: 'islam', short: 'Islam', title: 'Islam: faith, law and thought' },
+  { id: 'power', short: 'Power', title: 'Power: empire, liberation and theory' },
+  { id: 'regions', short: 'Regions', title: 'Iran, South Asia and other civilisations' },
+  { id: 'mind', short: 'Letters & reason', title: 'Letters, language and reasoning' },
 ];
 
 export const TRACKS = [

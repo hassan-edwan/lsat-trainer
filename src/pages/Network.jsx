@@ -25,11 +25,22 @@ function useLayout(map) {
     const key = map.ids.join(',') + map.edges.length;
     if (layoutCache?.key === key) return layoutCache.v;
     const fields = map.tracks.map((t) => t.id);
-    const R = 2300;
-    const anchor = Object.fromEntries(fields.map((f, i) => {
-      const a = (i / fields.length) * Math.PI * 2 - Math.PI / 2;
-      return [f, { x: Math.cos(a) * R * 0.85, y: Math.sin(a) * R * 1.25 }];
-    }));
+    const R = 2300, GAP = 0.9;
+    const place = (a, r) => ({ x: Math.cos(a) * r * 0.85, y: Math.sin(a) * r * 1.25 });
+    // a tree: the root at the centre, each shelf on its own arc, its fields fanned out along that arc
+    const shelfOf = Object.fromEntries(map.tracks.map((t) => [t.id, t.group || 'other']));
+    const order = [...GROUPS.map((g) => g.id), 'other'].filter((g) => fields.some((f) => shelfOf[f] === g));
+    const slots = fields.length + order.length * GAP;
+    const angle = {}; const shelfAngles = {};
+    let slot = GAP / 2;
+    for (const g of order) {
+      const fs = fields.filter((f) => shelfOf[f] === g);
+      const as = fs.map((f, i) => { const a = ((slot + i + 0.5) / slots) * Math.PI * 2 - Math.PI / 2; angle[f] = a; return a; });
+      shelfAngles[g] = (as[0] + as[as.length - 1]) / 2;
+      slot += fs.length + GAP;
+    }
+    const anchor = Object.fromEntries(fields.map((f) => [f, place(angle[f], R)]));
+    const shelves = order.map((g) => ({ id: g, title: (GROUPS.find((x) => x.id === g) || {}).short || (GROUPS.find((x) => x.id === g) || { title: 'Other' }).title, ...place(shelfAngles[g], R * 0.5), fields: fields.filter((f) => shelfOf[f] === g) }));
     const deg = new Map(map.ids.map((id) => [id, 0]));
     const links = [];
     for (const e of map.edges) links.push({ source: e.from, target: e.to, kind: 'path' });
@@ -60,7 +71,7 @@ function useLayout(map) {
       const ns = nodes.filter((n) => n.f === f);
       return [f, { x: ns.reduce((s, n) => s + n.x, 0) / ns.length, y: Math.min(...ns.map((n) => n.y)) - 26 }];
     }));
-    const v = { nodes, pos, links: links.map((l) => ({ a: l.source, b: l.target, kind: l.kind })), box, centres, centre: { x: box.x + box.w / 2, y: box.y + box.h / 2 } };
+    const v = { nodes, pos, shelves, anchor, links: links.map((l) => ({ a: l.source, b: l.target, kind: l.kind })), box, centres, centre: { x: box.x + box.w / 2, y: box.y + box.h / 2 } };
     layoutCache = { key, v };
     return v;
   }, [map]);
@@ -112,9 +123,25 @@ export default function Network() {
   const showAll = () => pz.fit(true);
   // fit again once the panel has its final size (the page settles after the first paint)
   useEffect(() => { const t = setTimeout(() => pz.fit(false), 120); return () => clearTimeout(t); }, [L]); // eslint-disable-line react-hooks/exhaustive-deps
+  const pickShelf = (g) => {
+    if (pz.dragged()) return;
+    const sh = L.shelves.find((x) => x.id === g); if (!sh) return;
+    setField(null); setSel(null);
+    const ns = L.nodes.filter((n) => sh.fields.includes(n.f)).concat([{ x: sh.x, y: sh.y }]);
+    const x0 = Math.min(...ns.map((n) => n.x)) - 80, x1 = Math.max(...ns.map((n) => n.x)) + 80;
+    const y0 = Math.min(...ns.map((n) => n.y)) - 80, y1 = Math.max(...ns.map((n) => n.y)) + 80;
+    pz.fitBox({ x: x0, y: y0, w: x1 - x0, h: y1 - y0 });
+  };
   const pickRef = useRef(null);
-  pickRef.current = (id) => { if (!pz.dragged()) select(id === sel ? null : id); };
-  const onPick = useCallback((id) => pickRef.current(id), []);
+  pickRef.current = (id, mini) => {
+    if (pz.dragged()) return;
+    if (id === '__root') { setField(null); setSel(null); showAll(); return; }
+    if (id.startsWith('__shelf:')) { pickShelf(id.slice(8)); return; }
+    const n = L.pos.get(id);
+    if (mini && n?.lv === 1) { pickField(n.f); return; }
+    select(id === sel ? null : id);
+  };
+  const onPick = useCallback((id, mini) => pickRef.current(id, mini), []);
 
   const hits = q.trim().length > 1 ? map.ids.filter((id) => `${label(id)} ${byId.get(id)?.passage.title}`.toLowerCase().includes(q.trim().toLowerCase())).slice(0, 8) : [];
   // zoom, rounded so the drawing only redraws when the scale really changes (never while panning)
@@ -135,22 +162,6 @@ export default function Network() {
           {hits.map((id) => <button key={id} onClick={() => select(id)}><i style={{ background: color[map.trackOf(id)] }} />{label(id)}</button>)}
         </div>
       )}
-      <div className="net-fields">
-        {GROUPS.map((g) => {
-          const ts = map.tracks.filter((t) => t.group === g.id);
-          return ts.length > 0 && (
-            <span key={g.id} className="net-chip-group">
-              <small>{g.title.split(':')[0]}</small>
-              {ts.map((t) => (
-                <button key={t.id} className={`net-chip ${field === t.id ? 'on' : ''}`} style={{ '--c': t.color }} onClick={() => pickField(field === t.id ? null : t.id)}>
-                  <i />{t.short || fieldName(t.title)}
-                </button>
-              ))}
-            </span>
-          );
-        })}
-      </div>
-
       <div className="rg net-stage-wrap" ref={pz.ref} {...pz.handlers} style={{ '--track': field ? color[field] : 'var(--accent)' }}>
         <div className={`rg-stage ${pz.glide ? 'glide' : ''}`} style={{ transform: `translate(${pz.t.x}px, ${pz.t.y}px) scale(${pz.t.k})` }}>
           <Canvas L={L} map={map} color={color} read={read} sel={sel} near={near} field={field} kinds={kinds} k={k} label={label} onPick={onPick} />
@@ -214,6 +225,15 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
   return (
     <>
       <svg className="rg-edges" style={{ left: box.x, top: box.y, width: box.w, height: box.h }} viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`} aria-hidden="true">
+        {L.shelves.map((sh) => (
+          <g key={sh.id} className={`nw-branch ${field && !sh.fields.includes(field) ? 'dim' : ''}`}>
+            <path d={`M0,0 Q${sh.x * 0.5},${sh.y * 0.5 + 40} ${sh.x},${sh.y}`} className="nw-trunk" vectorEffect="non-scaling-stroke" />
+            {sh.fields.map((f) => {
+              const ov = nodes.find((n) => n.f === f && n.lv === 1) || L.anchor[f];
+              return <path key={f} d={`M${sh.x},${sh.y} Q${(sh.x + ov.x) / 2 + (ov.y - sh.y) * 0.08},${(sh.y + ov.y) / 2 - (ov.x - sh.x) * 0.08} ${ov.x},${ov.y}`} className="nw-bough" style={{ '--track': color[f] }} vectorEffect="non-scaling-stroke" />;
+            })}
+          </g>
+        ))}
         {links.map((l) => {
           if (!kinds[l.kind]) return null;
           const a = pos.get(l.a), b = pos.get(l.b);
@@ -227,6 +247,15 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
           return <path key={`${l.a}|${l.b}`} d={d} className={cls} vectorEffect="non-scaling-stroke" style={{ '--track': cross ? '#9096ab' : color[a.f] }} />;
         })}
       </svg>
+      <button className="rg-node nw-root nw-mini" style={{ left: 0, top: 0, '--inv': inv, '--track': 'var(--accent)' }} onClick={() => onPick('__root')} aria-label="All readings">
+        <span className="nw-root-orb"><span>{nodes.length}</span></span>
+        <span className="rg-label nw-field"><span className="rg-text">All readings</span></span>
+      </button>
+      {L.shelves.map((sh) => (
+        <button key={sh.id} className={`rg-node nw-shelf nw-mini ${field && !sh.fields.includes(field) ? 'dim' : ''}`} style={{ left: sh.x, top: sh.y, '--inv': inv, '--track': 'var(--accent)' }} onClick={() => onPick(`__shelf:${sh.id}`)} aria-label={sh.title}>
+          <span className="nw-shelf-pill">{sh.title.split(':')[0]}</span>
+        </button>
+      ))}
       {nodes.map((n, i) => {
         const kind = KIND[n.lv] || 'theme';
         const st = read.has(n.id) ? 'read' : statusOf(map, n.id, read);
@@ -235,7 +264,7 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
         const style = { left: n.x, top: n.y, '--track': color[n.f], '--d': `${(i % 40) * 18}ms`, '--inv': inv };
         if (!full) {
           return (
-            <button key={n.id} className={cls} style={style} onClick={() => onPick(n.id)} aria-label={label(n.id)}>
+            <button key={n.id} className={cls} style={style} onClick={() => onPick(n.id, true)} aria-label={label(n.id)}>
               {kind === 'overview'
                 ? <><ProgressOrb value={progress[n.f]} /><span className="rg-label nw-field" style={{ translate: `${n.x < L.centre.x - 300 ? 22 : n.x > L.centre.x + 300 ? -22 : 0}% 0` }}><span className="rg-text">{tracks[n.f]?.short || fieldName(tracks[n.f]?.title)}</span></span></>
                 : <span className="nw-dot" />}

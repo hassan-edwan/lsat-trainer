@@ -1802,3 +1802,42 @@ body.reading-mode { overflow-x: hidden; }
 .net-chip-group { flex: none; display: flex; align-items: center; gap: .35rem; }
 .net-chip-group + .net-chip-group { margin-left: .5rem; padding-left: .6rem; border-left: 1px solid var(--border); }
 .net-chip-group small { font-size: .62rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); white-space: nowrap; }
+
+/* The fields as a branching tree (replaces the strip of shelves) */
+.ft { display: flex; flex-direction: column; gap: .35rem; }
+.ft-root { display: flex; align-items: center; gap: .6rem; }
+.ft-root .ring { color: var(--accent); }
+.ft-root span { display: flex; flex-direction: column; line-height: 1.15; }
+.ft-root b { font-size: .95rem; } .ft-root small { font-size: .72rem; color: var(--muted); }
+.ft-trunk { position: relative; margin-left: 16px; padding-left: 18px; border-left: 2px solid color-mix(in srgb, var(--accent) 35%, var(--border)); display: flex; flex-direction: column; gap: .55rem; padding-top: .35rem; }
+.ft-shelf { position: relative; }
+.ft-shelf::before { content: ''; position: absolute; left: -18px; top: .62rem; width: 14px; height: 2px; background: color-mix(in srgb, var(--accent) 35%, var(--border)); }
+.ft-trunk .ft-shelf:last-child::after { content: ''; position: absolute; left: -20px; top: .7rem; bottom: -.6rem; width: 4px; background: var(--bg, #f4f5f8); }
+.ft-shelf-name { margin: 0 0 .35rem; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.ft-leaves { position: relative; display: flex; gap: .55rem; overflow-x: auto; scrollbar-width: none; padding: .45rem .2rem .2rem; margin-left: -.2rem; }
+.ft-leaves::-webkit-scrollbar { display: none; }
+.ft-leaves::before { content: ''; position: absolute; left: .2rem; right: .2rem; top: 0; height: 2px; border-radius: 2px; background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 35%, var(--border)), transparent); }
+.ft-leaf { flex: none; position: relative; width: 74px; display: flex; flex-direction: column; align-items: center; gap: .2rem; padding: .35rem .1rem .3rem; border: 1px solid transparent; border-radius: 14px; background: none; box-shadow: none; color: var(--text); }
+.ft-leaf::before { content: ''; position: absolute; top: -.45rem; left: 50%; width: 2px; height: .45rem; background: color-mix(in srgb, var(--track) 55%, var(--border)); }
+.ft-leaf .ring { color: var(--track); }
+.ft-leaf-name { font-size: .72rem; font-weight: 600; line-height: 1.15; text-align: center; }
+.ft-leaf-count { font-size: .64rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ft-leaf.on { background: color-mix(in srgb, var(--track) 10%, var(--surface)); border-color: color-mix(in srgb, var(--track) 45%, transparent); }
+.ft-leaf.on .ft-leaf-name { color: color-mix(in srgb, var(--track) 70%, var(--ink)); }
+.ft-leaf.fresh .ring::after { content: ''; position: absolute; top: 2px; right: 2px; width: 8px; height: 8px; border-radius: 50%; background: var(--track); box-shadow: 0 0 0 2px var(--bg, #fff); }
+
+/* The network as a tree: trunk from the root to each shelf, boughs from shelf to field */
+.nw-trunk { fill: none; stroke: color-mix(in srgb, var(--ink) 22%, transparent); stroke-width: 3.5; stroke-linecap: round; }
+.nw-bough { fill: none; stroke: color-mix(in srgb, var(--track) 55%, transparent); stroke-width: 2.4; stroke-linecap: round; }
+.nw-branch { transition: opacity .25s; } .nw-branch.dim { opacity: .2; }
+.nw-root { z-index: 5; }
+.nw-root-orb { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: .8rem;
+  background: radial-gradient(circle at 34% 28%, color-mix(in srgb, var(--accent) 50%, #fff), var(--accent) 60%, color-mix(in srgb, var(--accent) 75%, #000));
+  box-shadow: 0 0 0 4px var(--paper), 0 10px 24px -8px color-mix(in srgb, var(--accent) 70%, transparent); }
+.nw-shelf { z-index: 5; }
+.nw-shelf-pill { display: block; padding: .3rem .7rem; border-radius: 99px; background: var(--ink); color: var(--paper); font-family: var(--font-ui, inherit); font-size: .66rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 6px 16px -8px rgba(0,0,0,.4); }
+.nw-shelf.dim { opacity: .3; }
+.ft-leaf .ring svg, .ft-root .ring svg { width: 100% !important; height: 100% !important; margin: 0 !important; }
+.nw-trunk { stroke: color-mix(in srgb, var(--ink) 40%, transparent); stroke-width: 5; }
+.nw-bough { stroke: color-mix(in srgb, var(--track) 75%, transparent); stroke-width: 3; }
+.nw-shelf-pill { font-size: .72rem; padding: .32rem .75rem; }

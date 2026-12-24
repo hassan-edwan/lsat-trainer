@@ -10,6 +10,7 @@ const LINKS = [...HAND_LINKS, ...SEMANTIC_LINKS];
 import { INTERESTS } from '../lib/taxonomy.js';
 import { PageHeader } from '../components/Layout.jsx';
 import ReadingGraph from '../components/ReadingGraph.jsx';
+import FieldTree from '../components/FieldTree.jsx';
 import { X, Flame, BookOpen, Clock, ChevronRight, Sparkles, Lightbulb, Landmark, MessagesSquare, Sprout, BookMarked, Compass, Globe, Mountain, Flower2, Scale, Languages, Brain, Amphora, Feather, Flag, Coins, Library } from 'lucide-react';
 
 const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSquare, palestine: Sprout, tradition: BookMarked, modern: Compass, colonial: Globe, southasia: Mountain, iran: Flower2, law: Scale, lang: Languages, reason: Brain, civs: Amphora, poetry: Feather, liberation: Flag, empire: Coins, theory: Library };
@@ -114,31 +115,8 @@ function MapPage({ all, map, byId, read, setRead }) {
         </div>
       </header>
 
-      <div className="dx-fields" role="tablist" aria-label="Fields">
-        {GROUPS.map((g) => {
-          const ts = map.tracks.filter((t) => (t.group || 'other') === g.id);
-          if (!ts.length) return null;
-          return (
-            <div key={g.id} className="dx-group">
-              <span className="dx-group-name">{g.title}</span>
-              <div className="dx-group-row">
-                {ts.map((t) => {
-                  const done = t.ids.filter((x) => read.has(x)).length;
-                  const fresh2 = t.ids.some((x) => !read.has(x) && statusOf(map, x, read) === 'next');
-                  return (
-                    <button key={t.id} role="tab" aria-selected={t.id === tid} className={`dx-field ${t.id === tid ? 'on' : ''} ${fresh2 ? 'fresh' : ''}`} style={{ '--track': t.color }} onClick={() => pickTrack(t.id)}>
-                      <BigRing value={done / t.ids.length} color={t.color} size={66} stroke={3.5}>
-                        <span className="dx-field-mono">{(() => { const I = FIELD_ICON[t.id] || BookOpen; return <I size={24} strokeWidth={1.9} />; })()}</span>
-                      </BigRing>
-                      <span className="dx-field-name">{t.short || t.title.split(':')[0]}</span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          );
-        })}
-      </div>
+      <FieldTree map={map} groups={GROUPS} read={read} tid={tid} icons={FIELD_ICON} onPick={pickTrack}
+        isFresh={(t) => t.ids.some((x) => !read.has(x) && statusOf(map, x, read) === 'next')} />
 
       {reading.length > 0 && (
         <section className="dx-shelf">
