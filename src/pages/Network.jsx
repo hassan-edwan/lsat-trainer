@@ -20,9 +20,9 @@ const jit = (id, k) => { let h = 2166136261 ^ k; for (const c of id) h = Math.im
 
 /** Lay the whole network out once: a force layout, each field pulled gently toward its own region. */
 let layoutCache = null;
-function useLayout(map) {
+function useLayout(map, single) {
   return useMemo(() => {
-    const key = map.ids.join(',') + map.edges.length;
+    const key = map.ids.join(',') + map.edges.length + (single || '');
     if (layoutCache?.key === key) return layoutCache.v;
     const fields = map.tracks.map((t) => t.id);
     const R = 2300, GAP = 0.9;
@@ -40,7 +40,7 @@ function useLayout(map) {
       slot += fs.length + GAP;
     }
     const anchor = Object.fromEntries(fields.map((f) => [f, place(angle[f], R)]));
-    const shelves = order.map((g) => ({ id: g, title: (GROUPS.find((x) => x.id === g) || {}).short || (GROUPS.find((x) => x.id === g) || { title: 'Other' }).title, ...place(shelfAngles[g], R * 0.5), fields: fields.filter((f) => shelfOf[f] === g) }));
+    const shelves = order.map((g) => ({ id: g, title: (GROUPS.find((x) => x.id === g) || {}).short || (GROUPS.find((x) => x.id === g) || { title: 'Other' }).title, ...(single ? { x: 0, y: 0 } : place(shelfAngles[g], R * 0.66)), fields: fields.filter((f) => shelfOf[f] === g) }));
     const deg = new Map(map.ids.map((id) => [id, 0]));
     const links = [];
     for (const e of map.edges) links.push({ source: e.from, target: e.to, kind: 'path' });
@@ -78,14 +78,21 @@ function useLayout(map) {
 }
 
 /** Every deep reading on one map: the paths through each field, the see-also links, and links found by meaning. */
-export default function Network() {
+export default function Network({ shelf }) {
   const { tests, deepQuestions = [], sessions, prefs } = useStore();
   const all = useMemo(() => deepReadings(tests, deepQuestions, sessions), [tests, deepQuestions, sessions]);
   const byId = useMemo(() => new Map(all.map((d) => [d.id, d])), [all]);
-  const map = useMemo(() => buildMap({ tracks: TRACKS, nodes: NODES, links: LINKS }, all.map((d) => d.id)), [all]);
+  const group = GROUPS.find((g) => g.id === shelf);
+  const map = useMemo(() => {
+    if (!group) return buildMap({ tracks: TRACKS, nodes: NODES, links: LINKS }, all.map((d) => d.id));
+    const tracks = TRACKS.filter((t) => t.group === group.id);
+    const keep = new Set(tracks.map((t) => t.id));
+    const nodes = Object.fromEntries(Object.entries(NODES).filter(([, v]) => keep.has(Array.isArray(v) ? v[0] : v)));
+    return buildMap({ tracks, nodes, links: LINKS }, all.map((d) => d.id).filter((id) => nodes[id]));
+  }, [all, group]);
   const marked = prefs.deepRead || {};
   const read = useMemo(() => new Set(all.filter((d) => marked[d.id] || (d.done && marked[d.id] !== false)).map((d) => d.id)), [marked, all]);
-  const L = useLayout(map);
+  const L = useLayout(map, group?.id);
   const pz = usePanZoom(L.box, L.centre, { readable: false, minK: 0.04, maxK: 1.6 });
   const [sel, setSel] = useState(null);
   const [field, setField] = useState(null);
@@ -136,7 +143,7 @@ export default function Network() {
   pickRef.current = (id, mini) => {
     if (pz.dragged()) return;
     if (id === '__root') { setField(null); setSel(null); showAll(); return; }
-    if (id.startsWith('__shelf:')) { pickShelf(id.slice(8)); return; }
+    if (id.startsWith('__shelf:')) { if (group) pickShelf(id.slice(8)); else window.location.hash = `/network/${id.slice(8)}`; return; }
     const n = L.pos.get(id);
     if (mini && n?.lv === 1) { pickField(n.f); return; }
     select(id === sel ? null : id);
@@ -152,8 +159,8 @@ export default function Network() {
   return (
     <div className="net">
       <div className="net-top">
-        <a className="net-back" href="#/deep" aria-label="Back to deep reading"><ArrowLeft size={18} /></a>
-        <div className="net-title"><b>All readings</b><small>{map.ids.length} readings · {L.links.length} links · {read.size} read</small></div>
+        <a className="net-back" href={group ? '#/network' : '#/deep'} aria-label={group ? 'Back to all readings' : 'Back to deep reading'}><ArrowLeft size={18} /></a>
+        <div className="net-title"><b>{group ? group.title : 'All readings'}</b><small>{map.ids.length} readings · {map.ids.filter((x) => read.has(x)).length} read{group && <> · <a href="#/network">see all shelves</a></>}</small></div>
         <button className="net-back" onClick={() => setFinding((f) => !f)} aria-label="Find a reading">{finding ? <X size={18} /> : <Search size={18} />}</button>
       </div>
       {finding && (
@@ -164,7 +171,7 @@ export default function Network() {
       )}
       <div className="rg net-stage-wrap" ref={pz.ref} {...pz.handlers} style={{ '--track': field ? color[field] : 'var(--accent)' }}>
         <div className={`rg-stage ${pz.glide ? 'glide' : ''}`} style={{ transform: `translate(${pz.t.x}px, ${pz.t.y}px) scale(${pz.t.k})` }}>
-          <Canvas L={L} map={map} color={color} read={read} sel={sel} near={near} field={field} kinds={kinds} k={k} label={label} onPick={onPick} />
+          <Canvas L={L} map={map} color={color} read={read} sel={sel} near={near} field={field} kinds={kinds} k={k} label={label} onPick={onPick} single={group?.id} />
         </div>
         <div className="rg-controls">
           <button onClick={pz.zoomIn} aria-label="Zoom in"><Plus size={16} /></button>
@@ -210,7 +217,8 @@ const bend = (id) => { let h = 7; for (const c of id) h = (h * 31 + c.charCodeAt
  * keeps its size on screen, and each orb carries its field's name. Memoised so panning never redraws it.
  */
 const FULL = 0.3;
-const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kinds, k, label, onPick }) {
+const NAMES = 0.085; // below this zoom, fields show as orbs without names
+const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kinds, k, label, onPick, single }) {
   const { box, nodes, links, pos } = L;
   const full = k >= FULL;
   const inv = 1 / Math.max(k, 0.04);
@@ -227,7 +235,7 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
       <svg className="rg-edges" style={{ left: box.x, top: box.y, width: box.w, height: box.h }} viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`} aria-hidden="true">
         {L.shelves.map((sh) => (
           <g key={sh.id} className={`nw-branch ${field && !sh.fields.includes(field) ? 'dim' : ''}`}>
-            <path d={`M0,0 Q${sh.x * 0.5},${sh.y * 0.5 + 40} ${sh.x},${sh.y}`} className="nw-trunk" vectorEffect="non-scaling-stroke" />
+            {!single && <path d={`M0,0 Q${sh.x * 0.5},${sh.y * 0.5 + 40} ${sh.x},${sh.y}`} className="nw-trunk" vectorEffect="non-scaling-stroke" />}
             {sh.fields.map((f) => {
               const ov = nodes.find((n) => n.f === f && n.lv === 1) || L.anchor[f];
               return <path key={f} d={`M${sh.x},${sh.y} Q${(sh.x + ov.x) / 2 + (ov.y - sh.y) * 0.08},${(sh.y + ov.y) / 2 - (ov.x - sh.x) * 0.08} ${ov.x},${ov.y}`} className="nw-bough" style={{ '--track': color[f] }} vectorEffect="non-scaling-stroke" />;
@@ -247,10 +255,10 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
           return <path key={`${l.a}|${l.b}`} d={d} className={cls} vectorEffect="non-scaling-stroke" style={{ '--track': cross ? '#9096ab' : color[a.f] }} />;
         })}
       </svg>
-      <button className="rg-node nw-root nw-mini" style={{ left: 0, top: 0, '--inv': inv, '--track': 'var(--accent)' }} onClick={() => onPick('__root')} aria-label="All readings">
+      {!single && <button className="rg-node nw-root nw-mini" style={{ left: 0, top: 0, '--inv': inv, '--track': 'var(--accent)' }} onClick={() => onPick('__root')} aria-label="All readings">
         <span className="nw-root-orb"><span>{nodes.length}</span></span>
         <span className="rg-label nw-field"><span className="rg-text">All readings</span></span>
-      </button>
+      </button>}
       {L.shelves.map((sh) => (
         <button key={sh.id} className={`rg-node nw-shelf nw-mini ${field && !sh.fields.includes(field) ? 'dim' : ''}`} style={{ left: sh.x, top: sh.y, '--inv': inv, '--track': 'var(--accent)' }} onClick={() => onPick(`__shelf:${sh.id}`)} aria-label={sh.title}>
           <span className="nw-shelf-pill">{sh.title.split(':')[0]}</span>
@@ -266,7 +274,7 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
           return (
             <button key={n.id} className={cls} style={style} onClick={() => onPick(n.id, true)} aria-label={label(n.id)}>
               {kind === 'overview'
-                ? <><ProgressOrb value={progress[n.f]} /><span className="rg-label nw-field" style={{ translate: `${n.x < L.centre.x - 300 ? 22 : n.x > L.centre.x + 300 ? -22 : 0}% 0` }}><span className="rg-text">{tracks[n.f]?.short || fieldName(tracks[n.f]?.title)}</span></span></>
+                ? <><ProgressOrb value={progress[n.f]} />{(single || k >= NAMES) && <span className="rg-label nw-field" style={{ translate: `${n.x < L.centre.x - 300 ? 22 : n.x > L.centre.x + 300 ? -22 : 0}% 0` }}><span className="rg-text">{tracks[n.f]?.short || fieldName(tracks[n.f]?.title)}</span></span>}</>
                 : <span className="nw-dot" />}
             </button>
           );

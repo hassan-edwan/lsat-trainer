@@ -49,7 +49,7 @@ function Shell() {
   else if (section === 'deep') page = <Deep id={id} />;
   else if (section === 'words') page = <Words id={id && decodeURIComponent(id)} />;
   else if (section === 'search') page = <Search />;
-  else if (section === 'network') page = <Network />;
+  else if (section === 'network') page = <Network key={id || 'all'} shelf={id} />;
   else if (section === 'diagnostic') page = <Diagnostic />;
   else if (section === 'stamina') page = <Stamina />;
   else if (section === 'journal') page = <Journal />;

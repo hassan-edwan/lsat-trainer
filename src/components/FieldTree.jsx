@@ -1,4 +1,4 @@
-import { BookOpen } from 'lucide-react';
+import { BookOpen, ChevronRight, Network as NetIcon } from 'lucide-react';
 import { Ring } from './DeepReaderKit.jsx';
 
 /**
@@ -10,19 +10,22 @@ export default function FieldTree({ map, groups, read, tid, icons, isFresh, onPi
   const done = map.ids.filter((x) => read.has(x)).length;
   return (
     <nav className="ft" aria-label="Fields">
-      <div className="ft-root">
-        <Ring value={total ? done / total : 0} color="var(--accent)" size={34} stroke={3}>
-          <BookOpen size={15} />
+      <a className="ft-root" href="#/network" aria-label="All readings: open the whole network">
+        <Ring value={total ? done / total : 0} color="var(--accent)" size={40} stroke={3}>
+          <NetIcon size={17} />
         </Ring>
-        <span><b>All readings</b><small>{done}/{total} read</small></span>
-      </div>
+        <span><b>All readings</b><small>{done}/{total} read · see them all as one network</small></span>
+        <ChevronRight size={18} className="ft-go" />
+      </a>
       <div className="ft-trunk">
         {groups.map((g) => {
           const ts = map.tracks.filter((t) => (t.group || 'other') === g.id);
           if (!ts.length) return null;
           return (
             <section key={g.id} className="ft-shelf">
-              <h3 className="ft-shelf-name">{g.title}</h3>
+              <a className="ft-shelf-name" href={`#/network/${g.id}`} aria-label={`${g.title}: open the shelf`}>
+                {g.title}<span className="ft-shelf-count">{ts.reduce((a, t) => a + t.ids.length, 0)}</span><ChevronRight size={13} />
+              </a>
               <div className="ft-leaves" role="tablist" aria-label={g.title}>
                 {ts.map((t) => {
                   const n = t.ids.filter((x) => read.has(x)).length;
