@@ -17,6 +17,8 @@ const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSq
 import { ReaderBar, SectionPill, TypeSheet, ContentsSheet, Ring as BigRing, useTypePrefs, useReadingClock, useReaderScroll, readingPositions, savePosition, readingTime, readingStreak, dayKey } from '../components/DeepReaderKit.jsx';
 import { parseDeepText } from '../lib/deepText.js';
 import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';
+import ListenPlayer from '../components/ListenPlayer.jsx';
+import { unlockAudio } from '../lib/narrator.js';
 
 const TRACK_KEY = 'deep-track';
 const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch { return null; } };
@@ -327,7 +329,16 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
   const [sheet, setSheet] = useState(null);
   const [finished, setFinished] = useState(false);
   const [resumed, setResumed] = useState(null);
+  const [listen, setListen] = useState(false);
+  const body = useRef(null);
+  const cover = useRef(null);
+  const listenApi = useRef(null);
   useReadingClock();
+  useEffect(() => { setListen(false); }, [d.id]);
+  useEffect(() => {
+    document.body.classList.toggle('listening', listen);
+    return () => document.body.classList.remove('listening');
+  }, [listen]);
 
   const blocks = useMemo(() => parseDeepText(p.text), [p.text]);
   const heads = useMemo(() => blocks.map((b, i) => ({ id: `sec-${i}`, text: b.text, type: b.type })).filter((h) => h.type === 'h2'), [blocks]);
@@ -412,16 +423,22 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
   const onTextTap = (e) => {
     if (window.getSelection()?.toString()) return;
     if (e.target.closest('a,button')) return;
+    // While listening, tapping a paragraph reads from there.
+    if (listen && listenApi.current && body.current) {
+      const el = [...body.current.children].find((c) => c.contains(e.target));
+      if (el && listenApi.current.playBlock([...body.current.children].indexOf(el))) return;
+    }
     toggleBar();
   };
 
   return (
     <article ref={article} className={`deep-reader rd rt-${type.theme} rs-${type.size}`} style={{ '--track': t.color }}>
       <ReaderBar title={main} color={t.color} progress={sc.progress} hidden={sc.hidden} pastTitle={sc.pastTitle}
-        onType={() => setSheet('type')} onContents={heads.length > 1 ? () => setSheet('toc') : null} />
+        onType={() => setSheet('type')} onContents={heads.length > 1 ? () => setSheet('toc') : null}
+        onListen={() => { unlockAudio(); setListen((v) => !v); }} listening={listen} />
       {resumed != null && <div className="rd-toast" role="status">Picked up at {resumed}% · <button onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); setResumed(null); }}>Start over</button></div>}
 
-      <header className="rd-cover">
+      <header className="rd-cover" ref={cover}>
         <div className="rd-cover-track">{t.title}{isHub(d.id) ? ' · overview' : ins.length ? '' : ' · a starting point'}</div>
         <h1>{main}</h1>
         {sub && <p className="rd-cover-sub">{sub}</p>}
@@ -441,7 +458,7 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
         )}
       </header>
 
-      <div className="deep-body" onClick={onTextTap}>
+      <div className="deep-body" ref={body} onClick={onTextTap}>
         {blocks.map((b, i) => {
           if (b.type === 'h2') return <h2 key={i} id={`sec-${i}`} className="deep-h2">{b.text}</h2>;
           if (b.type === 'verse') return <VerseBlock key={i} lines={b.lines} lang={b.lang} />;
@@ -449,7 +466,8 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
           return <p key={i} className={b.lines ? 'verse' : undefined}><WithArabic text={b.text} /></p>;
         })}
       </div>
-      <SectionPill heads={heads} section={sc.section} minutesLeft={minutesLeft} hidden={sc.hidden && sc.progress < 0.995} onOpen={() => setSheet('toc')} />
+      {!listen && <SectionPill heads={heads} section={sc.section} minutesLeft={minutesLeft} hidden={sc.hidden && sc.progress < 0.995} onOpen={() => setSheet('toc')} />}
+      {listen && <ListenPlayer key={d.id} blocks={blocks} title={p.title} heads={heads} bodyRef={body} coverRef={cover} api={listenApi} onClose={() => setListen(false)} />}
       <div ref={end} aria-hidden="true" />
 
       <section className={`rd-end ${finished ? 'pop' : ''}`}>

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ChevronLeft, List, Type, X, Check } from 'lucide-react';
+import { ChevronLeft, List, Type, X, Check, Headphones } from 'lucide-react';
 
 /*
  * The pieces of the immersive reader: where you left off, how long you've read, the text settings, the bar that
@@ -104,11 +104,12 @@ export function useReaderScroll(articleRef, headIds) {
 }
 
 /** The slim bar across the top of the reader. The title fades in once the big one has scrolled away. */
-export function ReaderBar({ title, color, progress, hidden, pastTitle, onType, onContents }) {
+export function ReaderBar({ title, color, progress, hidden, pastTitle, onType, onContents, onListen, listening }) {
   return (
     <div className={`rd-bar ${hidden ? 'hide' : ''}`} style={{ '--track': color }}>
       <a className="rd-icon" href="#/deep" aria-label="Back to the reading map"><ChevronLeft size={24} /></a>
       <div className={`rd-bar-title ${pastTitle ? 'on' : ''}`}>{title}</div>
+      {onListen && <button className={`rd-icon ${listening ? 'on' : ''}`} onClick={onListen} aria-label="Listen" aria-pressed={!!listening}><Headphones size={20} /></button>}
       {onContents && <button className="rd-icon" onClick={onContents} aria-label="Contents"><List size={20} /></button>}
       <button className="rd-icon" onClick={onType} aria-label="Text settings"><Type size={20} /></button>
       <div className="rd-progress" aria-hidden="true"><span style={{ transform: `scaleX(${progress})` }} /></div>

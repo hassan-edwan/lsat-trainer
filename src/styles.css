@@ -1792,6 +1792,59 @@ body.reading-mode { overflow-x: hidden; }
 .nw-field { white-space: normal; max-width: 7.2em; font-size: .56rem; line-height: 1.12; padding: .14rem .4rem; border-radius: 8px; letter-spacing: .05em; }
 .net-key { top: .5rem; bottom: auto; left: .5rem; right: .5rem; flex-direction: row; flex-wrap: wrap; gap: .3rem; }
 
+/* ---- read aloud: the paragraph being read, and the player docked at the bottom ---- */
+.rd-speaking { background: color-mix(in srgb, var(--track) 11%, transparent); box-shadow: 0 0 0 .5rem color-mix(in srgb, var(--track) 11%, transparent); border-radius: 4px; transition: background-color .35s, box-shadow .35s; }
+.rd-cover h1.rd-speaking { box-shadow: 0 0 0 .35rem color-mix(in srgb, var(--track) 11%, transparent); }
+.rd-icon.on { color: var(--track); background: color-mix(in srgb, var(--track) 14%, transparent); }
+body.listening .rd { padding-bottom: 11rem !important; }
+.ls {
+  position: fixed; z-index: 30; left: 50%; transform: translateX(-50%); bottom: calc(10px + env(safe-area-inset-bottom));
+  box-sizing: border-box; width: min(calc(100vw - 20px), 34rem); padding: .55rem .75rem .65rem; border-radius: 20px;
+  background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: saturate(1.4) blur(18px); -webkit-backdrop-filter: saturate(1.4) blur(18px);
+  border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); box-shadow: 0 10px 34px rgba(0,0,0,.18); color: var(--ink);
+  animation: ls-up .3s cubic-bezier(.2,.8,.2,1);
+}
+@keyframes ls-up { from { transform: translate(-50%, 120%); } }
+.ls button { box-shadow: none; }
+.ls-top { display: flex; align-items: center; gap: .4rem; min-height: 32px; }
+.ls-where { flex: 1; min-width: 0; display: flex; align-items: center; gap: .45rem; }
+.ls-sec { flex: none; font-size: .7rem; font-weight: 700; padding: .15rem .45rem; border-radius: 999px; background: var(--track); color: #fff; }
+.ls-sec-name { min-width: 0; font-family: var(--font-reading); font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ls-follow { flex: none; display: inline-flex; align-items: center; gap: .25rem; height: 28px; padding: 0 .55rem; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); background: transparent; color: var(--muted); font-size: .74rem; font-weight: 600; }
+.ls-follow.on { color: var(--track); border-color: color-mix(in srgb, var(--track) 45%, transparent); background: color-mix(in srgb, var(--track) 10%, transparent); }
+.ls-x { width: 32px; height: 32px; color: var(--muted); }
+.ls-line { height: 3px; border-radius: 2px; margin: .35rem 0 .45rem; background: color-mix(in srgb, var(--ink) 9%, transparent); overflow: hidden; }
+.ls-line span { display: block; height: 100%; background: var(--track); transform-origin: left; transition: transform .3s; }
+.ls-controls { display: grid; grid-template-columns: 1fr auto auto auto 1fr; align-items: center; gap: .55rem; }
+.ls-rate, .ls-voice { height: 34px; padding: 0 .7rem; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); background: transparent; color: var(--ink); font-size: .82rem; font-weight: 700; min-width: 0; }
+.ls-rate { justify-self: start; font-variant-numeric: tabular-nums; }
+.ls-voice { justify-self: end; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ls-skip { width: 44px; height: 44px; }
+.ls-play { width: 54px; height: 54px; padding: 0; border-radius: 50%; border: 0; display: grid; place-items: center; background: var(--track); color: #fff; box-shadow: 0 6px 18px color-mix(in srgb, var(--track) 40%, transparent) !important; }
+.ls-play:hover { background: color-mix(in srgb, var(--track) 88%, #000); }
+.ls-play:active { transform: scale(.94); }
+.ls-play-i { margin-left: 3px; }
+.ls-spin { animation: ls-spin 1s linear infinite; }
+@keyframes ls-spin { to { transform: rotate(360deg); } }
+.ls-msg { margin: .45rem .1rem 0; font-size: .78rem; line-height: 1.35; color: var(--muted); text-align: center; }
+.ls-msg button { background: none; border: 0; padding: 0; color: var(--track); font: inherit; font-weight: 700; text-decoration: underline; }
+.ls-consent { padding: .1rem .1rem .1rem; }
+.ls-note { margin: 0 0 .6rem; font-size: .86rem; line-height: 1.4; color: var(--ink-2); display: flex; align-items: center; gap: .4rem; }
+.ls-small { margin: .4rem 0 0; font-size: .76rem; color: var(--muted); }
+.ls-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.ls-actions button { flex: 1 1 auto; height: 40px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; gap: .35rem; font-size: .86rem; font-weight: 700; }
+.ls-actions button.primary, .ls-actions button.primary:hover { background: var(--track); border-color: var(--track); color: #fff; }
+.ls-dl { height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; }
+.ls-dl span { display: block; height: 100%; background: var(--track); transform-origin: left; transition: transform .25s; }
+.ls-scrim { position: fixed; inset: -100vh -100vw; z-index: 0; }
+.ls > :not(.ls-scrim):not(.ls-menu) { position: relative; z-index: 1; }
+.ls-menu { z-index: 2; position: absolute; right: 0; bottom: calc(100% + 8px); width: min(19rem, calc(100vw - 20px)); padding: .35rem; border-radius: 16px; background: var(--surface); color: var(--text); border: 1px solid var(--border); box-shadow: 0 12px 36px rgba(0,0,0,.22); animation: rd-fade .15s; }
+.ls-menu button { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; align-items: center; column-gap: .5rem; width: 100%; text-align: left; padding: .55rem .7rem; border: 0; border-radius: 10px; background: none; color: var(--text); white-space: normal; }
+.ls-menu button.on { background: var(--surface-2); }
+.ls-menu button svg { grid-row: 1 / 3; grid-column: 2; color: var(--track, var(--accent)); }
+.ls-menu-name { font-weight: 700; font-size: .92rem; }
+.ls-menu-note { grid-column: 1; font-size: .76rem; color: var(--muted); }
+
 /* Fields grouped into shelves */
 .dx-fields { gap: 1.4rem; align-items: flex-start; }
 .dx-group { flex: none; display: flex; flex-direction: column; gap: .45rem; scroll-snap-align: start; }
