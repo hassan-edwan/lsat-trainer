@@ -451,6 +451,7 @@ export const NODES = {
   'deep-cls-justwar': ['theory', 2, 'Just war and conquest'],
   'deep-cls-burkepaine': ['theory', 2, 'Burke and Paine'],
   'deep-cls-statecraft': ['theory', 2, 'Ancient statecraft'],
+  'deep-thy-hub': ['theory', 1, 'Theory'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1416,4 +1417,23 @@ export const LINKS = [
   ['deep-cls-statecraft', 'deep-pe-khaldun', 'Ibn Khaldun\'s economics of labour, cities and markets, of which his theory of the dynasty as the greatest market is one part', 'related'],
   ['deep-cls-statecraft', 'deep-cls-machiavelli', 'The Prince, with which Weber and later scholars compared the Arthashastra', 'related'],
   ['deep-cls-statecraft', 'deep-arg-asabiyya', 'Ibn Khaldun\'s group feeling, whose fading drives the tax cycle described here', 'related'],
+  ['deep-thy-hub', 'deep-thy-polanyi', 'the overview\'s market-and-society strand begins with Smith and Polanyi', 'related'],
+  ['deep-thy-hub', 'deep-thy-marx', 'the overview sketches surplus value; this reading takes Capital and its critics in depth', 'related'],
+  ['deep-thy-hub', 'deep-thy-keynes', 'the overview sets Keynes\'s middle way against Hayek\'s argument from dispersed knowledge', 'related'],
+  ['deep-thy-hub', 'deep-thy-development', 'the overview\'s strand on why nations are rich starts from modernization and dependency theory', 'related'],
+  ['deep-thy-hub', 'deep-thy-institutions', 'the overview introduces the institutions, geography and culture explanations of wealth', 'related'],
+  ['deep-thy-hub', 'deep-thy-bourdieu', 'the overview\'s first strand, on cohesion and inequality, runs from Durkheim to Bourdieu', 'related'],
+  ['deep-thy-hub', 'deep-cls-politics', 'the overview opens economic thought with Aristotle on money-getting and the mixed free state', 'related'],
+  ['deep-thy-hub', 'deep-cls-machiavelli', 'the overview sets Machiavelli\'s view of power against al-Farabi\'s virtuous ruler', 'related'],
+  ['deep-thy-hub', 'deep-cls-farabi', 'the overview introduces al-Farabi\'s excellent city and al-Mawardi\'s caliphate', 'related'],
+  ['deep-thy-hub', 'deep-thy-exception', 'the overview ends its strand on power with Schmitt and the state of exception', 'related'],
+  ['deep-thy-hub', 'deep-thy-movements', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-cls-mercantile', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-cls-property', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-cls-anarchism', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-thy-racialcapital', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-cls-statecraft', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-cls-burkepaine', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-cls-justwar', 'One of the field\'s starting points.'],
+  ['deep-thy-hub', 'deep-cls-islamecon', 'One of the field\'s starting points.'],
 ];
