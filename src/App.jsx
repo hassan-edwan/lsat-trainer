@@ -9,6 +9,7 @@ import Reading from './pages/Reading.jsx';
 import Deep from './pages/Deep.jsx';
 import Words from './pages/Words.jsx';
 import Search from './pages/Search.jsx';
+import Network from './pages/Network.jsx';
 import Journal from './pages/Journal.jsx';
 import Stats from './pages/Stats.jsx';
 import Settings from './pages/Settings.jsx';
@@ -48,6 +49,7 @@ function Shell() {
   else if (section === 'deep') page = <Deep id={id} />;
   else if (section === 'words') page = <Words id={id && decodeURIComponent(id)} />;
   else if (section === 'search') page = <Search />;
+  else if (section === 'network') page = <Network />;
   else if (section === 'diagnostic') page = <Diagnostic />;
   else if (section === 'stamina') page = <Stamina />;
   else if (section === 'journal') page = <Journal />;

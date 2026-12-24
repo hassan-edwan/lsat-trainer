@@ -81,7 +81,7 @@ function useLayout(map, track, aspect) {
 }
 
 /** Pan and pinch-zoom for a stage, with fit-to-view and a smooth glide for programmatic moves. */
-function usePanZoom(box, centre) {
+export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2.5 } = {}) {
   const ref = useRef(null);
   const [t, setT] = useState({ k: 1, x: 0, y: 0 });
   const [glide, setGlide] = useState(false);
@@ -95,18 +95,18 @@ function usePanZoom(box, centre) {
     const { width, height } = size();
     const k = Math.min(width / box.w, height / box.h, 1.1);
     setGlide(animate);
-    if (k < 0.55) {
+    if (readable && k < 0.55) {
       // On a narrow screen, don't shrink the field to unreadable size: open on the centre at a readable zoom.
       const k2 = 0.62;
       setT({ k: k2, x: width / 2 - centre.x * k2, y: height / 2 - centre.y * k2 });
       return;
     }
     setT({ k, x: (width - box.w * k) / 2 - box.x * k, y: (height - box.h * k) / 2 - box.y * k });
-  }, [box, centre]);
+  }, [box, centre, readable]);
   useLayoutEffect(() => fit(false), [fit]);
 
   const zoomAt = (factor, cx, cy) => setT((p) => {
-    const k = Math.max(0.25, Math.min(2.5, p.k * factor));
+    const k = Math.max(minK, Math.min(maxK, p.k * factor));
     const f = k / p.k;
     return { k, x: cx - (cx - p.x) * f, y: cy - (cy - p.y) * f };
   });

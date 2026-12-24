@@ -177,6 +177,7 @@ function MapPage({ all, map, byId, read, setRead }) {
       )}
 
       <nav className="dx-tools" aria-label="More ways in">
+        <a href="#/network">All readings as one network <ChevronRight size={16} /></a>
         <a href="#/words">Word bank <ChevronRight size={16} /></a>
       </nav>
 
