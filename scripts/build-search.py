@@ -60,6 +60,8 @@ existing = set()
 src_links = open('src/data/deepMap.js').read()
 for a, b in re.findall(r"\[\s*'([^']+)',\s*'([^']+)'", src_links[src_links.index('export const LINKS'):]):
     existing.add((a, b)); existing.add((b, a))
+# pairs reviewed by hand and judged loose: never offered again
+for a, b in json.load(open('scripts/link-blocklist.json')): existing.add((a, b)); existing.add((b, a))
 field = {p: items[by[p][0]]['field'] for p in pids}
 title = {p: items[by[p][0]]['title'] for p in pids}
 # headings that recur across many readings ("Opening", "What it adds up to") say nothing about the link
@@ -83,7 +85,7 @@ for ai, a in enumerate(pids):
         sem.append([a, b, why(a, b), 'related', round(float(S[ai, pids.index(b)]), 3)])
 with open('src/data/semanticLinks.js', 'w') as f:
     f.write('// See-also links between readings found by meaning (bge-small sentence embeddings, scripts/build-search.py).\n')
-    f.write('// Each: [reading, reading, the closest sections of each, \'related\']. Generated: do not edit by hand.\n')
+    f.write('// Pruned by hand: pairs in scripts/link-blocklist.json are skipped. Each: [reading, reading, the closest sections of each, \'related\']. Generated: do not edit by hand.\n')
     f.write('export const SEMANTIC_LINKS = ' + json.dumps([s[:4] for s in sem], ensure_ascii=False, indent=0) + ';\n')
 
 links = {'r': {}, 'w': {}}

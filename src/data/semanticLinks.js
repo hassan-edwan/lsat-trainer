@@ -1,28 +1,10 @@
 // See-also links between readings found by meaning (bge-small sentence embeddings, scripts/build-search.py).
-// Each: [reading, reading, the closest sections of each, 'related']. Generated: do not edit by hand.
+// Pruned by hand: pairs in scripts/link-blocklist.json are skipped. Each: [reading, reading, the closest sections of each, 'related']. Generated: do not edit by hand.
 export const SEMANTIC_LINKS = [
 [
 "deep-arg-aflaq",
 "deep-essay-nationalism",
 "Closest sections: “A culture for the Christians, a creed for the young” and “Aflaq: love, faith and suffering”.",
-"related"
-],
-[
-"deep-arg-aflaq",
-"deep-ph-foucault",
-"Closest sections: “The critics: a secular religion, or a convenience?” and “Discursive traditions: Asad, Mahmood and the trustee”.",
-"related"
-],
-[
-"deep-arg-asabiyya",
-"deep-db-sectarian",
-"Closest sections: “The dye of religion” and “Should Yazid be cursed?”.",
-"related"
-],
-[
-"deep-arg-azm",
-"deep-essay-jihadism",
-"Closest sections: “The philosopher of time” and “The doctor's document and the exoneration”.",
 "related"
 ],
 [
@@ -68,18 +50,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-arg-fusus",
-"deep-wt-christarabic",
-"Closest sections: “What has no existence and still rules” and “The quarrel next door”.",
-"related"
-],
-[
-"deep-arg-fusus",
-"deep-ph-hub",
-"Closest sections: “What has no existence and still rules” and “Five words for a meeting”.",
-"related"
-],
-[
 "deep-arg-haifa",
 "deep-arg-mensun",
 "Closest sections: “Shame and honour on the road home” and “The argument in steps”.",
@@ -92,12 +62,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-arg-haifa",
-"deep-sa-ghazal",
-"Closest sections: “What is fatherhood?” and “Was the garden destroyed?”.",
-"related"
-],
-[
 "deep-arg-hayy",
 "deep-sci-hub",
 "Closest sections: “Al-Ghazali's cloak or the philosophers' robe?” and “From habit to cause”.",
@@ -107,12 +71,6 @@ export const SEMANTIC_LINKS = [
 "deep-arg-hayy",
 "deep-ph-hub",
 "Closest sections: “Al-Ghazali's cloak or the philosophers' robe?” and “What can I know?”.",
-"related"
-],
-[
-"deep-arg-lazynative",
-"deep-sa-sufism",
-"Closest sections: “Colonialism as a brake” and “The sword and the patron”.",
 "related"
 ],
 [
@@ -230,12 +188,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-arg-pessoptimist",
-"deep-ir-saadi",
-"Closest sections: “Fighters, mothers and a daughter called Will Return” and “Wolves, salt and a half-loaf: the conduct of kings”.",
-"related"
-],
-[
 "deep-arg-philrev",
 "deep-essay-2011",
 "Closest sections: “The army, the vanguard and the crowds that did not march” and “Caesar without a Caesar”.",
@@ -263,18 +215,6 @@ export const SEMANTIC_LINKS = [
 "deep-arg-rainsong",
 "deep-essay-darwish",
 "Closest sections: “Two eyes at the hour before dawn” and “What the English readers kept”.",
-"related"
-],
-[
-"deep-arg-rentier",
-"deep-db-amazighkurd",
-"Closest sections: “Building the chain: Mahdavy, Beblawi and Luciani” and “Self-rule and the referendum”.",
-"related"
-],
-[
-"deep-arg-rentier",
-"deep-essay-hamas",
-"Closest sections: “Rentier Islamism: where the politics went” and “The thesis that read past the charter”.",
 "related"
 ],
 [
@@ -308,21 +248,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-arg-rundi",
-"deep-db-sectarian",
-"Closest sections: “The heedless and the riders beyond the sea” and “Letters across the line”.",
-"related"
-],
-[
 "deep-arg-shurut",
 "deep-db-nahdaorigins",
 "Closest sections: “The quarrel over colonizability” and “A word for standing up”.",
-"related"
-],
-[
-"deep-arg-shurut",
-"deep-pm-hub",
-"Closest sections: “The quarrel over colonizability” and “The tools turned around”.",
 "related"
 ],
 [
@@ -344,24 +272,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-arg-tabai",
-"deep-db-sectarian",
-"Closest sections: “Nationalist, reformer, and the afterlife” and “Letters across the line”.",
-"related"
-],
-[
-"deep-arg-tabai",
-"deep-essay-jihadism",
-"Closest sections: “How to be rid of a despot” and “A chain of three links”.",
-"related"
-],
-[
-"deep-arg-tabai",
-"deep-p159",
-"Closest sections: “Nationalist, reformer, and the afterlife” and “Syria: one test, two readings”.",
-"related"
-],
-[
 "deep-arg-tahafut",
 "deep-god-unbelief",
 "Closest sections: “The philosophers and their eternal world” and “Nothing destroys us but time: the eternalists and Ibn al-Rawandi”.",
@@ -377,12 +287,6 @@ export const SEMANTIC_LINKS = [
 "deep-arg-taif",
 "deep-country-lebanon",
 "Closest sections: “Ta'if without its guardian, 2005 to 2026” and “Ta'if and the deposits returned”.",
-"related"
-],
-[
-"deep-arg-taif",
-"deep-essay-hamas",
-"Closest sections: “A president who chairs without voting” and “The thesis that read past the charter”.",
 "related"
 ],
 [
@@ -407,12 +311,6 @@ export const SEMANTIC_LINKS = [
 "deep-arg-zilal",
 "deep-tr-quran",
 "Closest sections: “Abrogation and the weighing of opinions” and “Three verses on wine”.",
-"related"
-],
-[
-"deep-col-negritude",
-"deep-pm-derrida",
-"Closest sections: “The view from the North” and “Tafkīk: the word arrives”.",
 "related"
 ],
 [
@@ -458,12 +356,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-country-isis",
-"deep-ldr-hafez",
-"Closest sections: “The caliphate as a state” and “The road to Hama: three readings of a revolt”.",
-"related"
-],
-[
 "deep-country-jordan",
 "deep-hub-politics",
 "Closest sections: “One wing lost: 1967 and the war of 1970” and “The Palestinian road”.",
@@ -471,20 +363,8 @@ export const SEMANTIC_LINKS = [
 ],
 [
 "deep-country-jordan",
-"deep-db-amazighkurd",
-"Closest sections: “A hesitant act: the emirate, the desert and the subsidy” and “Could Arabism include them?”.",
-"related"
-],
-[
-"deep-country-jordan",
 "deep-ldr-hafez",
 "Closest sections: “What holds the bird aloft” and “What held it together”.",
-"related"
-],
-[
-"deep-country-kuwait",
-"deep-country-tunisia",
-"Closest sections: “Making the constitution, 1962” and “A normative constitution at last? 2014 to 2021”.",
 "related"
 ],
 [
@@ -497,12 +377,6 @@ export const SEMANTIC_LINKS = [
 "deep-country-kuwait",
 "deep-country-morocco",
 "Closest sections: “The ruler governs, the notables are consulted: 1750s to 1939” and “What the storehouse keeps”.",
-"related"
-],
-[
-"deep-country-kuwait",
-"deep-sa-pakistan",
-"Closest sections: “Reform, survival and suspension, 1992 to 2026” and “A democracy in the barrack”.",
 "related"
 ],
 [
@@ -536,30 +410,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-country-saudi",
-"deep-db-amazighkurd",
-"Closest sections: “Moderation from above” and “Belts, censuses and spoils”.",
-"related"
-],
-[
-"deep-country-saudi",
-"deep-essay-hamas",
-"Closest sections: “Heirs and prisoners” and “Did it change? The scholars divide”.",
-"related"
-],
-[
-"deep-country-sudan",
-"deep-sa-pakistan",
-"Closest sections: “The sheikh's words: Turabi argued over in Arabic” and “What the ulama wanted”.",
-"related"
-],
-[
-"deep-country-sudan",
-"deep-country-iraq",
-"Closest sections: “Just fall, that's all: revolution, coup and war, 2018 to 2026” and “After the thesis, 2014 to 2026”.",
-"related"
-],
-[
 "deep-country-sudan",
 "deep-country-yemen",
 "Closest sections: “From May socialism to the September Laws, 1969 to 1985” and “Six months to unity, 1988 to 1990”.",
@@ -584,30 +434,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-country-yemen",
-"deep-country-lebanon",
-"Closest sections: “The war since 2015: dated, attributed, disputed” and “The war of 2023-2026”.",
-"related"
-],
-[
-"deep-country-yemen",
-"deep-ldr-hafez",
-"Closest sections: “Twenty-six September: the revolution and Egypt's Vietnam” and “The road to Hama: three readings of a revolt”.",
-"related"
-],
-[
-"deep-country-yemen",
-"deep-country-isis",
-"Closest sections: “The young believers of Sa'da, 1992 to 2014” and “Syria and the stolen spring”.",
-"related"
-],
-[
-"deep-cv-antigone",
-"deep-arg-faslmaqal",
-"Closest sections: “Born to share in love” and “The physician and his rules”.",
-"related"
-],
-[
 "deep-cv-aristotle",
 "deep-cv-stoics",
 "Closest sections: “The eye of the soul” and “The preferred and the indifferent”.",
@@ -629,12 +455,6 @@ export const SEMANTIC_LINKS = [
 "deep-cv-atman",
 "deep-cv-india",
 "Closest sections: “The chariot that was not there” and “The readings beneath”.",
-"related"
-],
-[
-"deep-cv-china",
-"deep-law-constitution",
-"Closest sections: “Han Fei's two handles” and “Judgment, not will”.",
 "related"
 ],
 [
@@ -681,12 +501,6 @@ export const SEMANTIC_LINKS = [
 ],
 [
 "deep-cv-melian",
-"deep-cv-stoics",
-"Closest sections: “Interest against justice, step by step” and “Fitting acts and right acts”.",
-"related"
-],
-[
-"deep-cv-melian",
 "deep-law-justice",
 "Closest sections: “The fallacy of reason” and “Behind the veil”.",
 "related"
@@ -695,12 +509,6 @@ export const SEMANTIC_LINKS = [
 "deep-cv-mencius",
 "deep-cv-stoics",
 "Closest sections: “Xunzi's reply to Mencius” and “The people of the porticoes in Arabic”.",
-"related"
-],
-[
-"deep-cv-mencius",
-"deep-ph-nietzsche",
-"Closest sections: “Xunzi's reply to Mencius” and “Lambs, lightning and the uses of forgetting”.",
 "related"
 ],
 [
@@ -731,12 +539,6 @@ export const SEMANTIC_LINKS = [
 "deep-cv-sophists",
 "deep-cv-stoics",
 "Closest sections: “Reverence and justice for all” and “The city of the world”.",
-"related"
-],
-[
-"deep-cv-sophists",
-"deep-ph-kant",
-"Closest sections: “The Sophist in Arabic: three doubters and a fire” and “Al-Ghazali, Iqbal and the reformers”.",
 "related"
 ],
 [
@@ -789,38 +591,14 @@ export const SEMANTIC_LINKS = [
 ],
 [
 "deep-db-decline",
-"deep-wt-hub",
-"Closest sections: “The page in the Deliverance” and “Two Torahs”.",
-"related"
-],
-[
-"deep-db-decline",
 "deep-essay-ghazali",
 "Closest sections: “The page in the Deliverance” and “Four roads and three dead ends”.",
 "related"
 ],
 [
 "deep-db-hub",
-"deep-wt-hub",
-"Closest sections: “The uses of the past: decline and its narrators” and “The sciences of the ancients”.",
-"related"
-],
-[
-"deep-db-hub",
 "deep-essay-arableft",
 "Closest sections: “Which nation? Pharaohs, Phoenicians and the letters of Arabic” and “Before the parties: a loaf, three cities and a Fabian”.",
-"related"
-],
-[
-"deep-db-jahili",
-"deep-wt-hub",
-"Closest sections: “Abraham, Ishmael and Aeneas” and “Founders or polemicists?”.",
-"related"
-],
-[
-"deep-db-jahili",
-"deep-pm-hub",
-"Closest sections: “Most of what we call pre-Islamic” and “Four words: narrative, imitation, doubt, wavering”.",
 "related"
 ],
 [
@@ -845,12 +623,6 @@ export const SEMANTIC_LINKS = [
 "deep-db-nahdaorigins",
 "deep-th-jabiri",
 "Closest sections: “Europe as the only source” and “The question he inherited”.",
-"related"
-],
-[
-"deep-db-pharaonism",
-"deep-ph-hanafi",
-"Closest sections: “Al-Husri's six instalments” and “Orientalism turned inside out”.",
 "related"
 ],
 [
@@ -881,36 +653,6 @@ export const SEMANTIC_LINKS = [
 "deep-db-secularism",
 "deep-essay-jihadism",
 "Closest sections: “'Aziz al-'Azma and the argument from history” and “The doctor's document and the exoneration”.",
-"related"
-],
-[
-"deep-db-shuubiyya",
-"deep-p159",
-"Closest sections: “A movement, a mood, or an accusation?” and “Praised, claimed and disowned”.",
-"related"
-],
-[
-"deep-db-shuubiyya",
-"deep-lang-translation",
-"Closest sections: “The orator's staff” and “The conditions of the translator”.",
-"related"
-],
-[
-"deep-db-slavery",
-"deep-essay-jihadism",
-"Closest sections: “A cardinal in Paris” and “A chain of three links”.",
-"related"
-],
-[
-"deep-db-slavery",
-"deep-essay-bennabi",
-"Closest sections: “Permitted but not practised” and “Cairo, Algiers and a watched house”.",
-"related"
-],
-[
-"deep-db-slavery",
-"deep-p159",
-"Closest sections: “Was it about race?” and “Ibn Khaldun, colonial author”.",
 "related"
 ],
 [
@@ -953,12 +695,6 @@ export const SEMANTIC_LINKS = [
 "deep-essay-citizens48",
 "deep-essay-hamas",
 "Closest sections: “Parties, mayors and the Arab vote” and “The ballot and the split, 2006-2007”.",
-"related"
-],
-[
-"deep-essay-craft",
-"deep-cv-daodejing",
-"Closest sections: “Who decides?” and “The Way that can be told”.",
 "related"
 ],
 [
@@ -1016,24 +752,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-essay-khoury",
-"deep-th-rumi",
-"Closest sections: “How the thesis answers itself” and “Six books, one ladder”.",
-"related"
-],
-[
-"deep-essay-love",
-"deep-ir-attar",
-"Closest sections: “How love begins” and “Pantheism, fana, Nirvana: reading the allegory”.",
-"related"
-],
-[
-"deep-essay-love",
-"deep-th-ashari",
-"Closest sections: “The fire under the ashes” and “Acquisition, read slowly”.",
-"related"
-],
-[
 "deep-essay-mahjar",
 "deep-hub-exile",
 "Closest sections: “Two prophets” and “Edward Said: exile as a discipline”.",
@@ -1049,30 +767,6 @@ export const SEMANTIC_LINKS = [
 "deep-essay-mahjar",
 "deep-essay-exile",
 "Closest sections: “The beginning of Arabia's spring” and “Darwish: the saturation of the future with the past”.",
-"related"
-],
-[
-"deep-essay-modernism",
-"deep-ph-nietzsche",
-"Closest sections: “The madman who is full of eyes” and “Dead God, forgotten origin”.",
-"related"
-],
-[
-"deep-essay-modernism",
-"deep-th-ashari",
-"Closest sections: “The static and the dynamic” and “The weaver who does not weave: kasb and its critics”.",
-"related"
-],
-[
-"deep-essay-novel",
-"deep-arg-talim",
-"Closest sections: “Nefissa, Hussein and the cost of carrying” and “Agreeing to differ: law, creed and the ban on takfir”.",
-"related"
-],
-[
-"deep-essay-qabbani",
-"deep-poem-ibnrumi",
-"Closest sections: “Elegies for a leader, a son and a wife” and “Alas for you, Basra”.",
 "related"
 ],
 [
@@ -1101,26 +795,8 @@ export const SEMANTIC_LINKS = [
 ],
 [
 "deep-essay-shariati",
-"deep-ph-nietzsche",
-"Closest sections: “The ever-present Absent” and “Dead God, forgotten origin”.",
-"related"
-],
-[
-"deep-essay-shariati",
 "deep-th-rumi",
 "Closest sections: “The self that doubts” and “Dying before death”.",
-"related"
-],
-[
-"deep-essay-sufilove",
-"deep-wt-christarabic",
-"Closest sections: “Everyone loves God: Ibn 'Arabi” and “Abu Qurra: arguing from Adam”.",
-"related"
-],
-[
-"deep-essay-sufilove",
-"deep-ph-nietzsche",
-"Closest sections: “The moth and the flame: al-Hallaj” and “Lahore: \"a really 'imperative' vision\"”.",
 "related"
 ],
 [
@@ -1196,12 +872,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-hub-poetry",
-"deep-wt-hub",
-"Closest sections: “The desert in the city” and “The book that was stolen”.",
-"related"
-],
-[
 "deep-hub-politics",
 "deep-hub-states",
 "Closest sections: “Kuwait and the American decade” and “A desert kingdom and a frontier province”.",
@@ -1220,12 +890,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-hub-self",
-"deep-ph-nietzsche",
-"Closest sections: “Beyond the drapery: Ibn Khaldun and Iqbal's reversal” and “Lahore: \"a really 'imperative' vision\"”.",
-"related"
-],
-[
 "deep-ir-aleahmad",
 "deep-ir-constitution",
 "Closest sections: “A cloak in Najaf” and “A boycott and a garden full of tents, 1891-1906”.",
@@ -1235,12 +899,6 @@ export const SEMANTIC_LINKS = [
 "deep-ir-aleahmad",
 "deep-essay-eqbal",
 "Closest sections: “A walking stick and a last word, 1948-1953” and “The lesson of Algeria”.",
-"related"
-],
-[
-"deep-ir-aleahmad",
-"deep-sa-pakistan",
-"Closest sections: “A cloak in Najaf” and “What the ulama wanted”.",
 "related"
 ],
 [
@@ -1265,12 +923,6 @@ export const SEMANTIC_LINKS = [
 "deep-ir-bazargan",
 "deep-ir-pahlavi",
 "Closest sections: “A merchant's son at the École Centrale” and “The Cossack and the chaos, 1921-1925”.",
-"related"
-],
-[
-"deep-ir-bazargan",
-"deep-sa-deoband",
-"Closest sections: “The movement of so-called freedom” and “The sword of the two sanctuaries”.",
 "related"
 ],
 [
@@ -1316,12 +968,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-ir-kasravi",
-"deep-sa-deoband",
-"Closest sections: “The historian of the nameless” and “The house of Shah Wali Allah”.",
-"related"
-],
-[
 "deep-ir-khayyam",
 "deep-sa-ghazal",
 "Closest sections: “Four lines, one thought” and “A poem two lines long”.",
@@ -1340,21 +986,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-ir-mossadegh",
-"deep-sa-pakistan",
-"Closest sections: “The thirtieth of Tir” and “Breaking the system”.",
-"related"
-],
-[
 "deep-ir-motahhari",
 "deep-db-secularism",
 "Closest sections: “Tehran: the university, the associations and the Ershad” and “The older line, from the Nahda to Zaki Najib Mahmud”.",
-"related"
-],
-[
-"deep-ir-pahlavi",
-"deep-sa-pakistan",
-"Closest sections: “A son on a borrowed throne, 1941-1953” and “What the ulama wanted”.",
 "related"
 ],
 [
@@ -1367,12 +1001,6 @@ export const SEMANTIC_LINKS = [
 "deep-ir-saadi",
 "deep-ir-shahnameh",
 "Closest sections: “Wolves, salt and a half-loaf: the conduct of kings” and “Pahlavi books and Arabic go-betweens”.",
-"related"
-],
-[
-"deep-ir-shahnameh",
-"deep-poem-khansa",
-"Closest sections: “The antidote in the king's treasury” and “Praise by other means: Miller's challenge”.",
 "related"
 ],
 [
@@ -1484,12 +1112,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-lang-ishtiqaq",
-"deep-wt-christarabic",
-"Closest sections: “Two letters underneath” and “A church that changed languages”.",
-"related"
-],
-[
 "deep-lang-izutsu",
 "deep-wt-hub",
 "Closest sections: “Founder or orientalist: the Arab readers” and “People of religion and people of opinion”.",
@@ -1511,12 +1133,6 @@ export const SEMANTIC_LINKS = [
 "deep-lang-jurjani",
 "deep-lang-izutsu",
 "Closest sections: “The meaning of the meaning” and “The kernel of Arab speech”.",
-"related"
-],
-[
-"deep-lang-jurjani",
-"deep-th-ashari",
-"Closest sections: “Mind first, then tongue” and “A shaykh al-Islam, his critic and a witness”.",
 "related"
 ],
 [
@@ -1547,24 +1163,6 @@ export const SEMANTIC_LINKS = [
 "deep-lang-loanwords",
 "deep-lang-modern",
 "Closest sections: “Coin or borrow?” and “The hammer of heritage, the anvil of the present”.",
-"related"
-],
-[
-"deep-lang-majaz",
-"deep-wt-christarabic",
-"Closest sections: “The language of the first listeners” and “The quarrel next door”.",
-"related"
-],
-[
-"deep-lang-reference",
-"deep-wt-christarabic",
-"Closest sections: “Is the name the named?” and “The quarrel next door”.",
-"related"
-],
-[
-"deep-lang-semchange",
-"deep-wt-christarabic",
-"Closest sections: “Transferred, or only dressed?” and “The quarrel next door”.",
 "related"
 ],
 [
@@ -1622,12 +1220,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-law-austin",
-"deep-tr-kalam",
-"Closest sections: “God's tacit commands” and “Can reason know good and evil?”.",
-"related"
-],
-[
 "deep-law-codes",
 "deep-tr-usul",
 "Closest sections: “Ninety-nine maxims” and “The strength of many”.",
@@ -1652,12 +1244,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-law-contract",
-"deep-essay-hamas",
-"Closest sections: “Al-Juwayni: power, not numbers” and “The thesis that read past the charter”.",
-"related"
-],
-[
 "deep-law-hart",
 "deep-law-hub",
 "Closest sections: “Fidelity to law” and “The command, the rule and the hard case”.",
@@ -1673,18 +1259,6 @@ export const SEMANTIC_LINKS = [
 "deep-law-intl",
 "deep-law-nature",
 "Closest sections: “Hart's answer: rules without rules about rules” and “The positivists' ladder”.",
-"related"
-],
-[
-"deep-law-justice",
-"deep-pol-aqwam",
-"Closest sections: “The believer and public reason” and “Liberal, Ottoman, or steward?”.",
-"related"
-],
-[
-"deep-law-liberty",
-"deep-law-austin",
-"Closest sections: “Two lines” and “Who holds the sword”.",
 "related"
 ],
 [
@@ -1715,18 +1289,6 @@ export const SEMANTIC_LINKS = [
 "deep-ldr-hizbullah",
 "deep-arg-lebwar",
 "Closest sections: “The earthquake and the camp at Baalbek, 1978 to 1984” and “The war order, 1982 to 1990”.",
-"related"
-],
-[
-"deep-ldr-hizbullah",
-"deep-essay-arableft",
-"Closest sections: “Syria and the axis, 2011 to 2024” and “Inside the tent and out again, 1964-1980”.",
-"related"
-],
-[
-"deep-ldr-qadhafi",
-"deep-db-secularism",
-"Closest sections: “Ideologue or improviser?” and “Farag Foda, the agronomist who asked about housing”.",
 "related"
 ],
 [
@@ -1772,39 +1334,15 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-lit-iraqwar",
-"deep-hub-exile",
-"Closest sections: “The superman and the censor” and “How exile was made”.",
-"related"
-],
-[
 "deep-lit-munif",
 "deep-essay-exile",
 "Closest sections: “The butchery of the wadi” and “Objections, and the morning after Oslo”.",
 "related"
 ],
 [
-"deep-lit-munif",
-"deep-essay-said",
-"Closest sections: “The cell east of the Mediterranean” and “Displacements are always multiple”.",
-"related"
-],
-[
-"deep-lit-munif",
-"deep-th-saadawi",
-"Closest sections: “The oasis at the beginning” and “Three quarrels”.",
-"related"
-],
-[
 "deep-lit-saudinovel",
 "deep-lit-womenwest",
 "Closest sections: “Girls of Riyadh and its quarrels” and “The quarrel at the threshold”.",
-"related"
-],
-[
-"deep-lit-saudinovel",
-"deep-db-nahdaorigins",
-"Closest sections: “A voice called Hijaz” and “Europe as the only source”.",
 "related"
 ],
 [
@@ -1832,21 +1370,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-logic-bayes",
-"deep-lang-ambiguity",
-"Closest sections: “Whose probability?” and “The edge of the edge”.",
-"related"
-],
-[
 "deep-logic-syllogism",
 "deep-sci-causation",
 "Closest sections: “Where premises come from” and “What the theologian denied”.",
-"related"
-],
-[
-"deep-mind-biases",
-"deep-law-justice",
-"Closest sections: “An old name for the illusion” and “Behind the veil”.",
 "related"
 ],
 [
@@ -1859,12 +1385,6 @@ export const SEMANTIC_LINKS = [
 "deep-mind-moral",
 "deep-mind-biases",
 "Closest sections: “Futility or efficacy?” and “Deference and the trick question”.",
-"related"
-],
-[
-"deep-mind-motivated",
-"deep-law-justice",
-"Closest sections: “The four ways to stop doubting” and “The trouble with history”.",
 "related"
 ],
 [
@@ -1886,18 +1406,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-novel-children",
-"deep-db-nahdaorigins",
-"Closest sections: “The tyrant and the bastard” and “The case against the roots”.",
-"related"
-],
-[
-"deep-novel-frankenstein",
-"deep-th-saadawi",
-"Closest sections: “Shelley in Bataween, Drabble in Cambodia” and “Three quarrels”.",
-"related"
-],
-[
 "deep-novel-memory",
 "deep-arg-haifa",
 "Closest sections: “A memory carried on the body” and “Shame and honour on the road home”.",
@@ -1907,24 +1415,6 @@ export const SEMANTIC_LINKS = [
 "deep-novel-memory",
 "deep-novel-salih",
 "Closest sections: “A memory carried on the body” and “The stranger who said \"we\"”.",
-"related"
-],
-[
-"deep-novel-midaq",
-"deep-db-nahdaorigins",
-"Closest sections: “One translator, two Midaq Alleys” and “Who made the Nahda?”.",
-"related"
-],
-[
-"deep-novel-midaq",
-"deep-arg-haifa",
-"Closest sections: “The Five Towns case: how far can influence be proved?” and “Faris al-Lubda's photograph”.",
-"related"
-],
-[
-"deep-novel-salih",
-"deep-hub-exile",
-"Closest sections: “Hosna bint Mahmoud” and “Many Palestines”.",
 "related"
 ],
 [
@@ -2030,12 +1520,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-pe-money",
-"deep-p135",
-"Closest sections: “Three causes and no fourth” and “The moneylender's ledger”.",
-"related"
-],
-[
 "deep-pe-oil",
 "deep-hub-politics",
 "Closest sections: “October 1973: the weapon and the windfall” and “Six days, and the swing back to the state”.",
@@ -2045,12 +1529,6 @@ export const SEMANTIC_LINKS = [
 "deep-pe-riba",
 "deep-arg-muwafaqat",
 "Closest sections: “How the jurists built the law” and “Was he against the Sufis?”.",
-"related"
-],
-[
-"deep-pe-riba",
-"deep-arg-talim",
-"Closest sections: “Rida's long argument” and “Understanding first: the frame of twenty principles”.",
 "related"
 ],
 [
@@ -2102,12 +1580,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-ph-hegel",
-"deep-th-ashari",
-"Closest sections: “The sun rises in the East” and “Neither He nor other than He”.",
-"related"
-],
-[
 "deep-ph-heidegger",
 "deep-ph-hegel",
 "Closest sections: “Hammers, worlds and no one” and “Hunger and the other self”.",
@@ -2150,21 +1622,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-ph-weber",
-"deep-tr-gender",
-"Closest sections: “Five words for a German argument” and “‘I wanted one thing, and God wanted another’”.",
-"related"
-],
-[
 "deep-pm-derrida",
 "deep-lang-hub",
 "Closest sections: “Tafkīk: the word arrives” and “A gift or a convention?”.",
-"related"
-],
-[
-"deep-pm-elmessiri",
-"deep-lang-farabi",
-"Closest sections: “A new modernity: Islamic humanism and partial secularism” and “Religion after philosophy”.",
 "related"
 ],
 [
@@ -2174,21 +1634,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-pm-postsecular",
-"deep-lang-translation",
-"Closest sections: “Recalcitrant faith” and “The conditions of the translator”.",
-"related"
-],
-[
 "deep-pm-taha",
 "deep-mod-hub",
 "Closest sections: “The politics of disturbance” and “After the centre: critique, postmodernism and the critics of modernity”.",
-"related"
-],
-[
-"deep-pm-taha",
-"deep-arg-talim",
-"Closest sections: “Three kinds of reason” and “Nine pillars: from sincerity to sacrifice”.",
 "related"
 ],
 [
@@ -2204,12 +1652,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-poem-abunuwas",
-"deep-lang-sibawayh",
-"Closest sections: “Mystics, modernists and a liar at Oxford” and “Abolishing the governors: Ibn Mada' of Cordoba”.",
-"related"
-],
-[
 "deep-poem-bullehshah",
 "deep-th-rumi",
 "Closest sections: “Neither Arab nor Lahori” and “Pantheist or theist”.",
@@ -2219,12 +1661,6 @@ export const SEMANTIC_LINKS = [
 "deep-poem-ibnfarid",
 "deep-p9",
 "Closest sections: “Allegory or wine?” and “Objections from the road”.",
-"related"
-],
-[
-"deep-poem-ibnrumi",
-"deep-th-rumi",
-"Closest sections: “Lament or war song?” and “Six books, one ladder”.",
 "related"
 ],
 [
@@ -2246,27 +1682,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-poem-khansa",
-"deep-sa-ghazal",
-"Closest sections: “A mountain with a fire on its head” and “The craft of inventing themes”.",
-"related"
-],
-[
-"deep-poem-maarri",
-"deep-lang-implicature",
-"Closest sections: “No imam but reason” and “Eight degrees, and the condition”.",
-"related"
-],
-[
 "deep-poem-maarri",
 "deep-poem-ibnrumi",
 "Closest sections: “A rhyme that makes the line” and “A Baghdad poet who would not travel”.",
-"related"
-],
-[
-"deep-poem-mutanabbi",
-"deep-sa-ghazal",
-"Closest sections: “A complaint in the basit” and “The craft of inventing themes”.",
 "related"
 ],
 [
@@ -2294,12 +1712,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-poem-shanfara",
-"deep-lang-sibawayh",
-"Closest sections: “Sixty-eight lines in the long metre” and “Straight and crooked: the speaker, the hearer and the sounds”.",
-"related"
-],
-[
 "deep-pol-aqwam",
 "deep-ir-yekkalameh",
 "Closest sections: “Why Europe grew strong” and “A consul in Tiflis and Paris”.",
@@ -2321,12 +1733,6 @@ export const SEMANTIC_LINKS = [
 "deep-pol-despotism",
 "deep-cv-hub",
 "Closest sections: “Fear, and a prince without rules” and “Who should rule?”.",
-"related"
-],
-[
-"deep-pol-prince",
-"deep-arg-fusus",
-"Closest sections: “Did the mirrors anticipate Machiavelli?” and “The Real, the created, and the shield”.",
 "related"
 ],
 [
@@ -2456,24 +1862,6 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-pre-yemen",
-"deep-ir-safavid",
-"Closest sections: “The chief judge” and “Why this creed?”.",
-"related"
-],
-[
-"deep-sa-darashikoh",
-"deep-sa-deoband",
-"Closest sections: “Samugarh: the war of succession” and “The year the scholars lost Delhi”.",
-"related"
-],
-[
-"deep-sa-deoband",
-"deep-sa-sufism",
-"Closest sections: “The sword of the two sanctuaries” and “The sword and the patron”.",
-"related"
-],
-[
 "deep-sa-deoband",
 "deep-th-abdulwahhab",
 "Closest sections: “Hadith, Hanafi law and a disciplined Sufism” and “The removal of doubts”.",
@@ -2483,24 +1871,6 @@ export const SEMANTIC_LINKS = [
 "deep-sa-gandhi",
 "deep-sa-allahabad",
 "Closest sections: “The book written at sea” and “Luther, Rousseau and Renan”.",
-"related"
-],
-[
-"deep-sa-hub-partition",
-"deep-ir-pahlavi",
-"Closest sections: “The violence” and “From dictatorship to arbitrary rule, 1926-1941”.",
-"related"
-],
-[
-"deep-sa-jinnah",
-"deep-ir-pahlavi",
-"Closest sections: “The eleventh of August” and “The Cossack and the chaos, 1921-1925”.",
-"related"
-],
-[
-"deep-sa-kashmir",
-"deep-ir-pahlavi",
-"Closest sections: “The lion and the cage” and “A revolution from above: Amini, Arsanjani and 1963”.",
 "related"
 ],
 [
@@ -2516,39 +1886,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-sa-partitionlit",
-"deep-pm-derrida",
-"Closest sections: “A knotted tongue in Lucknow” and “Tafkīk: the word arrives”.",
-"related"
-],
-[
-"deep-sa-qawwali",
-"deep-p9",
-"Closest sections: “The fair one sleeps: songs of separation” and “Objections from the road”.",
-"related"
-],
-[
-"deep-sa-qawwali",
-"deep-th-suhrawardi",
-"Closest sections: “Trance and its critics” and “Philosopher or mystic?”.",
-"related"
-],
-[
-"deep-sa-sayyidahmad",
-"deep-sa-sufism",
-"Closest sections: “A match and a pile of powder” and “Liberation, ancestry and the politics of origins”.",
-"related"
-],
-[
 "deep-sa-sayyidahmad",
 "deep-th-abdulwahhab",
 "Closest sections: “A match and a pile of powder” and “Heirs and accusers”.",
-"related"
-],
-[
-"deep-sa-sufism",
-"deep-sa-allahabad",
-"Closest sections: “Liberation, ancestry and the politics of origins” and “\"I lead no party; I follow no leader\"”.",
 "related"
 ],
 [
@@ -2558,27 +1898,9 @@ export const SEMANTIC_LINKS = [
 "related"
 ],
 [
-"deep-sa-thirdway",
-"deep-ir-pahlavi",
-"Closest sections: “Ninety-five million” and “The Cossack and the chaos, 1921-1925”.",
-"related"
-],
-[
 "deep-sci-causal",
 "deep-mind-biases",
 "Closest sections: “Six ways a correlation can mislead” and “The rationality wars”.",
-"related"
-],
-[
-"deep-sci-history",
-"deep-lang-script",
-"Closest sections: “Four words for evidence” and “The book between two boards”.",
-"related"
-],
-[
-"deep-sci-history",
-"deep-db-arabjews",
-"Closest sections: “Seven roads to a false report” and “Pushed, pulled, or both”.",
 "related"
 ],
 [
@@ -2589,20 +1911,8 @@ export const SEMANTIC_LINKS = [
 ],
 [
 "deep-sci-isnad",
-"deep-th-razi",
-"Closest sections: “The text on trial” and “Words that never give certainty”.",
-"related"
-],
-[
-"deep-sci-isnad",
 "deep-th-tabari",
 "Closest sections: “Did the chains grow backwards?” and “The charge of Shi'ism”.",
-"related"
-],
-[
-"deep-sci-paradigms",
-"deep-ph-heidegger",
-"Closest sections: “Measuring what cannot be measured” and “The rector's shadow”.",
 "related"
 ],
 [
@@ -2681,12 +1991,6 @@ export const SEMANTIC_LINKS = [
 "deep-th-mmtaha",
 "deep-arg-talim",
 "Closest sections: “Two messages and their critics” and “Understanding first: the frame of twenty principles”.",
-"related"
-],
-[
-"deep-th-nasr",
-"deep-ph-hanafi",
-"Closest sections: “Is Traditionalism traditional?” and “A secular religion?”.",
 "related"
 ],
 [
@@ -2771,18 +2075,6 @@ export const SEMANTIC_LINKS = [
 "deep-wt-averroism",
 "deep-th-jabiri",
 "Closest sections: “Who owns Ibn Rushd now” and “The Averroist West”.",
-"related"
-],
-[
-"deep-wt-biruni",
-"deep-lang-izutsu",
-"Closest sections: “Water in a golden vessel” and “The circle and its critics”.",
-"related"
-],
-[
-"deep-wt-biruni",
-"deep-sci-isnad",
-"Closest sections: “The learned and the crowd” and “What a report is, and when it is certain”.",
 "related"
 ]
 ];
