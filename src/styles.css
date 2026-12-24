@@ -1761,3 +1761,33 @@ body.reading-mode { overflow-x: hidden; }
 .net-near h3 { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: .9rem 0 .2rem; }
 .net-near button { display: flex; align-items: center; gap: .55rem; width: 100%; text-align: left; padding: .55rem .1rem; background: none; border: none; border-top: 1px solid var(--border); border-radius: 0; color: inherit; box-shadow: none; }
 .net-near span { flex: 1; } .net-near small { color: var(--muted); font-size: .72rem; }
+
+/* The whole network, drawn like the field maps */
+.net-stage-wrap.rg { height: auto; flex: 1; border-radius: 22px; border: 1px solid var(--paper-edge); box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 40px -18px color-mix(in srgb, var(--track) 35%, transparent); }
+.nw-edge { stroke-width: 1.5; opacity: .55; }
+.nw-edge.path { stroke: color-mix(in srgb, var(--track) 55%, transparent); }
+.nw-edge.rel { stroke-dasharray: 5 6; }
+.nw-edge.found { stroke-dasharray: 1 6; stroke-width: 2; }
+.nw-edge.cross { opacity: .22; }
+.nw-edge.walked { stroke: var(--track); opacity: .9; }
+.nw-edge.on { opacity: 1; }
+.rg-node.nw-mini { scale: var(--inv); gap: .25rem; }
+.rg-node.nw-mini:hover { scale: calc(var(--inv) * 1.15); }
+.nw-dot { display: block; width: 7px; height: 7px; border-radius: 50%; background: var(--paper); border: 1.8px solid var(--track); box-shadow: 0 0 0 1.5px var(--paper); }
+.rg-node.read .nw-dot { background: var(--track); }
+.rg-node.next .nw-dot { animation: rg-pulse 2.6s ease-in-out infinite; }
+.nw-mini .rg-orb { width: 34px; height: 34px; }
+.nw-mini .rg-orb-core { width: 25px; height: 25px; box-shadow: 0 6px 14px -6px color-mix(in srgb, var(--track) 65%, transparent); }
+.nw-mini .rg-orb-core svg { width: 12px; height: 12px; }
+.nw-mini .rg-orb-track, .nw-mini .rg-orb-fill { stroke-width: 8; }
+.nw-field { font-family: var(--font-ui, inherit); font-weight: 800; font-size: .66rem; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--track) 75%, var(--ink)); }
+.rg-node.overview .rg-kicker { margin-bottom: .15rem; }
+.rg-node.nw-mini { animation: nw-in .5s ease both; animation-delay: var(--d, 0ms); }
+@keyframes nw-in { from { opacity: 0; } to { opacity: 1; } }
+.rg-node.overview .nw-field .rg-text { font-size: inherit; font-weight: inherit; letter-spacing: inherit; }
+.nw-field { text-shadow: 0 0 4px var(--paper), 0 0 2px var(--paper), 0 0 1px var(--paper); }
+.rg-node.nw-mini.overview { z-index: 4; }
+.nw-field { padding: .15rem .5rem; border-radius: 99px; background: color-mix(in srgb, var(--paper) 88%, transparent); border: 1px solid color-mix(in srgb, var(--track) 30%, transparent); backdrop-filter: blur(2px); }
+.net-stage-wrap.rg::after { box-shadow: inset 0 0 28px 2px color-mix(in srgb, var(--paper) 80%, transparent); }
+.nw-field { white-space: normal; max-width: 7.2em; font-size: .56rem; line-height: 1.12; padding: .14rem .4rem; border-radius: 8px; letter-spacing: .05em; }
+.net-key { top: .5rem; bottom: auto; left: .5rem; right: .5rem; flex-direction: row; flex-wrap: wrap; gap: .3rem; }

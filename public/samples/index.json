@@ -1,6 +1,6 @@
 {
-  "version": 430,
-  "notes": "Network made readable",
+  "version": 431,
+  "notes": "Whole network drawn like the field maps",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",

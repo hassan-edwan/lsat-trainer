@@ -2,14 +2,14 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { Check, Compass, Minus, Plus, Maximize2 } from 'lucide-react';
 import { LEVELS } from '../data/deepMap.js';
 
-const KIND = { 1: 'overview', 2: 'theme', 3: 'thinker', 4: 'argument' };
+export const KIND = { 1: 'overview', 2: 'theme', 3: 'thinker', 4: 'argument' };
 // Arc length each kind of node needs on its ring, so neighbours never touch.
 const SPACE = { 2: 210, 3: 165, 4: 210 };
 const RING_GAP = 150;
 const RING_NAME = { 2: LEVELS[2], 3: 'Thinkers & countries', 4: 'Works & arguments' };
 const TAU = Math.PI * 2;
 
-const initials = (label = '') => {
+export const initials = (label = '') => {
   const words = label.replace(/^(al-|the |ibn )/i, '').split(/[\s-]+/).filter((w) => /^[A-Za-z]/.test(w));
   return (words.length > 1 ? words[0][0] + words[words.length - 1][0] : (words[0] || '?').slice(0, 2)).toUpperCase();
 };
@@ -178,7 +178,7 @@ export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2
   };
 }
 
-function ProgressOrb({ value }) {
+export function ProgressOrb({ value }) {
   const r = 52, c = TAU * r;
   return (
     <span className="rg-orb">
