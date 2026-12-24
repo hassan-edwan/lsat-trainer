@@ -449,6 +449,8 @@ export const NODES = {
   'deep-cls-checks': ['theory', 2, 'Checks on power'],
   'deep-cls-ricardo': ['theory', 2, 'Classical political economy'],
   'deep-cls-justwar': ['theory', 2, 'Just war and conquest'],
+  'deep-cls-burkepaine': ['theory', 2, 'Burke and Paine'],
+  'deep-cls-statecraft': ['theory', 2, 'Ancient statecraft'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1404,4 +1406,14 @@ export const LINKS = [
   ['deep-thy-exception', 'deep-cls-checks', 'Checks on power: Montesquieu, the Federalist and Tocqueville.'],
   ['deep-cls-ricardo', 'deep-thy-polanyi', 'Smith and Polanyi: the market and its place in society.'],
   ['deep-cls-property', 'deep-thy-commons', 'The commons: Hardin, Ostrom and shared water.'],
+  ['deep-cls-burkepaine', 'deep-rev-theory', 'That reading sets out why revolutions happen and why some end in new tyranny; Burke\'s prediction of the popular general is one of the oldest answers to the second question.', 'related'],
+  ['deep-cls-burkepaine', 'deep-law-nature', 'Paine\'s natural rights and Burke\'s rights held by convention and prescription restate the quarrel between natural law and law made by human practice.', 'related'],
+  ['deep-cls-burkepaine', 'deep-essay-reform', 'Muhammad Abduh\'s gradual reform, which Eter contrasts with al-Afghani\'s revolutionary ideas, is the subject of that reading.', 'related'],
+  ['deep-cls-burkepaine', 'deep-cls-checks', 'Burke\'s defence of a mixed constitution of king, lords and commons belongs to the tradition of checks and balances that reading follows.', 'related'],
+  ['deep-cls-burkepaine', 'deep-arg-tabai', 'al-Kawakibi\'s treatise on despotism, quoted here for its warning that an unready nation exchanges one tyranny for another, is read in full there.', 'related'],
+  ['deep-cls-statecraft', 'deep-cv-china', 'the Hundred Schools and Han Fei\'s Legalism, the philosophical background to Sang Hongyang\'s defence of the monopolies', 'related'],
+  ['deep-cls-statecraft', 'deep-cv-india', 'classical India\'s schools of thought, where the Arthashastra\'s place among the sciences of reasoning is set out', 'related'],
+  ['deep-cls-statecraft', 'deep-pe-khaldun', 'Ibn Khaldun\'s economics of labour, cities and markets, of which his theory of the dynasty as the greatest market is one part', 'related'],
+  ['deep-cls-statecraft', 'deep-cls-machiavelli', 'The Prince, with which Weber and later scholars compared the Arthashastra', 'related'],
+  ['deep-cls-statecraft', 'deep-arg-asabiyya', 'Ibn Khaldun\'s group feeling, whose fading drives the tax cycle described here', 'related'],
 ];
