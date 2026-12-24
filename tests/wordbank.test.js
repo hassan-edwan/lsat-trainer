@@ -1,8 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { normArabic, collectWords, groupByRoot, matches, schedule, reviewQueue, stage } from '../src/lib/wordbank.js';
-import { DEBATES } from '../src/data/debates.js';
-import { NODES } from '../src/data/deepMap.js';
 
 const r = (id, text) => ({ id, passage: { title: id, text } });
 const W = (rows) => `Intro.\n\n:::words ar\n${rows.join('\n')}\n:::\n\nEnd.`;
@@ -44,11 +42,3 @@ test('reviewQueue puts due cards first and limits new ones', () => {
   assert.deepEqual(q.queue.map((e) => e.key), ['x', 'z']);
 });
 
-test('every debate has sides and names only readings on the map', () => {
-  const ids = new Set();
-  for (const d of DEBATES) {
-    assert.ok(!ids.has(d.id), d.id); ids.add(d.id);
-    assert.ok(d.sides.length >= 2, d.id);
-    for (const x of d.readings) assert.ok(NODES[x], `${d.id}: ${x} is not on the map`);
-  }
-});

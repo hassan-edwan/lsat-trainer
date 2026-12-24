@@ -11,7 +11,6 @@ import { X, Flame, BookOpen, Clock, ChevronRight, Sparkles, Lightbulb, Landmark,
 
 const FIELD_ICON = { arabideas: Lightbulb, states: Landmark, debates: MessagesSquare, palestine: Sprout, tradition: BookMarked, modern: Compass, colonial: Globe, southasia: Mountain, iran: Flower2, law: Scale, lang: Languages, reason: Brain, civs: Amphora, poetry: Feather };
 import { ReaderBar, SectionPill, TypeSheet, ContentsSheet, Ring as BigRing, useTypePrefs, useReadingClock, useReaderScroll, readingPositions, savePosition, readingTime, readingStreak, dayKey } from '../components/DeepReaderKit.jsx';
-import { debatesFor } from './Debates.jsx';
 import { parseDeepText } from '../lib/deepText.js';
 import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';
 
@@ -175,7 +174,6 @@ function MapPage({ all, map, byId, read, setRead }) {
       )}
 
       <nav className="dx-tools" aria-label="More ways in">
-        <a href="#/debates">Debates <ChevronRight size={16} /></a>
         <a href="#/words">Word bank <ChevronRight size={16} /></a>
       </nav>
 
@@ -474,12 +472,6 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
         <button className="ghost small rd-mark" onClick={() => setRead(d.id, !isRead)}>{isRead ? 'Mark as unread' : 'Mark as read'}</button>
       </section>
 
-      {debatesFor(d.id).length > 0 && (
-        <section className="deep-debates">
-          <h2>Part of these debates</h2>
-          <ul>{debatesFor(d.id).map((x) => <li key={x.id}><a href={`#/debates#debate-${x.id}`} onClick={(e) => { e.preventDefault(); window.location.hash = '/debates'; setTimeout(() => document.getElementById(`debate-${x.id}`)?.scrollIntoView({ block: 'start' }), 80); }}>{x.question}</a></li>)}</ul>
-        </section>
-      )}
       <Links title="Where this leads" items={outs} byId={byId} map={map} read={read} dir="out" />
       <Links title="Builds on" items={ins} byId={byId} map={map} read={read} dir="in" />
       <Links title="Related readings" items={map.related?.get(d.id) || []} byId={byId} map={map} read={read} dir="rel" />

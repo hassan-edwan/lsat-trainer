@@ -8,7 +8,6 @@ import DrillBuilder from './pages/DrillBuilder.jsx';
 import Reading from './pages/Reading.jsx';
 import Deep from './pages/Deep.jsx';
 import Words from './pages/Words.jsx';
-import Debates from './pages/Debates.jsx';
 import Journal from './pages/Journal.jsx';
 import Stats from './pages/Stats.jsx';
 import Settings from './pages/Settings.jsx';
@@ -47,7 +46,6 @@ function Shell() {
   else if (section === 'reading') page = <Reading />;
   else if (section === 'deep') page = <Deep id={id} />;
   else if (section === 'words') page = <Words />;
-  else if (section === 'debates') page = <Debates />;
   else if (section === 'diagnostic') page = <Diagnostic />;
   else if (section === 'stamina') page = <Stamina />;
   else if (section === 'journal') page = <Journal />;
