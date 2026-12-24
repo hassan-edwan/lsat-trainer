@@ -12,6 +12,8 @@ const LINKS = [...HAND_LINKS, ...SEMANTIC_LINKS];
 const FOUND = new Set(SEMANTIC_LINKS.map(([a, b]) => `${a}|${b}`));
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
 const short = (t = '') => t.split(/:\s/)[0];
+const FIELD_SHORT = { 'Poetry and literature in Arabic': 'Arabic literature', 'Knowledge, science and reasoning': 'Knowledge & reasoning', "Modern Muslim thought and Europe's philosophers": 'Modern Muslim thought', 'Other civilisations on their own terms': 'Other civilisations', 'Colonialism and its critics': 'Colonialism' };
+const fieldName = (t = '') => FIELD_SHORT[short(t)] || short(t);
 // a fixed jitter per reading, so the map comes out the same every time
 const jit = (id, k) => { let h = 2166136261 ^ k; for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return ((h >>> 0) / 4294967296 - 0.5) * 50; };
 
@@ -90,12 +92,21 @@ export default function Network() {
     return s;
   }, [sel, L, kinds]);
   const select = (id) => { setSel(id); setFinding(false); if (id) pz.focusOn(L.pos.get(id)); };
+  const pickField = (f) => {
+    setField(f); setSel(null);
+    if (!f) { pz.fit(true); return; }
+    const ns = L.nodes.filter((n) => n.f === f);
+    const x0 = Math.min(...ns.map((n) => n.x)) - 40, x1 = Math.max(...ns.map((n) => n.x)) + 40;
+    const y0 = Math.min(...ns.map((n) => n.y)) - 50, y1 = Math.max(...ns.map((n) => n.y)) + 50;
+    pz.fitBox({ x: x0, y: y0, w: x1 - x0, h: y1 - y0 });
+  };
   const pickRef = useRef(null);
   pickRef.current = (id) => { if (!pz.dragged()) select(id === sel ? null : id); };
   const onPick = useCallback((id) => pickRef.current(id), []);
 
   const hits = q.trim().length > 1 ? map.ids.filter((id) => `${label(id)} ${byId.get(id)?.passage.title}`.toLowerCase().includes(q.trim().toLowerCase())).slice(0, 8) : [];
-  const zoomed = pz.t.k > 0.9;
+  // zoom, rounded so the drawing only redraws when the scale really changes (never while panning)
+  const k = Math.round(pz.t.k * 20) / 20;
   const s = sel && byId.get(sel);
   const st = sel && map.tracks.find((t) => t.id === map.trackOf(sel));
 
@@ -114,15 +125,15 @@ export default function Network() {
       )}
       <div className="net-fields">
         {map.tracks.map((t) => (
-          <button key={t.id} className={`net-chip ${field === t.id ? 'on' : ''}`} style={{ '--c': t.color }} onClick={() => { setField(field === t.id ? null : t.id); setSel(null); }}>
-            <i />{short(t.title)}
+          <button key={t.id} className={`net-chip ${field === t.id ? 'on' : ''}`} style={{ '--c': t.color }} onClick={() => pickField(field === t.id ? null : t.id)}>
+            <i />{fieldName(t.title)}
           </button>
         ))}
       </div>
 
       <div className="net-stage-wrap" ref={pz.ref} {...pz.handlers}>
         <div className={`rg-stage ${pz.glide ? 'glide' : ''}`} style={{ transform: `translate(${pz.t.x}px, ${pz.t.y}px) scale(${pz.t.k})` }}>
-          <Canvas L={L} color={color} read={read} sel={sel} near={near} field={field} kinds={kinds} zoomed={zoomed} label={label} titles={map.tracks} onPick={onPick} />
+          <Canvas L={L} color={color} read={read} sel={sel} near={near} field={field} kinds={kinds} k={k} label={label} titles={map.tracks} onPick={onPick} />
         </div>
         <div className="rg-controls">
           <button onClick={pz.zoomIn} aria-label="Zoom in"><Plus size={16} /></button>
@@ -160,10 +171,42 @@ export default function Network() {
   );
 }
 
-/** The drawing itself; memoised so panning doesn't redraw a thousand paths. */
-const Canvas = memo(function Canvas({ L, color, read, sel, near, field, kinds, zoomed, label, titles, onPick }) {
+/** The drawing itself; memoised so panning doesn't redraw a thousand paths. Text and dots keep the same size on
+ * screen at every zoom; names are placed by priority and skipped where they would overlap, so more appear as you zoom in. */
+const Canvas = memo(function Canvas({ L, color, read, sel, near, field, kinds, k, label, titles, onPick }) {
   const { box, nodes, links, pos, centres } = L;
+  const z = Math.max(k, 0.05);
   const lit = (id) => (sel ? id === sel || near?.has(id) : field ? pos.get(id).f === field : true);
+  const rad = (n) => Math.max(n.r, (n.lv === 1 ? 7 : 3.5) / z);
+  const fs = 12.5 / z, ffs = 11.5 / z;
+
+  const shown = useMemo(() => {
+    const boxes = [];
+    const fits = (x, y, w, h) => {
+      for (const b of boxes) if (x < b.x + b.w && x + w > b.x && y < b.y + b.h && y + h > b.y) return false;
+      boxes.push({ x, y, w, h });
+      return true;
+    };
+    const fieldLabels = [];
+    if (!sel) for (const t of titles) {
+      const c = centres[t.id]; if (!c) continue;
+      const text = fieldName(t.title), w = text.length * ffs * 0.72;
+      if ((!field || field === t.id) && fits(c.x - w / 2, c.y - ffs, w, ffs * 1.4)) fieldLabels.push({ id: t.id, text, x: Math.max(box.x + w / 2 + 10, Math.min(box.x + box.w - w / 2 - 10, c.x)), y: c.y });
+    }
+    for (const n of nodes) if (n.lv === 1) boxes.push({ x: n.x - rad(n), y: n.y - rad(n), w: rad(n) * 2, h: rad(n) * 2 });
+    const rank = (n) => (n.id === sel ? 0 : near?.has(n.id) ? 1 : n.lv === 1 ? 2 : field && n.f === field ? 3 : 4);
+    const order = nodes.filter((n) => lit(n.id)).sort((a, b) => rank(a) - rank(b) || b.r - a.r);
+    const out = new Set();
+    for (const n of order) {
+      const text = label(n.id) || '';
+      const big = n.lv === 1 || n.id === sel;
+      const f = big ? fs * 1.15 : fs, w = text.length * f * 0.56;
+      if (!sel && !field && z < 0.45) continue; // whole view: field names only
+      if (fits(n.x - w / 2, n.y + rad(n) + f * 0.15, w, f * 1.1) || n.id === sel) out.add(n.id);
+    }
+    return { nodes: out, fieldLabels };
+  }, [nodes, titles, centres, sel, near, field, z, label]); // eslint-disable-line react-hooks/exhaustive-deps
+
   return (
     <svg className="net-svg" style={{ left: box.x, top: box.y, width: box.w, height: box.h }} viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`}>
       <g>
@@ -172,25 +215,33 @@ const Canvas = memo(function Canvas({ L, color, read, sel, near, field, kinds, z
           const a = pos.get(l.a), b = pos.get(l.b);
           const on = sel ? l.a === sel || l.b === sel : field ? a.f === field && b.f === field : false;
           const dim = (sel || field) && !on;
-          const c = a.f === b.f ? color[a.f] : '#8b8fa3';
-          return <line key={`${l.a}|${l.b}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y} className={`net-edge ${l.kind} ${on ? 'on' : ''} ${dim ? 'dim' : ''}`} stroke={c} />;
+          const cross = a.f !== b.f;
+          const c = cross ? '#8b8fa3' : color[a.f];
+          return <line key={`${l.a}|${l.b}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y} vectorEffect="non-scaling-stroke"
+            className={`net-edge ${l.kind} ${cross ? 'cross' : ''} ${on ? 'on' : ''} ${dim ? 'dim' : ''}`} stroke={c} />;
         })}
       </g>
-      {!sel && titles.map((t) => centres[t.id] && (
-        <text key={t.id} x={centres[t.id].x} y={centres[t.id].y} className={`net-field-label ${field && field !== t.id ? 'dim' : ''}`} fill={t.color} textAnchor="middle">{t.title.split(/:\s/)[0]}</text>
-      ))}
       {nodes.map((n) => {
         const on = lit(n.id);
+        const r = rad(n);
         return (
           <g key={n.id} className={`net-node ${on ? '' : 'dim'} ${n.id === sel ? 'sel' : ''}`} transform={`translate(${n.x},${n.y})`} onClick={() => onPick(n.id)}>
-            <circle r={n.r + 10} className="net-hit" />
-            <circle r={n.r} fill={read.has(n.id) ? color[n.f] : 'var(--surface)'} stroke={color[n.f]} strokeWidth={n.lv === 1 ? 4 : 2.2} />
-            {(n.lv === 1 || (sel && on) || (zoomed && on) || (field && on && n.r > 7)) && (
-              <text y={n.r + 13} textAnchor="middle" className={`net-label ${n.lv === 1 ? 'hub' : ''}`}>{label(n.id)}</text>
-            )}
+            <circle r={r + 12 / z} className="net-hit" />
+            <circle r={r} fill={read.has(n.id) ? color[n.f] : 'var(--surface)'} stroke={color[n.f]} strokeWidth={n.lv === 1 ? 3 : 1.8} vectorEffect="non-scaling-stroke" />
           </g>
         );
       })}
+      {nodes.filter((n) => shown.nodes.has(n.id)).map((n) => {
+        const big = n.lv === 1 || n.id === sel;
+        const f = big ? fs * 1.15 : fs;
+        return (
+          <text key={n.id} x={n.x} y={n.y + rad(n) + f} textAnchor="middle" className={`net-label ${big ? 'hub' : ''}`}
+            style={{ fontSize: f, strokeWidth: 4 / z }}>{label(n.id)}</text>
+        );
+      })}
+      {shown.fieldLabels.map((t) => (
+        <text key={t.id} x={t.x} y={t.y} className="net-field-label" fill={color[t.id]} textAnchor="middle" style={{ fontSize: ffs, strokeWidth: 5 / z }}>{t.text}</text>
+      ))}
     </svg>
   );
 });

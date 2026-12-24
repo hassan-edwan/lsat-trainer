@@ -162,8 +162,16 @@ export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2
     onPointerUp: (e) => { pointers.current.delete(e.pointerId); last.current = null; },
     onPointerCancel: (e) => { pointers.current.delete(e.pointerId); last.current = null; },
   };
+  // Zoom to show a region of the stage, e.g. one field of the whole network.
+  const fitBox = useCallback((b, pad = 0.88) => {
+    if (!ref.current) return;
+    const { width, height } = size();
+    const k = Math.max(minK, Math.min(maxK, Math.min(width / b.w, height / b.h) * pad));
+    setGlide(true);
+    setT({ k, x: width / 2 - (b.x + b.w / 2) * k, y: height / 2 - (b.y + b.h / 2) * k });
+  }, [minK, maxK]);
   return {
-    ref, t, glide, fit, focusOn, handlers,
+    ref, t, glide, fit, fitBox, focusOn, handlers,
     dragged: () => moved.current > 6,
     zoomIn: () => { setGlide(true); zoomAt(1.3, ...mid()); },
     zoomOut: () => { setGlide(true); zoomAt(1 / 1.3, ...mid()); },
