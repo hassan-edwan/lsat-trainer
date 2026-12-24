@@ -3,7 +3,7 @@
 This folder lets Claude Code on your own computer rewrite deep readings in the approved voice, paid from your
 own API credit, alongside the cloud session.
 
-**Who does what.** The cloud session does the Arab readings and the overview and theme readings (batches b-00 to
+**Who does what.** The cloud session took over every batch on 24 December 2026, so `done.txt` lists them all and `kit.py next` prints ALL DONE. Nothing is left for this kit to run.
 b-52). This kit does only the individual thinker and work readings (batches b-53 to b-83 in `batches.txt`, 122
 readings). Finished batches are listed in `done.txt`, so either side can see what is done.
 
