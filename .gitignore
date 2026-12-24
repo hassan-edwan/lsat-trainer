@@ -11,3 +11,4 @@ private/
 data/*
 !data/README.md
 progress-summary.json
+voice-kit/work/

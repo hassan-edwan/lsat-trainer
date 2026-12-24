@@ -1,0 +1,15 @@
+# Approved target voice (the reader called it "Terrifique")
+
+Opening:
+Near the end of the Zhuangzi there is a chapter about fish. A stickleback stranded in a dried cart-rut begs for a pint of water and is promised a whole river later. A young nobleman fishes for a year at Kuei-chi with fifty oxen on his hook before he lands anything. A fisherman nets a white tortoise that had appeared to a prince in a dream. In the chapter's last lines the fish turn into an argument, which Herbert Giles translated in 1889: "The raison d'être of a fish-trap is the fish. ..."
+
+Zhuangzi, whose name belongs both to the book and to the thinker it is credited to, was joking partly at his own expense. He had just said that words can be thrown away once they have done their work, but he said it in words, and he ended by wishing for someone to talk to. The joke hides a question about language that is still argued over. If meaning comes first, words are only a way of catching it, and a mind that has the catch can let them go. If language comes first, the words a person grows up with shape what that person can see and think. The second view is linked to the American linguists Edward Sapir and Benjamin Lee Whorf, and it reaches well beyond philosophy, into translation and into the question of whether a language could be built to keep certain thoughts from being thought.
+
+A section opening:
+Al-Jahiz admired eloquence more than almost anyone in Arabic letters, yet he held that the ideas in a poem were common property. He made the point with a story from a mosque on a Friday. The scholar Abu 'Amr al-Shaybani, a man who wrote down verses from the mouths of the people he sat with, liked a couplet comparing death with the humiliation of asking so much that he sent for ink and paper to copy it. Al-Jahiz thought the couplet worthless, and he explained why: [Arabic and translation unchanged]
+
+A body paragraph:
+People who half-remember a Chinese story about fish and words are often thinking of a different passage, now the most quoted page of the book. In chapter 17 Zhuangzi is walking on the bridge over the Hao River with his friend Huizi, a logician whose paradoxes Victor Mair has compared to Zeno's. Zhuangzi says, "The minnows are darting about free and easy! This is how fish are happy." Huizi objects: "You are not a fish." Zhuangzi turns the question round, and asks how Huizi, who is not Zhuangzi, can know what Zhuangzi knows. Huizi presses on with perfect logic, and the exchange stops being about fish at all.
+
+Ending:
+Much of this is still unsettled. Wang Bi's claim that forms come before names implies that thought can exist before language, while Sapir held that the impression is an illusion. The laboratory evidence for Whorf's weaker claims is real, but researchers still disagree over whether it shows different worlds or only different habits. Al-Niffari leaves open whether the mystic's silence ends speech or becomes one more veil. Zhuangzi's own question has no agreed answer either, since it can be read as a request for conversation or as a joke about the impossibility of one.
