@@ -144,6 +144,22 @@ function Entry({ e, lang, st, bare, n }) {
         <>
           <div className="wb-gloss">{n.gloss}{n.form && <span className="muted"> · {n.form}</span>}</div>
           {n.note && <div className="ar-word-meaning"><WithArabic text={n.note} /></div>}
+          {n.family?.length > 0 && (
+            <div className="wb-family">
+              <div className="wb-label">Related words</div>
+              <ul>
+                {n.family.map((f, i) => (
+                  <li key={i}>
+                    <span className="wb-fam-ar" lang={lang} dir={dirOf(lang)}>{f.w}</span>{' '}
+                    {f.tr && <span className="ar-word-tr">{f.tr}</span>}
+                    <div className="wb-fam-text"><WithArabic text={f.text} /></div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {n.history && <p className="wb-history"><span className="wb-label">History</span> <WithArabic text={n.history} /></p>}
+          {n.source && <div className="small-text muted">Source: {n.source}</div>}
           {e.senses.filter((s) => s.note).map((s, i) => (
             <div key={i} className="ar-word-note"><span className="wb-label">In the readings</span> <WithArabic text={s.note} /></div>
           ))}
