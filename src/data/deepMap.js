@@ -528,6 +528,7 @@ export const NODES = {
   'deep-art-hub': ['arts', 1, 'Art, building and music'],
   'deep-qh-hub': ['scripture', 1, 'How Islamic knowledge works'],
   'deep-now-hub': ['now', 1, 'The power you live inside'],
+  'deep-th-adwan': ['palestine', 3, 'Kamal Adwan'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1902,4 +1903,13 @@ export const LINKS = [
   ['deep-now-hub', 'deep-now-youth', 'the overview introduces the graduate job guarantee, waithood and the generational reading of 2011', 'related'],
   ['deep-now-hub', 'deep-arg-rentier', 'the rentier state theory behind the overview\'s question of states and their bargains', 'related'],
   ['deep-now-hub', 'deep-pe-kafala', 'the Gulf sponsorship system that the overview\'s comparison of labour migration points to', 'related'],
+  ['deep-essay-plo', 'deep-th-adwan', 'Kamal Adwan, a Fatah founder and its information chief: the founding ideas in his own words, through Azem\'s biography.'],
+  ['deep-th-adwan', 'deep-ldr-arafat', 'Arafat, Adwan\'s fellow founder, who led Fatah and the PLO through the debates described here', 'related'],
+  ['deep-th-adwan', 'deep-essay-1967', 'The June defeat that turned Fatah\'s founding doctrine into the PLO\'s', 'related'],
+  ['deep-th-adwan', 'deep-lib-unity', 'Unity and fragmentation in liberation movements, the problem behind Fatah\'s unity congresses and the fronts\' quarrels', 'related'],
+  ['deep-th-adwan', 'deep-essay-brotherhood', 'The Muslim Brotherhood, the party in whose Gaza milieu several of Fatah\'s founders began', 'related'],
+  ['deep-th-adwan', 'deep-essay-kanafani', 'Kanafani, the PFLP writer killed in Beirut in 1972, whom the sources place in the same series of killings', 'related'],
+  ['deep-country-egypt', 'deep-pe-infitah', 'Sadat\'s opening and the bread riots of 1977, set here beside Aulas\'s balance sheet of the infitah.', 'related'],
+  ['deep-country-iraq', 'deep-emp-sanctionpower', 'The Iraq sanctions of 1990 to 2003 as the template for the financial sanctions that followed.', 'related'],
+  ['deep-qh-sira', 'deep-qh-compile', 'The Ṣanʿāʾ palimpsest and the Qur\'an\'s written history, the other physical evidence the sīra debate leans on', 'related'],
 ];
