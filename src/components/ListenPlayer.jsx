@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { Play, Pause, SkipBack, SkipForward, X, LocateFixed, Download, Loader2 } from 'lucide-react';
 import { buildSegments } from '../lib/speech.js';
-import { Narrator, VOICES, RATES, modelMB } from '../lib/narrator.js';
+import { Narrator, VOICES, RATES, modelMB, engineInfo } from '../lib/narrator.js';
 
 /**
  * The read-aloud player docked at the bottom of a deep reading. It reads headings and paragraphs in a natural
@@ -128,6 +128,12 @@ export default function ListenPlayer({ blocks, title, heads, bodyRef, coverRef, 
                 : s.status === 'loading' ? 'Loading the voice…'
                 : s.status === 'done' ? 'Finished. Press play to hear it again.'
                 : 'This device makes the voice a little slower than it speaks, so there may be short pauses.'}
+            </p>
+          )}
+          {engineInfo && (
+            <p className="ls-small ls-diag">
+              {engineInfo.device === 'webgpu' ? 'Running on the graphics chip' : `Running on the processor, ${engineInfo.threads > 1 ? `${engineInfo.threads} cores` : 'one core'}`}
+              {s.rtf ? ` · makes speech at ${s.rtf.toFixed(1)}× speaking speed` : ''}
             </p>
           )}
         </>

@@ -169,7 +169,7 @@ async function nabraGenerate(text, voice, wasmPaths, prefer) {
 self.onmessage = ({ data }) => {
   if (data.type === 'load') {
     loadNabra(data.wasmPaths, data.prefer).then(
-      () => self.postMessage({ type: 'ready', device: picked.device, dtype: picked.dtype }),
+      () => self.postMessage({ type: 'ready', device: picked.device, dtype: picked.dtype, threads: picked.device === 'webgpu' ? 0 : (ort.env.wasm.numThreads || 1), isolated: !!self.crossOriginIsolated }),
       (e) => self.postMessage({ type: 'error', message: String(e?.message || e) }),
     );
   } else if (data.type === 'gen') {

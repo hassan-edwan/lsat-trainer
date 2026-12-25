@@ -120,6 +120,8 @@ if (CRASHED) { try { localStorage.setItem('tts-device', 'cpu'); localStorage.rem
 const PREFER = (() => { try { return localStorage.getItem('tts-device') || 'auto'; } catch { return 'auto'; } })();
 export const hasWebGPU = () => typeof navigator !== 'undefined' && !!navigator.gpu && PREFER !== 'cpu';
 let onGPU = false;
+/** What the voice runs on, for the player to show: {device, threads, isolated}. */
+export let engineInfo = null;
 export const POOL_SIZE = (() => {
   try { const v = +localStorage.getItem('tts-workers'); if (v >= 1 && v <= 4) return v; } catch { /* none */ }
   // A phone holds one copy of the model: two can run it out of memory.
@@ -136,7 +138,7 @@ function spawn() {
       if (data.type === 'audio') resolve(data); else reject(new Error(data.message));
       return;
     }
-    if (data.type === 'ready') { slot.ready = true; if (pool.indexOf(slot) === 0) onGPU = data.device === 'webgpu'; }
+    if (data.type === 'ready') { slot.ready = true; if (pool.indexOf(slot) === 0) { onGPU = data.device === 'webgpu'; engineInfo = { device: data.device, threads: data.threads, isolated: data.isolated }; } }
     if (data.type === 'error' && !slot.ready && pool.indexOf(slot) > 0) { slot.dead = true; return; } // an extra worker that failed: carry on with one
     if (pool.indexOf(slot) === 0) for (const fn of listeners) fn(data);
   };
