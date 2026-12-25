@@ -35,9 +35,10 @@ test('buildSegments: one sentence per segment, Arabic script as its own segment,
     [1, 0, 'en', 'head', 'A heading.'],
     [2, 0, 'ar', 'clause+', 'قفا نبك، من ذكرى'],
     [2, 0, 'en', 'para', 'Stop, let us weep'],
-    [4, 0, 'en', 'clause', 'He wrote'],
+    [4, 0, 'en', 'breath', 'He wrote'],
     [4, 0, 'ar', 'clause+', 'الحرب كانت حتمية'],
-    [4, 0, 'en', 'sentence', '(this reading\'s translation: "the war was inevitable").'],
+    [4, 0, 'en', 'semi', 'this reading\'s translation:'],
+    [4, 0, 'en', 'sentence', '"the war was inevitable".'],
     [4, 0, 'en', 'para', 'The word naksa stuck.'],
   ]);
   assert.ok(segs[3].head && segs[3].last);
@@ -45,11 +46,11 @@ test('buildSegments: one sentence per segment, Arabic script as its own segment,
 
 test('transliterated Arabic is marked with its pronunciation; abbreviations are said in full', () => {
   const segs = buildSegments(parseDeepText('Ibn Khaldūn (d. 1406) wrote on ʿaṣabiyya, pp. 12–15. Khaldun\'s idea lasted.'));
-  assert.match(segs[0].say, /⟪χældˈuːn⟫ «?\(?died 1406/);
-  assert.match(segs[0].say, /⟪ʔæsəbˈiːje⟫/);
-  assert.match(segs[0].say, /pages 12 to 15/);
-  assert.match(segs[1].say, /^⟪χældˈuːnz⟫ idea/);
-  assert.equal(segs[0].text, 'Ibn Khaldun (died 1406) wrote on asabiyya, pages 12 to 15.');
+  // Cut at the commas (brackets read as an aside), each piece keeping its mark.
+  assert.deepEqual(segs.map((s) => s.say), ['Ibn ⟪χældˈuːn⟫,', 'died 1406,', 'wrote on ⟪ʔæsəbˈiːje⟫,', 'pages 12 to 15.', '⟪χældˈuːnz⟫ idea lasted.']);
+  assert.deepEqual(segs.map((s) => s.end), ['comma', 'comma', 'comma', 'sentence', 'para']);
+  assert.equal(segs[0].text, 'Ibn Khaldun,');
+  assert.match(segs[0].sayN, /⟪ʔibn χɑlˈduːn⟫|Ibn ⟪χɑlˈduːn⟫/);
 });
 
 test('Sanskrit transliteration is left to the English voice in a reading about Sanskrit texts', () => {
@@ -72,4 +73,11 @@ test('Arabic names are written in Arabic script for the device Arabic voice', as
   assert.match(segs[0].fb, /^⟪ɪbn χældˈuːn⟫$/);
   assert.equal(segs[1].end, 'word');
   assert.equal(segs.at(-1).end, 'para');
+});
+
+test('Said is Saʿīd where it is the name', () => {
+  const segs = buildSegments(parseDeepText('Edward Said wrote Orientalism. Said argued it. He said nothing.'));
+  assert.match(segs[0].sayN, /⟪saˈʕiːd⟫/);
+  assert.match(segs[1].sayN, /^⟪saˈʕiːd⟫ argued/);
+  assert.match(segs[2].say, /He said nothing/);
 });

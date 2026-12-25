@@ -41,7 +41,7 @@ export const savePrefs = (patch) => { const v = { ...loadPrefs(), ...patch }; pu
 
 // Silence after a segment, in seconds, set by what ends it: a long beat after a heading, a breath between
 // paragraphs, a short pause between sentences, less at a clause; a little more where the language changes.
-const GAP = { head: 0.85, para: 0.6, sentence: 0.3, 'clause+': 0.14, clause: 0.05, word: 0.02 };
+const GAP = { head: 0.95, para: 0.8, sentence: 0.5, semi: 0.36, dash: 0.3, 'clause+': 0.3, comma: 0.2, clause: 0.2, breath: 0.1, word: 0.02 };
 const gapAfter = (seg, next) => (GAP[seg.end] ?? (seg.head ? GAP.head : seg.last ? GAP.para : GAP.sentence))
   + (seg.end !== 'word' && next && (next.lang || 'en') !== (seg.lang || 'en') ? 0.15 : 0);
 // Spoken by the device's own voice for its language. A name split out of an English sentence falls back to the

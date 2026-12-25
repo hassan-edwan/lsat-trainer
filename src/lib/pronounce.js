@@ -224,6 +224,8 @@ function markWords(text, lexicon, opts) {
       }
     }
     if (isArabicTranslit(core, opts)) form = core;
+    // "Said" capitalized mid-sentence is the name (Edward Said → Saʿīd); the verb is lowercase there.
+    else if (/^Said(['’]s)?$/.test(core) && (opts.saidName || /[\p{L},;]\s*$/u.test(text.slice(0, off)))) form = `Saʿīd${core.slice(4)}`;
     else if (lexicon && /^\p{Lu}/u.test(core) && core.length >= 4 && !COMMON.has(core.toLowerCase())) {
       const base = core.replace(/[’']s$/, '');
       const hit = lexicon.get(plainKey(base));

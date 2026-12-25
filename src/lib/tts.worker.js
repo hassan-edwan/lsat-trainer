@@ -95,7 +95,7 @@ async function phonemes(text, voice) {
 const NABRA_URL = 'https://huggingface.co/nutuq-tts/Nabra-82M-ONNX/resolve/main/onnx/nabra_fp16.onnx';
 const VOICE_URL = (v) => `https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/voices/${v}.bin`;
 // It speaks quickly when reading English; this brings it to a natural pace.
-const NABRA_SPEED = 0.75;
+const NABRA_SPEED = 0.65;
 const isNabra = (voice) => typeof voice === 'string' && voice.startsWith('nabra:');
 
 async function cachedBytes(url, onProgress) {

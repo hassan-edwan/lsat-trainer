@@ -131,7 +131,56 @@ const joinLines = (lines) => lines.map((l) => l.trim()).filter(Boolean).map((l, 
 const MAX = 320; // characters: whole sentences where possible, so the voice phrases them itself
 
 /** How a piece of English ends, for the pause after it. */
-const endOf = (s) => (/[.!?…]["”’)\]]*$/.test(s) ? 'sentence' : /[;:—–]["”’)]*$/.test(s) ? 'clause+' : 'clause');
+const endOf = (s) => (/[.!?…]["”’)\]]*$/.test(s) ? 'sentence'
+  : /[;:]["”’)]*$/.test(s) ? 'semi'
+  : /[—–]["”’)]*$/.test(s) ? 'dash'
+  : /,["”’)]*$/.test(s) ? 'comma' : 'breath');
+
+/**
+ * A sentence cut where a reader would pause: after each comma, semicolon, colon or dash (the mark stays with the
+ * words before it, so the voice keeps the rise or fall of the clause), and in a long run with no punctuation, before
+ * a word like "which" or "because". Brackets become a pause either side. Pieces of a word or two stay with the next.
+ */
+export function phrases(sentence) {
+  let t = sentence.replace(/\s*\(([^()⟪⟫]{3,})\)\s*/g, (m, inner) => `, ${inner.trim()}, `)
+    .replace(/\s+[—–]\s+|[—–]/g, (m) => '— ').replace(/,\s*,/g, ',').replace(/,\s*([.!?;:])/g, '$1').replace(/\s{2,}/g, ' ').trim();
+  const cuts = [];
+  let depth = 0, q = false;
+  for (let i = 0; i < t.length; i += 1) {
+    const ch = t[i];
+    if (ch === '⟪') depth += 1; else if (ch === '⟫') depth -= 1;
+    else if (ch === '"' || ch === '“' || ch === '”') q = ch === '"' ? !q : ch === '“';
+    if (depth || q) continue;
+    if (/[,;:—–]/.test(ch) && t[i + 1] === ' ' && !/\d/.test(t[i - 1] || '') ) cuts.push(i + 1);
+    else if (/[,;:]/.test(ch) && t[i + 1] === ' ') cuts.push(i + 1);
+  }
+  let parts = [];
+  let at = 0;
+  for (const c of cuts) { parts.push(t.slice(at, c).trim()); at = c; }
+  parts.push(t.slice(at).trim());
+  parts = parts.map((x) => x.replace(/^[,;:\s]+/, '')).filter((x) => /[\p{L}\p{N}⟪]/u.test(x));
+  // A long stretch with no punctuation gets a breath before a joining word.
+  parts = parts.flatMap((p) => {
+    if (p.replace(/⟪[^⟫]*⟫/g, 'xxxxxx').length < 150) return [p];
+    const m = [...p.matchAll(/ (?=(?:which|because|while|although|though|whereas|where|when|so that|but|and then|until|unless|rather than|as if) )/g)]
+      .map((x) => x.index).filter((k) => k > 50 && k < p.length - 25);
+    if (!m.length) return [p];
+    const k = m.reduce((a, b) => (Math.abs(b - p.length / 2) < Math.abs(a - p.length / 2) ? b : a));
+    return [p.slice(0, k).trim(), p.slice(k).trim()];
+  });
+  // Keep tiny pieces ("Yet," "In 1798,") with what follows unless they are the sentence's opener of three words+.
+  const out = [];
+  for (const p of parts) {
+    const words = p.replace(/⟪[^⟫]*⟫/g, 'x').split(/\s+/).length;
+    if (out.length && out.at(-1).short) { const prev = out.pop(); out.push({ t: `${prev.t} ${p}`, short: false }); continue; }
+    const short = words < 2 && !/[.!?]$/.test(p);
+    // A one-word aside between commas ("solidarity, ʿaṣabiyya,") goes with the words before it.
+    if (short && out.length && /,$/.test(out.at(-1).t) && /,$/.test(p)) { out.at(-1).t += ` ${p}`; continue; }
+    out.push({ t: p, short });
+  }
+  if (out.length > 1 && out.at(-1).short) { const last = out.pop(); out.at(-1).t += ` ${last.t}`; }
+  return out.map((x) => x.t);
+}
 
 /**
  * A paragraph split into English and Arabic-script pieces, in order. Short Arabic glosses beside a transliteration
@@ -225,7 +274,8 @@ export function expandNames(segs) {
 
 export function buildSegments(blocks, title) {
   const all = blocks.map((b) => (b.type === 'verse' ? b.lines.map((l) => `${l.tr || ''} ${l.en || ''}`).join(' ') : b.text || '')).join('\n');
-  const opts = { indic: isIndicText(all), foreign: FOREIGN_LEXICON, tag: true };
+  // In a reading about Edward Said, a capital "Said" is him even at the start of a sentence.
+  const opts = { indic: isIndicText(all), foreign: FOREIGN_LEXICON, tag: true, saidName: /Edward (W\. )?Said\b/.test(`${title || ''} ${all}`) };
   // This reading's own spellings first, then the names as other readings spell them.
   const lex = buildLexicon([title || '', all], opts);
   if (!opts.indic) for (const [k, v] of Object.entries(PRON_LEXICON)) if (!lex.has(k)) lex.set(k, v);
@@ -238,7 +288,7 @@ export function buildSegments(blocks, title) {
     const tg = tagged(raw);
     const a = arabicPieces(tg);
     if (!a) return seg;
-    const sayN = tidy(tg.replace(/⟪([^⟫¦]*)¦([^⟫]*)⟫/g, (m, ipa, form) => { const n = nabraIPA(form); return `⟪${n || ipa}⟫`; }));
+    const sayN = tidy(tg.replace(/⟪([^⟫¦]*)¦([^⟫]*)⟫/g, (m, ipa, form) => { const n = nabraIPA(form); return `⟪${n ? n + (/['’]s$/.test(form) ? 'z' : '') : ipa}⟫`; }));
     return { ...seg, alt: a, sayN };
   };
   const enSeg = (raw) => {
@@ -262,7 +312,7 @@ export function buildSegments(blocks, title) {
   const english = (raw) => {
     const t = tidy(expandAbbreviations(raw).replace(/[«»]/g, '"'));
     if (!/[\p{L}\p{N}]/u.test(t)) return [];
-    return sentences(t).flatMap((x) => splitLong(x, MAX)).map((x) => withAlt({ lang: 'en', text: speakable(x), say: tidy(say(x)), end: endOf(x) }, x));
+    return sentences(t).flatMap((x) => phrases(x)).flatMap((x) => splitLong(x, MAX)).map((x) => withAlt({ lang: 'en', text: speakable(x), say: tidy(say(x)), end: endOf(x) }, x));
   };
   blocks.forEach((b, i) => {
     if (b.type === 'h2') {
