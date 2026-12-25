@@ -522,6 +522,8 @@ export const NODES = {
   'deep-now-youth': ['now', 2, 'Youth and work'],
   'deep-ch-hub': ['history', 1, 'Classical history'],
   'deep-mw-hub': ['muslimworld', 1, 'The wider Muslim world'],
+  'deep-qh-ijaz': ['scripture', 2, 'Inimitability'],
+  'deep-now-cities': ['now', 2, 'Cities'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1838,4 +1840,16 @@ export const LINKS = [
   ['deep-mw-hub', 'deep-mw-china', 'the overview sets the Han Kitab, Zuo Zongtang\'s resettlement and Xinjiang among its threads', 'related'],
   ['deep-mw-hub', 'deep-p41', 'the overview\'s question of the Arab yardstick, and Snouck Hurgronje\'s scholarship, belong to the Orientalism debate', 'related'],
   ['deep-mw-hub', 'deep-db-slavery', 'the overview\'s notes on Zanzibar, Sokoto and the colour line connect to slavery and Blackness in Arab history', 'related'],
+  ['deep-qh-ijaz', 'deep-lang-jurjani', 'Al-Jurjani\'s theory of composition (naẓm), which this reading only summarizes, and his answer to \'Abd al-Jabbar\'s chapters on inimitability', 'related'],
+  ['deep-qh-ijaz', 'deep-tr-kalam', 'The Mu\'tazili and Ash\'ari theology behind the dispute over ṣarfa and the nature of a miracle', 'related'],
+  ['deep-qh-ijaz', 'deep-th-jahiz', 'Al-Jahiz, al-Nazzam\'s pupil, whose Proofs of Prophecy argued that the Arabs chose war over composing a rival sura', 'related'],
+  ['deep-qh-ijaz', 'deep-sci-religion', 'The history of scientific exegesis, from al-Ghazali and al-Suyuti to Jawhari and Bucaille, which the last two sections here point to', 'related'],
+  ['deep-qh-ijaz', 'deep-qh-compile', 'How the Qur\'an became a book, the history behind al-Kindi\'s charge that its compilation showed corruption', 'related'],
+  ['deep-now-cities', 'deep-now-postoil', 'NEOM and the Gulf giga-projects, the post-oil plans that share the logic of Egypt\'s new capital and the Dubai model', 'related'],
+  ['deep-now-cities', 'deep-arg-lebwar', 'The Lebanese civil war that destroyed downtown Beirut before Solidere rebuilt it', 'related'],
+  ['deep-now-cities', 'deep-essay-2011', 'Egypt\'s 2011 uprising, whose neighbourhood committees and aftermath shape the arguments over Cairo\'s streets', 'related'],
+  ['deep-now-cities', 'deep-pe-infitah', 'Sadat\'s infitah, the opening under which the desert new towns and the 1974 October Working Paper took shape', 'related'],
+  ['deep-now-cities', 'deep-novel-midaq', 'Mahfouz\'s Cairo hara, the old popular quarter whose life the informal districts and their critics keep invoking', 'related'],
+  ['deep-now-cities', 'deep-now-surveil', 'Cameras, checkpoints and the securitised city, the surveillance side of Cairo\'s new roads and capital', 'related'],
+  ['deep-now-youth', 'deep-now-cities', 'Cairo\'s informal neighbourhoods and the quiet encroachment of the poor, the urban side of the informal economy described here', 'related'],
 ];
