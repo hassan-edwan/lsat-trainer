@@ -89,12 +89,14 @@ function audioEl() {
 }
 let unlocked = false;
 /** Call inside a tap: lets later audio (and the device voice) start without one. */
-export function unlockAudio() {
+export function unlockAudio({ speech = true } = {}) {
   if (unlocked) return;
   unlocked = true;
   const a = audioEl();
   if (SILENCE && !a.src) { a.src = SILENCE; a.play().catch(() => { unlocked = false; }); }
-  try { if (typeof speechSynthesis !== 'undefined') speechSynthesis.speak(new SpeechSynthesisUtterance('')); } catch { /* none */ }
+  // An empty utterance inside the tap lets the device voice speak later on its own. Not when real speech follows
+  // at once: an empty one still queued then makes iOS drop the real one.
+  if (speech) { try { if (typeof speechSynthesis !== 'undefined') speechSynthesis.speak(new SpeechSynthesisUtterance(' ')); } catch { /* none */ } }
 }
 
 /* ---- the voice workers, shared by every reading for the life of the page ----
@@ -308,7 +310,7 @@ export class Narrator {
 
   /** Begin (or restart) reading at segment i. Call from a tap. */
   start(i = this.s.i) {
-    this.unlock();
+    unlockAudio({ speech: this.s.engine !== 'system' });
     this.stopOutput();
     this.set({ i: Math.max(0, Math.min(i, this.segs.length - 1)) });
     if (this.s.engine === 'system') { this.set({ status: 'playing' }); this.speakSystem(); return; }
@@ -431,7 +433,7 @@ export class Narrator {
     this.switching = true;
     try { this.audio.pause(); } catch { /* none */ }
     this.switching = false;
-    try { if (ss.speaking || ss.pending) ss.cancel(); } catch { /* none */ }
+    try { if (this.utt && (ss.speaking || ss.pending)) ss.cancel(); } catch { /* none */ }
     const u = new SpeechSynthesisUtterance(seg.text);
     u.voice = v; u.lang = v.lang;
     u.rate = Math.max(0.5, Math.min(2, this.s.rate * 0.95));
@@ -496,7 +498,8 @@ export class Narrator {
     this.switching = true;
     try { this.audio.pause(); } catch { /* none */ }
     this.switching = false;
-    if (typeof speechSynthesis !== 'undefined') { this.sysToken = (this.sysToken || 0) + 1; try { speechSynthesis.cancel(); } catch { /* none */ } }
+    // Only cancel speech that is actually going: on iOS a cancel() just before speak() leaves it silent.
+    if (typeof speechSynthesis !== 'undefined') { this.sysToken = (this.sysToken || 0) + 1; try { if (this.utt && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); this.utt = null; } catch { /* none */ } }
   }
 
   setRate(rate) {
@@ -539,7 +542,7 @@ export class Narrator {
     if (!ss) { this.set({ status: 'error', error: 'This browser has no built-in voice.' }); return; }
     const token = (this.sysToken = (this.sysToken || 0) + 1);
     // iOS: cancel() right before speak() can make it silently say nothing, so only cancel what is still going.
-    try { if (ss.speaking || ss.pending) ss.cancel(); } catch { /* none */ }
+    try { if (this.utt && (ss.speaking || ss.pending)) ss.cancel(); } catch { /* none */ }
     const seg = this.seg;
     const native = isNative(seg);
     const v = native ? (this.s.arabic !== false || seg.name ? nativeVoice(seg.lang) : null) : bestSystemVoice();
