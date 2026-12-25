@@ -1,6 +1,6 @@
 {
-  "version": 531,
-  "notes": "Strengthened: the geography reading now quotes al-Muqaddasi on his own method and on Jerusalem, Ibn Jubayr at the Acre customs house, and Ibn Battuta in the 1829 translation",
+  "version": 532,
+  "notes": "Strengthened: the medicine reading quotes al-Razi's own treatise on smallpox and measles, fixes what it said about Galen, and doubles the section on prophetic medicine and Ibn Qayyim",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
