@@ -527,6 +527,7 @@ export const NODES = {
   'deep-sci-overview': ['science', 1, 'Science in the Islamic world'],
   'deep-art-hub': ['arts', 1, 'Art, building and music'],
   'deep-qh-hub': ['scripture', 1, 'How Islamic knowledge works'],
+  'deep-now-hub': ['now', 1, 'The power you live inside'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1890,4 +1891,15 @@ export const LINKS = [
   ['deep-qh-hub', 'deep-qh-hermeneutics', 'the overview ends with modern theories of reading; this reading follows al-Khuli\'s seminar, Abu Zayd\'s case and Shahrur\'s system and critics', 'related'],
   ['deep-qh-hub', 'deep-tr-quran', 'the reading on the Qur\'an in history, which treats Rahman\'s double movement and the occasions of revelation, best read before modern hermeneutics', 'related'],
   ['deep-qh-hub', 'deep-tr-usul', 'how the law can be known: the four sources, including sunna and consensus, within which abrogation and the purposes are argued over', 'related'],
+  ['deep-now-hub', 'deep-now-surveil', 'the overview\'s first section begins with how regimes after 2011 turned the internet into an instrument of control', 'related'],
+  ['deep-now-hub', 'deep-now-platforms', 'the overview sets the platforms\' rules and the removal of Syrian and Palestinian content beside state surveillance', 'related'],
+  ['deep-now-hub', 'deep-now-data', 'the overview introduces data colonialism, surveillance capitalism and the moderators in Nairobi', 'related'],
+  ['deep-now-hub', 'deep-now-water', 'the overview\'s strand on rivers starts from Kraak\'s limbo between water war and cooperation', 'related'],
+  ['deep-now-hub', 'deep-now-climate', 'the overview sketches the Gulf heat projections, the Syrian drought debate and the oil states at the climate talks', 'related'],
+  ['deep-now-hub', 'deep-now-postoil', 'the overview introduces the rentier bargain and the dispute over what Gulf diversification means', 'related'],
+  ['deep-now-hub', 'deep-now-borders', 'the overview\'s section on the sea border sets out the EU deals with Turkey, Libya and Tunisia and the case on each side', 'related'],
+  ['deep-now-hub', 'deep-now-cities', 'the overview introduces quiet encroachment, Egypt\'s desert capital, Solidere and the Dubai model', 'related'],
+  ['deep-now-hub', 'deep-now-youth', 'the overview introduces the graduate job guarantee, waithood and the generational reading of 2011', 'related'],
+  ['deep-now-hub', 'deep-arg-rentier', 'the rentier state theory behind the overview\'s question of states and their bargains', 'related'],
+  ['deep-now-hub', 'deep-pe-kafala', 'the Gulf sponsorship system that the overview\'s comparison of labour migration points to', 'related'],
 ];
