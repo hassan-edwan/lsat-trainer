@@ -1,6 +1,6 @@
 {
-  "version": 530,
-  "notes": "Strengthened: the astronomy reading fills in the Maragha observatory and Ulugh Beg's Samarqand, with al-Tusi's own complaints about Ptolemy and a 1917 audit of the star catalogue",
+  "version": 531,
+  "notes": "Strengthened: the geography reading now quotes al-Muqaddasi on his own method and on Jerusalem, Ibn Jubayr at the Acre customs house, and Ibn Battuta in the 1829 translation",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
