@@ -486,6 +486,9 @@ export const NODES = {
   'deep-sci-decline': ['science', 2, 'Did science stop?'],
   'deep-ch-mihna': ['history', 2, 'The mihna'],
   'deep-sci-math': ['science', 2, 'Algebra and the numerals'],
+  'deep-mw-turkey': ['muslimworld', 2, 'Turkey after Ataturk'],
+  'deep-mw-sokoto': ['muslimworld', 2, 'The Sokoto caliphate'],
+  'deep-ch-mongols': ['history', 2, 'The Mongols'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1594,4 +1597,20 @@ export const LINKS = [
   ['deep-sci-math', 'deep-sci-astronomy', 'Al-Kashi and Khayyam were observatory astronomers, at Samarkand and Isfahan, and al-Kashi\'s decimal arithmetic was written for astronomers and calculators.', 'related'],
   ['deep-sci-math', 'deep-wt-biruni', 'Al-Biruni is a key witness for the Indian origin of the numerals and the Sindhind mission to Baghdad.', 'related'],
   ['deep-sci-math', 'deep-db-decline', 'Rajai\'s finding that al-Kashi\'s decimal fractions did not spread in the Arab world until they returned from Europe bears on the argument over whether science in Islam declined.', 'related'],
+  ['deep-mw-caliphate', 'deep-mw-turkey', 'The abolition of the caliphate in 1924 opens the Republic whose religious policy this reading follows'],
+  ['deep-mw-turkey', 'deep-db-secularism', 'Foda, Zakariyya and the Egyptian argument over \'ilmaniyya, the Arabic counterpart of the quarrel over laiklik', 'related'],
+  ['deep-mw-turkey', 'deep-pm-postsecular', 'Asad\'s genealogy of the secular as state power, which the Turkish Diyanet illustrates', 'related'],
+  ['deep-mw-turkey', 'deep-th-ghannushi', 'Ghannouchi\'s road to \'Muslim democrats\', the Tunisian side of the argument over Muslim democracy', 'related'],
+  ['deep-mw-turkey', 'deep-essay-brotherhood', 'The Egyptian Brotherhood, to whom Erdoğan\'s 2011 advice on a laic constitution was addressed', 'related'],
+  ['deep-mw-turkey', 'deep-p69', 'Iqbal\'s reading of the Turkish Assembly\'s reforms as ijtihad', 'related'],
+  ['deep-mw-timbuktu', 'deep-mw-sokoto', 'Timbuktu\'s scholars and al-Maghili\'s replies to Askia Muhammad supplied the rulings on unbelief and enslavement that the Sokoto reformers copied and argued over'],
+  ['deep-mw-sokoto', 'deep-isl-obedience', 'Obedience and rebellion against the unjust ruler, the question at the heart of the quarrel between Abdullahi and Bello in 1817', 'related'],
+  ['deep-mw-sokoto', 'deep-db-slavery', 'Slavery and Blackness in Arab history, the background to Ahmad Baba\'s and Bello\'s rules on who could be enslaved', 'related'],
+  ['deep-mw-sokoto', 'deep-isl-jihad', 'The law and ethics of jihad, which the Sokoto writers invoked to justify and then to restrain their war', 'related'],
+  ['deep-mw-sokoto', 'deep-mw-caliphate', 'The end of the Ottoman caliphate, a different story of a caliph\'s title, its claims and its colonial-era end', 'related'],
+  ['deep-ch-crusades', 'deep-ch-mongols', 'Read the Crusades first: the Mamluks who ended the Frankish states also stopped the Mongols at \'Ayn Jalut'],
+  ['deep-ch-mongols', 'deep-ch-abbasid', 'The dynasty and the city whose end in 1258 opens this reading', 'related'],
+  ['deep-ch-mongols', 'deep-th-ibntaymiyya', 'The full life and thought of the jurist whose Mongol rulings are followed here', 'related'],
+  ['deep-ch-mongols', 'deep-essay-jihadism', 'The modern jihadist argument that took up Ibn Taymiyya\'s rulings, and its recantations', 'related'],
+  ['deep-ch-mongols', 'deep-isl-obedience', 'The tradition of obedience to unjust rulers that Sharif sets against the Mongol rulings', 'related'],
 ];
