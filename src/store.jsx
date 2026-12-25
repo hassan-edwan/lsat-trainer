@@ -38,6 +38,15 @@ export function StoreProvider({ children }) {
     setLoaded(true);
   }, []);
 
+  // Sessions, attempts and the journal only: finishing or discarding a session doesn't touch the tests,
+  // and re-reading the whole bank (hundreds of long readings) made those actions slow.
+  const reloadHistory = useCallback(async () => {
+    const [s, a, j] = await Promise.all([db.getAll('sessions'), db.getAll('attempts'), db.getAll('journal')]);
+    setSessions(byKey(s, 'id'));
+    setAttempts(a.sort((x, y) => x.at.localeCompare(y.at)));
+    setJournal(byKey(j, 'qid'));
+  }, []);
+
   // Merge with the project's data/ folder first (when running locally), then load.
   useEffect(() => { initFileSync(db).catch(() => false).finally(reload); }, [reload]);
 
@@ -60,9 +69,9 @@ export function StoreProvider({ children }) {
         await db.putMany('journal', journalPuts.map((e) => ({ ...e, updatedAt: finishedAt })));
         jr = { ...jr, ...Object.fromEntries(journalPuts.map((e) => [e.qid, e])) };
       }
-      await reload();
+      await reloadHistory();
     })();
-  }, [loaded, closedStale, sessions, allTests, journal, reload]);
+  }, [loaded, closedStale, sessions, allTests, journal, reloadHistory]);
 
   // Retired tests (replaced by a newer built-in set) stay indexed so old results still render,
   // but they're left out of the library, drills, and plans.
@@ -116,6 +125,7 @@ export function StoreProvider({ children }) {
 
   const actions = useMemo(() => ({
     reload,
+    reloadHistory,
     async savePrefs(patch) {
       setPrefs((prev) => {
         const next = { ...prev, ...patch, updatedAt: new Date().toISOString() };
@@ -162,15 +172,15 @@ export function StoreProvider({ children }) {
     async discardSession(id) {
       const s = sessions[id];
       const shownQids = s ? viewedQids(s, index) : [];
-      if (!shownQids.length) { await db.delete('sessions', id); await reload(); return; }
+      if (!shownQids.length) { await db.delete('sessions', id); await reloadHistory(); return; }
       await db.put('sessions', { ...s, phase: 'done', abandoned: true, finishedAt: new Date().toISOString(), updatedAt: new Date().toISOString(), shownQids,
         summary: { total: 0, firstCorrect: 0, brCorrect: 0, outcomes: {}, bySection: [] } });
-      await reload();
+      await reloadHistory();
     },
     async deleteSession(id) {
       await db.delete('sessions', id);
       await db.deleteMany('attempts', attempts.filter((a) => a.sessionId === id).map((a) => a.key));
-      await reload();
+      await reloadHistory();
     },
     async finishSession(session) {
       const { attempts: rows, journalPuts, summary } = finalizeSession(session, index, journal);
@@ -178,7 +188,7 @@ export function StoreProvider({ children }) {
       await db.put('sessions', done);
       await db.putMany('attempts', rows);
       await db.putMany('journal', journalPuts.map((e) => ({ ...e, updatedAt: done.finishedAt })));
-      await reload();
+      await reloadHistory();
       return done;
     },
     async saveJournalEntry(raw) {
@@ -194,7 +204,7 @@ export function StoreProvider({ children }) {
         return next;
       });
     },
-  }), [reload, index, journal, attempts, sessions, allTests]);
+  }), [reload, reloadHistory, index, journal, attempts, sessions, allTests]);
 
   const value = { loaded, tests, allTests, sessions, attempts: taggedAttempts, journal, index, questions, diagnosticQuestions, overdriveQuestions, deepQuestions, prefs, progress, ...actions };
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;

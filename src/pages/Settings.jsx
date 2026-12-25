@@ -6,7 +6,7 @@ import { download, today } from '../lib/download.js';
 import { flush, onSyncStatus, syncStatus } from '../lib/fileSync.js';
 
 export default function Settings() {
-  const { reload, prefs, savePrefs } = useStore();
+  const { reload, reloadHistory, prefs, savePrefs } = useStore();
   const [msg, setMsg] = useState('');
   const [sync, setSync] = useState(syncStatus);
   useEffect(() => onSyncStatus(setSync), []);
@@ -85,7 +85,7 @@ export default function Settings() {
         <div className="row">
           <button className="danger" onClick={async () => {
             if (!confirm('Delete all sessions and answer history?')) return;
-            await db.clear('sessions'); await db.clear('attempts'); await reload(); setMsg('History cleared.');
+            await db.clear('sessions'); await db.clear('attempts'); await reloadHistory(); setMsg('History cleared.');
           }}>Clear history</button>
           <button className="danger" onClick={async () => {
             if (!confirm('Erase ALL data, including tests and your mistake journal? This cannot be undone.')) return;
