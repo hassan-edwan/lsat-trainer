@@ -1,6 +1,6 @@
 {
-  "version": 539,
-  "notes": "Strengthened: the overview of the self now draws on sixteen sources, corrects the old 1903 history's dates, and adds Avicenna's floating man and the debate over whether al-Ghazali killed philosophy",
+  "version": 540,
+  "notes": "Strengthened: the reading on Mostashar al-Dowleh's One Word adds a Toronto thesis on Persian debate writing, quotes the Qur'an in Pickthall's translation, and adds a fourth reading of the treatise; sessions now finish faster",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
