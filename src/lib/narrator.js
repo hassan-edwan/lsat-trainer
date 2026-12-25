@@ -41,10 +41,13 @@ export const savePrefs = (patch) => { const v = { ...loadPrefs(), ...patch }; pu
 
 // Silence after a segment, in seconds, set by what ends it: a long beat after a heading, a breath between
 // paragraphs, a short pause between sentences, less at a clause; a little more where the language changes.
-const GAP = { head: 0.85, para: 0.6, sentence: 0.3, 'clause+': 0.2, clause: 0.1 };
+const GAP = { head: 0.85, para: 0.6, sentence: 0.3, 'clause+': 0.2, clause: 0.1, word: 0.02 };
 const gapAfter = (seg, next) => (GAP[seg.end] ?? (seg.head ? GAP.head : seg.last ? GAP.para : GAP.sentence))
-  + (next && (next.lang || 'en') !== (seg.lang || 'en') ? 0.15 : 0);
-const isNative = (seg) => seg && seg.lang && seg.lang !== 'en';
+  + (seg.end !== 'word' && next && (next.lang || 'en') !== (seg.lang || 'en') ? 0.15 : 0);
+// Spoken by the device's own voice for its language. A name split out of an English sentence falls back to the
+// English voice when the device has no Arabic voice.
+const isNative = (seg) => seg && seg.lang && seg.lang !== 'en' && !(seg.name && !nativeVoice(seg.lang));
+const spoken = (seg) => (seg.name ? seg.fb : seg.say || seg.text);
 
 function wavURL(samples, rate, padSec) {
   const pad = Math.round(padSec * rate);
@@ -263,6 +266,21 @@ export class Narrator {
   subscribe(fn) { this.subs.add(fn); return () => this.subs.delete(fn); }
   set(patch) { this.s = { ...this.s, ...patch }; for (const fn of this.subs) fn(this.s); }
   get seg() { return this.segs[this.s.i]; }
+  /** Swap in a new list of segments (Arabic names split out or not), keeping the place. */
+  setSegs(segs) {
+    if (segs === this.segs) return;
+    const b = this.seg?.b, was = this.s.status;
+    const playing = was === 'playing' || was === 'buffering';
+    if (playing) this.pause();
+    for (const v of this.cache.values()) if (v && v.url) URL.revokeObjectURL(v.url);
+    this.cache.clear();
+    this.gen += 1;
+    this.segs = segs;
+    let i = segs.findIndex((x) => x.b === b);
+    if (i < 0) i = 0;
+    this.set({ i });
+    if (playing) this.start(i);
+  }
 
   /** Begin (or restart) reading at segment i. Call from a tap. */
   start(i = this.s.i) {
@@ -317,7 +335,7 @@ export class Narrator {
     if (!this.busy) this.busySince = performance.now();
     this.busy += 1;
     const next = this.segs[idx + 1];
-    const p = speech(seg.say || seg.text, this.s.voice).then((r) => {
+    const p = speech(spoken(seg), this.s.voice).then((r) => {
       if (g !== this.gen || this.dead) return null;
       const dur = r.samples.length / r.rate;
       if (r.cached) {
@@ -382,7 +400,7 @@ export class Narrator {
    */
   speakNative() {
     const seg = this.seg, ss = typeof speechSynthesis !== 'undefined' ? speechSynthesis : null;
-    const v = this.s.arabic !== false ? nativeVoice(seg.lang) : null;
+    const v = this.s.arabic !== false || seg.name ? nativeVoice(seg.lang) : null;
     const token = (this.sysToken = (this.sysToken || 0) + 1);
     const after = () => { if (token === this.sysToken && (this.s.status === 'playing' || this.s.status === 'buffering')) this.advance(1); };
     if (!ss || !v) { this.set({ status: 'playing' }); setTimeout(after, 0); return; }
@@ -498,9 +516,9 @@ export class Narrator {
     try { ss.cancel(); } catch { /* none */ }
     const seg = this.seg;
     const native = isNative(seg);
-    const v = native ? (this.s.arabic !== false ? nativeVoice(seg.lang) : null) : bestSystemVoice();
+    const v = native ? (this.s.arabic !== false || seg.name ? nativeVoice(seg.lang) : null) : bestSystemVoice();
     if (native && !v) { setTimeout(() => { if (token === this.sysToken) this.advance(1); }, 0); return; }
-    const u = new SpeechSynthesisUtterance(seg.text);
+    const u = new SpeechSynthesisUtterance(seg.name && !native ? seg.plain : seg.text);
     if (v) { u.voice = v; u.lang = v.lang; }
     u.rate = this.s.rate;
     u.onend = () => { if (token !== this.sysToken || this.s.status !== 'playing') return; setTimeout(() => { if (token === this.sysToken) this.advance(1); }, gapAfter(seg, this.segs[this.s.i + 1]) * 1000); };

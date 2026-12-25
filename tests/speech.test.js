@@ -56,3 +56,20 @@ test('Sanskrit transliteration is left to the English voice in a reading about S
   const segs = buildSegments(parseDeepText('Nāgārjuna and the Mādhyamika śūnyatā, the Pāṇini grammar, the Ṛgveda and Śaṅkara.'));
   assert.doesNotMatch(segs[0].say, /⟪/);
 });
+
+test('Arabic names are written in Arabic script for the device Arabic voice', async () => {
+  const { toArabicScript } = await import('../src/lib/pronounce.js');
+  const { buildSegments, expandNames } = await import('../src/lib/speech.js');
+  const { parseDeepText } = await import('../src/lib/deepText.js');
+  assert.equal(toArabicScript('Khaldūn'), 'خَلْدُون');
+  assert.equal(toArabicScript('al-Ghazālī'), 'الغَزَالِي');
+  assert.equal(toArabicScript('khalīfa'), 'خَلِيفَة');
+  assert.equal(toArabicScript('al-Shāfiʿī').normalize('NFC'), 'الشَّافِعِي'.normalize('NFC'));
+  assert.equal(toArabicScript('Qurʾān'), 'قُرْآن');
+  const segs = expandNames(buildSegments(parseDeepText('Ibn Khaldūn wrote on ʿaṣabiyya and power.')));
+  assert.deepEqual(segs.map((s) => s.lang), ['ar', 'en', 'ar', 'en']);
+  assert.equal(segs[0].text, 'إِبْن خَلْدُون');
+  assert.match(segs[0].fb, /^⟪ɪbn χældˈuːn⟫$/);
+  assert.equal(segs[1].end, 'word');
+  assert.equal(segs.at(-1).end, 'para');
+});

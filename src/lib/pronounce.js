@@ -233,7 +233,7 @@ function markWords(text, lexicon, opts) {
     const ipa = arabicIPA(form);
     if (!ipa) return tok;
     const lead = tok.slice(0, tok.indexOf(core)), trail = tok.slice(tok.indexOf(core) + core.length);
-    return `${lead}⟪${ipa}⟫${trail}`;
+    return `${lead}⟪${ipa}${opts.tag ? `¦${form}` : ''}⟫${trail}`;
   });
 }
 
@@ -256,3 +256,90 @@ export function buildLexicon(texts, opts = {}) {
 
 // Capitalised words that a plain spelling of an Arabic name could collide with: leave these to the English voice.
 const COMMON = new Set('said this that there their these those then when what which while with will would after before about above again also among many most much other over such than under where whose islam islamic arab arabic arabia muslim muslims allah quran koran sunni shia baghdad cairo egypt syria iraq damascus mecca medina beirut'.split(' '));
+
+/* ---- Transliteration → Arabic script, fully voweled, so the device's Arabic voice can say a name exactly
+ * (Khaldūn → خَلْدُون, al-Ghazālī → الغَزَالِي, khalīfa → خَلِيفَة). ---- */
+const SCRIPT = {
+  b: 'ب', t: 'ت', ṯ: 'ث', th: 'ث', j: 'ج', ǧ: 'ج', ḥ: 'ح', kh: 'خ', ḫ: 'خ', x: 'خ', d: 'د', ḏ: 'ذ', dh: 'ذ', r: 'ر', z: 'ز',
+  s: 'س', sh: 'ش', š: 'ش', ṣ: 'ص', ḍ: 'ض', ṭ: 'ط', ẓ: 'ظ', ʿ: 'ع', gh: 'غ', ġ: 'غ', f: 'ف', q: 'ق', k: 'ك', c: 'ك',
+  l: 'ل', m: 'م', n: 'ن', h: 'ه', w: 'و', y: 'ي', ʾ: 'ء', p: 'ب', v: 'ف', g: 'ج', ž: 'ج', zh: 'ج', ch: 'ش',
+};
+const SHORT = { a: 'َ', i: 'ِ', u: 'ُ', e: 'ِ', o: 'ُ' };
+const LONG = { ā: 'a', â: 'a', ī: 'i', î: 'i', ū: 'u', û: 'u', ē: 'i', ō: 'u' };
+const SUN_SCRIPT = new Set(['ت', 'ث', 'د', 'ذ', 'ر', 'ز', 'س', 'ش', 'ص', 'ض', 'ط', 'ظ', 'ل', 'ن']);
+
+function scriptTokens(w) {
+  const t = w.toLowerCase().normalize('NFC').replace(/[ʻ‘’'ʼ]/g, 'ʾ');
+  const out = [];
+  for (let i = 0; i < t.length; i += 1) {
+    const two = t.slice(i, i + 2);
+    if (SCRIPT[two] && two.length === 2 && /^(th|kh|dh|sh|gh|zh|ch)$/.test(two)) { out.push({ c: SCRIPT[two] }); i += 1; continue; }
+    const ch = t[i];
+    if (SHORT[ch]) out.push({ v: ch === 'e' ? 'i' : ch === 'o' ? 'u' : ch });
+    else if (LONG[ch]) out.push({ v: LONG[ch], long: true });
+    else if (SCRIPT[ch]) out.push({ c: SCRIPT[ch] });
+  }
+  return out;
+}
+
+function scriptWord(w) {
+  const tk = scriptTokens(w);
+  let s = '';
+  for (let i = 0; i < tk.length; i += 1) {
+    const x = tk[i], prev = tk[i - 1], next = tk[i + 1];
+    if (x.v) {
+      if (!prev || !prev.c) {
+        // A vowel with no consonant before it sits on a hamza (or after one, between vowels).
+        if (!prev) s += x.long ? (x.v === 'a' ? 'آ' : x.v === 'i' ? 'إِي' : 'أُو') : x.v === 'i' ? 'إِ' : `أ${SHORT[x.v]}`;
+        else s += x.long ? (x.v === 'a' ? 'ا' : x.v === 'i' ? 'ي' : 'و') : '';
+        continue;
+      }
+      s += SHORT[x.v];
+      if (!x.long && x.v === 'i' && i === tk.length - 1 && tk.length > 2) s += 'ي'; // ʿAli → عَلِي
+      if (x.long) s += x.v === 'a' ? 'ا' : x.v === 'i' ? 'ي' : 'و';
+      continue;
+    }
+    let c = x.c;
+    if (c === 'ء') { // hamza takes its seat from the vowels around it
+      const vs = [prev?.v, next?.v];
+      c = !next ? 'ء' : vs.includes('i') ? 'ئ' : vs.includes('u') ? 'ؤ' : 'أ';
+      if (!prev && next?.v === 'i') c = 'إ';
+      if (next?.v === 'a' && next.long && c === 'أ') { s += 'آ'; i += 1; continue; } // Qurʾān → قُرْآن
+    }
+    const last = i === tk.length - 1;
+    // Final short -a after a consonant: the feminine ending (khalīfa → خَلِيفَة).
+    if (next && next.v === 'a' && !next.long && i + 1 === tk.length - 1 && tk.length > 3) { s += `${c}َة`; i += 1; continue; }
+    if (next && next.c === x.c) { // doubled: one letter with a shadda
+      s += `${c}ّ`;
+      i += 1;
+      const n2 = tk[i + 1];
+      if (n2 && n2.v === 'a' && !n2.long && i + 1 === tk.length - 1 && tk.length > 3) { s += 'َة'; i += 1; }
+      continue;
+    }
+    s += c;
+    if (!last && next && next.c) s += 'ْ';
+  }
+  return s;
+}
+
+/** Arabic script for a transliterated name or phrase, or '' if it can't be written. */
+export function toArabicScript(form) {
+  const words = form.replace(/['’]s$/, '').split(/\s+/).filter(Boolean);
+  const out = [];
+  for (const w of words) {
+    const parts = w.split('-').filter(Boolean);
+    let s = '';
+    for (let k = 0; k < parts.length; k += 1) {
+      const p = parts[k];
+      if (/^(al|el|ul|il|an|ar|as|ash|at|ad|az|adh|ath|aṣ|aḍ|aṭ|aẓ|ad-|an-)$/i.test(p) && k < parts.length - 1) {
+        // The article: written ال, and a sun letter after it takes a shadda.
+        const rest = scriptWord(parts[k + 1]);
+        const first = rest[0];
+        s += `ال${SUN_SCRIPT.has(first) ? first + 'ّ' + rest.slice(1) : rest}`;
+        k += 1;
+      } else s += scriptWord(p);
+    }
+    if (s) out.push(s);
+  }
+  return out.join(' ');
+}

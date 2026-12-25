@@ -14,6 +14,7 @@
  */
 import { buildLexicon, isIndicText, markPronunciation } from './pronounce.js';
 import { PRON_LEXICON } from '../data/pronLexicon.js';
+import { toArabicScript, arabicIPA } from './pronounce.js';
 import { FOREIGN_LEXICON } from '../data/foreignLexicon.js';
 
 const AR_CHARS = '\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF';
@@ -167,17 +168,79 @@ function splitScripts(text) {
  * end ('head' | 'para' | 'sentence' | 'clause' | 'clause+'), last: last of its block, head: is a heading,
  * part/parts: its place in the block }.
  */
+const NAME_LEAD = /(?:^|\s)((?:Ibn|ibn|Bin|bin|Bint|bint|Abū|Abu|abū|Umm|umm|Sayyid|Shaykh|Sheikh)\s+)+$/;
+/**
+ * A marked sentence split into what the English voice says and the Arabic names (in Arabic script) that the
+ * device's Arabic voice says: [{lang:'en', say}, {lang:'ar', text}, …]. Null if it has no Arabic names.
+ */
+export function arabicPieces(tagged) {
+  if (!tagged.includes('¦')) return null;
+  const out = [];
+  const re = /⟪([^⟫¦]*)¦([^⟫]*)⟫/g;
+  let at = 0, m;
+  while ((m = re.exec(tagged))) {
+    let en = tagged.slice(at, m.index).replace(/¦[^⟫]*/g, '');
+    let ar = toArabicScript(m[2]);
+    at = re.lastIndex;
+    let ipa = m[1], plain = m[2];
+    if (!ar) { en += `⟪${m[1]}⟫`; if (out.at(-1)?.lang === 'en') out.at(-1).say += en; else out.push({ lang: 'en', say: en }); continue; }
+    // "Ibn", "Abū" and the like go with the name; names side by side are said in one breath.
+    const lead = en.match(NAME_LEAD);
+    if (lead) { const lw = lead[0].trim().replace(/\bAbu\b/gi, 'Abū'); ar = `${toArabicScript(lw)} ${ar}`; ipa = `${lw.split(/\s+/).map(arabicIPA).join(' ')} ${ipa}`; plain = `${lead[0].trim()} ${plain}`; en = en.slice(0, en.length - lead[0].length + (lead[0].startsWith(' ') ? 1 : 0)); }
+    if (out.at(-1)?.lang === 'ar' && !/[\p{L}\p{N}]/u.test(en)) { const o = out.at(-1); o.text += ` ${ar}`; o.ipa += ` ${ipa}`; o.plain += ` ${plain}`; continue; }
+    if (/[\p{L}\p{N}]/u.test(en)) out.push({ lang: 'en', say: en });
+    else if (out.length && out.at(-1).lang === 'en') out.at(-1).say += en;
+    out.push({ lang: 'ar', text: ar, ipa, plain });
+  }
+  const rest = tagged.slice(at).replace(/¦[^⟫]*/g, '');
+  if (/[\p{L}\p{N}]/u.test(rest)) out.push({ lang: 'en', say: rest });
+  // "Abū" written with its macron but "Bakr" plain: the next capitalized word belongs to the name.
+  for (let k = 0; k < out.length - 1; k += 1) {
+    if (out[k].lang !== 'ar' || !/(^|\s)(أَبُو|إِبْن|أُمّ|بِنْت)$/.test(out[k].text) || out[k + 1].lang !== 'en') continue;
+    const mm = out[k + 1].say.match(/^\s*(\p{Lu}[\p{L}]+)/u);
+    if (!mm) continue;
+    const ar = toArabicScript(mm[1]);
+    if (ar) { out[k].text += ` ${ar}`; out[k].ipa += ` ${arabicIPA(mm[1])}`; out[k].plain += ` ${mm[1]}`; out[k + 1].say = out[k + 1].say.slice(mm[0].length); }
+  }
+  return out.map((p) => (p.lang === 'en' ? { ...p, say: p.say.trim() } : p)).filter((p) => (p.lang === 'ar' ? p.text : p.say));
+}
+
+/**
+ * Segments with each sentence's Arabic names split out for the device's Arabic voice. A name piece keeps `fb`,
+ * how the English voice says it, for when the device has no Arabic voice.
+ */
+export function expandNames(segs) {
+  return segs.flatMap((seg) => {
+    if (!seg.alt) return [seg];
+    const n = seg.alt.length;
+    return seg.alt.map((p, k) => {
+      const tail = k === n - 1 ? { end: seg.end, last: seg.last } : { end: 'word', last: false };
+      const { alt, ...base } = seg;
+      return p.lang === 'ar'
+        ? { ...base, ...tail, lang: 'ar', name: true, text: p.text, say: p.text, fb: `⟪${p.ipa}⟫`, plain: p.plain }
+        : { ...base, ...tail, lang: 'en', text: speakable(p.say.replace(/⟪[^⟫]*⟫/g, '').replace(/\s+/g, ' ').trim()) || p.say, say: p.say };
+    });
+  });
+}
+
 export function buildSegments(blocks, title) {
   const all = blocks.map((b) => (b.type === 'verse' ? b.lines.map((l) => `${l.tr || ''} ${l.en || ''}`).join(' ') : b.text || '')).join('\n');
-  const opts = { indic: isIndicText(all), foreign: FOREIGN_LEXICON };
+  const opts = { indic: isIndicText(all), foreign: FOREIGN_LEXICON, tag: true };
   // This reading's own spellings first, then the names as other readings spell them.
   const lex = buildLexicon([title || '', all], opts);
   if (!opts.indic) for (const [k, v] of Object.entries(PRON_LEXICON)) if (!lex.has(k)) lex.set(k, v);
-  const say = (t) => markPronunciation(t, lex, opts);
+  // Marked text keeps each Arabic name's spelling (⟪ipa¦form⟫): `say` drops it, `alt` uses it to hand the names
+  // to the device's Arabic voice.
+  const tagged = (t) => tidy(markPronunciation(t, lex, opts));
+  const say = (t) => tagged(t).replace(/¦[^⟫]*/g, '');
+  const withAlt = (seg, raw) => {
+    const a = arabicPieces(tagged(raw));
+    return a ? { ...seg, alt: a } : seg;
+  };
   const enSeg = (raw) => {
     const t = tidy(expandAbbreviations(raw).replace(/[«»]/g, '"'));
     if (!/[\p{L}\p{N}]/u.test(t)) return null;
-    return { text: speakable(t), say: tidy(say(t)) };
+    return withAlt({ text: speakable(t), say: tidy(say(t)) }, t);
   };
 
   const segs = [];
@@ -195,7 +258,7 @@ export function buildSegments(blocks, title) {
   const english = (raw) => {
     const t = tidy(expandAbbreviations(raw).replace(/[«»]/g, '"'));
     if (!/[\p{L}\p{N}]/u.test(t)) return [];
-    return sentences(t).flatMap((x) => splitLong(x, MAX)).map((x) => ({ lang: 'en', text: speakable(x), say: tidy(say(x)), end: endOf(x) }));
+    return sentences(t).flatMap((x) => splitLong(x, MAX)).map((x) => withAlt({ lang: 'en', text: speakable(x), say: tidy(say(x)), end: endOf(x) }, x));
   };
   blocks.forEach((b, i) => {
     if (b.type === 'h2') {

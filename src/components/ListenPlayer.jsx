@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { Play, Pause, SkipBack, SkipForward, X, LocateFixed, Download, Check, Loader2 } from 'lucide-react';
-import { buildSegments } from '../lib/speech.js';
-import { Narrator, VOICES, RATES, modelMB, bestSystemVoice, nativeVoice } from '../lib/narrator.js';
+import { buildSegments, expandNames } from '../lib/speech.js';
+import { Narrator, VOICES, RATES, modelMB, bestSystemVoice, nativeVoice, loadPrefs, savePrefs } from '../lib/narrator.js';
 
 /**
  * The read-aloud player docked at the bottom of a deep reading. It reads headings and paragraphs in a natural
@@ -9,8 +9,12 @@ import { Narrator, VOICES, RATES, modelMB, bestSystemVoice, nativeVoice } from '
  * can start reading from a tapped paragraph.
  */
 export default function ListenPlayer({ blocks, title, heads, bodyRef, coverRef, onClose, api }) {
-  const segs = useMemo(() => buildSegments(blocks, title), [blocks, title]);
+  const base = useMemo(() => buildSegments(blocks, title), [blocks, title]);
+  // Arabic names said by the device's Arabic voice (every letter right), the rest by the chosen voice.
+  const [names, setNames] = useState(() => loadPrefs().names !== false);
+  const segs = useMemo(() => (names ? expandNames(base) : base), [base, names]);
   const [n] = useState(() => new Narrator(segs, { title }));
+  useEffect(() => { n.setSegs(segs); }, [n, segs]);
   useEffect(() => () => n.destroy(), [n]);
   const s = useSyncExternalStore((fn) => n.subscribe(fn), () => n.s);
   const [menu, setMenu] = useState(false);
@@ -94,6 +98,10 @@ export default function ListenPlayer({ blocks, title, heads, bodyRef, coverRef, 
           <button role="menuitemradio" aria-checked={sys} className={sys ? 'on' : ''} onClick={() => { n.useSystem(); setMenu(false); }}>
             <span className="ls-menu-name">This device's voice</span><span className="ls-menu-note">{bestSystemVoice()?.name || 'built in'} · no download</span>
             {sys && <Check size={16} />}
+          </button>
+          <button role="menuitemcheckbox" aria-checked={names} className={names ? 'on' : ''} onClick={() => { savePrefs({ names: !names }); setNames(!names); }}>
+            <span className="ls-menu-name">Arabic names in an Arabic voice</span><span className="ls-menu-note">{nativeVoice('ar') ? `Names like Khaldūn said by ${nativeVoice('ar').name}` : 'Needs an Arabic voice on this device'}</span>
+            {names && <Check size={16} />}
           </button>
           <button role="menuitemcheckbox" aria-checked={s.arabic} className={s.arabic ? 'on' : ''} onClick={() => n.setArabic(!s.arabic)}>
             <span className="ls-menu-name">Read Arabic aloud</span><span className="ls-menu-note">{nativeVoice('ar') ? `Arabic passages in ${nativeVoice('ar').name}` : 'Needs an Arabic voice on this device'}</span>
