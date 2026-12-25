@@ -343,3 +343,53 @@ export function toArabicScript(form) {
   }
   return out.join(' ');
 }
+
+/* ---- Voweled Arabic script → phonemes for Nabra (Kokoro trained on Arabic), which has ʕ and ħ: classical
+ * consonants, j as Levantine ʒ, a dark a by the emphatic letters, a pausal -ah for tāʾ marbūṭa. ---- */
+const NC = { 'ب': 'b', 'ت': 't', 'ث': 'θ', 'ج': 'ʒ', 'ح': 'ħ', 'خ': 'χ', 'د': 'd', 'ذ': 'ð', 'ر': 'r', 'ز': 'z', 'س': 's', 'ش': 'ʃ',
+  'ص': 's', 'ض': 'd', 'ط': 't', 'ظ': 'ð', 'ع': 'ʕ', 'غ': 'ɣ', 'ف': 'f', 'ق': 'q', 'ك': 'k', 'ل': 'l', 'م': 'm', 'ن': 'n', 'ه': 'h',
+  'و': 'w', 'ي': 'j', 'ء': 'ʔ', 'أ': 'ʔ', 'إ': 'ʔ', 'ؤ': 'ʔ', 'ئ': 'ʔ' };
+const NEMPH = new Set([...'صضطظقخغ']);
+const NV = { 'َ': 'a', 'ِ': 'i', 'ُ': 'u' };
+function nabraWord(w) {
+  if (w.startsWith('ال') && w.length > 3) {
+    const rest = w.slice(2);
+    return (rest.slice(1, 3).includes('ّ') ? 'ʔa' : 'ʔal') + nabraWord(rest);
+  }
+  const seq = [];
+  const marked = (k) => k < w.length && 'َُِّ'.includes(w[k]);
+  for (let i = 0; i < w.length; i += 1) {
+    const ch = w[i], last = seq.at(-1);
+    if (ch === 'ا' && last?.v === 'a') last.long = true;
+    else if (ch === 'ا' && i === 0) seq.push({ c: 'ʔ' }, { v: 'a' });
+    else if (ch === 'ي' && last?.v === 'i' && !marked(i + 1)) last.long = true;
+    else if (ch === 'و' && last?.v === 'u' && !marked(i + 1)) last.long = true;
+    else if (ch === 'آ') seq.push({ c: 'ʔ' }, { v: 'a', long: true });
+    else if (ch === 'ة') seq.push({ c: 'h' });
+    else if (ch === 'ّ') { let j = seq.length - 1; while (j >= 0 && !seq[j].c) j -= 1; if (j >= 0) seq.splice(j, 0, { ...seq[j] }); }
+    else if (NV[ch]) seq.push({ v: NV[ch] });
+    else if (NC[ch]) seq.push({ c: NC[ch], e: NEMPH.has(ch) });
+  }
+  const vids = seq.map((x, k) => (x.v ? k : -1)).filter((k) => k >= 0);
+  const heavy = (n) => { const k = vids[n], a = seq[k + 1], b = seq[k + 2]; return seq[k].long || (a?.c && (!b || b.c)); };
+  const m = vids.length;
+  let st = 0;
+  if (m >= 2) st = heavy(m - 2) || m === 2 ? m - 2 : Math.max(0, m - 3);
+  if (m >= 1 && seq[vids[m - 1]].long && vids[m - 1] + 1 < seq.length) st = m - 1;
+  let out = '';
+  seq.forEach((x, k) => {
+    if (x.c) { out += x.c; return; }
+    if (m > 1 && vids.indexOf(k) === st) {
+      const j = k > 0 && seq[k - 1].c ? out.length - seq[k - 1].c.length : out.length;
+      out = `${out.slice(0, j)}ˈ${out.slice(j)}`;
+    }
+    const near = (seq[k - 1]?.c && seq[k - 1].e) || (seq[k + 1]?.c && seq[k + 1].e);
+    out += (x.v === 'a' && near ? 'ɑ' : x.v) + (x.long ? 'ː' : '');
+  });
+  return out;
+}
+/** Nabra phonemes for a transliterated name (via its Arabic spelling). */
+export function nabraIPA(form) {
+  const script = toArabicScript(form);
+  return script ? script.split(/\s+/).map(nabraWord).join(' ') : '';
+}

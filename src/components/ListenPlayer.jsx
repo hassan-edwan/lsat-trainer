@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { Play, Pause, SkipBack, SkipForward, X, LocateFixed, Download, Check, Loader2 } from 'lucide-react';
 import { buildSegments, expandNames } from '../lib/speech.js';
-import { Narrator, VOICES, RATES, modelMB, bestSystemVoice, nativeVoice, loadPrefs, savePrefs } from '../lib/narrator.js';
+import { Narrator, VOICES, RATES, modelMB, bestSystemVoice, nativeVoice, loadPrefs, savePrefs, isArabicVoice } from '../lib/narrator.js';
 
 /**
  * The read-aloud player docked at the bottom of a deep reading. It reads headings and paragraphs in a natural
@@ -11,12 +11,14 @@ import { Narrator, VOICES, RATES, modelMB, bestSystemVoice, nativeVoice, loadPre
 export default function ListenPlayer({ blocks, title, heads, bodyRef, coverRef, onClose, api }) {
   const base = useMemo(() => buildSegments(blocks, title), [blocks, title]);
   // Arabic names said by the device's Arabic voice (every letter right), the rest by the chosen voice.
-  const [names, setNames] = useState(() => loadPrefs().names !== false);
-  const segs = useMemo(() => (names ? expandNames(base) : base), [base, names]);
-  const [n] = useState(() => new Narrator(segs, { title }));
+  const [names, setNames] = useState(() => loadPrefs().names === true);
+  const [n] = useState(() => new Narrator(base, { title }));
+  const s = useSyncExternalStore((fn) => n.subscribe(fn), () => n.s);
+  // The Arabic-speaking voice says the names itself; only the others hand them to the device's Arabic voice.
+  const split = names && s.engine !== 'system' ? !isArabicVoice(s.voice) : names;
+  const segs = useMemo(() => (split ? expandNames(base) : base), [base, split]);
   useEffect(() => { n.setSegs(segs); }, [n, segs]);
   useEffect(() => () => n.destroy(), [n]);
-  const s = useSyncExternalStore((fn) => n.subscribe(fn), () => n.s);
   const [menu, setMenu] = useState(false);
   const seg = segs[s.i] || segs[0];
   const elOf = (b) => (b < 0 ? coverRef.current?.querySelector('h1') : bodyRef.current?.children[b]);
@@ -132,7 +134,7 @@ export default function ListenPlayer({ blocks, title, heads, bodyRef, coverRef, 
             </>
           ) : (
             <>
-              <p className="ls-note">{s.status === 'error' ? `The natural voice couldn't load (${s.error}).` : `A natural, human-sounding voice that runs on this device. It's a one-time download of about ${modelMB()} MB; best on Wi-Fi.`}</p>
+              <p className="ls-note">{s.status === 'error' ? `The natural voice couldn't load (${s.error}).` : `A natural, human-sounding voice that runs on this device. It's a one-time download of about ${modelMB(s.voice)} MB; best on Wi-Fi.`}</p>
               <div className="ls-actions">
                 <button className="primary" onClick={() => { started.current = true; n.start(n.s.i || startIndex()); }}><Download size={16} /> {s.status === 'error' ? 'Try again' : `Download & listen`}</button>
                 <button onClick={() => { started.current = true; n.useSystem(); n.start(n.s.i || startIndex()); }}>Use this device's voice</button>

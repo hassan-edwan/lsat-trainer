@@ -387,7 +387,8 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
     const t = setTimeout(() => {
       if (!body.current) return;
       const base = buildSegments(blocks, p.title);
-      const segs = loadPrefs().names !== false ? expandNames(base) : base;
+      const pr = loadPrefs();
+      const segs = pr.names === true && !String(pr.voice).startsWith('nabra:') ? expandNames(base) : base;
       const kids = body.current.children;
       let k = 0;
       for (; k < segs.length; k += 1) {
@@ -395,7 +396,7 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
         if (el && el.getBoundingClientRect().bottom > 94) break;
       }
       if (k >= segs.length) k = 0;
-      prewarm(segs.slice(k, k + 6).filter((x) => x.lang === 'en').map((x) => x.say || x.text));
+      prewarm(segs.slice(k, k + 6).filter((x) => x.lang === 'en'));
     }, 2500);
     return () => clearTimeout(t);
   }, [d.id]); // eslint-disable-line react-hooks/exhaustive-deps

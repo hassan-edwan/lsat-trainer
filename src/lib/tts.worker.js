@@ -14,6 +14,8 @@
  */
 import { KokoroTTS, env } from 'kokoro-js';
 import { phonemize as espeak } from 'phonemizer';
+import * as ort from 'onnxruntime-web';
+import { NABRA_VOCAB } from '../data/nabraVocab.js';
 
 const MODEL = 'onnx-community/Kokoro-82M-v1.0-ONNX';
 let ttsP = null;
@@ -130,9 +132,86 @@ async function phonemes(text, voice) {
   return out.join('').replace(/ {2,}/g, ' ').trim();
 }
 
+/* ---- Nabra-82M: Kokoro fine-tuned on Arabic (Apache-2.0), so one voice reads the English and says the Arabic
+ * names natively, ʿayn and ḥāʾ included. Voices "nabra:<kokoro voice>" use that Kokoro voice's style with it. The
+ * model (164 MB, fp16) is kept in Cache Storage after the first download. ---- */
+const NABRA_URL = 'https://huggingface.co/nutuq-tts/Nabra-82M-ONNX/resolve/main/onnx/nabra_fp16.onnx';
+const VOICE_URL = (v) => `https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/voices/${v}.bin`;
+// It speaks quickly when reading English; this brings it to a natural pace.
+const NABRA_SPEED = 0.65;
+const isNabra = (voice) => typeof voice === 'string' && voice.startsWith('nabra:');
+
+async function cachedBytes(url, onProgress) {
+  let cache = null;
+  try { cache = await caches.open('tts-models-v1'); } catch { /* no cache storage */ }
+  const hit = cache && await cache.match(url);
+  if (hit) return new Uint8Array(await hit.arrayBuffer());
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`Could not download the voice (${r.status}).`);
+  const total = +r.headers.get('content-length') || 0;
+  const reader = r.body.getReader();
+  const chunks = [];
+  let loaded = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value); loaded += value.length;
+    if (onProgress) onProgress(loaded, total);
+  }
+  const buf = new Uint8Array(loaded);
+  let o = 0;
+  for (const c of chunks) { buf.set(c, o); o += c.length; }
+  if (cache) { try { await cache.put(url, new Response(buf, { headers: { 'content-type': 'application/octet-stream' } })); } catch { /* full */ } }
+  return buf;
+}
+
+let nabraP = null;
+const nabraVoices = new Map();
+function loadNabra(wasmPaths, prefer) {
+  if (!nabraP) {
+    nabraP = (async () => {
+      picked = await pickDevice(prefer);
+      const tryDevice = async (device) => {
+        ort.env.wasm.wasmPaths = device === 'webgpu' ? wasmPaths.gpu : wasmPaths.cpu;
+        const bytes = await cachedBytes(NABRA_URL, (loaded, total) => self.postMessage({ type: 'progress', loaded, total }));
+        return ort.InferenceSession.create(bytes, { executionProviders: [device === 'webgpu' ? 'webgpu' : 'wasm'] });
+      };
+      if (picked.device === 'webgpu') {
+        try { return await tryDevice('webgpu'); } catch { picked = { device: 'wasm', dtype: 'fp16' }; }
+      }
+      picked = { device: 'wasm', dtype: 'fp16' };
+      return tryDevice('wasm');
+    })().catch((e) => { nabraP = null; throw e; });
+  }
+  return nabraP;
+}
+async function nabraVoice(name) {
+  if (!nabraVoices.has(name)) {
+    nabraVoices.set(name, cachedBytes(VOICE_URL(name)).then((b) => new Float32Array(b.buffer, b.byteOffset, b.byteLength / 4))
+      .catch((e) => { nabraVoices.delete(name); throw e; }));
+  }
+  return nabraVoices.get(name);
+}
+async function nabraGenerate(text, voice, wasmPaths, prefer) {
+  const session = await loadNabra(wasmPaths, prefer);
+  const pack = await nabraVoice(voice.slice('nabra:'.length));
+  const ph = await phonemes(text, 'a');
+  const ids = [0];
+  for (const ch of ph) { const id = NABRA_VOCAB[ch]; if (id !== undefined && ids.length < 511) ids.push(id); }
+  ids.push(0);
+  const row = Math.min(ids.length - 2, pack.length / 256 - 1);
+  const style = pack.slice(row * 256, row * 256 + 256);
+  const out = await session.run({
+    input_ids: new ort.Tensor('int64', BigInt64Array.from(ids, BigInt), [1, ids.length]),
+    style: new ort.Tensor('float32', style, [1, 256]),
+    speed: new ort.Tensor('float32', new Float32Array([NABRA_SPEED]), [1]),
+  });
+  return { audio: new Float32Array(out.waveform.data), sampling_rate: 24000 };
+}
+
 self.onmessage = ({ data }) => {
   if (data.type === 'load') {
-    load(data.wasmPaths, data.prefer).then(
+    (isNabra(data.voice) ? loadNabra(data.wasmPaths, data.prefer) : load(data.wasmPaths, data.prefer)).then(
       () => self.postMessage({ type: 'ready', device: picked.device, dtype: picked.dtype }),
       (e) => self.postMessage({ type: 'error', message: String(e?.message || e) }),
     );
@@ -140,6 +219,13 @@ self.onmessage = ({ data }) => {
     // One at a time: the model session runs a single request.
     chain = chain.then(async () => {
       try {
+        if (isNabra(data.voice)) {
+          const t0 = performance.now();
+          const out = await nabraGenerate(data.text, data.voice, data.wasmPaths, data.prefer);
+          const samples = out.audio;
+          self.postMessage({ type: 'audio', id: data.id, samples, rate: out.sampling_rate, ms: performance.now() - t0 }, [samples.buffer]);
+          return;
+        }
         const tts = await load(data.wasmPaths, data.prefer);
         const t0 = performance.now();
         const ph = await phonemes(data.text, data.voice);

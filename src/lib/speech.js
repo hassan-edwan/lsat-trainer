@@ -14,7 +14,7 @@
  */
 import { buildLexicon, isIndicText, markPronunciation } from './pronounce.js';
 import { PRON_LEXICON } from '../data/pronLexicon.js';
-import { toArabicScript, arabicIPA } from './pronounce.js';
+import { toArabicScript, arabicIPA, nabraIPA } from './pronounce.js';
 import { FOREIGN_LEXICON } from '../data/foreignLexicon.js';
 
 const AR_CHARS = '\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF';
@@ -233,9 +233,13 @@ export function buildSegments(blocks, title) {
   // to the device's Arabic voice.
   const tagged = (t) => tidy(markPronunciation(t, lex, opts));
   const say = (t) => tagged(t).replace(/¦[^⟫]*/g, '');
+  // For the Arabic-trained voice, the same text with each name in its native phonemes (`sayN`).
   const withAlt = (seg, raw) => {
-    const a = arabicPieces(tagged(raw));
-    return a ? { ...seg, alt: a } : seg;
+    const tg = tagged(raw);
+    const a = arabicPieces(tg);
+    if (!a) return seg;
+    const sayN = tidy(tg.replace(/⟪([^⟫¦]*)¦([^⟫]*)⟫/g, (m, ipa, form) => { const n = nabraIPA(form); return `⟪${n || ipa}⟫`; }));
+    return { ...seg, alt: a, sayN };
   };
   const enSeg = (raw) => {
     const t = tidy(expandAbbreviations(raw).replace(/[«»]/g, '"'));

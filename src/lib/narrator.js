@@ -13,6 +13,7 @@ const BASE = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) |
 const PREFS = 'tts-prefs';
 // Male voices first. Kokoro's voices trained on other languages read English in their own light accent.
 export const VOICES = [
+  { id: 'nabra:im_nicola', name: 'Nicola, Arabic', note: 'Male, an Arabic speaker; says Arabic names natively (164 MB)' },
   { id: 'hm_omega', name: 'Omega', note: 'Male, light South Asian accent' },
   { id: 'em_alex', name: 'Alex', note: 'Male, light Spanish accent' },
   { id: 'im_nicola', name: 'Nicola', note: 'Male, light Italian accent' },
@@ -24,16 +25,16 @@ export const VOICES = [
 ];
 export const RATES = [0.9, 1, 1.15, 1.3];
 /** The one-time download: the GPU model is larger. */
-export const modelMB = () => (hasWebGPU() ? 190 : 106);
+export const modelMB = (voice) => (String(voice).startsWith('nabra:') ? 165 : hasWebGPU() ? 190 : 106);
 
 const getJSON = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch { return d; } };
 const putJSON = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } };
-export const DEFAULT_VOICE = 'im_nicola';
+export const DEFAULT_VOICE = 'nabra:im_nicola';
 export const voiceById = (id) => VOICES.find((v) => v.id === id) || VOICES[0];
 export const loadPrefs = () => {
   const p = getJSON(PREFS, { voice: DEFAULT_VOICE, rate: 1, follow: true, engine: 'kokoro', downloaded: false, arabic: true });
   // Once, when the accented male voices arrived: make the default the voice, whatever was chosen before.
-  if (!p.v4) { p.voice = DEFAULT_VOICE; p.v4 = true; p.arabic = true; putJSON(PREFS, p); }
+  if (!p.v5) { p.voice = DEFAULT_VOICE; p.v5 = true; p.names = false; p.downloaded = false; p.arabic = true; putJSON(PREFS, p); }
   if (!VOICES.some((v) => v.id === p.voice)) p.voice = DEFAULT_VOICE;
   return p;
 };
@@ -41,15 +42,26 @@ export const savePrefs = (patch) => { const v = { ...loadPrefs(), ...patch }; pu
 
 // Silence after a segment, in seconds, set by what ends it: a long beat after a heading, a breath between
 // paragraphs, a short pause between sentences, less at a clause; a little more where the language changes.
-const GAP = { head: 0.85, para: 0.6, sentence: 0.3, 'clause+': 0.2, clause: 0.1, word: 0.02 };
+const GAP = { head: 1.0, para: 0.75, sentence: 0.45, 'clause+': 0.3, clause: 0.18, word: 0.02 };
 const gapAfter = (seg, next) => (GAP[seg.end] ?? (seg.head ? GAP.head : seg.last ? GAP.para : GAP.sentence))
   + (seg.end !== 'word' && next && (next.lang || 'en') !== (seg.lang || 'en') ? 0.15 : 0);
 // Spoken by the device's own voice for its language. A name split out of an English sentence falls back to the
 // English voice when the device has no Arabic voice.
 const isNative = (seg) => seg && seg.lang && seg.lang !== 'en' && !(seg.name && !nativeVoice(seg.lang));
-const spoken = (seg) => (seg.name ? seg.fb : seg.say || seg.text);
+const spoken = (seg, voice) => (seg.name ? seg.fb : (String(voice).startsWith('nabra:') && seg.sayN) || seg.say || seg.text);
+export const isArabicVoice = (voice) => String(voice).startsWith('nabra:');
 
 function wavURL(samples, rate, padSec) {
+  // Trim the quiet the model leaves at each end (the gap after a piece is ours to set), then fade 6 ms in and
+  // 20 ms out so pieces join without a click.
+  let a = 0, b = samples.length;
+  while (a < b && Math.abs(samples[a]) < 0.004) a += 1;
+  while (b > a && Math.abs(samples[b - 1]) < 0.004) b -= 1;
+  a = Math.max(0, a - Math.round(rate * 0.012)); b = Math.min(samples.length, b + Math.round(rate * 0.04));
+  if (b - a > rate * 0.1) samples = samples.slice(a, b); else samples = samples.slice();
+  const fi = Math.min(samples.length, Math.round(rate * 0.006)), fo = Math.min(samples.length, Math.round(rate * 0.02));
+  for (let i = 0; i < fi; i++) samples[i] *= i / fi;
+  for (let i = 0; i < fo; i++) samples[samples.length - 1 - i] *= i / fo;
   const pad = Math.round(padSec * rate);
   const n = samples.length + pad;
   const buf = new ArrayBuffer(44 + n * 2);
@@ -99,11 +111,18 @@ const wasmPaths = () => ({
   gpu: { mjs: ortFile('ort-wasm-simd-threaded.asyncify.mjs'), wasm: ortFile('ort-wasm-simd-threaded.asyncify.wasm') },
 });
 // 'cpu' forces the CPU (set from the voice menu if the GPU misbehaves); otherwise the worker picks.
+const MOBILE = typeof navigator !== 'undefined' && (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+// If loading the voice ever took the page down (the flag below is still set when the page comes back), load it
+// the lighter way from then on: on the CPU, one copy.
+const CRASHED = (() => { try { return localStorage.getItem('tts-loading') === '1'; } catch { return false; } })();
+if (CRASHED) { try { localStorage.setItem('tts-device', 'cpu'); localStorage.removeItem('tts-loading'); } catch { /* none */ } }
 const PREFER = (() => { try { return localStorage.getItem('tts-device') || 'auto'; } catch { return 'auto'; } })();
 export const hasWebGPU = () => typeof navigator !== 'undefined' && !!navigator.gpu && PREFER !== 'cpu';
 let onGPU = false;
 export const POOL_SIZE = (() => {
   try { const v = +localStorage.getItem('tts-workers'); if (v >= 1 && v <= 4) return v; } catch { /* none */ }
+  // A phone holds one copy of the model: two can run it out of memory.
+  if (MOBILE || CRASHED) return 1;
   return (navigator.hardwareConcurrency || 2) >= 4 ? 2 : 1;
 })();
 function spawn() {
@@ -121,7 +140,7 @@ function spawn() {
     if (pool.indexOf(slot) === 0) for (const fn of listeners) fn(data);
   };
   slot.w.onerror = (e) => { if (pool.indexOf(slot) === 0) for (const fn of listeners) fn({ type: 'error', message: e.message || 'The voice worker failed to start' }); else slot.dead = true; };
-  slot.w.postMessage({ type: 'load', wasmPaths: wasmPaths(), prefer: PREFER });
+  slot.w.postMessage({ type: 'load', voice: voiceById(loadPrefs().voice).model || loadPrefs().voice, wasmPaths: wasmPaths(), prefer: PREFER });
   pool.push(slot);
   return slot;
 }
@@ -132,13 +151,15 @@ function loadModel(onProgress) {
     const fn = (d) => {
       if (d.type === 'progress') onProgress?.(d);
       else if (d.type === 'ready') {
+        try { localStorage.removeItem('tts-loading'); } catch { /* none */ }
         listeners.delete(fn); modelReady = true; resolve();
         // One GPU does one thing at a time: a second worker only helps on the CPU.
         if (!onGPU) while (pool.length < POOL_SIZE) spawn();
-      } else if (d.type === 'error') { listeners.delete(fn); pool.shift()?.w.terminate(); reject(new Error(d.message)); }
+      } else if (d.type === 'error') { try { localStorage.removeItem('tts-loading'); } catch { /* none */ } listeners.delete(fn); pool.shift()?.w.terminate(); reject(new Error(d.message)); }
     };
     listeners.add(fn);
-    if (!pool.length) spawn(); else pool[0].w.postMessage({ type: 'load', wasmPaths: wasmPaths(), prefer: PREFER });
+    try { localStorage.setItem('tts-loading', '1'); } catch { /* none */ }
+    if (!pool.length) spawn(); else pool[0].w.postMessage({ type: 'load', voice: voiceById(loadPrefs().voice).model || loadPrefs().voice, wasmPaths: wasmPaths(), prefer: PREFER });
   });
 }
 /** How many segments can be made at once right now. */
@@ -211,12 +232,12 @@ async function speech(text, voiceId) {
  * Get ready to read before the play button is pressed: load the voice in the background (only once it has been
  * downloaded, so nothing large is fetched unasked) and make the first few pieces from where the reader is.
  */
-export async function prewarm(texts) {
+export async function prewarm(segs) {
   const p = loadPrefs();
   if (p.engine === 'system' || !p.downloaded) return;
   try {
     await loadModel();
-    for (const t of texts) if (!(await cachedAudio(p.voice, t))) await speech(t, p.voice);
+    for (const t of segs.map((x) => spoken(x, p.voice))) if (!(await cachedAudio(p.voice, t))) await speech(t, p.voice);
   } catch { /* the player will report it if it matters */ }
 }
 
@@ -335,7 +356,7 @@ export class Narrator {
     if (!this.busy) this.busySince = performance.now();
     this.busy += 1;
     const next = this.segs[idx + 1];
-    const p = speech(spoken(seg), this.s.voice).then((r) => {
+    const p = speech(spoken(seg, this.s.voice), this.s.voice).then((r) => {
       if (g !== this.gen || this.dead) return null;
       const dur = r.samples.length / r.rate;
       if (r.cached) {
