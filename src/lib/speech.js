@@ -14,6 +14,7 @@
  */
 import { buildLexicon, isIndicText, markPronunciation } from './pronounce.js';
 import { PRON_LEXICON } from '../data/pronLexicon.js';
+import { FOREIGN_LEXICON } from '../data/foreignLexicon.js';
 
 const AR_CHARS = '\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF';
 const ARABIC_RUN = new RegExp(`[${AR_CHARS}]+(?:[\\s/،؛؟.:\\-–—"“”«»]+[${AR_CHARS}]+)*`, 'g');
@@ -126,7 +127,7 @@ export function chunkText(text, { target = 230, max = 360 } = {}) {
 
 const endPunct = (s) => /[.!?…:;,"”’)]$/.test(s);
 const joinLines = (lines) => lines.map((l) => l.trim()).filter(Boolean).map((l, i, a) => (i < a.length - 1 && !endPunct(l) ? `${l},` : l)).join(' ');
-const MAX = 300;
+const MAX = 200; // characters: shorter pieces arrive sooner and pause at clauses
 
 /** How a piece of English ends, for the pause after it. */
 const endOf = (s) => (/[.!?…]["”’)\]]*$/.test(s) ? 'sentence' : /[;:—–]["”’)]*$/.test(s) ? 'clause+' : 'clause');
@@ -168,7 +169,7 @@ function splitScripts(text) {
  */
 export function buildSegments(blocks, title) {
   const all = blocks.map((b) => (b.type === 'verse' ? b.lines.map((l) => `${l.tr || ''} ${l.en || ''}`).join(' ') : b.text || '')).join('\n');
-  const opts = { indic: isIndicText(all) };
+  const opts = { indic: isIndicText(all), foreign: FOREIGN_LEXICON };
   // This reading's own spellings first, then the names as other readings spell them.
   const lex = buildLexicon([title || '', all], opts);
   if (!opts.indic) for (const [k, v] of Object.entries(PRON_LEXICON)) if (!lex.has(k)) lex.set(k, v);

@@ -18,7 +18,8 @@ import { ReaderBar, SectionPill, TypeSheet, ContentsSheet, Ring as BigRing, useT
 import { parseDeepText } from '../lib/deepText.js';
 import { WithArabic, VerseBlock, WordsBlock } from '../components/ArabicText.jsx';
 import ListenPlayer from '../components/ListenPlayer.jsx';
-import { unlockAudio } from '../lib/narrator.js';
+import { unlockAudio, prewarm } from '../lib/narrator.js';
+import { buildSegments } from '../lib/speech.js';
 
 const TRACK_KEY = 'deep-track';
 const loadTrack = () => { try { return localStorage.getItem(TRACK_KEY); } catch { return null; } };
@@ -380,6 +381,24 @@ function Reader({ d, map, byId, read, setRead, original, start }) {
       requestAnimationFrame(() => requestAnimationFrame(go));
     }
   }, [d.id]);
+  // Get the voice ready while the reader settles in: if it has been downloaded before, load it in the background
+  // and make the first few pieces from the paragraph on screen, so pressing Listen starts at once.
+  useEffect(() => {
+    const t = setTimeout(() => {
+      if (!body.current) return;
+      const segs = buildSegments(blocks, p.title);
+      const kids = body.current.children;
+      let k = 0;
+      for (; k < segs.length; k += 1) {
+        const el = segs[k].b < 0 ? null : kids[segs[k].b];
+        if (el && el.getBoundingClientRect().bottom > 94) break;
+      }
+      if (k >= segs.length) k = 0;
+      prewarm(segs.slice(k, k + 4).filter((x) => x.lang === 'en').map((x) => x.say || x.text));
+    }, 2500);
+    return () => clearTimeout(t);
+  }, [d.id]); // eslint-disable-line react-hooks/exhaustive-deps
+
   // Remember the place every few seconds and on leaving.
   const progRef = useRef(0);
   progRef.current = sc.progress;

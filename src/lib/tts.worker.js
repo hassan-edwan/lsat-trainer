@@ -1,14 +1,15 @@
 /**
  * The read-aloud voice: Kokoro-82M (an open neural text-to-speech model) running in this worker, so generating
- * speech never blocks the page. The model (about 92 MB, 8-bit) comes from Hugging Face once, then the browser
- * keeps it in its cache.
+ * speech never blocks the page. It runs on the GPU (WebGPU, 163 MB fp16 model) where the device allows, else on the
+ * CPU (92 MB 8-bit model). The model comes from Hugging Face once, then the browser keeps it in its cache.
  *
  * Text may carry ready-made pronunciations as ⟪phonemes⟫ (Arabic words, from pronounce.js): those go to the model
- * as they are, and the rest is turned into phonemes the way kokoro-js does it. With `accent: 'ar'` the English
- * phonemes get a light Arabic accent: a tapped r in place of the English one, and r sounded after vowels.
+ * as they are, and the rest is turned into phonemes the way kokoro-js does it. Speech is always made from
+ * phonemes, which also lets voices trained on other languages (Hindi, Spanish, Italian, Portuguese) read English,
+ * in their own accent.
  *
- * Messages in:  {type: 'load', wasmPaths}   {type: 'gen', id, text, voice, accent?}
- * Messages out: {type: 'progress', loaded, total}  {type: 'ready'}  {type: 'audio', id, samples, rate, ms}
+ * Messages in:  {type: 'load', wasmPaths: {cpu, gpu}, prefer?}   {type: 'gen', id, text, voice}
+ * Messages out: {type: 'progress', loaded, total}  {type: 'ready', device, dtype}  {type: 'audio', id, samples, rate, ms}
  *               {type: 'error', id?, message}
  */
 import { KokoroTTS, env } from 'kokoro-js';
@@ -18,24 +19,61 @@ const MODEL = 'onnx-community/Kokoro-82M-v1.0-ONNX';
 let ttsP = null;
 let chain = Promise.resolve();
 
-function load(wasmPaths, dtype = 'q8') {
+/**
+ * Where the model runs: the GPU through WebGPU when the device has it (with 16-bit float shaders, so the 163 MB
+ * fp16 model fits), else the CPU with the 92 MB 8-bit model. `prefer: 'cpu'` forces the CPU.
+ */
+async function pickDevice(prefer) {
+  if (prefer !== 'cpu' && typeof navigator !== 'undefined' && navigator.gpu) {
+    try {
+      const adapter = await navigator.gpu.requestAdapter();
+      if (adapter && adapter.features.has('shader-f16')) return { device: 'webgpu', dtype: 'fp16' };
+    } catch { /* no usable GPU */ }
+  }
+  return { device: 'wasm', dtype: 'q8' };
+}
+let picked = null;
+
+function load(wasmPaths, prefer) {
   if (!ttsP) {
-    env.wasmPaths = wasmPaths;
-    const files = new Map();
-    const progress = (p) => {
-      if (p.status !== 'progress' && p.status !== 'done') return;
-      const f = files.get(p.file) || { loaded: 0, total: 0 };
-      if (p.total) f.total = p.total;
-      f.loaded = p.status === 'done' ? f.total : (p.loaded || 0);
-      files.set(p.file, f);
-      let loaded = 0, total = 0;
-      for (const v of files.values()) { loaded += v.loaded; total += v.total; }
-      self.postMessage({ type: 'progress', loaded, total });
-    };
-    ttsP = KokoroTTS.from_pretrained(MODEL, { dtype, device: 'wasm', progress_callback: progress })
-      .catch((e) => { ttsP = null; throw e; });
+    ttsP = (async () => {
+      picked = await pickDevice(prefer);
+      // The GPU build needs the asyncify runtime; the CPU uses the smaller plain one.
+      env.wasmPaths = picked.device === 'webgpu' ? wasmPaths.gpu : wasmPaths.cpu;
+      const tts = await loadModel(picked);
+      if (picked.device !== 'webgpu') return tts;
+      // Some GPUs give 16-bit models trouble (silence or noise). Check one short sentence; if it isn't clean
+      // speech, use the CPU instead.
+      try {
+        const { input_ids } = tts.tokenizer(await phonemes('Hello, this is a test of the voice.', 'am_michael'), { truncation: true });
+        const a = (await tts.generate_from_ids(input_ids, { voice: 'am_michael' })).audio;
+        let sq = 0, bad = 0, peak = 0;
+        for (const x of a) { if (!Number.isFinite(x)) bad += 1; else { sq += x * x; peak = Math.max(peak, Math.abs(x)); } }
+        const rms = Math.sqrt(sq / Math.max(1, a.length));
+        const dur = a.length / 24000;
+        if (!bad && rms > 0.01 && rms < 0.4 && peak < 1.5 && dur > 1 && dur < 6) return tts;
+      } catch { /* fall through to the CPU */ }
+      picked = { device: 'wasm', dtype: 'q8' };
+      env.wasmPaths = wasmPaths.cpu;
+      return loadModel(picked);
+    })().catch((e) => { ttsP = null; throw e; });
   }
   return ttsP;
+}
+
+function loadModel({ device, dtype }) {
+  const files = new Map();
+  const progress = (p) => {
+    if (p.status !== 'progress' && p.status !== 'done') return;
+    const f = files.get(p.file) || { loaded: 0, total: 0 };
+    if (p.total) f.total = p.total;
+    f.loaded = p.status === 'done' ? f.total : (p.loaded || 0);
+    files.set(p.file, f);
+    let loaded = 0, total = 0;
+    for (const v of files.values()) { loaded += v.loaded; total += v.total; }
+    self.postMessage({ type: 'progress', loaded, total });
+  };
+  return KokoroTTS.from_pretrained(MODEL, { dtype, device, progress_callback: progress });
 }
 
 /* ---- English text → phonemes, as kokoro-js does it (its phonemize step, Apache-2.0), so marked words can be
@@ -75,12 +113,10 @@ async function englishPhonemes(text, lang) {
     .replace(/(?<=[a-zɹː])(?=hˈʌndɹɪd)/g, ' ').replace(/ z(?=[;:,.!?¡¿—…"«»“” ]|$)/g, 'z')
     .replace(lang === 'en-us' ? /(?<=nˈaɪn)ti(?!ː)/g : /$^/, 'di');
 }
-/** A light Arabic accent on English phonemes: the tapped r, and r kept after vowels. */
-const arabicAccent = (ph) => ph.replace(/ɚ/g, 'əɾ').replace(/ɝ/g, 'ɜɾ').replace(/ɹ/g, 'ɾ');
-
 /** Phonemes for a text that may contain ⟪ready-made phonemes⟫. */
-async function phonemes(text, voice, accent) {
-  const lang = voice.startsWith('a') ? 'en-us' : 'en';
+async function phonemes(text, voice) {
+  // British voices take British English; every other voice reads American English.
+  const lang = voice.startsWith('b') ? 'en' : 'en-us';
   const pieces = text.split(/⟪([^⟫]*)⟫/);
   const out = [];
   for (let i = 0; i < pieces.length; i += 1) {
@@ -89,31 +125,26 @@ async function phonemes(text, voice, accent) {
     if (!s.trim()) { if (s && out.length) out.push(' '); continue; }
     // Keep a space where the English meets a marked word, and keep its punctuation.
     const lead = /^\s/.test(s) ? ' ' : '', trail = /\s$/.test(s) ? ' ' : '';
-    let ph = await englishPhonemes(s, lang);
-    if (accent === 'ar') ph = arabicAccent(ph);
-    out.push(lead + ph + trail);
+    out.push(lead + (await englishPhonemes(s, lang)) + trail);
   }
   return out.join('').replace(/ {2,}/g, ' ').trim();
 }
 
 self.onmessage = ({ data }) => {
   if (data.type === 'load') {
-    load(data.wasmPaths, data.dtype).then(
-      () => self.postMessage({ type: 'ready' }),
+    load(data.wasmPaths, data.prefer).then(
+      () => self.postMessage({ type: 'ready', device: picked.device, dtype: picked.dtype }),
       (e) => self.postMessage({ type: 'error', message: String(e?.message || e) }),
     );
   } else if (data.type === 'gen') {
     // One at a time: the model session runs a single request.
     chain = chain.then(async () => {
       try {
-        const tts = await load(data.wasmPaths, data.dtype);
+        const tts = await load(data.wasmPaths, data.prefer);
         const t0 = performance.now();
-        let out;
-        if (data.text.includes('⟪') || data.accent) {
-          const ph = await phonemes(data.text, data.voice, data.accent);
-          const { input_ids } = tts.tokenizer(ph, { truncation: true });
-          out = await tts.generate_from_ids(input_ids, { voice: data.voice });
-        } else out = await tts.generate(data.text, { voice: data.voice });
+        const ph = await phonemes(data.text, data.voice);
+        const { input_ids } = tts.tokenizer(ph, { truncation: true });
+        const out = await tts.generate_from_ids(input_ids, { voice: data.voice });
         const samples = out.audio;
         self.postMessage({ type: 'audio', id: data.id, samples, rate: out.sampling_rate, ms: performance.now() - t0 }, [samples.buffer]);
       } catch (e) {

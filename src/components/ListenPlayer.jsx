@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { Play, Pause, SkipBack, SkipForward, X, LocateFixed, Download, Check, Loader2 } from 'lucide-react';
 import { buildSegments } from '../lib/speech.js';
-import { Narrator, VOICES, RATES, MODEL_MB, bestSystemVoice, nativeVoice } from '../lib/narrator.js';
+import { Narrator, VOICES, RATES, modelMB, bestSystemVoice, nativeVoice } from '../lib/narrator.js';
 
 /**
  * The read-aloud player docked at the bottom of a deep reading. It reads headings and paragraphs in a natural
@@ -124,7 +124,7 @@ export default function ListenPlayer({ blocks, title, heads, bodyRef, coverRef, 
             </>
           ) : (
             <>
-              <p className="ls-note">{s.status === 'error' ? `The natural voice couldn't load (${s.error}).` : `A natural, human-sounding voice that runs on this device. It's a one-time download of about ${MODEL_MB} MB; best on Wi-Fi.`}</p>
+              <p className="ls-note">{s.status === 'error' ? `The natural voice couldn't load (${s.error}).` : `A natural, human-sounding voice that runs on this device. It's a one-time download of about ${modelMB()} MB; best on Wi-Fi.`}</p>
               <div className="ls-actions">
                 <button className="primary" onClick={() => { started.current = true; n.start(n.s.i || startIndex()); }}><Download size={16} /> {s.status === 'error' ? 'Try again' : `Download & listen`}</button>
                 <button onClick={() => { started.current = true; n.useSystem(); n.start(n.s.i || startIndex()); }}>Use this device's voice</button>

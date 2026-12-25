@@ -11,27 +11,29 @@
  */
 const BASE = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) || '/';
 const PREFS = 'tts-prefs';
-// `model` is the Kokoro voice; `accent: 'ar'` gives its English a light Arabic accent (see tts.worker.js).
+// Male voices first. Kokoro's voices trained on other languages read English in their own light accent.
 export const VOICES = [
-  { id: 'am_michael:ar', model: 'am_michael', accent: 'ar', name: 'Michael', note: 'Male, light Arabic accent' },
-  { id: 'am_fenrir:ar', model: 'am_fenrir', accent: 'ar', name: 'Fenrir', note: 'Male, deeper, light Arabic accent' },
-  { id: 'am_michael', name: 'Michael (plain)', note: 'Male, American' },
-  { id: 'af_heart', name: 'Heart', note: 'American, warm' },
-  { id: 'af_bella', name: 'Bella', note: 'American, bright' },
-  { id: 'bf_emma', name: 'Emma', note: 'British' },
-  { id: 'bm_george', name: 'George', note: 'British, deeper' },
+  { id: 'hm_omega', name: 'Omega', note: 'Male, light South Asian accent' },
+  { id: 'em_alex', name: 'Alex', note: 'Male, light Spanish accent' },
+  { id: 'im_nicola', name: 'Nicola', note: 'Male, light Italian accent' },
+  { id: 'pm_alex', name: 'Alex (pt)', note: 'Male, light Portuguese accent' },
+  { id: 'am_michael', name: 'Michael', note: 'Male, American' },
+  { id: 'bm_george', name: 'George', note: 'Male, British' },
+  { id: 'af_heart', name: 'Heart', note: 'Female, American, warm' },
+  { id: 'bf_emma', name: 'Emma', note: 'Female, British' },
 ];
 export const RATES = [0.9, 1, 1.15, 1.3];
-export const MODEL_MB = 92;
+/** The one-time download: the GPU model is larger. */
+export const modelMB = () => (hasWebGPU() ? 190 : 106);
 
 const getJSON = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch { return d; } };
 const putJSON = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } };
-export const DEFAULT_VOICE = 'am_michael:ar';
+export const DEFAULT_VOICE = 'im_nicola';
 export const voiceById = (id) => VOICES.find((v) => v.id === id) || VOICES[0];
 export const loadPrefs = () => {
   const p = getJSON(PREFS, { voice: DEFAULT_VOICE, rate: 1, follow: true, engine: 'kokoro', downloaded: false, arabic: true });
-  // Once, when the accented male voice arrived: make it the voice, whatever was chosen before.
-  if (!p.v2) { p.voice = DEFAULT_VOICE; p.v2 = true; p.arabic = true; putJSON(PREFS, p); }
+  // Once, when the accented male voices arrived: make the default the voice, whatever was chosen before.
+  if (!p.v4) { p.voice = DEFAULT_VOICE; p.v4 = true; p.arabic = true; putJSON(PREFS, p); }
   if (!VOICES.some((v) => v.id === p.voice)) p.voice = DEFAULT_VOICE;
   return p;
 };
@@ -88,8 +90,15 @@ let nextId = 1;
 const pending = new Map();
 const pool = []; // { w, jobs, ready }
 const listeners = new Set();
-const wasmPaths = () => ({ mjs: `${new URL(`${BASE}ort/ort-wasm-simd-threaded.mjs`, location.href)}`, wasm: `${new URL(`${BASE}ort/ort-wasm-simd-threaded.wasm`, location.href)}` });
-const DTYPE = (() => { try { return localStorage.getItem('tts-dtype') || 'q8'; } catch { return 'q8'; } })();
+const ortFile = (f) => `${new URL(`${BASE}ort/${f}`, location.href)}`;
+const wasmPaths = () => ({
+  cpu: { mjs: ortFile('ort-wasm-simd-threaded.mjs'), wasm: ortFile('ort-wasm-simd-threaded.wasm') },
+  gpu: { mjs: ortFile('ort-wasm-simd-threaded.asyncify.mjs'), wasm: ortFile('ort-wasm-simd-threaded.asyncify.wasm') },
+});
+// 'cpu' forces the CPU (set from the voice menu if the GPU misbehaves); otherwise the worker picks.
+const PREFER = (() => { try { return localStorage.getItem('tts-device') || 'auto'; } catch { return 'auto'; } })();
+export const hasWebGPU = () => typeof navigator !== 'undefined' && !!navigator.gpu && PREFER !== 'cpu';
+let onGPU = false;
 export const POOL_SIZE = (() => {
   try { const v = +localStorage.getItem('tts-workers'); if (v >= 1 && v <= 4) return v; } catch { /* none */ }
   return (navigator.hardwareConcurrency || 2) >= 4 ? 2 : 1;
@@ -104,12 +113,12 @@ function spawn() {
       if (data.type === 'audio') resolve(data); else reject(new Error(data.message));
       return;
     }
-    if (data.type === 'ready') slot.ready = true;
+    if (data.type === 'ready') { slot.ready = true; if (pool.indexOf(slot) === 0) onGPU = data.device === 'webgpu'; }
     if (data.type === 'error' && !slot.ready && pool.indexOf(slot) > 0) { slot.dead = true; return; } // an extra worker that failed: carry on with one
     if (pool.indexOf(slot) === 0) for (const fn of listeners) fn(data);
   };
   slot.w.onerror = (e) => { if (pool.indexOf(slot) === 0) for (const fn of listeners) fn({ type: 'error', message: e.message || 'The voice worker failed to start' }); else slot.dead = true; };
-  slot.w.postMessage({ type: 'load', wasmPaths: wasmPaths(), dtype: DTYPE });
+  slot.w.postMessage({ type: 'load', wasmPaths: wasmPaths(), prefer: PREFER });
   pool.push(slot);
   return slot;
 }
@@ -121,11 +130,12 @@ function loadModel(onProgress) {
       if (d.type === 'progress') onProgress?.(d);
       else if (d.type === 'ready') {
         listeners.delete(fn); modelReady = true; resolve();
-        while (pool.length < POOL_SIZE) spawn();
+        // One GPU does one thing at a time: a second worker only helps on the CPU.
+        if (!onGPU) while (pool.length < POOL_SIZE) spawn();
       } else if (d.type === 'error') { listeners.delete(fn); pool.shift()?.w.terminate(); reject(new Error(d.message)); }
     };
     listeners.add(fn);
-    if (!pool.length) spawn(); else pool[0].w.postMessage({ type: 'load', wasmPaths: wasmPaths(), dtype: DTYPE });
+    if (!pool.length) spawn(); else pool[0].w.postMessage({ type: 'load', wasmPaths: wasmPaths(), prefer: PREFER });
   });
 }
 /** How many segments can be made at once right now. */
@@ -138,8 +148,73 @@ function generate(text, voiceId) {
   slot.jobs += 1;
   return new Promise((resolve, reject) => {
     pending.set(id, { resolve, reject });
-    slot.w.postMessage({ type: 'gen', id, text, voice: v.model || v.id, accent: v.accent, wasmPaths: wasmPaths(), dtype: DTYPE });
+    slot.w.postMessage({ type: 'gen', id, text, voice: v.model || v.id, wasmPaths: wasmPaths(), prefer: PREFER });
   });
+}
+
+/* ---- speech already made is kept on the device (Cache Storage), so going back, resuming or listening again
+ * starts at once instead of being made again. Raw 16-bit samples per (voice, text); trimmed to the newest few
+ * thousand pieces. ---- */
+const AUDIO_CACHE = 'tts-audio-v1';
+const MAX_CACHED = 4000;
+function hashText(t) {
+  let h1 = 0x811c9dc5, h2 = 0x01000193;
+  for (let i = 0; i < t.length; i += 1) { const c = t.charCodeAt(i); h1 = Math.imul(h1 ^ c, 16777619); h2 = Math.imul(h2 ^ c, 2246822519); }
+  return (h1 >>> 0).toString(36) + (h2 >>> 0).toString(36) + t.length.toString(36);
+}
+const audioKey = (voice, text) => `${location.origin}/__tts/${encodeURIComponent(voice)}/${hashText(text)}`;
+let cacheP = null;
+const audioStore = () => {
+  if (!cacheP) cacheP = (typeof caches !== 'undefined' ? caches.open(AUDIO_CACHE) : Promise.reject(new Error('no cache'))).catch(() => null);
+  return cacheP;
+};
+async function cachedAudio(voice, text) {
+  try {
+    const c = await audioStore();
+    const r = c && await c.match(audioKey(voice, text));
+    if (!r) return null;
+    const rate = +r.headers.get('x-rate') || 24000;
+    const pcm = new Int16Array(await r.arrayBuffer());
+    const samples = new Float32Array(pcm.length);
+    for (let i = 0; i < pcm.length; i += 1) samples[i] = pcm[i] / 0x8000;
+    return { samples, rate };
+  } catch { return null; }
+}
+let puts = 0;
+async function storeAudio(voice, text, samples, rate) {
+  try {
+    const c = await audioStore();
+    if (!c) return;
+    const pcm = new Int16Array(samples.length);
+    for (let i = 0; i < samples.length; i += 1) { const x = Math.max(-1, Math.min(1, samples[i])); pcm[i] = x < 0 ? x * 0x8000 : x * 0x7fff; }
+    await c.put(audioKey(voice, text), new Response(pcm.buffer, { headers: { 'content-type': 'application/octet-stream', 'x-rate': String(rate) } }));
+    if ((puts += 1) % 200 === 0) {
+      const keys = await c.keys();
+      for (const k of keys.slice(0, Math.max(0, keys.length - MAX_CACHED))) await c.delete(k);
+    }
+  } catch { /* storage full or unavailable: just don't keep it */ }
+}
+
+/** Speech for a segment: from the device's store if it was made before, else made now (and stored). */
+async function speech(text, voiceId) {
+  const hit = await cachedAudio(voiceId, text);
+  if (hit) return { ...hit, cached: true };
+  const r = await generate(text, voiceId);
+  storeAudio(voiceId, text, r.samples, r.rate);
+  return r;
+}
+
+/**
+ * Get ready to read before the play button is pressed: load the voice in the background (only once it has been
+ * downloaded, so nothing large is fetched unasked) and make the first few pieces from where the reader is.
+ */
+export async function prewarm(texts) {
+  const p = loadPrefs();
+  if (p.engine === 'system' || !p.downloaded) return;
+  try {
+    await loadModel();
+    for (const t of texts) if (!(await cachedAudio(p.voice, t))) await speech(t, p.voice);
+  } catch { /* the player will report it if it matters */ }
 }
 
 /** The device's best English voice for speechSynthesis, or null. */
@@ -224,14 +299,15 @@ export class Narrator {
     if (this.dead || this.s.engine !== 'kokoro' || !modelReady) return;
     while (this.busy < capacity()) {
       let ahead = 0, k = this.s.i;
-      while (k < this.segs.length && k < this.s.i + 14) {
+      while (k < this.segs.length && k < this.s.i + 24) {
         if (isNative(this.segs[k])) { ahead += this.segs[k].text.length / 12; k += 1; continue; }
         const c = this.cache.get(k);
         if (!c) break;
         if (c.dur) ahead += c.dur;
         k += 1;
       }
-      if (k >= this.segs.length || ahead > 120 || k >= this.s.i + 14) return;
+      // Keep about three minutes ready (two on a device that can't keep up, where it would only grow the wait).
+      if (k >= this.segs.length || ahead > (this.s.slow ? 120 : 180) || k >= this.s.i + 24) return;
       this.request(k);
     }
   }
@@ -241,9 +317,14 @@ export class Narrator {
     if (!this.busy) this.busySince = performance.now();
     this.busy += 1;
     const next = this.segs[idx + 1];
-    const p = generate(seg.say || seg.text, this.s.voice).then((r) => {
+    const p = speech(seg.say || seg.text, this.s.voice).then((r) => {
       if (g !== this.gen || this.dead) return null;
       const dur = r.samples.length / r.rate;
+      if (r.cached) {
+        const v = { url: wavURL(r.samples, r.rate, gapAfter(seg, next)), dur: dur + gapAfter(seg, next) };
+        this.cache.set(idx, v);
+        return v;
+      }
       // Real-time factor: seconds of speech made per second of wall-clock time spent making it.
       this.stats.audio += dur; this.stats.n += 1;
       const rtf = this.stats.audio / ((this.stats.wall + performance.now() - this.busySince) / 1000);
@@ -263,7 +344,7 @@ export class Narrator {
 
   prune() {
     for (const [k, v] of this.cache) {
-      if ((k < this.s.i - 1 || k > this.s.i + 16) && v.url) { URL.revokeObjectURL(v.url); this.cache.delete(k); }
+      if ((k < this.s.i - 2 || k > this.s.i + 26) && v.url) { URL.revokeObjectURL(v.url); this.cache.delete(k); }
     }
   }
 

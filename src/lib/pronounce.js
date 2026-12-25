@@ -4,7 +4,8 @@
  * The readings spell Arabic in scholarly transliteration (Muḥammad, ʿaṣabiyya, Qurʾān, al-Dīn). Left to the
  * English voice's own rules those come out as English guesses, so each one is turned into phonemes here, by the
  * regular rules of the transliteration: long vowels long, ḥ ʿ q kh gh as Arabic sounds the voice can make, the
- * article assimilated before "sun" letters, and the stress where Arabic puts it.
+ * article assimilated before "sun" letters, and the stress where Arabic puts it. Sounds English lacks are said
+ * the way English speakers say them (Khaldūn → kal-DOON).
  *
  * The phonemes go to the voice wrapped in ⟪ ⟫ (see tts.worker.js). Only the Kokoro model's own phoneme symbols are
  * used, so nothing is dropped. Sanskrit and other Indic transliteration (ś, ṛ, ṃ, c without h …) is left alone.
@@ -58,7 +59,7 @@ function units(s) {
       case 'o': V('o'); break;
       case 'ō': V('o', true); break;
       case 'b': C('b'); break; case 't': C('t'); break; case 'ṭ': C('t', true); break; case 'ṯ': C('θ'); break;
-      case 'j': C('ʤ'); break; case 'ḥ': C('h', true); break; case 'ḫ': C('χ', true); break; case 'd': C('d'); break;
+      case 'j': C('ʒ'); break; case 'ḥ': C('h', true); break; case 'ḫ': C('χ', true); break; case 'd': C('d'); break;
       case 'ḍ': C('d', true); break; case 'ḏ': C('ð'); break; case 'r': C('ɾ', true); break; case 'z': C('z'); break;
       case 'ẓ': C('ð', true); break; case 's': C('s'); break; case 'ṣ': C('s', true); break; case 'š': C('ʃ'); break;
       case 'ʿ': C('ʔ', true); break; case 'ʾ': C('ʔ'); break; case 'ġ': C('ɣ', true); break; case 'f': C('f'); break;
@@ -116,12 +117,32 @@ function wordIPA(w) {
   else if (superheavy(syl[n - 1])) st = n - 1;
   else if (heavy(syl[n - 2]) || n === 2) st = n - 2;
   else st = n - 3;
-  return syl.map((s, i) => {
-    const near = [...s.onset, ...s.coda].some((c) => c.back) || (s.v.v === 'a' && syl[i + 1]?.onset.some((c) => c.back));
-    const v = s.v.diph ? s.v.v : vowelIPA(s.v, near);
-    const fin = i === syl.length - 1 && s.v.v === 'i' && !s.v.long && !s.coda.length ? 'i' : v; // final short i
-    return `${i === st ? 'ˈ' : ''}${s.onset.map((c) => c.c).join('')}${fin}${s.coda.filter((c) => !c.silent).map((c) => c.c).join('')}`;
-  }).join('');
+  // Written the way the voice's English phonemes are: the stress mark right before the stressed vowel, unstressed
+  // short vowels reduced as English reduces them, no doubled consonants, and dʒ/tʃ for j/ch.
+  const out = syl.map((sy, i) => {
+    const stressed = i === st, last = i === syl.length - 1;
+    const nextOnset = syl[i + 1]?.onset[0]?.c;
+    let v;
+    // Heavy letters (the emphatics, q, kh, gh, r, ʿ, ḥ) next to a vowel keep it back and open.
+    const heavy = [...sy.onset, ...sy.coda].some((c) => c.back) || (syl[i + 1]?.onset[0]?.back ?? false);
+    if (sy.v.diph) v = sy.v.v;
+    else if (sy.v.v === 'a' && sy.v.long) v = heavy ? 'ɑː' : 'æː'; // Levantine: ā leans forward unless a heavy letter is by it
+    else if (sy.v.v === 'a' && last && !sy.coda.length && i > 0) v = sy.onset.some((c) => c.back) ? 'ɑ' : 'e'; // -a → -e (khalīfe, muqaddime), not after heavy letters (sharīʿa, nahḍa)
+    else if (sy.v.v === 'a') v = stressed ? (sy.coda.length ? 'æ' : heavy ? 'ɑː' : 'æ') : (sy.coda.length || i === 0 ? 'æ' : 'ə');
+    else if (sy.v.v === 'i') v = sy.v.long || (sy.coda[0]?.c === 'j') || (nextOnset === 'j' && !sy.coda.length) ? 'iː' : last && !sy.coda.length ? 'i' : 'ɪ';
+    else if (sy.v.v === 'u') v = sy.v.long || sy.coda[0]?.c === 'w' ? 'uː' : 'ʊ';
+    else if (sy.v.v === 'e') v = sy.v.long ? 'eɪ' : 'ɛ';
+    else v = sy.v.long ? 'oʊ' : 'ɔ';
+    const coda = sy.coda.filter((c) => !c.silent && !(v === 'iː' && c.c === 'j') && !(v === 'uː' && c.c === 'w'));
+    return { onset: sy.onset.map((c) => c.c), v: (stressed ? 'ˈ' : '') + v, coda: coda.map((c) => c.c) };
+  });
+  // Doubled consonants (Muḥammad, ʿaṣabiyya) are said once.
+  for (let i = 0; i < out.length - 1; i += 1) {
+    const a = out[i].coda, b = out[i + 1].onset;
+    if (a.length && b.length && a.at(-1) === b[0]) a.pop();
+  }
+  return out.map((x) => x.onset.join('') + x.v + x.coda.join('')).join('').replace(/ʤ/g, 'dʒ').replace(/ʧ/g, 'tʃ')
+;
 }
 
 const ARTICLE = /^(?:a|e)([ltdrnsz]|sh|th|dh)$/i;
@@ -145,13 +166,20 @@ export function arabicIPA(word) {
       // The article: al-, and before a sun letter the l takes that letter's sound (al-Dīn → ad-dīn).
       const next = units(parts[i + 1]).find((u) => u.c || u.v);
       const sun = next?.c && SUN.has(next.c);
-      out.push(sun ? `æ${next.c}` : 'æl');
+      out.push(sun ? `ə${next.c === 'ɾ' ? 'ɹ' : next.c}` : 'æl');
       continue;
     }
-    const ipa = ABU_IBN.test(p) ? wordIPA(p).replace('ˈ', '') : wordIPA(p);
+    const ipa = ABU_IBN.test(p) ? wordIPA(p).replace('ˈ', '').replace(/ʊ$/, 'uː') : wordIPA(p);
     if (ipa) out.push(ipa);
   }
-  const ipa = out.join(' ');
+  // As a careful English speaker says Arabic names: the English voice garbles sounds outside English, so kh and
+  // q become k, gh becomes g, ʿ and hamza are not voiced, and r is the English r. Vowel length and stress stay.
+  // Classical consonants are kept (χ kh, ɣ gh, q, ʔ for ʿayn and hamza); the voice has no ħ or ʕ, so ḥ is a breathy h
+  // and ʿayn a catch in the throat. r is smooth, never rolled.
+  const ipa = out.join(' ').replace(/ɾ/g, 'ɹ')
+    .replace(/(^|\s|ˈ)(?=\s|$)/g, '$1').trim()
+    // Where a silent ʿ left two vowels side by side, they run together.
+    .replace(/ɪ(ˈ?)iː/g, '$1iː').replace(/ʊ(ˈ?)uː/g, '$1uː').replace(/[əæ](ˈ?)ɑː/g, '$1ɑː');
   if (poss && ipa) suffix = /[sʃzʒ]$/.test(ipa) ? 'ɪz' : /[ptkfθ]$/.test(ipa) ? 's' : 'z';
   return ipa + suffix;
 }
@@ -162,10 +190,39 @@ export function arabicIPA(word) {
  * ("Khaldun") borrow the pronunciation of its transliterated spelling elsewhere in the same reading ("Khaldūn").
  */
 export function markPronunciation(text, lexicon, opts = {}) {
+  // Foreign phrases first (sui generis, raison d'être), then word by word outside what is already marked.
+  let t = opts.foreign ? markForeignPhrases(text, opts.foreign) : text;
+  return t.split(/(⟪[^⟫]*⟫)/).map((part) => (part.startsWith('⟪') ? part : markWords(part, lexicon, opts))).join('');
+}
+
+let phraseRe = null, phraseFor = null;
+function markForeignPhrases(text, foreign) {
+  if (phraseFor !== foreign) {
+    phraseFor = foreign;
+    const multi = Object.keys(foreign).filter((k) => /[\s'’-]/.test(k)).sort((a, b) => b.length - a.length);
+    phraseRe = multi.length ? new RegExp(`(?<![\\p{L}])(${multi.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['’]")).join('|')})(?![\\p{L}])`, 'giu') : null;
+  }
+  if (!phraseRe) return text;
+  return text.replace(phraseRe, (m) => {
+    const ph = foreign[m.toLowerCase().replace(/’/g, "'")];
+    return ph ? `⟪${ph}⟫` : m;
+  });
+}
+
+function markWords(text, lexicon, opts) {
+  const foreign = opts.foreign;
   return text.replace(/[\p{L}ʿʾʻʼ’'‘-]+/gu, (tok, off) => {
     const core = tok.replace(/^[‘’'-]+|[-]+$/g, '');
     if (!core) return tok;
     let form = null;
+    if (foreign) {
+      const base = core.replace(/[’']s$/, '');
+      const ph = foreign[base.toLowerCase()];
+      if (ph && !isArabicTranslit(core, opts)) {
+        const lead = tok.slice(0, tok.indexOf(core)), trail = tok.slice(tok.indexOf(core) + core.length);
+        return `${lead}⟪${ph}${base !== core ? 'z' : ''}⟫${trail}`;
+      }
+    }
     if (isArabicTranslit(core, opts)) form = core;
     else if (lexicon && /^\p{Lu}/u.test(core) && core.length >= 4 && !COMMON.has(core.toLowerCase())) {
       const base = core.replace(/[’']s$/, '');

@@ -45,10 +45,10 @@ test('buildSegments: one sentence per segment, Arabic script as its own segment,
 
 test('transliterated Arabic is marked with its pronunciation; abbreviations are said in full', () => {
   const segs = buildSegments(parseDeepText('Ibn Khaldūn (d. 1406) wrote on ʿaṣabiyya, pp. 12–15. Khaldun\'s idea lasted.'));
-  assert.match(segs[0].say, /⟪χɑlˈduːn⟫ «?\(?died 1406/);
-  assert.match(segs[0].say, /⟪ʔɑsɑˈbɪjjæ⟫/);
+  assert.match(segs[0].say, /⟪χældˈuːn⟫ «?\(?died 1406/);
+  assert.match(segs[0].say, /⟪ʔæsəbˈiːje⟫/);
   assert.match(segs[0].say, /pages 12 to 15/);
-  assert.match(segs[1].say, /^⟪χɑlˈduːnz⟫ idea/);
+  assert.match(segs[1].say, /^⟪χældˈuːnz⟫ idea/);
   assert.equal(segs[0].text, 'Ibn Khaldun (died 1406) wrote on asabiyya, pages 12 to 15.');
 });
 
