@@ -511,6 +511,8 @@ export const NODES = {
   'deep-mw-centralasia': ['muslimworld', 2, 'Central Asia'],
   'deep-mw-china': ['muslimworld', 2, 'Islam in China'],
   'deep-ch-fatimids': ['history', 2, 'The Fatimids'],
+  'deep-lang-chomsky': ['lang', 2, 'Chomsky against the machines'],
+  'deep-lang-thought': ['lang', 2, 'Is language thought?'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1754,4 +1756,14 @@ export const LINKS = [
   ['deep-ch-fatimids', 'deep-db-copts', 'The Coptic Christians of Egypt, who served the Fatimids as viziers and suffered under al-Hakim', 'related'],
   ['deep-ch-fatimids', 'deep-arg-wilaya', 'Meisami traces the Isma\'ili doctrine of the imam\'s inspired knowledge through al-Tusi and Mulla Sadra to the guardianship of the jurist', 'related'],
   ['deep-ch-fatimids', 'deep-ch-crusades', 'The Syrian Nizaris and the last Fatimid caliphs met the Crusaders and Saladin, whose reign ended the dynasty', 'related'],
+  ['deep-lang-distrib', 'deep-lang-chomsky', 'The distributional reading sets out Chomsky\'s quarrel with the usage-based linguists and the yes-no question case that this reading takes as known'],
+  ['deep-lang-chomsky', 'deep-lang-sibawayh', 'Sibawayh\'s Book and the Basra-Kufa quarrel over qiyās and samāʿ, the grammarians\' method behind the Bedouin standard discussed here', 'related'],
+  ['deep-lang-chomsky', 'deep-lang-octopus', 'Whether a text-only model can learn meaning, the semantic counterpart of this reading\'s question about learning grammar', 'related'],
+  ['deep-lang-chomsky', 'deep-lang-thought', 'Whether language and thought come apart in brains and models, which bears on what a model\'s fluency shows', 'related'],
+  ['deep-lang-zhuangzi', 'deep-lang-thought', 'Sapir and Whorf asked how a language bends thought; this reading asks whether thought is done in language at all'],
+  ['deep-lang-thought', 'deep-lang-farabi', 'The Baghdad debate on grammar and logic and al-Farabi\'s logic as a universal grammar, set here beside Fodor\'s language of thought', 'related'],
+  ['deep-lang-thought', 'deep-tr-kalam', 'The theologians\' dispute over God\'s speech, behind al-Ghazali\'s argument for a speech of the soul', 'related'],
+  ['deep-lang-thought', 'deep-lang-octopus', 'Whether a model trained on form alone reaches meaning, the companion question to whether fluency brings reasoning', 'related'],
+  ['deep-lang-thought', 'deep-lang-chineseroom', 'Searle\'s argument over whether symbol manipulation is thinking, which the fluent machines reopen', 'related'],
+  ['deep-lang-thought', 'deep-lang-chomsky', 'Chomsky\'s competence and the poverty of the stimulus, which reappear here as a reply to the aphasia evidence', 'related'],
 ];
