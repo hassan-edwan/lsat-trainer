@@ -1,6 +1,6 @@
 {
-  "version": 466,
-  "notes": "Strengthened: science and faith now gives Ibn Khaldun's own case against alchemy and astrology",
+  "version": 467,
+  "notes": "Strengthened: the Chomsky reading now gives Norvig's reply in Norvig's own words",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
