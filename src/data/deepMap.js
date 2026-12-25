@@ -526,6 +526,7 @@ export const NODES = {
   'deep-now-cities': ['now', 2, 'Cities'],
   'deep-sci-overview': ['science', 1, 'Science in the Islamic world'],
   'deep-art-hub': ['arts', 1, 'Art, building and music'],
+  'deep-qh-hub': ['scripture', 1, 'How Islamic knowledge works'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1878,4 +1879,15 @@ export const LINKS = [
   ['deep-art-hub', 'deep-art-modern', 'The modern Arab argument over authenticity in painting and sculpture', 'related'],
   ['deep-art-hub', 'deep-art-cinema', 'Egyptian and Palestinian cinema, censorship and the European co-producer', 'related'],
   ['deep-art-hub', 'deep-p41', 'The wider debate over outsiders\' representations of the Arab and Muslim world, which the sections on strangers\' eyes take up for the arts', 'related'],
+  ['deep-qh-hub', 'deep-qh-compile', 'the overview\'s first section; this reading follows the Muslim accounts of the collection, Nöldeke, Wansbrough and the Sana\'a and Birmingham manuscripts in full', 'related'],
+  ['deep-qh-hub', 'deep-qh-ijaz', 'the overview sketches the challenge verses and ṣarfa; this reading follows the three treatises, al-Jurjani and the scientific miracle', 'related'],
+  ['deep-qh-hub', 'deep-qh-isnad', 'the overview\'s section on chains and witnesses; this reading sets out the grades, the two Sahihs, the argument over certainty and the Shi\'i Four Books', 'related'],
+  ['deep-qh-hub', 'deep-qh-orientalist', 'the overview\'s Western authenticity debate, from Goldziher and Schacht to Motzki\'s method and Little\'s test', 'related'],
+  ['deep-qh-hub', 'deep-qh-sira', 'the overview\'s section on the Prophet\'s life as evidence; this reading weighs the books, the sceptics, the Constitution of Medina and the outside witnesses', 'related'],
+  ['deep-qh-hub', 'deep-qh-tafsir', 'the overview introduces the schools of commentary; this reading follows al-Tabari, al-Zamakhshari, al-Razi, Ibn Taymiyya, the Shi\'i and Sufi commentators and the modern turn', 'related'],
+  ['deep-qh-hub', 'deep-qh-naskh', 'the overview\'s account of abrogation; this reading follows al-Shafi\'i\'s rule, the three modes, the counts, the sword verse and Taha\'s two messages', 'related'],
+  ['deep-qh-hub', 'deep-qh-maqasid', 'the overview\'s section on the purposes of the law; this reading follows Ibn \'Ashur, the revival and the charges of dissolving and laundering', 'related'],
+  ['deep-qh-hub', 'deep-qh-hermeneutics', 'the overview ends with modern theories of reading; this reading follows al-Khuli\'s seminar, Abu Zayd\'s case and Shahrur\'s system and critics', 'related'],
+  ['deep-qh-hub', 'deep-tr-quran', 'the reading on the Qur\'an in history, which treats Rahman\'s double movement and the occasions of revelation, best read before modern hermeneutics', 'related'],
+  ['deep-qh-hub', 'deep-tr-usul', 'how the law can be known: the four sources, including sunna and consensus, within which abrogation and the purposes are argued over', 'related'],
 ];
