@@ -513,6 +513,8 @@ export const NODES = {
   'deep-ch-fatimids': ['history', 2, 'The Fatimids'],
   'deep-lang-chomsky': ['lang', 2, 'Chomsky against the machines'],
   'deep-lang-thought': ['lang', 2, 'Is language thought?'],
+  'deep-art-modern': ['arts', 2, 'Modern Arab art'],
+  'deep-art-cinema': ['arts', 2, 'Arab cinema'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1766,4 +1768,16 @@ export const LINKS = [
   ['deep-lang-thought', 'deep-lang-octopus', 'Whether a model trained on form alone reaches meaning, the companion question to whether fluency brings reasoning', 'related'],
   ['deep-lang-thought', 'deep-lang-chineseroom', 'Searle\'s argument over whether symbol manipulation is thinking, which the fluent machines reopen', 'related'],
   ['deep-lang-thought', 'deep-lang-chomsky', 'Chomsky\'s competence and the poverty of the stimulus, which reappear here as a reply to the aphasia evidence', 'related'],
+  ['deep-art-modern', 'deep-art-calligraphy', 'calligraphy and the hurufiyya letter-art movement of Madiha Umar and Shakir Hassan Al Said, which this reading only touches', 'related'],
+  ['deep-art-modern', 'deep-art-image', 'the image question in Islamic art, the older argument over figuration behind Choucair\'s claim about Arab ways of seeing', 'related'],
+  ['deep-art-modern', 'deep-thy-nation', 'theories of the nation, which open on Mahmoud Mokhtar\'s statue Egypt\'s Awakening and the public subscription that paid for it', 'related'],
+  ['deep-art-modern', 'deep-db-nahdaorigins', 'the argument over the origins of the Arab Nahda, the movement whose idea of rooted authenticity the painters inherited', 'related'],
+  ['deep-art-modern', 'deep-essay-1967', 'the 1967 defeat, the war after which El-Rayess and Beirut\'s artists turned to revolutionary commitment', 'related'],
+  ['deep-art-modern', 'deep-essay-exile', 'Palestinian memory and homeland, the setting of Shammout\'s and Mansour\'s paintings of exile and the village', 'related'],
+  ['deep-art-song', 'deep-art-cinema', 'Umm Kulthum\'s first film was Studio Misr\'s first film; the songs and the radio of the Nasser era come before the cinema that shared their stars'],
+  ['deep-art-cinema', 'deep-th-nasser', 'Nasser\'s republic created the Cinema Support Institution and the public sector whose nature Maatouk disputes', 'related'],
+  ['deep-art-cinema', 'deep-essay-1967', 'The defeat after which the New Cinema Collective formed and Chahine made The Sparrow', 'related'],
+  ['deep-art-cinema', 'deep-arg-mensun', 'Kanafani\'s novella, which Tawfiq Salih filmed as The Dupes', 'related'],
+  ['deep-art-cinema', 'deep-essay-citizens48', 'The Palestinians inside Israel whose villages and military rule Wedding in Galilee depicts', 'related'],
+  ['deep-art-cinema', 'deep-essay-plo', 'The organization under whose patronage the cinema of the Palestinian revolution was made', 'related'],
 ];
