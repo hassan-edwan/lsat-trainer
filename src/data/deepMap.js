@@ -1923,4 +1923,7 @@ export const LINKS = [
   ['deep-country-algeria', 'deep-arg-rentier', 'The rentier state explains the oil windfalls that rescued Algeria\'s system after 2002', 'related'],
   ['deep-country-jordan', 'deep-arg-oslo', 'The Palestinian option that, on Barari\'s account, the end of the Jordanian option made possible.', 'related'],
   ['deep-country-jordan', 'deep-essay-1967', 'The war in which the kingdom lost its West Bank wing, and what the defeat did to Arab politics.', 'related'],
+  ['deep-hub-poetry', 'deep-essay-qabbani', 'Qabbani\'s love poetry and politics, mentioned here as a poet whose lyrics reached a mass audience through song', 'related'],
+  ['deep-hub-poetry', 'deep-essay-darwish', 'Darwish, the Palestinian poet whose state funeral closes this overview\'s account of the poet\'s public office', 'related'],
+  ['deep-hub-poetry', 'deep-art-laments', 'Women\'s laments and al-Khansa\', the elegiac line this overview traces from the Jahiliyya onwards', 'related'],
 ];
