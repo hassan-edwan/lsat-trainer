@@ -13,19 +13,11 @@ const BASE = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) |
 const PREFS = 'tts-prefs';
 // Male voices first. Kokoro's voices trained on other languages read English in their own light accent.
 export const VOICES = [
-  { id: 'nabra:im_nicola', name: 'Nicola, Arabic', note: 'Male, an Arabic speaker; says Arabic names natively (164 MB)' },
-  { id: 'hm_omega', name: 'Omega', note: 'Male, light South Asian accent' },
-  { id: 'em_alex', name: 'Alex', note: 'Male, light Spanish accent' },
-  { id: 'im_nicola', name: 'Nicola', note: 'Male, light Italian accent' },
-  { id: 'pm_alex', name: 'Alex (pt)', note: 'Male, light Portuguese accent' },
-  { id: 'am_michael', name: 'Michael', note: 'Male, American' },
-  { id: 'bm_george', name: 'George', note: 'Male, British' },
-  { id: 'af_heart', name: 'Heart', note: 'Female, American, warm' },
-  { id: 'bf_emma', name: 'Emma', note: 'Female, British' },
+  { id: 'nabra:im_nicola', name: 'Nicola', note: 'Male, an Arabic speaker; says Arabic names natively' },
 ];
 export const RATES = [0.9, 1, 1.15, 1.3];
 /** The one-time download: the GPU model is larger. */
-export const modelMB = (voice) => (String(voice).startsWith('nabra:') ? 165 : hasWebGPU() ? 190 : 106);
+export const modelMB = () => 165;
 
 const getJSON = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch { return d; } };
 const putJSON = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } };
@@ -34,7 +26,14 @@ export const voiceById = (id) => VOICES.find((v) => v.id === id) || VOICES[0];
 export const loadPrefs = () => {
   const p = getJSON(PREFS, { voice: DEFAULT_VOICE, rate: 1, follow: true, engine: 'kokoro', downloaded: false, arabic: true });
   // Once, when the accented male voices arrived: make the default the voice, whatever was chosen before.
-  if (!p.v5) { p.voice = DEFAULT_VOICE; p.v5 = true; p.names = false; p.downloaded = false; p.arabic = true; putJSON(PREFS, p); }
+  if (!p.v6) {
+    // One voice now. Try the GPU again (it's much faster where the phone has one); the crash guard still applies.
+    if (!p.v5) p.downloaded = false;
+    p.voice = DEFAULT_VOICE; p.v6 = true; p.v5 = true; p.names = false; p.engine = 'kokoro'; p.arabic = false;
+    try { localStorage.removeItem('tts-device'); } catch { /* none */ }
+    putJSON(PREFS, p);
+  }
+  p.engine = 'kokoro';
   if (!VOICES.some((v) => v.id === p.voice)) p.voice = DEFAULT_VOICE;
   return p;
 };
@@ -426,7 +425,8 @@ export class Narrator {
    */
   speakNative() {
     const seg = this.seg, ss = typeof speechSynthesis !== 'undefined' ? speechSynthesis : null;
-    const v = this.s.arabic !== false || seg.name ? nativeVoice(seg.lang) : null;
+    // Passages in Arabic script are left to the eye: Nicola reads the English around them.
+    const v = null;
     const token = (this.sysToken = (this.sysToken || 0) + 1);
     const after = () => { if (token === this.sysToken && (this.s.status === 'playing' || this.s.status === 'buffering')) this.advance(1); };
     if (!ss || !v) { this.set({ status: 'playing' }); setTimeout(after, 0); return; }
