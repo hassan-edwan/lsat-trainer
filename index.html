@@ -6,7 +6,7 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%235048e5'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>L</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet" crossorigin="anonymous" />
     <meta name="theme-color" content="#5048e5" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icons/icon-180.png" />
@@ -14,6 +14,21 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="LSAT" />
     <title>LSAT Trainer</title>
+    <script>
+      // Let the read-aloud voice use several CPU cores: a tiny service worker adds the headers that allow it.
+      // Once it is in place the page reloads one time to pick them up. (Switch off with localStorage 'coi' = 'off'.)
+      (function () {
+        try {
+          if (window.crossOriginIsolated || !('serviceWorker' in navigator) || localStorage.getItem('coi') === 'off') return;
+          navigator.serviceWorker.register('./coi-sw.js').then(function (reg) {
+            if (sessionStorage.getItem('coi-reloaded')) return;
+            var go = function () { sessionStorage.setItem('coi-reloaded', '1'); location.reload(); };
+            if (reg.active && navigator.serviceWorker.controller) go();
+            else navigator.serviceWorker.addEventListener('controllerchange', go);
+          });
+        } catch (e) { /* no service worker: one core */ }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -128,7 +128,7 @@ export function chunkText(text, { target = 230, max = 360 } = {}) {
 
 const endPunct = (s) => /[.!?…:;,"”’)]$/.test(s);
 const joinLines = (lines) => lines.map((l) => l.trim()).filter(Boolean).map((l, i, a) => (i < a.length - 1 && !endPunct(l) ? `${l},` : l)).join(' ');
-const MAX = 200; // characters: shorter pieces arrive sooner and pause at clauses
+const MAX = 320; // characters: whole sentences where possible, so the voice phrases them itself
 
 /** How a piece of English ends, for the pause after it. */
 const endOf = (s) => (/[.!?…]["”’)\]]*$/.test(s) ? 'sentence' : /[;:—–]["”’)]*$/.test(s) ? 'clause+' : 'clause');
