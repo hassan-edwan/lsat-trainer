@@ -515,6 +515,9 @@ export const NODES = {
   'deep-lang-thought': ['lang', 2, 'Is language thought?'],
   'deep-art-modern': ['arts', 2, 'Modern Arab art'],
   'deep-art-cinema': ['arts', 2, 'Arab cinema'],
+  'deep-now-borders': ['now', 2, 'Borders and migration'],
+  'deep-sci-geography': ['science', 2, "The Saint's Errand"],
+  'deep-now-data': ['now', 2, 'Data and empire'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1780,4 +1783,22 @@ export const LINKS = [
   ['deep-art-cinema', 'deep-arg-mensun', 'Kanafani\'s novella, which Tawfiq Salih filmed as The Dupes', 'related'],
   ['deep-art-cinema', 'deep-essay-citizens48', 'The Palestinians inside Israel whose villages and military rule Wedding in Galilee depicts', 'related'],
   ['deep-art-cinema', 'deep-essay-plo', 'The organization under whose patronage the cinema of the Palestinian revolution was made', 'related'],
+  ['deep-now-borders', 'deep-pe-kafala', 'The kafala system that ties migrant workers to a sponsor in the Gulf, the comparison drawn here from Halliday', 'related'],
+  ['deep-now-borders', 'deep-country-libya', 'Libya\'s modern history, from Qaddafi to the divided state that became Europe\'s partner in migration control', 'related'],
+  ['deep-now-borders', 'deep-country-tunisia', 'Tunisia\'s modern history, the setting of the 2023 memorandum and the camps outside Sfax', 'related'],
+  ['deep-now-borders', 'deep-rev-arabspring', 'The uprisings of 2010-12 that reopened the central Mediterranean route in 2011', 'related'],
+  ['deep-now-borders', 'deep-now-climate', 'Heat, drought and the forecasts of climate migration, which that reading treats and this one leaves aside', 'related'],
+  ['deep-now-borders', 'deep-essay-exile', 'Palestinian exile and memory, the older displacement Halliday\'s figures recall', 'related'],
+  ['deep-sci-geography', 'deep-sci-latin', 'The Sicilian court of Roger II, where al-Idrisi made the Book of Roger, appears there as a channel by which Arabic learning reached Latin Europe.', 'related'],
+  ['deep-sci-geography', 'deep-wt-biruni', 'Al-Biruni\'s study of India, another Arabic description of a distant land by a scholar who travelled, is read there.', 'related'],
+  ['deep-sci-geography', 'deep-mw-timbuktu', 'Ibn Battuta\'s journey to Mali, left aside here, is followed there.', 'related'],
+  ['deep-sci-geography', 'deep-mw-swahili', 'Ibn Battuta\'s visit to the Swahili coast, left aside here, is treated there.', 'related'],
+  ['deep-sci-geography', 'deep-arg-asabiyya', 'Ibn Khaldun\'s theory of group solidarity, a work from the same North African world as al-Bakri, al-Idrisi and Ibn Battuta, is read there.', 'related'],
+  ['deep-sci-geography', 'deep-pe-khaldun', 'Ibn Khaldun\'s economic thought, set beside Adam Smith, is read there.', 'related'],
+  ['deep-now-platforms', 'deep-now-data', 'How platforms moderate Arab speech; this reading turns to the economy of data behind the platforms and the outsourced moderators in Nairobi'],
+  ['deep-now-data', 'deep-now-surveil', 'State surveillance and spyware in the Arab world, the state side of the data power described here', 'related'],
+  ['deep-emp-imperialism', 'deep-now-data', 'Theories of economic imperialism and their critics, the older debate the data-colonialism thesis extends', 'related'],
+  ['deep-now-data', 'deep-col-nkrumah', 'Nkrumah\'s neo-colonialism, which Anwar and Graham use to describe Africa\'s place in the digital economy', 'related'],
+  ['deep-now-data', 'deep-pe-amin', 'Samir Amin\'s hidden transfer of value, cited for the unequal exchange that digital labour platforms are said to continue', 'related'],
+  ['deep-now-data', 'deep-thy-polanyi', 'Polanyi\'s fictitious commodities and double movement, the frame Jung uses for the commodification of data', 'related'],
 ];
