@@ -50,7 +50,7 @@ test('transliterated Arabic is marked with its pronunciation; abbreviations are 
   assert.deepEqual(segs.map((s) => s.say), ['Ibn ⟪χældˈuːn⟫,', 'died 1406,', 'wrote on ⟪ʔæsəbˈiːje⟫,', 'pages 12 to 15.', '⟪χældˈuːnz⟫ idea lasted.']);
   assert.deepEqual(segs.map((s) => s.end), ['comma', 'comma', 'comma', 'sentence', 'para']);
   assert.equal(segs[0].text, 'Ibn Khaldun,');
-  assert.match(segs[0].sayN, /⟪ʔibn χɑlˈduːn⟫|Ibn ⟪χɑlˈduːn⟫/);
+  assert.match(segs[0].sayN, /^⟪ʔibn⟫ ⟪χɑlˈduːn⟫,$/);
 });
 
 test('Sanskrit transliteration is left to the English voice in a reading about Sanskrit texts', () => {

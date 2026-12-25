@@ -288,7 +288,9 @@ export function buildSegments(blocks, title) {
     const tg = tagged(raw);
     const a = arabicPieces(tg);
     if (!a) return seg;
-    const sayN = tidy(tg.replace(/⟪([^⟫¦]*)¦([^⟫]*)⟫/g, (m, ipa, form) => { const n = nabraIPA(form); return `⟪${n ? n + (/['’]s$/.test(form) ? 'z' : '') : ipa}⟫`; }));
+    const sayN = tidy(tg.replace(/⟪([^⟫¦]*)¦([^⟫]*)⟫/g, (m, ipa, form) => { const n = nabraIPA(form); return `⟪${n ? n + (/['’]s$/.test(form) ? 'z' : '') : ipa}⟫`; }))
+      // "Ibn", "Abū", "bin" before a name are said the Arabic way too.
+      .replace(/\b(Ibn|ibn|Bin|bin|Abu|Abū|abū|Umm) (?=⟪)/g, (m, w) => `⟪${/^[Ii]bn$/.test(w) ? 'ʔibn' : /^[Bb]in$/.test(w) ? 'bin' : /^Umm$/.test(w) ? 'ʔumm' : 'ʔabuː'}⟫ `);
     return { ...seg, alt: a, sayN };
   };
   const enSeg = (raw) => {
