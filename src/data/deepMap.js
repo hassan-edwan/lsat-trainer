@@ -508,6 +508,9 @@ export const NODES = {
   'deep-lang-bullshit': ['lang', 2, 'Hallucination and truth'],
   'deep-lang-speaker': ['lang', 2, 'Who is speaking?'],
   'deep-art-tattoo': ['arts', 2, "Women's tattoos"],
+  'deep-mw-centralasia': ['muslimworld', 2, 'Central Asia'],
+  'deep-mw-china': ['muslimworld', 2, 'Islam in China'],
+  'deep-ch-fatimids': ['history', 2, 'The Fatimids'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1736,4 +1739,19 @@ export const LINKS = [
   ['deep-art-tattoo', 'deep-db-amazighkurd', 'the Amazigh question in modern Arab politics, the people whose facial and eyebrow tattoos Westermarck recorded', 'related'],
   ['deep-art-tattoo', 'deep-pre-maghrib', 'the Maghrib before French rule, the societies in which Moroccan and Tunisian tattooing was observed', 'related'],
   ['deep-art-laments', 'deep-art-tattoo', 'women\'s tattooing across the Arab world, another women\'s tradition recorded mostly by outsiders', 'related'],
+  ['deep-ch-mongols', 'deep-mw-centralasia', 'The Mongol conquest and Chinggisid rule shaped the khanates whose colleges, saints and rulers this reading begins with'],
+  ['deep-mw-centralasia', 'deep-mw-turkey', 'Kemalist Turkey\'s modernizers, with whom Khalid compares the Jadids of the 1920s', 'related'],
+  ['deep-mw-centralasia', 'deep-qh-isnad', 'How al-Bukhari, the Bukharan collector the Jadids invoked, judged a hadith, and why chains of transmission conferred authority', 'related'],
+  ['deep-mw-centralasia', 'deep-sci-astronomy', 'Ulugh Bek\'s Samarkand observatory, whose college stood on the Registan Vámbéry described', 'related'],
+  ['deep-mw-centralasia', 'deep-thy-bourdieu', 'Bourdieu\'s cultural capital, the concept on which Khalid\'s reading of the Jadid quarrel rests', 'related'],
+  ['deep-mw-china', 'deep-cv-china', 'The Hundred Schools and the Confucian problem of order, the philosophy whose terms the Han Kitab writers borrowed to explain Islam', 'related'],
+  ['deep-mw-china', 'deep-th-ibnarabi', 'Ibn \'Arabi\'s Perfect Man, which Wang Daiyu matched with the Neo-Confucian Human Ultimate', 'related'],
+  ['deep-mw-china', 'deep-mw-centralasia', 'Bukhara, the Naqshbandi order and the Jadids, the Central Asian world that sent teachers and reform to Hezhou', 'related'],
+  ['deep-mw-china', 'deep-essay-salafism', 'Modern Salafism, the current behind the Ikhwan and the Salafi split among the Hui of the northwest', 'related'],
+  ['deep-mw-china', 'deep-now-surveil', 'Digital authoritarianism and state surveillance, the wider frame for the policing of Xinjiang', 'related'],
+  ['deep-ch-abbasid', 'deep-ch-fatimids', 'The Abbasid caliphate founded in 750 is the one whose right to rule the Fatimid imams denied from Cairo'],
+  ['deep-ch-fatimids', 'deep-db-sectarian', 'The wider Sunni–Shi\'i argument over the succession, of which the Fatimid imamate and the Baghdad manifestos are a chapter', 'related'],
+  ['deep-ch-fatimids', 'deep-db-copts', 'The Coptic Christians of Egypt, who served the Fatimids as viziers and suffered under al-Hakim', 'related'],
+  ['deep-ch-fatimids', 'deep-arg-wilaya', 'Meisami traces the Isma\'ili doctrine of the imam\'s inspired knowledge through al-Tusi and Mulla Sadra to the guardianship of the jurist', 'related'],
+  ['deep-ch-fatimids', 'deep-ch-crusades', 'The Syrian Nizaris and the last Fatimid caliphs met the Crusaders and Saladin, whose reign ended the dynasty', 'related'],
 ];
