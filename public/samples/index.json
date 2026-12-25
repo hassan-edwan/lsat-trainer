@@ -1,6 +1,6 @@
 {
-  "version": 457,
-  "notes": "Strengthened: the octopus and the parrot (now from Bender and Koller's own paper) and hallucination and truth (now with the faithfulness study)",
+  "version": 458,
+  "notes": "A guided overview of science in the Islamic world, and a strengthened root-and-token reading built on the original papers",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",

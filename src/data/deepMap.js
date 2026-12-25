@@ -524,6 +524,7 @@ export const NODES = {
   'deep-mw-hub': ['muslimworld', 1, 'The wider Muslim world'],
   'deep-qh-ijaz': ['scripture', 2, 'Inimitability'],
   'deep-now-cities': ['now', 2, 'Cities'],
+  'deep-sci-overview': ['science', 1, 'Science in the Islamic world'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1852,4 +1853,16 @@ export const LINKS = [
   ['deep-now-cities', 'deep-novel-midaq', 'Mahfouz\'s Cairo hara, the old popular quarter whose life the informal districts and their critics keep invoking', 'related'],
   ['deep-now-cities', 'deep-now-surveil', 'Cameras, checkpoints and the securitised city, the surveillance side of Cairo\'s new roads and capital', 'related'],
   ['deep-now-youth', 'deep-now-cities', 'Cairo\'s informal neighbourhoods and the quiet encroachment of the poor, the urban side of the informal economy described here', 'related'],
+  ['deep-sci-overview', 'deep-sci-translation', 'the overview\'s first section maps the translation movement and the House of Wisdom dispute that this reading takes in full', 'related'],
+  ['deep-sci-overview', 'deep-sci-haytham', 'the overview opens with Alhazen on a pedestal and sketches the Optics, i\'tibar and the first-scientist argument', 'related'],
+  ['deep-sci-overview', 'deep-sci-astronomy', 'the overview introduces the equant, Maragha, Ibn al-Shatir and the Copernicus question', 'related'],
+  ['deep-sci-overview', 'deep-sci-math', 'the overview outlines the Indian numerals, al-jabr, Khayyam\'s cubics and al-Kashi\'s decimal fractions', 'related'],
+  ['deep-sci-overview', 'deep-sci-medicine', 'the overview sketches al-Razi, the Canon, Ibn al-Nafis and prophetic medicine', 'related'],
+  ['deep-sci-overview', 'deep-sci-geography', 'the overview sets the impersonal route books against the rihla and the pilots\' manuals', 'related'],
+  ['deep-sci-overview', 'deep-sci-religion', 'the overview maps kalam atoms, the occult sciences and the modern debate over science and faith', 'related'],
+  ['deep-sci-overview', 'deep-sci-latin', 'the overview follows the books west through Monte Cassino, Toledo and Sicily and states the argument over Europe\'s debt', 'related'],
+  ['deep-sci-overview', 'deep-sci-decline', 'the overview states the decline argument and Solomon\'s counts, which this reading tests at length', 'related'],
+  ['deep-sci-overview', 'deep-sci-hub', 'Cover One Lamp treats science and evidence in Islam at a higher level, from Ibn al-Haytham\'s lamps to the decline question', 'related'],
+  ['deep-sci-overview', 'deep-sci-causation', 'the overview points to al-Ghazali\'s fire and cotton, which this reading pairs with Hume', 'related'],
+  ['deep-sci-overview', 'deep-sci-darwin', 'the overview\'s modern debate over science and faith continues in the Arabic reception of Darwin', 'related'],
 ];
