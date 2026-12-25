@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { fileURLToPath } from 'node:url';
 import localData from './scripts/local-data-plugin.mjs';
+import bankShards from './scripts/bank-shards-plugin.mjs';
 
 // The read-aloud voice (kokoro-js) is built on transformers.js v3, while search uses v4. Both run on one copy of
 // onnxruntime-web, the app's own (v4's), so a single set of wasm files in public/ort/ serves both.
@@ -23,7 +24,7 @@ const sharedOrt = () => ({
 // Fixed ports (strictPort): your browser data is tied to the address, so the app
 // should never quietly move to a new port. Your progress is also saved to data/.
 export default defineConfig({
-  plugins: [sharedOrt(), react(), localData({ dir: fileURLToPath(new URL('./data', import.meta.url)) })],
+  plugins: [sharedOrt(), react(), bankShards(), localData({ dir: fileURLToPath(new URL('./data', import.meta.url)) })],
   worker: { format: 'es', plugins: () => [sharedOrt()] },
   optimizeDeps: { exclude: ['kokoro-js'] },
   base: './',

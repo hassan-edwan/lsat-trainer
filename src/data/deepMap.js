@@ -529,6 +529,7 @@ export const NODES = {
   'deep-qh-hub': ['scripture', 1, 'How Islamic knowledge works'],
   'deep-now-hub': ['now', 1, 'The power you live inside'],
   'deep-th-adwan': ['palestine', 3, 'Kamal Adwan'],
+  'deep-th-bishara': ['arabideas', 3, 'Azmi Bishara'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1912,4 +1913,14 @@ export const LINKS = [
   ['deep-country-egypt', 'deep-pe-infitah', 'Sadat\'s opening and the bread riots of 1977, set here beside Aulas\'s balance sheet of the infitah.', 'related'],
   ['deep-country-iraq', 'deep-emp-sanctionpower', 'The Iraq sanctions of 1990 to 2003 as the template for the financial sanctions that followed.', 'related'],
   ['deep-qh-sira', 'deep-qh-compile', 'The Ṣanʿāʾ palimpsest and the Qur\'an\'s written history, the other physical evidence the sīra debate leans on', 'related'],
+  ['deep-th-bishara', 'deep-arg-tabai', 'al-Kawakibi\'s treatise on despotism, whose answer to why God tries his servants with despots closes Bishara\'s book', 'related'],
+  ['deep-th-bishara', 'deep-essay-nationalism', 'The history of Arab nationalism whose democratic revival the book proposes', 'related'],
+  ['deep-th-bishara', 'deep-arg-rentier', 'The rentier state thesis that the book\'s third chapter takes up and places inside the Arab question', 'related'],
+  ['deep-th-bishara', 'deep-essay-citizens48', 'The Palestinian citizens of Israel among whom Bishara led Balad and its demand for a state of all its citizens', 'related'],
+  ['deep-th-bishara', 'deep-arg-taif', 'Lebanon\'s sectarian power-sharing, which the book and Kassab call a pseudodemocracy', 'related'],
+  ['deep-th-bishara', 'deep-th-jabiri', 'Al-Jabiri\'s claim that the Muslim\'s relation to the umma resembled citizenship, which Bishara disputes', 'related'],
+  ['deep-country-algeria', 'deep-essay-fanon', 'Fanon\'s \'new personality\' is the hope against which McDougall measures the society that came out of the war', 'related'],
+  ['deep-country-algeria', 'deep-arg-rentier', 'The rentier state explains the oil windfalls that rescued Algeria\'s system after 2002', 'related'],
+  ['deep-country-jordan', 'deep-arg-oslo', 'The Palestinian option that, on Barari\'s account, the end of the Jordanian option made possible.', 'related'],
+  ['deep-country-jordan', 'deep-essay-1967', 'The war in which the kingdom lost its West Bank wing, and what the defeat did to Arab politics.', 'related'],
 ];
