@@ -4,6 +4,19 @@ import { fileURLToPath } from 'node:url';
 import localData from './scripts/local-data-plugin.mjs';
 import bankShards from './scripts/bank-shards-plugin.mjs';
 
+// Lists the built files so the service worker (public/coi-sw.js) can save them all for offline use,
+// including pages that haven't been opened yet.
+function assetList() {
+  return {
+    name: 'asset-list',
+    apply: 'build',
+    generateBundle(_, bundle) {
+      const files = Object.keys(bundle).filter((f) => f.startsWith('assets/') && /\.(js|css|woff2?)$/.test(f));
+      this.emitFile({ type: 'asset', fileName: 'asset-list.json', source: JSON.stringify(files) });
+    },
+  };
+}
+
 // The read-aloud voice (kokoro-js) is built on transformers.js v3, while search uses v4. Both run on one copy of
 // onnxruntime-web, the app's own (v4's), so a single set of wasm files in public/ort/ serves both.
 const sharedOrt = () => ({
@@ -24,7 +37,7 @@ const sharedOrt = () => ({
 // Fixed ports (strictPort): your browser data is tied to the address, so the app
 // should never quietly move to a new port. Your progress is also saved to data/.
 export default defineConfig({
-  plugins: [sharedOrt(), react(), bankShards(), localData({ dir: fileURLToPath(new URL('./data', import.meta.url)) })],
+  plugins: [sharedOrt(), react(), bankShards(), assetList(), localData({ dir: fileURLToPath(new URL('./data', import.meta.url)) })],
   worker: { format: 'es', plugins: () => [sharedOrt()] },
   optimizeDeps: { exclude: ['kokoro-js'] },
   base: './',
