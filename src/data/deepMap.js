@@ -507,6 +507,7 @@ export const NODES = {
   'deep-lang-token': ['lang', 2, 'The root and the token'],
   'deep-lang-bullshit': ['lang', 2, 'Hallucination and truth'],
   'deep-lang-speaker': ['lang', 2, 'Who is speaking?'],
+  'deep-art-tattoo': ['arts', 2, "Women's tattoos"],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1729,4 +1730,10 @@ export const LINKS = [
   ['deep-lang-speaker', 'deep-pm-derrida', 'Derrida\'s signature and the absent author bear on text that circulates without a living speaker.', 'related'],
   ['deep-lang-octopus', 'deep-lang-speaker', 'The question of communicative intent and speakerless text, which Bender and Koller raise and this reading sets aside.', 'related'],
   ['deep-lang-octopus', 'deep-lang-testimony', 'Coelho Mollo and Millière place a language model in the chain of social testimony that carries reference from person to person.', 'related'],
+  ['deep-art-tattoo', 'deep-art-image', 'the parallel argument over images and image-makers, staged from hadith reports in the same way as the argument over the needle', 'related'],
+  ['deep-art-tattoo', 'deep-tr-gender', 'how women and gender are read in the Islamic tradition, the wider frame of the reports on women who alter their bodies', 'related'],
+  ['deep-art-tattoo', 'deep-p41', 'the Orientalism debate, background to reading travellers\' and anthropologists\' accounts of Arab women critically', 'related'],
+  ['deep-art-tattoo', 'deep-db-amazighkurd', 'the Amazigh question in modern Arab politics, the people whose facial and eyebrow tattoos Westermarck recorded', 'related'],
+  ['deep-art-tattoo', 'deep-pre-maghrib', 'the Maghrib before French rule, the societies in which Moroccan and Tunisian tattooing was observed', 'related'],
+  ['deep-art-laments', 'deep-art-tattoo', 'women\'s tattooing across the Arab world, another women\'s tradition recorded mostly by outsiders', 'related'],
 ];
