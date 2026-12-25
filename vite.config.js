@@ -9,7 +9,8 @@ const sharedOrt = () => ({
   name: 'shared-onnxruntime',
   enforce: 'pre',
   async resolveId(id, importer, opts) {
-    if (!importer || !/kokoro-js[\\/]node_modules/.test(importer)) return null;
+    // kokoro-js's copy, and the read-aloud worker's own import (which would otherwise get the CPU-only bundle).
+    if (!importer || !/kokoro-js[\\/]node_modules|tts\.worker\.js/.test(importer)) return null;
     // The WebGPU + wasm build, loading its wasm from public/ort/ (env.wasmPaths) rather than bundling a copy: the
     // voice runs on the phone's GPU where WebGPU is available, on the CPU otherwise.
     if (id === 'onnxruntime-web') return fileURLToPath(new URL('./node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs', import.meta.url));
