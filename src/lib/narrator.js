@@ -11,7 +11,11 @@
  */
 const BASE = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) || '/';
 const PREFS = 'tts-prefs';
+// `model` is the Kokoro voice; `accent: 'ar'` gives its English a light Arabic accent (see tts.worker.js).
 export const VOICES = [
+  { id: 'am_michael:ar', model: 'am_michael', accent: 'ar', name: 'Michael', note: 'Male, light Arabic accent' },
+  { id: 'am_fenrir:ar', model: 'am_fenrir', accent: 'ar', name: 'Fenrir', note: 'Male, deeper, light Arabic accent' },
+  { id: 'am_michael', name: 'Michael (plain)', note: 'Male, American' },
   { id: 'af_heart', name: 'Heart', note: 'American, warm' },
   { id: 'af_bella', name: 'Bella', note: 'American, bright' },
   { id: 'bf_emma', name: 'Emma', note: 'British' },
@@ -22,11 +26,23 @@ export const MODEL_MB = 92;
 
 const getJSON = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch { return d; } };
 const putJSON = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } };
-export const loadPrefs = () => getJSON(PREFS, { voice: 'af_heart', rate: 1, follow: true, engine: 'kokoro', downloaded: false });
+export const DEFAULT_VOICE = 'am_michael:ar';
+export const voiceById = (id) => VOICES.find((v) => v.id === id) || VOICES[0];
+export const loadPrefs = () => {
+  const p = getJSON(PREFS, { voice: DEFAULT_VOICE, rate: 1, follow: true, engine: 'kokoro', downloaded: false, arabic: true });
+  // Once, when the accented male voice arrived: make it the voice, whatever was chosen before.
+  if (!p.v2) { p.voice = DEFAULT_VOICE; p.v2 = true; p.arabic = true; putJSON(PREFS, p); }
+  if (!VOICES.some((v) => v.id === p.voice)) p.voice = DEFAULT_VOICE;
+  return p;
+};
 export const savePrefs = (patch) => { const v = { ...loadPrefs(), ...patch }; putJSON(PREFS, v); return v; };
 
-// Silence after a segment, in seconds: a beat after headings, a breath between paragraphs.
-const gapAfter = (seg) => (seg.head ? 0.55 : seg.last ? 0.32 : 0.08);
+// Silence after a segment, in seconds, set by what ends it: a long beat after a heading, a breath between
+// paragraphs, a short pause between sentences, less at a clause; a little more where the language changes.
+const GAP = { head: 0.85, para: 0.6, sentence: 0.3, 'clause+': 0.2, clause: 0.1 };
+const gapAfter = (seg, next) => (GAP[seg.end] ?? (seg.head ? GAP.head : seg.last ? GAP.para : GAP.sentence))
+  + (next && (next.lang || 'en') !== (seg.lang || 'en') ? 0.15 : 0);
+const isNative = (seg) => seg && seg.lang && seg.lang !== 'en';
 
 function wavURL(samples, rate, padSec) {
   const pad = Math.round(padSec * rate);
@@ -114,14 +130,15 @@ function loadModel(onProgress) {
 }
 /** How many segments can be made at once right now. */
 const capacity = () => pool.filter((x) => x.ready && !x.dead).length || 1;
-function generate(text, voice) {
+function generate(text, voiceId) {
+  const v = voiceById(voiceId);
   const id = nextId++;
   const live = pool.filter((x) => x.ready && !x.dead);
   const slot = (live.length ? live : pool).reduce((a, b) => (b.jobs < a.jobs ? b : a));
   slot.jobs += 1;
   return new Promise((resolve, reject) => {
     pending.set(id, { resolve, reject });
-    slot.w.postMessage({ type: 'gen', id, text, voice, wasmPaths: wasmPaths(), dtype: DTYPE });
+    slot.w.postMessage({ type: 'gen', id, text, voice: v.model || v.id, accent: v.accent, wasmPaths: wasmPaths(), dtype: DTYPE });
   });
 }
 
@@ -137,12 +154,23 @@ export function bestSystemVoice() {
   return vs.sort((a, b) => score(b) - score(a))[0] || null;
 }
 
+/** The device's best voice for another language (Arabic first of all), preferring a male voice, or null. */
+export function nativeVoice(lang = 'ar') {
+  const ss = typeof speechSynthesis !== 'undefined' ? speechSynthesis : null;
+  if (!ss) return null;
+  const vs = ss.getVoices().filter((v) => v.lang.toLowerCase().split(/[-_]/)[0] === lang);
+  const score = (v) => (/premium/i.test(v.name) ? 50 : 0) + (/enhanced/i.test(v.name) ? 40 : 0) + (/natural|neural|online/i.test(v.name) ? 30 : 0)
+    + (/maged|majed|tarik|naayf|hamed|shakir|omar|hamdan|fahed|bassel/i.test(v.name) ? 20 : 0)
+    + (/ar[-_](sa|001)/i.test(v.lang) ? 3 : 0) + (v.localService ? 1 : 0);
+  return vs.sort((a, b) => score(b) - score(a))[0] || null;
+}
+
 export class Narrator {
   constructor(segs, { title = '' } = {}) {
     this.segs = segs;
     this.title = title;
     const p = loadPrefs();
-    this.s = { status: 'idle', i: 0, engine: p.engine, voice: p.voice, rate: p.rate, follow: p.follow, downloaded: p.downloaded, loaded: 0, total: 0, error: '', slow: false, rtf: 0, sysVoice: '' };
+    this.s = { status: 'idle', i: 0, engine: p.engine, voice: p.voice, arabic: p.arabic !== false, rate: p.rate, follow: p.follow, downloaded: p.downloaded, loaded: 0, total: 0, error: '', slow: false, rtf: 0, sysVoice: '' };
     this.subs = new Set();
     this.cache = new Map(); // seg index -> {url, dur} | Promise
     this.gen = 0; // bumped when the voice changes: older results are dropped
@@ -197,6 +225,7 @@ export class Narrator {
     while (this.busy < capacity()) {
       let ahead = 0, k = this.s.i;
       while (k < this.segs.length && k < this.s.i + 14) {
+        if (isNative(this.segs[k])) { ahead += this.segs[k].text.length / 12; k += 1; continue; }
         const c = this.cache.get(k);
         if (!c) break;
         if (c.dur) ahead += c.dur;
@@ -211,7 +240,8 @@ export class Narrator {
     const g = this.gen, seg = this.segs[idx];
     if (!this.busy) this.busySince = performance.now();
     this.busy += 1;
-    const p = generate(seg.text, this.s.voice).then((r) => {
+    const next = this.segs[idx + 1];
+    const p = generate(seg.say || seg.text, this.s.voice).then((r) => {
       if (g !== this.gen || this.dead) return null;
       const dur = r.samples.length / r.rate;
       // Real-time factor: seconds of speech made per second of wall-clock time spent making it.
@@ -219,7 +249,7 @@ export class Narrator {
       const rtf = this.stats.audio / ((this.stats.wall + performance.now() - this.busySince) / 1000);
       // Slower than real time at the chosen speed (after a couple of samples): offer the system voice.
       this.set({ rtf, slow: this.stats.n >= 2 && rtf < this.s.rate * 1.05 });
-      const v = { url: wavURL(r.samples, r.rate, gapAfter(seg)), dur: dur + gapAfter(seg) };
+      const v = { url: wavURL(r.samples, r.rate, gapAfter(seg, next)), dur: dur + gapAfter(seg, next) };
       this.cache.set(idx, v);
       return v;
     }, (e) => {
@@ -239,13 +269,14 @@ export class Narrator {
 
   playCurrent() {
     if (this.dead || this.s.engine !== 'kokoro') return;
+    if (isNative(this.seg)) { this.speakNative(); this.pump(); return; }
     const c = this.cache.get(this.s.i);
     if (!c || !c.url) { this.stalled = this.s.status === 'playing'; this.set({ status: 'buffering' }); this.pump(); return; }
     // On a device that makes speech slower than it plays, a stall waits for half a minute of speech to be ready,
     // so playback runs on for a while instead of stopping after every sentence.
     if (this.stalled && this.s.slow && this.s.status === 'buffering') {
       let ahead = 0;
-      for (let k = this.s.i; k < this.segs.length && this.cache.get(k)?.url; k += 1) ahead += this.cache.get(k).dur;
+      for (let k = this.s.i; k < this.segs.length && (isNative(this.segs[k]) || this.cache.get(k)?.url); k += 1) ahead += this.cache.get(k)?.dur || 0;
       const lastReady = this.cache.get(this.segs.length - 1)?.url;
       if (ahead < 30 * this.s.rate && !lastReady) { this.pump(); return; }
     }
@@ -263,6 +294,32 @@ export class Narrator {
     this.media();
     this.pump();
   }
+
+  /**
+   * Arabic (or another script) in the device's own voice for that language, then on to the next segment. With no
+   * such voice on the device, or with Arabic switched off, it is skipped.
+   */
+  speakNative() {
+    const seg = this.seg, ss = typeof speechSynthesis !== 'undefined' ? speechSynthesis : null;
+    const v = this.s.arabic !== false ? nativeVoice(seg.lang) : null;
+    const token = (this.sysToken = (this.sysToken || 0) + 1);
+    const after = () => { if (token === this.sysToken && (this.s.status === 'playing' || this.s.status === 'buffering')) this.advance(1); };
+    if (!ss || !v) { this.set({ status: 'playing' }); setTimeout(after, 0); return; }
+    this.switching = true;
+    try { this.audio.pause(); } catch { /* none */ }
+    this.switching = false;
+    try { ss.cancel(); } catch { /* none */ }
+    const u = new SpeechSynthesisUtterance(seg.text);
+    u.voice = v; u.lang = v.lang;
+    u.rate = Math.max(0.5, Math.min(2, this.s.rate * 0.95));
+    u.onend = () => setTimeout(after, gapAfter(seg, this.segs[this.s.i + 1]) * 1000);
+    u.onerror = (e) => { if (e.error !== 'interrupted' && e.error !== 'canceled') setTimeout(after, 0); };
+    ss.speak(u);
+    this.set({ status: 'playing' });
+    this.media();
+  }
+
+  setArabic(arabic) { savePrefs({ arabic }); this.set({ arabic }); }
 
   onEnded() {
     if (this.switching || this.audio.src === SILENCE || this.s.status !== 'playing') return;
@@ -305,7 +362,8 @@ export class Narrator {
   }
 
   pause() {
-    if (this.s.engine === 'system') { try { speechSynthesis.cancel(); } catch { /* none */ } } else this.audio.pause();
+    if (this.s.engine === 'system' || isNative(this.seg)) { this.sysToken = (this.sysToken || 0) + 1; try { speechSynthesis.cancel(); } catch { /* none */ } }
+    if (this.s.engine !== 'system') this.audio.pause();
     this.set({ status: 'paused' });
     if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
   }
@@ -358,14 +416,16 @@ export class Narrator {
     const token = (this.sysToken = (this.sysToken || 0) + 1);
     try { ss.cancel(); } catch { /* none */ }
     const seg = this.seg;
+    const native = isNative(seg);
+    const v = native ? (this.s.arabic !== false ? nativeVoice(seg.lang) : null) : bestSystemVoice();
+    if (native && !v) { setTimeout(() => { if (token === this.sysToken) this.advance(1); }, 0); return; }
     const u = new SpeechSynthesisUtterance(seg.text);
-    const v = bestSystemVoice();
     if (v) { u.voice = v; u.lang = v.lang; }
     u.rate = this.s.rate;
-    u.onend = () => { if (token !== this.sysToken || this.s.status !== 'playing') return; setTimeout(() => { if (token === this.sysToken) this.advance(1); }, gapAfter(seg) * 1000); };
+    u.onend = () => { if (token !== this.sysToken || this.s.status !== 'playing') return; setTimeout(() => { if (token === this.sysToken) this.advance(1); }, gapAfter(seg, this.segs[this.s.i + 1]) * 1000); };
     u.onerror = (e) => { if (token === this.sysToken && e.error !== 'interrupted' && e.error !== 'canceled') this.set({ status: 'error', error: `The device voice stopped (${e.error}).` }); };
     ss.speak(u);
-    this.set({ sysVoice: v?.name || '' });
+    if (!native) this.set({ sysVoice: v?.name || '' });
     this.media();
   }
 

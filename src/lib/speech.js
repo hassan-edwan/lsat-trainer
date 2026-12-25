@@ -1,41 +1,90 @@
 /**
  * What the read-aloud voice says: a reading's blocks turned into short spoken segments.
  *
- * Headings and prose paragraphs are read; word-study tables are skipped; for verse only the English lines are read.
- * Arabic script is left out (the voice is English), and transliterations lose their diacritics and ʿ/ʾ marks so the
- * voice reads them as plain Latin letters. Markdown markers are stripped; nothing else is expanded.
- * Long paragraphs are split at sentence boundaries into groups short enough for the model (and quick to generate).
+ * Headings and prose paragraphs are read; word-study tables are skipped; verse is read line by line, the original
+ * (in its own language's voice, when the device has one) and then the English.
+ *
+ * Arabic script becomes its own segment, read by an Arabic voice (see narrator.js), except a one- or two-word gloss
+ * set right beside its transliteration, which would only say the same word twice. Arabic written in Latin letters is
+ * marked with its pronunciation for the neural voice (pronounce.js). Scholarly abbreviations are said in full
+ * (c. 1850 → circa 1850, pp. 12–15 → pages 12 to 15).
+ *
+ * Each segment is one sentence, or part of a long one, so the pause after it can be set by what ends it:
+ * a heading, a paragraph, a sentence or a clause.
  */
-const ARABIC_RUN = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:[\s/،؛؟.:\-–—]+[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*/g;
+import { buildLexicon, isIndicText, markPronunciation } from './pronounce.js';
+import { PRON_LEXICON } from '../data/pronLexicon.js';
 
-/** Text cleaned for the voice. */
-export function speakable(s = '') {
-  let t = String(s)
+const AR_CHARS = '\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF';
+const ARABIC_RUN = new RegExp(`[${AR_CHARS}]+(?:[\\s/،؛؟.:\\-–—"“”«»]+[${AR_CHARS}]+)*`, 'g');
+const HAS_ARABIC = new RegExp(`[${AR_CHARS}]`);
+
+/** Markdown and link syntax removed; Arabic script kept. */
+function plainMarkdown(s = '') {
+  return String(s)
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') // [text](link)
     .replace(/(\*\*|__)(.+?)\1/g, '$2') // **bold**
     .replace(/(^|[\s(“"])[*_]([^*_\n]+)[*_](?=[\s.,;:!?)”"]|$)/g, '$1$2') // *italic*
     .replace(/^#+\s*/gm, '')
-    .replace(/`/g, '')
-    .replace(ARABIC_RUN, ' ')
-    .replace(/[ʿʾʻʼ]/g, '') // ʿayn and hamza marks in transliteration
-    .normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC');
-  // Brackets and quotes emptied by removing Arabic: "( )", "“ ”".
-  t = t.replace(/\(\s*[,;/]?\s*\)/g, '').replace(/[“"]\s*[”"]/g, '').replace(/\[\s*\]/g, '');
-  return t.replace(/\s+([,.;:!?])/g, '$1').replace(/\s{2,}/g, ' ').replace(/\s*\n\s*/g, ' ').trim();
+    .replace(/`/g, '');
 }
 
-const ABBR = /\b(?:Mr|Mrs|Ms|Dr|St|Mt|Prof|Gen|Col|Capt|Sr|Jr|vs|cf|ca|c|vol|no|pp|p|ed|eds|trans|al|e\.g|i\.e)\.$/i;
+// Abbreviations a listener should hear in full. Order matters (pp. before p.).
+const EXPAND = [
+  [/\bpp\.\s*(?=\d)/g, 'pages '],
+  [/\bp\.\s*(?=\d)/g, 'page '],
+  [/\bchs?\.\s*(?=\d)/g, (m) => (m.startsWith('chs') ? 'chapters ' : 'chapter ')],
+  [/\bvols?\.\s*(?=\d)/g, (m) => (m.startsWith('vols') ? 'volumes ' : 'volume ')],
+  [/\b[Nn]o\.\s*(?=\d)/g, 'number '],
+  [/(^|[\s(])c\.\s*(?=\d)/g, '$1circa '],
+  [/(^|[\s(])ca\.\s*(?=\d)/g, '$1circa '],
+  [/(^|[\s(])d\.\s*(?=\d)/g, '$1died '],
+  [/(^|[\s(])b\.\s*(?=\d)/g, '$1born '],
+  [/(^|[\s(])r\.\s*(?=\d)/g, '$1reigned '],
+  [/(^|[\s(])fl\.\s*(?=\d)/g, '$1flourished '],
+  [/\be\.g\.,?/g, 'for example,'],
+  [/\bi\.e\.,?/g, 'that is,'],
+  [/\bcf\.\s*/g, 'compare '],
+  [/\bet al\./g, 'and others'],
+  [/\bed\.\s+by\b/g, 'edited by'],
+  [/\btrans\.\s+by\b/g, 'translated by'],
+  [/(\d)\s*[–—]\s*(\d)/g, '$1 to $2'], // 1967–70
+  [/\s&\s/g, ' and '],
+  [/\bCE\b/g, 'C E'],
+  [/\bBCE\b/g, 'B C E'],
+  [/(\d)\s?AH\b/g, '$1 A H'],
+];
+export function expandAbbreviations(t) {
+  for (const [re, to] of EXPAND) t = t.replace(re, to);
+  return t;
+}
+
+const tidy = (t) => t
+  .replace(/\(\s*[,;/:]?\s*\)/g, '').replace(/[“"]\s*[”"]/g, '').replace(/\[\s*\]/g, '').replace(/«\s*»/g, '')
+  .replace(/[«»]/g, '"')
+  .replace(/\s+([,.;:!?])/g, '$1').replace(/([,;:])(?:\s*[,;:])+/g, '$1')
+  .replace(/\s{2,}/g, ' ').replace(/\s*\n\s*/g, ' ').trim();
+
+/** Text cleaned for an English voice that can't read Arabic script or diacritics (the device's own voice). */
+export function speakable(s = '') {
+  const t = expandAbbreviations(plainMarkdown(s))
+    .replace(ARABIC_RUN, ' ')
+    .replace(/[ʿʾʻʼ]/g, '')
+    .normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC');
+  return tidy(t);
+}
+
+const ABBR = /\b(?:Mr|Mrs|Ms|Dr|St|Mt|Prof|Gen|Col|Capt|Sr|Jr|vs|cf|ca|c|vol|no|pp|p|ed|eds|trans|al|e\.g|i\.e|[A-Z])\.$/;
 
 /** Splits text into sentences. */
 export function sentences(text) {
   const out = [];
-  const re = /[.!?…]+["”’)\]]*\s+(?=["“‘(\[]?[A-Z0-9])/g;
+  const re = /[.!?…]+["”’)\]]*\s+(?=["“‘(\[]?[A-Z0-9⟪])/g;
   let last = 0, m;
   while ((m = re.exec(text))) {
     const end = m.index + m[0].length;
-    const piece = text.slice(last, end).trim();
     if (ABBR.test(text.slice(last, m.index + 1).trim())) continue;
-    out.push(piece);
+    out.push(text.slice(last, end).trim());
     last = end;
   }
   const rest = text.slice(last).trim();
@@ -43,12 +92,18 @@ export function sentences(text) {
   return out;
 }
 
-/** Splits an over-long sentence at a comma, semicolon or dash near its middle. */
+/** Splits an over-long sentence at a semicolon, colon, dash or comma near its middle (never inside ⟪…⟫). */
 function splitLong(s, max) {
   if (s.length <= max) return [s];
   const mid = s.length / 2;
-  let best = -1;
-  for (const m of s.matchAll(/[;:,—–]\s/g)) if (best < 0 || Math.abs(m.index - mid) < Math.abs(best - mid)) best = m.index;
+  let best = -1, bestScore = Infinity;
+  for (const m of s.matchAll(/[;:,—–)]\s/g)) {
+    if ((s.slice(0, m.index).match(/⟪/g) || []).length !== (s.slice(0, m.index).match(/⟫/g) || []).length) continue;
+    // Prefer stronger breaks: a semicolon or dash a little off the middle beats a comma right at it.
+    const weight = /[;:—–]/.test(m[0]) ? 0.6 : 1;
+    const score = Math.abs(m.index - mid) * weight;
+    if (score < bestScore) { best = m.index; bestScore = score; }
+  }
   if (best < 20 || best > s.length - 20) {
     const sp = s.lastIndexOf(' ', Math.round(mid));
     if (sp < 1) return [s];
@@ -57,7 +112,7 @@ function splitLong(s, max) {
   return [...splitLong(s.slice(0, best + 1).trim(), max), ...splitLong(s.slice(best + 1).trim(), max)];
 }
 
-/** Groups sentences into chunks of up to `target` characters (none over `max`). */
+/** Groups sentences into chunks of up to `target` characters (none over `max`). Kept for callers that want it. */
 export function chunkText(text, { target = 230, max = 360 } = {}) {
   const parts = sentences(text).flatMap((s) => splitLong(s, max));
   const out = [];
@@ -71,27 +126,100 @@ export function chunkText(text, { target = 230, max = 360 } = {}) {
 
 const endPunct = (s) => /[.!?…:;,"”’)]$/.test(s);
 const joinLines = (lines) => lines.map((l) => l.trim()).filter(Boolean).map((l, i, a) => (i < a.length - 1 && !endPunct(l) ? `${l},` : l)).join(' ');
+const MAX = 300;
+
+/** How a piece of English ends, for the pause after it. */
+const endOf = (s) => (/[.!?…]["”’)\]]*$/.test(s) ? 'sentence' : /[;:—–]["”’)]*$/.test(s) ? 'clause+' : 'clause');
+
+/**
+ * A paragraph split into English and Arabic-script pieces, in order. Short Arabic glosses beside a transliteration
+ * ("naksa (نكسة)", "نكسة (naksa)") are dropped, since the transliteration is read.
+ */
+function splitScripts(text) {
+  const out = [];
+  let last = 0;
+  for (const m of text.matchAll(ARABIC_RUN)) {
+    const ar = m[0].replace(/[«»"“”]/g, '').trim();
+    const before = text.slice(last, m.index);
+    const after = text.slice(m.index + m[0].length);
+    const words = ar.split(/\s+/).filter(Boolean).length;
+    const glossed = words <= 2 && (/\(\s*[«"“]?$/.test(before) || /^[»"”]?\s*\(\s*[\p{Script=Latin}ʿʾ]/u.test(after) || /[\p{Script=Latin}ʿʾ][’']?\s*[,:]?\s*$/u.test(before.slice(-3)) && /[āīūḥṣḍṭẓʿʾ]\S*\s*$/.test(before));
+    // Quote marks around the Arabic belong to it, not to the English either side.
+    out.push({ lang: 'en', text: before.replace(/[«"“]\s*$/, '') });
+    if (!glossed && ar.replace(/[^\p{L}]/gu, '').length > 2) out.push({ lang: 'ar', text: ar });
+    last = m.index + m[0].length + (after.match(/^\s*[»"”]/)?.[0].length || 0);
+  }
+  out.push({ lang: 'en', text: text.slice(last) });
+  // Merge neighbouring English pieces (a dropped gloss leaves two).
+  const merged = [];
+  for (const p of out) {
+    if (merged.length && merged.at(-1).lang === p.lang && p.lang === 'en') merged.at(-1).text += p.text;
+    else merged.push({ ...p });
+  }
+  return merged;
+}
 
 /**
  * The spoken segments of a reading. `title` (optional) is read first as block -1.
- * Each segment: { b: block index, sec: section index (-1 before the first heading), text, last: last of its block,
- * head: is a heading }.
+ * Each segment: { b: block index, sec: section index (-1 before the first heading), text (plain, for the device
+ * voice and for display), say (for the neural voice, with ⟪phonemes⟫), lang ('en', or the script's language),
+ * end ('head' | 'para' | 'sentence' | 'clause' | 'clause+'), last: last of its block, head: is a heading,
+ * part/parts: its place in the block }.
  */
 export function buildSegments(blocks, title) {
+  const all = blocks.map((b) => (b.type === 'verse' ? b.lines.map((l) => `${l.tr || ''} ${l.en || ''}`).join(' ') : b.text || '')).join('\n');
+  const opts = { indic: isIndicText(all) };
+  // This reading's own spellings first, then the names as other readings spell them.
+  const lex = buildLexicon([title || '', all], opts);
+  if (!opts.indic) for (const [k, v] of Object.entries(PRON_LEXICON)) if (!lex.has(k)) lex.set(k, v);
+  const say = (t) => markPronunciation(t, lex, opts);
+  const enSeg = (raw) => {
+    const t = tidy(expandAbbreviations(raw).replace(/[«»]/g, '"'));
+    if (!/[\p{L}\p{N}]/u.test(t)) return null;
+    return { text: speakable(t), say: tidy(say(t)) };
+  };
+
   const segs = [];
   let sec = -1;
+  const push = (b, pieces, head) => {
+    pieces = pieces.filter((p) => p && p.text && (p.lang !== 'en' || /[A-Za-z0-9]/.test(p.text)));
+    pieces.forEach((p, k) => segs.push({ b, sec, ...p, head, last: k === pieces.length - 1, part: k, parts: pieces.length }));
+    if (pieces.length) segs.at(-1).end = head ? 'head' : 'para';
+  };
   if (title) {
-    const t = speakable(title);
-    if (t) segs.push({ b: -1, sec: -1, text: endPunct(t) ? t : `${t}.`, last: true, head: true });
+    const t = enSeg(title);
+    if (t) push(-1, [{ lang: 'en', text: endPunct(t.text) ? t.text : `${t.text}.`, say: endPunct(t.say) ? t.say : `${t.say}.`, end: 'head' }], true);
   }
+  // English prose → one segment per sentence (long ones split at a clause), each with how it ends.
+  const english = (raw) => {
+    const t = tidy(expandAbbreviations(raw).replace(/[«»]/g, '"'));
+    if (!/[\p{L}\p{N}]/u.test(t)) return [];
+    return sentences(t).flatMap((x) => splitLong(x, MAX)).map((x) => ({ lang: 'en', text: speakable(x), say: tidy(say(x)), end: endOf(x) }));
+  };
   blocks.forEach((b, i) => {
-    let text = '';
-    if (b.type === 'h2') { sec += 1; text = speakable(b.text); if (text && !endPunct(text)) text += '.'; }
-    else if (b.type === 'p') text = speakable(b.lines ? joinLines(b.text.split('\n')) : b.text);
-    else if (b.type === 'verse') text = speakable(joinLines(b.lines.map((l) => l.en || '')));
-    if (!text || !/[A-Za-z0-9]/.test(text)) return;
-    const chunks = b.type === 'h2' ? [text] : chunkText(text);
-    chunks.forEach((c, k) => segs.push({ b: i, sec, text: c, last: k === chunks.length - 1, head: b.type === 'h2', part: k, parts: chunks.length }));
+    if (b.type === 'h2') {
+      sec += 1;
+      const t = enSeg(b.text);
+      if (t) push(i, [{ lang: 'en', text: endPunct(t.text) ? t.text : `${t.text}.`, say: endPunct(t.say) ? t.say : `${t.say}.` }], true);
+      return;
+    }
+    if (b.type === 'p') {
+      const text = plainMarkdown(b.lines ? joinLines(b.text.split('\n')) : b.text);
+      const pieces = splitScripts(text).flatMap((p) => (p.lang === 'ar'
+        ? splitLong(p.text, MAX).map((x) => ({ lang: 'ar', text: x, say: x, end: 'clause+' }))
+        : english(p.text)));
+      push(i, pieces, false);
+      return;
+    }
+    if (b.type === 'verse') {
+      const pieces = [];
+      for (const l of b.lines) {
+        const orig = (l.ar || []).join('، ').trim();
+        if (orig && HAS_ARABIC.test(orig)) pieces.push({ lang: b.lang || 'ar', text: orig, say: orig, end: 'clause+' });
+        if (l.en) pieces.push(...english(l.en).map((x) => ({ ...x, end: endPunct(x.text) ? x.end : 'clause+' })));
+      }
+      push(i, pieces, false);
+    }
   });
   return segs;
 }

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { Play, Pause, SkipBack, SkipForward, X, LocateFixed, Download, Check, Loader2 } from 'lucide-react';
 import { buildSegments } from '../lib/speech.js';
-import { Narrator, VOICES, RATES, MODEL_MB, bestSystemVoice } from '../lib/narrator.js';
+import { Narrator, VOICES, RATES, MODEL_MB, bestSystemVoice, nativeVoice } from '../lib/narrator.js';
 
 /**
  * The read-aloud player docked at the bottom of a deep reading. It reads headings and paragraphs in a natural
@@ -94,6 +94,10 @@ export default function ListenPlayer({ blocks, title, heads, bodyRef, coverRef, 
           <button role="menuitemradio" aria-checked={sys} className={sys ? 'on' : ''} onClick={() => { n.useSystem(); setMenu(false); }}>
             <span className="ls-menu-name">This device's voice</span><span className="ls-menu-note">{bestSystemVoice()?.name || 'built in'} · no download</span>
             {sys && <Check size={16} />}
+          </button>
+          <button role="menuitemcheckbox" aria-checked={s.arabic} className={s.arabic ? 'on' : ''} onClick={() => n.setArabic(!s.arabic)}>
+            <span className="ls-menu-name">Read Arabic aloud</span><span className="ls-menu-note">{nativeVoice('ar') ? `Arabic passages in ${nativeVoice('ar').name}` : 'Needs an Arabic voice on this device'}</span>
+            {s.arabic && <Check size={16} />}
           </button>
         </div>
       )}

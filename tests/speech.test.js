@@ -25,15 +25,34 @@ test('chunkText keeps chunks within the model limit', () => {
   assert.ok(chunkText(run).every((c) => c.length <= 360));
 });
 
-test('buildSegments reads headings, prose and English verse lines; skips word studies', () => {
-  const text = 'Opening paragraph.\n\n## A heading\n\n:::verse\nar: قفا نبك / من ذكرى\ntr: qifā nabki\nen: Stop, let us weep\n:::\n\n:::words\nعقل | ʿaql | ع ق ل | reason\n:::\n\nLast one.';
+test('buildSegments: one sentence per segment, Arabic script as its own segment, verse original then English', () => {
+  const text = 'Opening paragraph. A second sentence.\n\n## A heading\n\n:::verse\nar: قفا نبك / من ذكرى\ntr: qifā nabki\nen: Stop, let us weep\n:::\n\n:::words\nعقل | ʿaql | ع ق ل | reason\n:::\n\nHe wrote «الحرب كانت حتمية» (this reading\'s translation: "the war was inevitable"). The word naksa (نكسة) stuck.';
   const segs = buildSegments(parseDeepText(text), 'Title: sub');
-  assert.deepEqual(segs.map((s) => [s.b, s.sec, s.text]), [
-    [-1, -1, 'Title: sub.'],
-    [0, -1, 'Opening paragraph.'],
-    [1, 0, 'A heading.'],
-    [2, 0, 'Stop, let us weep'],
-    [4, 0, 'Last one.'],
+  assert.deepEqual(segs.map((s) => [s.b, s.sec, s.lang, s.end, s.text]), [
+    [-1, -1, 'en', 'head', 'Title: sub.'],
+    [0, -1, 'en', 'sentence', 'Opening paragraph.'],
+    [0, -1, 'en', 'para', 'A second sentence.'],
+    [1, 0, 'en', 'head', 'A heading.'],
+    [2, 0, 'ar', 'clause+', 'قفا نبك، من ذكرى'],
+    [2, 0, 'en', 'para', 'Stop, let us weep'],
+    [4, 0, 'en', 'clause', 'He wrote'],
+    [4, 0, 'ar', 'clause+', 'الحرب كانت حتمية'],
+    [4, 0, 'en', 'sentence', '(this reading\'s translation: "the war was inevitable").'],
+    [4, 0, 'en', 'para', 'The word naksa stuck.'],
   ]);
-  assert.ok(segs[2].head && segs[2].last);
+  assert.ok(segs[3].head && segs[3].last);
+});
+
+test('transliterated Arabic is marked with its pronunciation; abbreviations are said in full', () => {
+  const segs = buildSegments(parseDeepText('Ibn Khaldūn (d. 1406) wrote on ʿaṣabiyya, pp. 12–15. Khaldun\'s idea lasted.'));
+  assert.match(segs[0].say, /⟪χɑlˈduːn⟫ «?\(?died 1406/);
+  assert.match(segs[0].say, /⟪ʔɑsɑˈbɪjjæ⟫/);
+  assert.match(segs[0].say, /pages 12 to 15/);
+  assert.match(segs[1].say, /^⟪χɑlˈduːnz⟫ idea/);
+  assert.equal(segs[0].text, 'Ibn Khaldun (died 1406) wrote on asabiyya, pages 12 to 15.');
+});
+
+test('Sanskrit transliteration is left to the English voice in a reading about Sanskrit texts', () => {
+  const segs = buildSegments(parseDeepText('Nāgārjuna and the Mādhyamika śūnyatā, the Pāṇini grammar, the Ṛgveda and Śaṅkara.'));
+  assert.doesNotMatch(segs[0].say, /⟪/);
 });
