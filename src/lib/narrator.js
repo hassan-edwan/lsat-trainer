@@ -249,6 +249,9 @@ export function bestSystemVoice() {
   const score = (v) => (/premium/i.test(v.name) ? 50 : 0) + (/enhanced/i.test(v.name) ? 40 : 0) + (/natural/i.test(v.name) ? 40 : 0)
     + (/siri/i.test(v.name) ? 35 : 0) + (/google (uk|us) english/i.test(v.name) ? 30 : 0)
     + (/en[-_](us|gb)/i.test(v.lang) ? 5 : 0) + (v.localService ? 1 : 0)
+    // A man's voice, as with the neural voice; one with an accent from outside the US and UK first.
+    + (/\b(rishi|aaron|arthur|daniel|fred|gordon|oliver|tom|evan|nathan|alex|lee|google uk english male|male)\b/i.test(v.name) ? 30 : 0)
+    + (/\brishi\b/i.test(v.name) ? 15 : 0)
     - (/compact|eloquence|novelty|whisper|bad news|bells|bubbles|jester|organ|trinoids|zarvox|albert|boing|cellos|wobble|superstar|grandma|grandpa|rocko|shelley|flo|reed|sandy/i.test(v.name) ? 60 : 0);
   return vs.sort((a, b) => score(b) - score(a))[0] || null;
 }
@@ -428,12 +431,13 @@ export class Narrator {
     this.switching = true;
     try { this.audio.pause(); } catch { /* none */ }
     this.switching = false;
-    try { ss.cancel(); } catch { /* none */ }
+    try { if (ss.speaking || ss.pending) ss.cancel(); } catch { /* none */ }
     const u = new SpeechSynthesisUtterance(seg.text);
     u.voice = v; u.lang = v.lang;
     u.rate = Math.max(0.5, Math.min(2, this.s.rate * 0.95));
     u.onend = () => setTimeout(after, gapAfter(seg, this.segs[this.s.i + 1]) * 1000);
     u.onerror = (e) => { if (e.error !== 'interrupted' && e.error !== 'canceled') setTimeout(after, 0); };
+    this.utt = u;
     ss.speak(u);
     this.set({ status: 'playing' });
     this.media();
@@ -534,7 +538,8 @@ export class Narrator {
     const ss = typeof speechSynthesis !== 'undefined' ? speechSynthesis : null;
     if (!ss) { this.set({ status: 'error', error: 'This browser has no built-in voice.' }); return; }
     const token = (this.sysToken = (this.sysToken || 0) + 1);
-    try { ss.cancel(); } catch { /* none */ }
+    // iOS: cancel() right before speak() can make it silently say nothing, so only cancel what is still going.
+    try { if (ss.speaking || ss.pending) ss.cancel(); } catch { /* none */ }
     const seg = this.seg;
     const native = isNative(seg);
     const v = native ? (this.s.arabic !== false || seg.name ? nativeVoice(seg.lang) : null) : bestSystemVoice();
@@ -544,6 +549,9 @@ export class Narrator {
     u.rate = this.s.rate;
     u.onend = () => { if (token !== this.sysToken || this.s.status !== 'playing') return; setTimeout(() => { if (token === this.sysToken) this.advance(1); }, gapAfter(seg, this.segs[this.s.i + 1]) * 1000); };
     u.onerror = (e) => { if (token === this.sysToken && e.error !== 'interrupted' && e.error !== 'canceled') this.set({ status: 'error', error: `The device voice stopped (${e.error}).` }); };
+    // Safari drops an utterance nobody holds on to, and then never says it ended: keep it.
+    this.utt = u;
+    if (ss.paused) ss.resume();
     ss.speak(u);
     if (!native) this.set({ sysVoice: v?.name || '' });
     this.media();
