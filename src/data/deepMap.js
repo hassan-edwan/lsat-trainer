@@ -525,6 +525,7 @@ export const NODES = {
   'deep-qh-ijaz': ['scripture', 2, 'Inimitability'],
   'deep-now-cities': ['now', 2, 'Cities'],
   'deep-sci-overview': ['science', 1, 'Science in the Islamic world'],
+  'deep-art-hub': ['arts', 1, 'Art, building and music'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1865,4 +1866,16 @@ export const LINKS = [
   ['deep-sci-overview', 'deep-sci-hub', 'Cover One Lamp treats science and evidence in Islam at a higher level, from Ibn al-Haytham\'s lamps to the decline question', 'related'],
   ['deep-sci-overview', 'deep-sci-causation', 'the overview points to al-Ghazali\'s fire and cotton, which this reading pairs with Hume', 'related'],
   ['deep-sci-overview', 'deep-sci-darwin', 'the overview\'s modern debate over science and faith continues in the Arabic reception of Darwin', 'related'],
+  ['deep-art-hub', 'deep-art-image', 'The full account of the law on images, the early coins and bathhouse, and the paintings of the Prophet', 'related'],
+  ['deep-art-hub', 'deep-art-mosque', 'The first mosque, the Dome of the Rock, the minaret and the argument over what a mosque is for', 'related'],
+  ['deep-art-hub', 'deep-art-alhambra', 'The Nasrid palace, its inscriptions and its afterlife in Irving, Owen Jones and Ruskin', 'related'],
+  ['deep-art-hub', 'deep-art-calligraphy', 'The rise of the script, the famous calligraphers, the ijaza and the letter in modern art', 'related'],
+  ['deep-art-hub', 'deep-art-maqam', 'The theory of the modes, from the court musicians and philosophers to the Cairo congress of 1932', 'related'],
+  ['deep-art-hub', 'deep-art-sama', 'The legal and Sufi dispute over listening to music, from the Luqman verse to Ibn Hajar al-Haytami', 'related'],
+  ['deep-art-hub', 'deep-art-tattoo', 'Women\'s tattooing, the hadith against it and the ethnographers who recorded it', 'related'],
+  ['deep-art-hub', 'deep-art-laments', 'Women\'s laments, the ban on wailing and the mourners of Cairo, Ramallah and Lebanon', 'related'],
+  ['deep-art-hub', 'deep-art-song', 'Umm Kulthum, Fairuz and the singers who served or resisted the state', 'related'],
+  ['deep-art-hub', 'deep-art-modern', 'The modern Arab argument over authenticity in painting and sculpture', 'related'],
+  ['deep-art-hub', 'deep-art-cinema', 'Egyptian and Palestinian cinema, censorship and the European co-producer', 'related'],
+  ['deep-art-hub', 'deep-p41', 'The wider debate over outsiders\' representations of the Arab and Muslim world, which the sections on strangers\' eyes take up for the arts', 'related'],
 ];
