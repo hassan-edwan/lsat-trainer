@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useMemo, useState } from 'react';
 import { useStore } from '../store.jsx';
 import { navigate } from '../lib/nav.js';
 import { buildDrill } from '../lib/analytics.js';
@@ -8,7 +8,8 @@ import { ACHIEVEMENTS, dayKey } from '../lib/progress.js';
 import { AchievementGrid, GoalRing, Heatmap } from '../components/ProgressWidgets.jsx';
 import { loadBundledTests } from '../lib/bundle.js';
 import BundleUpdate from '../components/BundleUpdate.jsx';
-import { ContinueReading } from './Deep.jsx';
+// Loaded on its own so the reader and its map data stay out of the first download.
+const ContinueReading = lazy(() => import('./Deep.jsx').then((m) => ({ default: m.ContinueReading })));
 import { MIN_FOR_SCORE, startMixed, startTraining, useSkillProfile } from './Diagnostic.jsx';
 import { calibrate, predictScore, predictionHistory } from '../lib/mastery.js';
 import { LADDERS } from '../lib/diagnostic.js';
@@ -100,7 +101,7 @@ export default function Today() {
   return (
     <div className="stack">
       <BundleUpdate />
-      <ContinueReading />
+      <Suspense fallback={null}><ContinueReading /></Suspense>
       <section className="card today-hero">
         <GoalRing value={today} goal={prefs.dailyGoal} size={112} />
         <div className="today-focus">

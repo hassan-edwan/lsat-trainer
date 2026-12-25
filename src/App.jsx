@@ -1,22 +1,23 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { StoreProvider, useStore } from './store.jsx';
 import Home from './pages/Home.jsx';
-import ImportPage from './pages/ImportPage.jsx';
-import TestDetail from './pages/TestDetail.jsx';
-import SessionPage from './pages/SessionPage.jsx';
-import DrillBuilder from './pages/DrillBuilder.jsx';
-import Reading from './pages/Reading.jsx';
-import Deep from './pages/Deep.jsx';
-import Words from './pages/Words.jsx';
-import Search from './pages/Search.jsx';
-import Network from './pages/Network.jsx';
-import Journal from './pages/Journal.jsx';
-import Stats from './pages/Stats.jsx';
-import Settings from './pages/Settings.jsx';
-import Diagnostic from './pages/Diagnostic.jsx';
 import Today from './pages/Today.jsx';
-import Stamina from './pages/Stamina.jsx';
 import Layout from './components/Layout.jsx';
+// Pages other than Today and the library load on first visit, so the first screen downloads less.
+const ImportPage = lazy(() => import('./pages/ImportPage.jsx'));
+const TestDetail = lazy(() => import('./pages/TestDetail.jsx'));
+const SessionPage = lazy(() => import('./pages/SessionPage.jsx'));
+const DrillBuilder = lazy(() => import('./pages/DrillBuilder.jsx'));
+const Reading = lazy(() => import('./pages/Reading.jsx'));
+const Deep = lazy(() => import('./pages/Deep.jsx'));
+const Words = lazy(() => import('./pages/Words.jsx'));
+const Search = lazy(() => import('./pages/Search.jsx'));
+const Network = lazy(() => import('./pages/Network.jsx'));
+const Journal = lazy(() => import('./pages/Journal.jsx'));
+const Stats = lazy(() => import('./pages/Stats.jsx'));
+const Settings = lazy(() => import('./pages/Settings.jsx'));
+const Diagnostic = lazy(() => import('./pages/Diagnostic.jsx'));
+const Stamina = lazy(() => import('./pages/Stamina.jsx'));
 
 function useHashRoute() {
   const read = () => window.location.hash.replace(/^#/, '') || '/';
@@ -37,7 +38,7 @@ function Shell() {
 
   // The test interface takes over the whole screen, like test day.
   if (section === 'session' && id) {
-    return loaded ? <SessionPage key={id} id={id} /> : <div className="loading">Loading…</div>;
+    return loaded ? <Suspense fallback={<div className="loading">Loading…</div>}><SessionPage key={id} id={id} /></Suspense> : <div className="loading">Loading…</div>;
   }
   if (!loaded) return <div className="loading">Loading…</div>;
 
@@ -58,7 +59,7 @@ function Shell() {
   else if (section === 'library') page = <Home />;
   else page = <Today />;
 
-  return <Layout section={section}><div key={`${section}/${id || ''}`} className="route-in">{page}</div></Layout>;
+  return <Layout section={section}><div key={`${section}/${id || ''}`} className="route-in"><Suspense fallback={<div className="loading">Loading…</div>}>{page}</Suspense></div></Layout>;
 }
 
 export default function App() {
