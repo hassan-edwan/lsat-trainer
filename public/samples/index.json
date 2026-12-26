@@ -1,6 +1,6 @@
 {
-  "version": 568,
-  "notes": "Hub rewrite: reasoning hub now argues proof, induction, testimony, bias and belief directly",
+  "version": 569,
+  "notes": "Hub rewrites: Arab debates and science hubs now argue their quarrels",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
