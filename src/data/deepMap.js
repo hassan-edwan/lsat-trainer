@@ -546,6 +546,7 @@ export const NODES = {
   'deep-lang-quine': ['lang', 2, 'A Pale Grey Lore'],
   'deep-lang-davidson': ['lang', 2, 'Kurt Holds It True'],
   'deep-ad-adonis': ['modern', 3, 'The Root and the Wave'],
+  'deep-lang-externalism': ['lang', 2, 'The Stuff Around Here'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2025,4 +2026,9 @@ export const LINKS = [
   ['deep-ad-adonis', 'deep-p1', 'The tree of root and branch that Adonis borrowed from jurisprudence, and the later revaluation of taqlid that tests it.', 'related'],
   ['deep-ad-adonis', 'deep-arg-azm', 'Al-\'Azm\'s charge of Orientalism in reverse, aimed at Adonis\'s Modernity Manifesto, and the 1981-82 exchange.', 'related'],
   ['deep-ad-adonis', 'deep-ad-muruwwa', 'Muruwwa\'s materialist reading of the same heritage, the Arab Left rereading of turath with which Creswell associates Adonis\'s book.', 'related'],
+  ['deep-lang-reference', 'deep-lang-externalism', 'Frege\'s senses, Kripke\'s rigid names and the causal chain of reference, which Putnam and Burge carried from names to kinds of stuff and from words to thoughts'],
+  ['deep-lang-externalism', 'deep-lang-quine', 'Two-dimensional semantics and Chalmers\'s defence of the a priori are set out there; this reading uses the framework only as an answer to Twin Earth', 'related'],
+  ['deep-lang-externalism', 'deep-lang-davidson', 'Davidson\'s theory of meaning and radical interpretation, which appear here only in the sunburn example and the self-verifying judgements', 'related'],
+  ['deep-lang-externalism', 'deep-lang-rules', 'Wittgenstein\'s view that meaning depends on a custom or practice, whose community reading the externalism entry treats as a social externalism before Burge', 'related'],
+  ['deep-lang-externalism', 'deep-arg-floatingman', 'Ibn Sina\'s man suspended in the air, sure that he exists while knowing nothing of his body, beside the armchair self-knowledge argued over here', 'related'],
 ];
