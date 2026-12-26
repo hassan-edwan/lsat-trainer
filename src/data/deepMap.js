@@ -543,6 +543,8 @@ export const NODES = {
   'deep-ad-diagne': ['modern', 3, 'Athens to Timbuktu'],
   'deep-ad-hallaq': ['modern', 3, 'The Housekeeper and the Sovereign'],
   'deep-lang-rules': ['lang', 2, 'Sixty-Eight Plus Fifty-Seven'],
+  'deep-lang-quine': ['lang', 2, 'A Pale Grey Lore'],
+  'deep-lang-davidson': ['lang', 2, 'Kurt Holds It True'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2005,4 +2007,15 @@ export const LINKS = [
   ['deep-lang-distrib', 'deep-lang-rules', 'Meaning as use and the language-games come first; the rule-following remarks ask how use could fix a meaning at all'],
   ['deep-lang-rules', 'deep-lang-definition', 'Family resemblance, which this reading points to rather than repeats, rests on the same refusal of definitions that settle every case in advance', 'related'],
   ['deep-lang-rules', 'deep-lang-majaz', 'Ibn Taymiyya\'s appeal to context and convention, which this reading compares with the community view, also drove his denial of majaz', 'related'],
+  ['deep-lang-quine', 'deep-lang-farabi', 'The Baghdad debate between al-Sirafi and Matta on grammar, logic and translation is given in full there; this reading uses two of its sentences', 'related'],
+  ['deep-lang-quine', 'deep-lang-definition', 'Al-Ghazali\'s regress of definitions and Ibn Taymiyya\'s limits on the hadd are argued through there, next to Wittgenstein\'s family resemblance', 'related'],
+  ['deep-lang-quine', 'deep-lang-translation', 'Hunayn, al-Safadi\'s two methods and the modern theorists of translation, the practical side of the problem Quine made theoretical', 'related'],
+  ['deep-lang-quine', 'deep-lang-reference', 'Frege, Kripke and the Arabic logicians on what a name points at, the background to inscrutability of reference and to two-dimensional semantics', 'related'],
+  ['deep-lang-quine', 'deep-sci-paradigms', 'Kuhn\'s incommensurability and its Arab readers, including Houari\'s placing of Quine beside Duhem and Hanson', 'related'],
+  ['deep-lang-quine', 'deep-ph-soroush', 'Soroush\'s use of Duhem-Quine holism to argue that religious knowledge changes with the sciences, and his critics', 'related'],
+  ['deep-logic-liar', 'deep-lang-davidson', 'Tarski\'s theory of truth and Convention T are set out there; this reading takes up the use Davidson made of them'],
+  ['deep-lang-quine', 'deep-lang-davidson', 'Quine\'s radical translation and indeterminacy, the model Davidson reworked into radical interpretation'],
+  ['deep-lang-davidson', 'deep-lang-rules', 'Wittgenstein on use and rule-following, the source of the publicity of meaning that drives Dummett\'s manifestation argument', 'related'],
+  ['deep-lang-davidson', 'deep-lang-zhuangzi', 'The Whorfian relativism and the question whether one language can be untranslatable into another, which Davidson\'s argument against conceptual schemes attacks', 'related'],
+  ['deep-lang-davidson', 'deep-lang-reference', 'Frege and Kripke on names, with Dummett\'s descriptivist reply, the theory of reference that a truth theory\'s axioms take over', 'related'],
 ];
