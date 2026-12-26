@@ -1,6 +1,6 @@
 {
-  "version": 580,
-  "notes": "Hub rewrite: poetry hub now argues its quarrels",
+  "version": 581,
+  "notes": "Hub rewrite: Partition hub now argues its quarrels",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
