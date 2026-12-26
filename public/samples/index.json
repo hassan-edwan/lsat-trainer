@@ -1,6 +1,6 @@
 {
-  "version": 587,
-  "notes": "Hub rewrite: classical history hub now argues its quarrels",
+  "version": 588,
+  "notes": "Hub rewrite: current-events hub now argues its quarrels",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
