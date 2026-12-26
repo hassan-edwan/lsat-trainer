@@ -545,6 +545,7 @@ export const NODES = {
   'deep-lang-rules': ['lang', 2, 'Sixty-Eight Plus Fifty-Seven'],
   'deep-lang-quine': ['lang', 2, 'A Pale Grey Lore'],
   'deep-lang-davidson': ['lang', 2, 'Kurt Holds It True'],
+  'deep-ad-adonis': ['modern', 3, 'The Root and the Wave'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2018,4 +2019,10 @@ export const LINKS = [
   ['deep-lang-davidson', 'deep-lang-rules', 'Wittgenstein on use and rule-following, the source of the publicity of meaning that drives Dummett\'s manifestation argument', 'related'],
   ['deep-lang-davidson', 'deep-lang-zhuangzi', 'The Whorfian relativism and the question whether one language can be untranslatable into another, which Davidson\'s argument against conceptual schemes attacks', 'related'],
   ['deep-lang-davidson', 'deep-lang-reference', 'Frege and Kripke on names, with Dummett\'s descriptivist reply, the theory of reference that a truth theory\'s axioms take over', 'related'],
+  ['deep-essay-modernism', 'deep-ad-adonis', 'The poems and the free-verse revolution come first; that reading sketches the static and the dynamic in one section, which this one expands into the whole four-volume argument.'],
+  ['deep-ad-adonis', 'deep-th-jabiri', 'Al-Jabiri\'s Critique of Arab Reason, the other grand analysis of the Arab mind in a single opposition, with which Viersen compares Adonis\'s thesis.', 'related'],
+  ['deep-ad-adonis', 'deep-ph-laroui', 'Mahdi \'Amil\'s Marxist case against Adonis\'s idealism, summarized here and set out there with \'Amil\'s theory.', 'related'],
+  ['deep-ad-adonis', 'deep-p1', 'The tree of root and branch that Adonis borrowed from jurisprudence, and the later revaluation of taqlid that tests it.', 'related'],
+  ['deep-ad-adonis', 'deep-arg-azm', 'Al-\'Azm\'s charge of Orientalism in reverse, aimed at Adonis\'s Modernity Manifesto, and the 1981-82 exchange.', 'related'],
+  ['deep-ad-adonis', 'deep-ad-muruwwa', 'Muruwwa\'s materialist reading of the same heritage, the Arab Left rereading of turath with which Creswell associates Adonis\'s book.', 'related'],
 ];
