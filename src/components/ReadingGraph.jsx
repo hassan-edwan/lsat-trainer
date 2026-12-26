@@ -80,45 +80,117 @@ function useLayout(map, track, aspect) {
   }, [map, track, aspect]);
 }
 
-/** Pan and pinch-zoom for a stage, with fit-to-view and a smooth glide for programmatic moves. */
+/**
+ * Pan and pinch-zoom for a stage, with fit-to-view and a smooth glide for programmatic moves.
+ * Gestures write the transform straight to the stage element once per frame; React only hears about the new
+ * view when the gesture pauses, so dragging a big map never re-renders it. Put `stageRef` on the stage element.
+ */
 export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2.5 } = {}) {
   const ref = useRef(null);
+  const stageRef = useRef(null);
   const [t, setT] = useState({ k: 1, x: 0, y: 0 });
-  const [glide, setGlide] = useState(false);
+  const glide = false;
+  const cur = useRef(t);
   const pointers = useRef(new Map());
   const last = useRef(null);
   const moved = useRef(0);
+  const frame = useRef(0);
+  const settle = useRef(0);
+  const rect = useRef(null);
+  const invK = useRef(0);
+  const tween = useRef(0);
+  // anything else that must follow the view frame by frame (e.g. a canvas of links) registers here
+  const followers = useRef(new Set());
+  const follow = useCallback((fn) => { followers.current.add(fn); fn(cur.current, true); return () => followers.current.delete(fn); }, []);
 
-  const size = () => ref.current?.getBoundingClientRect() || { width: 1, height: 1 };
+  // `--inv` lets dots and labels keep their size on screen; changing it restyles every node, so mid-gesture it
+  // only follows the zoom in coarse steps, and settles exactly once the gesture stops.
+  const paint = (exact = true) => {
+    frame.current = 0;
+    const el = stageRef.current, v = cur.current;
+    if (!el) return;
+    el.style.transform = `translate3d(${v.x}px, ${v.y}px, 0) scale(${v.k})`;
+    const r = invK.current ? v.k / invK.current : 0;
+    if (exact ? r !== 1 : r < 0.7 || r > 1.4) { invK.current = v.k; el.style.setProperty('--inv', String(1 / Math.max(v.k, 0.04))); }
+    for (const fn of followers.current) fn(v, exact);
+  };
+  // a move from a gesture: draw it on the next frame, tell React once things are still
+  const move = (fn) => {
+    cancelAnimationFrame(tween.current); tween.current = 0;
+    cur.current = fn(cur.current);
+    if (!frame.current) frame.current = requestAnimationFrame(() => paint(false));
+    clearTimeout(settle.current);
+    settle.current = setTimeout(() => { paint(); setT(cur.current); }, 140);
+  };
+  // a move from a button or a fit: draw it now (with the glide) and tell React straight away
+  // (the glide is a tween in script, not a CSS transition, so anything following the view glides with it)
+  const jump = (v, animate) => {
+    cancelAnimationFrame(tween.current); tween.current = 0;
+    const from = cur.current, to = typeof v === 'function' ? v(cur.current) : v;
+    const reduce = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!animate || reduce) { cur.current = to; paint(); setT(to); return; }
+    const t0 = performance.now(), D = 550;
+    const ease = (u) => 1 - Math.pow(1 - u, 3);
+    // zoom moves geometrically, so a big zoom doesn't rush its first half
+    const step = (now) => {
+      const u = Math.min(1, (now - t0) / D), e = ease(u);
+      const k = from.k * Math.pow(to.k / from.k, e);
+      // keep the point under the screen centre moving smoothly between the two views
+      const { width, height } = size();
+      const cx0 = (width / 2 - from.x) / from.k, cy0 = (height / 2 - from.y) / from.k;
+      const cx1 = (width / 2 - to.x) / to.k, cy1 = (height / 2 - to.y) / to.k;
+      const cx = cx0 + (cx1 - cx0) * e, cy = cy0 + (cy1 - cy0) * e;
+      cur.current = u < 1 ? { k, x: width / 2 - cx * k, y: height / 2 - cy * k } : to;
+      paint(u >= 1);
+      if (u < 1) tween.current = requestAnimationFrame(step); else { tween.current = 0; setT(to); }
+    };
+    tween.current = requestAnimationFrame(step);
+  };
+  useLayoutEffect(() => { paint(); });
+  useEffect(() => () => { cancelAnimationFrame(frame.current); cancelAnimationFrame(tween.current); clearTimeout(settle.current); }, []);
+
+  const size = () => {
+    if (!rect.current && ref.current) rect.current = ref.current.getBoundingClientRect();
+    return rect.current || { width: 1, height: 1, left: 0, top: 0 };
+  };
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return undefined;
+    const ro = new ResizeObserver(() => { rect.current = null; });
+    ro.observe(el);
+    const onScroll = () => { rect.current = null; };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => { ro.disconnect(); window.removeEventListener('scroll', onScroll); };
+  }, []);
+
   const fit = useCallback((animate = true) => {
     if (!ref.current) return;
+    rect.current = null;
     const { width, height } = size();
     const k = Math.min(width / box.w, height / box.h, 1.1);
-    setGlide(animate);
     if (readable && k < 0.55) {
       // On a narrow screen, don't shrink the field to unreadable size: open on the centre at a readable zoom.
       const k2 = 0.62;
-      setT({ k: k2, x: width / 2 - centre.x * k2, y: height / 2 - centre.y * k2 });
+      jump({ k: k2, x: width / 2 - centre.x * k2, y: height / 2 - centre.y * k2 }, animate);
       return;
     }
-    setT({ k, x: (width - box.w * k) / 2 - box.x * k, y: (height - box.h * k) / 2 - box.y * k });
-  }, [box, centre, readable]);
+    jump({ k, x: (width - box.w * k) / 2 - box.x * k, y: (height - box.h * k) / 2 - box.y * k }, animate);
+  }, [box, centre, readable]); // eslint-disable-line react-hooks/exhaustive-deps
   useLayoutEffect(() => fit(false), [fit]);
 
-  const zoomAt = (factor, cx, cy) => setT((p) => {
+  const zoomBy = (p, factor, cx, cy) => {
     const k = Math.max(minK, Math.min(maxK, p.k * factor));
     const f = k / p.k;
     return { k, x: cx - (cx - p.x) * f, y: cy - (cy - p.y) * f };
-  });
+  };
   const mid = () => { const r = size(); return [r.width / 2, r.height / 2]; };
   const focusOn = useCallback((n) => {
     if (!n || !ref.current) return;
-    const { width, height } = size();
-    setGlide(true);
+    const { width } = size(), { height } = size();
     // On a phone the preview sheet covers the lower part of the screen, so bring the reading up above it.
     const fy = width < 700 ? 0.3 : 0.5;
-    setT((p) => { const k = Math.max(p.k, 0.85); return { k, x: width / 2 - n.x * k, y: height * fy - n.y * k }; });
-  }, []);
+    jump((p) => { const k = Math.max(p.k, 0.85); return { k, x: width / 2 - n.x * k, y: height * fy - n.y * k }; }, true);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const el = ref.current;
@@ -126,13 +198,12 @@ export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2
     const onWheel = (e) => {
       if (!e.ctrlKey && Math.abs(e.deltaY) < 1) return;
       e.preventDefault();
-      setGlide(false);
-      const r = el.getBoundingClientRect();
-      zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top);
+      const r = size();
+      move((p) => zoomBy(p, Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top));
     };
     el.addEventListener('wheel', onWheel, { passive: false });
     return () => el.removeEventListener('wheel', onWheel);
-  }, []);
+  }); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handlers = {
     onPointerDown: (e) => {
@@ -140,7 +211,8 @@ export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2
       pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
       last.current = null;
       moved.current = 0;
-      setGlide(false);
+      rect.current = null;
+      cancelAnimationFrame(tween.current); tween.current = 0;
     },
     onPointerMove: (e) => {
       if (!pointers.current.has(e.pointerId)) return;
@@ -151,11 +223,13 @@ export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2
       if (moved.current <= 6) return;
       if (!ref.current.hasPointerCapture(e.pointerId)) ref.current.setPointerCapture(e.pointerId);
       if (pts.length === 1) {
-        setT((p) => ({ ...p, x: p.x + e.clientX - prev.x, y: p.y + e.clientY - prev.y }));
+        const dx = e.clientX - prev.x, dy = e.clientY - prev.y;
+        move((p) => ({ ...p, x: p.x + dx, y: p.y + dy }));
       } else if (pts.length === 2) {
         const d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
-        const r = ref.current.getBoundingClientRect();
-        if (last.current) zoomAt(d / last.current, (pts[0].x + pts[1].x) / 2 - r.left, (pts[0].y + pts[1].y) / 2 - r.top);
+        const r = size();
+        const cx = (pts[0].x + pts[1].x) / 2 - r.left, cy = (pts[0].y + pts[1].y) / 2 - r.top;
+        if (last.current) { const f = d / last.current; move((p) => zoomBy(p, f, cx, cy)); }
         last.current = d;
       }
     },
@@ -167,14 +241,13 @@ export function usePanZoom(box, centre, { readable = true, minK = 0.25, maxK = 2
     if (!ref.current) return;
     const { width, height } = size();
     const k = Math.max(minK, Math.min(maxK, Math.min(width / b.w, height / b.h) * pad));
-    setGlide(true);
-    setT({ k, x: width / 2 - (b.x + b.w / 2) * k, y: height / 2 - (b.y + b.h / 2) * k });
-  }, [minK, maxK]);
+    jump({ k, x: width / 2 - (b.x + b.w / 2) * k, y: height / 2 - (b.y + b.h / 2) * k }, true);
+  }, [minK, maxK]); // eslint-disable-line react-hooks/exhaustive-deps
   return {
-    ref, t, glide, fit, fitBox, focusOn, handlers,
+    ref, stageRef, t, glide, fit, fitBox, focusOn, handlers, follow, size,
     dragged: () => moved.current > 6,
-    zoomIn: () => { setGlide(true); zoomAt(1.3, ...mid()); },
-    zoomOut: () => { setGlide(true); zoomAt(1 / 1.3, ...mid()); },
+    zoomIn: () => { const [x, y] = mid(); jump((p) => zoomBy(p, 1.3, x, y), true); },
+    zoomOut: () => { const [x, y] = mid(); jump((p) => zoomBy(p, 1 / 1.3, x, y), true); },
   };
 }
 
@@ -198,7 +271,7 @@ export function ProgressOrb({ value }) {
 export default function ReadingGraph({ map, track, read, statusOf, label, foreignColor, selected, onSelect }) {
   const [aspect, setAspect] = useState(1.3);
   const { nodes, links, rel, rings, box, sx, sy, centre } = useLayout(map, track, aspect);
-  const { ref, t, glide, fit, focusOn, dragged, zoomIn, zoomOut, handlers } = usePanZoom(box, centre);
+  const { ref, stageRef, glide, fit, focusOn, dragged, zoomIn, zoomOut, handlers } = usePanZoom(box, centre);
   const [hover, setHover] = useState(null);
   const focus = selected || hover;
   const near = useMemo(() => {
@@ -230,7 +303,7 @@ export default function ReadingGraph({ map, track, read, statusOf, label, foreig
 
   return (
     <div className={`rg ${focus ? 'focusing' : ''}`} ref={ref} {...handlers} style={{ '--track': track.color }}>
-      <div className={`rg-stage ${glide ? 'glide' : ''}`} style={{ transform: `translate(${t.x}px, ${t.y}px) scale(${t.k})` }}>
+      <div ref={stageRef} className={`rg-stage ${glide ? 'glide' : ''}`}>
         <svg className="rg-edges" style={{ left: box.x, top: box.y, width: box.w, height: box.h }} viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`} aria-hidden="true">
           <defs>
             <radialGradient id={`rg-halo-${track.id}`}>

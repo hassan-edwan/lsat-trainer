@@ -1902,3 +1902,25 @@ body.listening .rd { padding-bottom: 11rem !important; }
 .ft-shelf-name:hover { color: var(--accent); text-decoration: none; }
 .ft-shelf-count { font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 99px; padding: .05rem .4rem; font-size: .62rem; letter-spacing: 0; }
 .ft-shelf::before { top: .72rem; }
+
+/* The whole network is one huge layer: anything that animates inside it repaints all of it, every frame.
+   So nothing pulses or flows there, labels skip the blur, and off-screen work is left to the compositor. */
+.net .rg-stage { --inv: 1; }
+.net .rg-node, .net .rg-node *, .net .rg-edge { animation: none !important; }
+.net .rg-edge, .net .nw-branch { transition: none; }
+.net .nw-field { backdrop-filter: none; background: var(--paper); }
+.net .rg-node:hover { scale: none; }
+.net .rg-node.nw-mini:hover { scale: var(--inv); }
+.net .rg-node.next .nw-dot { box-shadow: 0 0 0 1.5px var(--paper), 0 0 0 3px color-mix(in srgb, var(--track) 35%, transparent); }
+/* line widths follow the zoom through --inv (coarse steps while pinching) instead of non-scaling strokes,
+   which would force the whole drawing to be re-rasterised on every frame of a zoom */
+.net .nw-edge { stroke-width: calc(1.5px * var(--inv)); }
+.net .nw-edge.found { stroke-width: calc(2px * var(--inv)); }
+.net .nw-edge.walked { stroke-width: calc(2.4px * var(--inv)); }
+.net .nw-edge.on { stroke-width: calc(2.6px * var(--inv)); }
+.net .nw-trunk { stroke-width: calc(5px * var(--inv)); }
+.net .nw-bough { stroke-width: calc(3px * var(--inv)); }
+.net .nw-edge.rel { stroke-dasharray: calc(5px * var(--inv)) calc(6px * var(--inv)); }
+.net .nw-edge.found { stroke-dasharray: calc(1px * var(--inv)) calc(6px * var(--inv)); }
+.net .rg-edge.on { stroke-dasharray: none; }
+.net-edges { position: absolute; left: 0; top: 0; pointer-events: none; transform-origin: 0 0; will-change: transform; }

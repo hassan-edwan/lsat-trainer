@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/build-net-layout.mjs && vite build",
     "preview": "vite preview",
     "test": "node --test tests/*.test.js",
     "parse-text": "node scripts/parse-text.mjs",

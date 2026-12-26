@@ -1,81 +1,19 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { forceSimulation, forceLink, forceManyBody, forceCollide, forceX, forceY } from 'd3-force';
 import { Plus, Minus, Maximize2, Search, X, ChevronRight, ArrowLeft } from 'lucide-react';
 import { useStore } from '../store.jsx';
 import { deepReadings } from '../lib/deep.js';
-import { buildMap, statusOf } from '../lib/deepMap.js';
-import { TRACKS, NODES, LINKS as HAND_LINKS, GROUPS } from '../data/deepMap.js';
-import { SEMANTIC_LINKS } from '../data/semanticLinks.js';
+import { statusOf } from '../lib/deepMap.js';
+import { NODES, GROUPS } from '../data/deepMap.js';
+import { layoutNetwork, networkMap } from '../lib/netLayout.js';
+import PRE from '../data/netLayout.json';
 import { usePanZoom, KIND, initials, ProgressOrb } from '../components/ReadingGraph.jsx';
 import { Check } from 'lucide-react';
 
-const LINKS = [...HAND_LINKS, ...SEMANTIC_LINKS];
-const FOUND = new Set(SEMANTIC_LINKS.map(([a, b]) => `${a}|${b}`));
 const href = (id) => `#/deep/${encodeURIComponent(id)}`;
 const short = (t = '') => t.split(/:\s/)[0];
 const FIELD_SHORT = { 'How domination ends': 'Liberation', 'Economic, social and political theory': 'Theory', 'Poetry and literature in Arabic': 'Arabic literature', 'Knowledge, science and reasoning': 'Knowledge & reasoning', "Modern Muslim thought and Europe's philosophers": 'Modern Muslim thought', 'Other civilisations on their own terms': 'Other civilisations', 'Colonialism and its critics': 'Colonialism', 'Classical Arab and Islamic history': 'Classical history', 'The power you live inside': 'Power now', 'The wider Muslim world': 'Muslim world', 'Art, architecture and music': 'Art and music', 'Science, medicine and the House of Wisdom': 'Science' };
 const fieldName = (t = '') => FIELD_SHORT[short(t)] || short(t);
-// a fixed jitter per reading, so the map comes out the same every time
-const jit = (id, k) => { let h = 2166136261 ^ k; for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return ((h >>> 0) / 4294967296 - 0.5) * 50; };
-
-/** Lay the whole network out once: a force layout, each field pulled gently toward its own region. */
-let layoutCache = null;
-function useLayout(map, single) {
-  return useMemo(() => {
-    const key = map.ids.join(',') + map.edges.length + (single || '');
-    if (layoutCache?.key === key) return layoutCache.v;
-    const fields = map.tracks.map((t) => t.id);
-    const R = 2300, GAP = 0.9;
-    const place = (a, r) => ({ x: Math.cos(a) * r * 0.85, y: Math.sin(a) * r * 1.25 });
-    // a tree: the root at the centre, each shelf on its own arc, its fields fanned out along that arc
-    const shelfOf = Object.fromEntries(map.tracks.map((t) => [t.id, t.group || 'other']));
-    const order = [...GROUPS.map((g) => g.id), 'other'].filter((g) => fields.some((f) => shelfOf[f] === g));
-    const slots = fields.length + order.length * GAP;
-    const angle = {}; const shelfAngles = {};
-    let slot = GAP / 2;
-    for (const g of order) {
-      const fs = fields.filter((f) => shelfOf[f] === g);
-      const as = fs.map((f, i) => { const a = ((slot + i + 0.5) / slots) * Math.PI * 2 - Math.PI / 2; angle[f] = a; return a; });
-      shelfAngles[g] = (as[0] + as[as.length - 1]) / 2;
-      slot += fs.length + GAP;
-    }
-    const anchor = Object.fromEntries(fields.map((f) => [f, place(angle[f], R)]));
-    const shelves = order.map((g) => ({ id: g, title: (GROUPS.find((x) => x.id === g) || {}).short || (GROUPS.find((x) => x.id === g) || { title: 'Other' }).title, ...(single ? { x: 0, y: 0 } : place(shelfAngles[g], R * 0.66)), fields: fields.filter((f) => shelfOf[f] === g) }));
-    const deg = new Map(map.ids.map((id) => [id, 0]));
-    const links = [];
-    for (const e of map.edges) links.push({ source: e.from, target: e.to, kind: 'path' });
-    for (const id of map.ids) for (const r of map.related.get(id) || []) {
-      if (id < r.other) links.push({ source: id, target: r.other, kind: FOUND.has(`${id}|${r.other}`) || FOUND.has(`${r.other}|${id}`) ? 'found' : 'rel' });
-    }
-    for (const l of links) { deg.set(l.source, deg.get(l.source) + 1); deg.set(l.target, deg.get(l.target) + 1); }
-    // room for each node as the field maps draw it: orb, pill, avatar with name, or card
-    const ROOM = { 1: 78, 2: 74, 3: 56, 4: 92 };
-    const nodes = map.ids.map((id) => {
-      const f = map.trackOf(id), lv = map.level.get(id) || 2;
-      const r = ROOM[lv] || 60;
-      return { id, f, lv, r, x: anchor[f].x + jit(id, 1), y: anchor[f].y + jit(id, 2) };
-    });
-    const sim = forceSimulation(nodes)
-      .force('link', forceLink(links.map((l) => ({ ...l }))).id((d) => d.id).distance((l) => (l.kind === 'path' ? 150 : 260)).strength((l) => (l.kind === 'path' ? 0.3 : 0.04)))
-      .force('charge', forceManyBody().strength(-300).distanceMax(900))
-      .force('collide', forceCollide((d) => d.r + 6).iterations(2))
-      .force('x', forceX((d) => anchor[d.f].x).strength((d) => (d.lv === 1 ? 0.9 : 0.2)))
-      .force('y', forceY((d) => anchor[d.f].y).strength((d) => (d.lv === 1 ? 0.9 : 0.2)))
-      .stop();
-    for (let i = 0; i < 360; i++) sim.tick();
-    const pos = new Map(nodes.map((n) => [n.id, n]));
-    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-    for (const n of nodes) { x0 = Math.min(x0, n.x - n.r); y0 = Math.min(y0, n.y - n.r); x1 = Math.max(x1, n.x + n.r); y1 = Math.max(y1, n.y + n.r); }
-    const box = { x: x0 - 260, y: y0 - 200, w: x1 - x0 + 520, h: y1 - y0 + 400 };
-    const centres = Object.fromEntries(fields.map((f) => {
-      const ns = nodes.filter((n) => n.f === f);
-      return [f, { x: ns.reduce((s, n) => s + n.x, 0) / ns.length, y: Math.min(...ns.map((n) => n.y)) - 26 }];
-    }));
-    const v = { nodes, pos, shelves, anchor, links: links.map((l) => ({ a: l.source, b: l.target, kind: l.kind })), box, centres, centre: { x: box.x + box.w / 2, y: box.y + box.h / 2 } };
-    layoutCache = { key, v };
-    return v;
-  }, [map]);
-}
+const useLayout = (map, single) => useMemo(() => layoutNetwork(map, single, PRE), [map, single]);
 
 /** Every deep reading on one map: the paths through each field, the see-also links, and links found by meaning. */
 export default function Network({ shelf }) {
@@ -83,13 +21,7 @@ export default function Network({ shelf }) {
   const all = useMemo(() => deepReadings(tests, deepQuestions, sessions), [tests, deepQuestions, sessions]);
   const byId = useMemo(() => new Map(all.map((d) => [d.id, d])), [all]);
   const group = GROUPS.find((g) => g.id === shelf);
-  const map = useMemo(() => {
-    if (!group) return buildMap({ tracks: TRACKS, nodes: NODES, links: LINKS }, all.map((d) => d.id));
-    const tracks = TRACKS.filter((t) => t.group === group.id);
-    const keep = new Set(tracks.map((t) => t.id));
-    const nodes = Object.fromEntries(Object.entries(NODES).filter(([, v]) => keep.has(Array.isArray(v) ? v[0] : v)));
-    return buildMap({ tracks, nodes, links: LINKS }, all.map((d) => d.id).filter((id) => nodes[id]));
-  }, [all, group]);
+  const map = useMemo(() => networkMap(all.map((d) => d.id), group?.id), [all, group]);
   const marked = prefs.deepRead || {};
   const read = useMemo(() => new Set(all.filter((d) => marked[d.id] || (d.done && marked[d.id] !== false)).map((d) => d.id)), [marked, all]);
   const L = useLayout(map, group?.id);
@@ -151,8 +83,16 @@ export default function Network({ shelf }) {
   const onPick = useCallback((id, mini) => pickRef.current(id, mini), []);
 
   const hits = q.trim().length > 1 ? map.ids.filter((id) => `${label(id)} ${byId.get(id)?.passage.title}`.toLowerCase().includes(q.trim().toLowerCase())).slice(0, 8) : [];
-  // zoom, rounded so the drawing only redraws when the scale really changes (never while panning)
-  const k = Math.round(pz.t.k * 40) / 40;
+  // the drawing only redraws when the zoom crosses one of its two thresholds, never while panning or pinching
+  const mode = pz.t.k >= FULL ? 2 : pz.t.k >= NAMES ? 1 : 0;
+  // Zoomed in, only the readings on or near the screen get their full card; the rest stay dots. The window is
+  // snapped to a coarse grid so small pans don't redraw anything.
+  let view = '';
+  if (mode === 2 && pz.ref.current) {
+    const { k, x, y } = pz.t, w = pz.ref.current.clientWidth / k, h = pz.ref.current.clientHeight / k;
+    const cell = 500, snap = (v) => Math.floor(v / cell) * cell;
+    view = [snap(-x / k - w * 0.6), snap(-y / k - h * 0.6), snap(-x / k + w * 1.6) + cell, snap(-y / k + h * 1.6) + cell].join(',');
+  }
   const s = sel && byId.get(sel);
   const st = sel && map.tracks.find((t) => t.id === map.trackOf(sel));
 
@@ -170,8 +110,9 @@ export default function Network({ shelf }) {
         </div>
       )}
       <div className="rg net-stage-wrap" ref={pz.ref} {...pz.handlers} style={{ '--track': field ? color[field] : 'var(--accent)' }}>
-        <div className={`rg-stage ${pz.glide ? 'glide' : ''}`} style={{ transform: `translate(${pz.t.x}px, ${pz.t.y}px) scale(${pz.t.k})` }}>
-          <Canvas L={L} map={map} color={color} read={read} sel={sel} near={near} field={field} kinds={kinds} k={k} label={label} onPick={onPick} single={group?.id} />
+        <EdgeCanvas L={L} pz={pz} color={color} read={read} sel={sel} field={field} kinds={kinds} single={group?.id} />
+        <div ref={pz.stageRef} className="rg-stage">
+          <Canvas L={L} map={map} color={color} read={read} sel={sel} near={near} field={field} kinds={kinds} mode={mode} view={view} label={label} onPick={onPick} single={group?.id} />
         </div>
         <div className="rg-controls">
           <button onClick={pz.zoomIn} aria-label="Zoom in"><Plus size={16} /></button>
@@ -209,6 +150,90 @@ export default function Network({ shelf }) {
   );
 }
 
+/**
+ * The links, drawn on a canvas the size of the screen and redrawn on every frame of a pan, pinch or glide with
+ * only the links that are in view. Far cheaper than an SVG the size of the whole map, which the browser would
+ * have to repaint at every zoom step.
+ */
+function EdgeCanvas({ L, pz, color, read, sel, field, kinds, single }) {
+  const ref = useRef(null);
+  // everything to draw, worked out once per change of selection, filter or reading progress
+  const scene = useMemo(() => {
+    const { pos, links } = L;
+    const css = getComputedStyle(document.documentElement);
+    const ink = css.getPropertyValue('--ink').trim() || '#26231f';
+    const lines = [];
+    for (const sh of L.shelves) {
+      const dim = field && !sh.fields.includes(field);
+      if (!single) lines.push({ x0: 0, y0: 0, cx: sh.x * 0.5, cy: sh.y * 0.5 + 40, x1: sh.x, y1: sh.y, c: ink, a: dim ? 0.08 : 0.4, w: 5 });
+      for (const f of sh.fields) {
+        const ov = L.nodes.find((n) => n.f === f && n.lv === 1) || L.anchor[f];
+        lines.push({ x0: sh.x, y0: sh.y, cx: (sh.x + ov.x) / 2 + (ov.y - sh.y) * 0.08, cy: (sh.y + ov.y) / 2 - (ov.x - sh.x) * 0.08, x1: ov.x, y1: ov.y, c: color[f], a: dim ? 0.15 : 0.75, w: 3 });
+      }
+    }
+    const top = [];
+    for (const l of links) {
+      if (!kinds[l.kind]) continue;
+      const a = pos.get(l.a), b = pos.get(l.b);
+      const on = sel ? l.a === sel || l.b === sel : field ? a.f === field && b.f === field : false;
+      const dim = (sel || field) && !on;
+      const cross = a.f !== b.f;
+      const walked = read.has(l.a) && read.has(l.b);
+      const dx = b.x - a.x, dy = b.y - a.y, sg = 0.14 * bend(l.a + l.b);
+      const e = { x0: a.x, y0: a.y, cx: (a.x + b.x) / 2 - dy * sg, cy: (a.y + b.y) / 2 + dx * sg, x1: b.x, y1: b.y };
+      e.c = cross && !on ? '#9096ab' : color[a.f];
+      e.w = on ? 2.6 : walked ? 2.4 : l.kind === 'found' ? 2 : 1.5;
+      e.a = on ? 1 : dim ? 0.06 : walked ? 0.9 : cross ? 0.22 : l.kind === 'path' ? 0.42 : 0.35;
+      e.dash = on ? null : l.kind === 'rel' ? [5, 6] : l.kind === 'found' ? [1, 6] : null;
+      (on ? top : lines).push(e);
+    }
+    return lines.concat(top);
+  }, [L, color, read, sel, field, kinds, single]);
+
+  useEffect(() => {
+    const cv = ref.current;
+    if (!cv) return undefined;
+    const ctx = cv.getContext('2d');
+    let base = null;
+    // Drawn with a margin of half a screen on every side, at the view the gesture started from. While a pan, pinch
+    // or glide is under way the drawing just moves and scales as a picture; it is redrawn once the view settles.
+    const draw = (v) => {
+      base = v;
+      const r = pz.size(), dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      const mw = r.width / 2, mh = r.height / 2, cw = r.width + 2 * mw, ch = r.height + 2 * mh;
+      const W = Math.round(cw * dpr), H = Math.round(ch * dpr);
+      if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; cv.style.width = `${cw}px`; cv.style.height = `${ch}px`; cv.style.left = `${-mw}px`; cv.style.top = `${-mh}px`; }
+      cv.style.transform = '';
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      ctx.setTransform(dpr * v.k, 0, 0, dpr * v.k, dpr * (v.x + mw), dpr * (v.y + mh));
+      ctx.lineCap = 'round';
+      ctx.setLineDash([]);
+      const m = 80 / v.k;
+      const x0 = (-v.x - mw) / v.k - m, y0 = (-v.y - mh) / v.k - m, x1 = (r.width + mw - v.x) / v.k + m, y1 = (r.height + mh - v.y) / v.k + m;
+      let c = '', a = -1, w = -1, d = '';
+      for (const e of scene) {
+        if (Math.max(e.x0, e.x1, e.cx) < x0 || Math.min(e.x0, e.x1, e.cx) > x1 || Math.max(e.y0, e.y1, e.cy) < y0 || Math.min(e.y0, e.y1, e.cy) > y1) continue;
+        // a link keeps the same width on screen whatever the zoom
+        if (e.c !== c) { ctx.strokeStyle = c = e.c; }
+        if (e.a !== a) { ctx.globalAlpha = a = e.a; }
+        if (e.w !== w) { ctx.lineWidth = (w = e.w) / v.k; }
+        const dk = e.dash ? e.dash.join() : '';
+        if (dk !== d) { ctx.setLineDash(e.dash ? e.dash.map((x) => x / v.k) : []); d = dk; }
+        ctx.beginPath(); ctx.moveTo(e.x0, e.y0); ctx.quadraticCurveTo(e.cx, e.cy, e.x1, e.y1); ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+    };
+    const shift = (v) => {
+      const r = pz.size(), mw = r.width / 2, mh = r.height / 2, sc = v.k / base.k;
+      cv.style.transform = `translate3d(${v.x + mw - sc * (base.x + mw)}px, ${v.y + mh - sc * (base.y + mh)}px, 0) scale(${sc})`;
+    };
+    return pz.follow((v, exact) => { if (exact || !base) draw(v); else shift(v); });
+  }, [scene, pz.follow, pz.size]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  return <canvas ref={ref} className="net-edges" aria-hidden="true" />;
+}
+
 const bend = (id) => { let h = 7; for (const c of id) h = (h * 31 + c.charCodeAt(0)) | 0; return h & 1 ? 1 : -1; };
 
 /**
@@ -218,10 +243,10 @@ const bend = (id) => { let h = 7; for (const c of id) h = (h * 31 + c.charCodeAt
  */
 const FULL = 0.3;
 const NAMES = 0.085; // below this zoom, fields show as orbs without names
-const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kinds, k, label, onPick, single }) {
-  const { box, nodes, links, pos } = L;
-  const full = k >= FULL;
-  const inv = 1 / Math.max(k, 0.04);
+const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kinds, mode, view, label, onPick, single }) {
+  const { nodes, pos } = L;
+  const [vx0, vy0, vx1, vy1] = view ? view.split(',').map(Number) : [0, 0, 0, 0];
+  const inView = (n) => n.x >= vx0 && n.x <= vx1 && n.y >= vy0 && n.y <= vy1;
   const lit = (id) => (sel ? id === sel || near?.has(id) : field ? pos.get(id).f === field : true);
   const progress = useMemo(() => {
     const p = {};
@@ -232,49 +257,27 @@ const Canvas = memo(function Canvas({ L, map, color, read, sel, near, field, kin
 
   return (
     <>
-      <svg className="rg-edges" style={{ left: box.x, top: box.y, width: box.w, height: box.h }} viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`} aria-hidden="true">
-        {L.shelves.map((sh) => (
-          <g key={sh.id} className={`nw-branch ${field && !sh.fields.includes(field) ? 'dim' : ''}`}>
-            {!single && <path d={`M0,0 Q${sh.x * 0.5},${sh.y * 0.5 + 40} ${sh.x},${sh.y}`} className="nw-trunk" vectorEffect="non-scaling-stroke" />}
-            {sh.fields.map((f) => {
-              const ov = nodes.find((n) => n.f === f && n.lv === 1) || L.anchor[f];
-              return <path key={f} d={`M${sh.x},${sh.y} Q${(sh.x + ov.x) / 2 + (ov.y - sh.y) * 0.08},${(sh.y + ov.y) / 2 - (ov.x - sh.x) * 0.08} ${ov.x},${ov.y}`} className="nw-bough" style={{ '--track': color[f] }} vectorEffect="non-scaling-stroke" />;
-            })}
-          </g>
-        ))}
-        {links.map((l) => {
-          if (!kinds[l.kind]) return null;
-          const a = pos.get(l.a), b = pos.get(l.b);
-          const on = sel ? l.a === sel || l.b === sel : field ? a.f === field && b.f === field : false;
-          const dim = (sel || field) && !on;
-          const cross = a.f !== b.f;
-          const dx = b.x - a.x, dy = b.y - a.y, s = 0.14 * bend(l.a + l.b);
-          const d = `M${a.x},${a.y} Q${(a.x + b.x) / 2 - dy * s},${(a.y + b.y) / 2 + dx * s} ${b.x},${b.y}`;
-          const walked = read.has(l.a) && read.has(l.b);
-          const cls = ['rg-edge', 'nw-edge', l.kind, cross && 'cross', walked && 'walked', on && 'on', dim && 'dim'].filter(Boolean).join(' ');
-          return <path key={`${l.a}|${l.b}`} d={d} className={cls} vectorEffect="non-scaling-stroke" style={{ '--track': cross ? '#9096ab' : color[a.f] }} />;
-        })}
-      </svg>
-      {!single && <button className="rg-node nw-root nw-mini" style={{ left: 0, top: 0, '--inv': inv, '--track': 'var(--accent)' }} onClick={() => onPick('__root')} aria-label="All readings">
+      {!single && <button className="rg-node nw-root nw-mini" style={{ left: 0, top: 0, '--track': 'var(--accent)' }} onClick={() => onPick('__root')} aria-label="All readings">
         <span className="nw-root-orb"><span>{nodes.length}</span></span>
         <span className="rg-label nw-field"><span className="rg-text">All readings</span></span>
       </button>}
       {L.shelves.map((sh) => (
-        <button key={sh.id} className={`rg-node nw-shelf nw-mini ${field && !sh.fields.includes(field) ? 'dim' : ''}`} style={{ left: sh.x, top: sh.y, '--inv': inv, '--track': 'var(--accent)' }} onClick={() => onPick(`__shelf:${sh.id}`)} aria-label={sh.title}>
+        <button key={sh.id} className={`rg-node nw-shelf nw-mini ${field && !sh.fields.includes(field) ? 'dim' : ''}`} style={{ left: sh.x, top: sh.y, '--track': 'var(--accent)' }} onClick={() => onPick(`__shelf:${sh.id}`)} aria-label={sh.title}>
           <span className="nw-shelf-pill">{sh.title.split(':')[0]}</span>
         </button>
       ))}
-      {nodes.map((n, i) => {
+      {nodes.map((n) => {
         const kind = KIND[n.lv] || 'theme';
         const st = read.has(n.id) ? 'read' : statusOf(map, n.id, read);
         const on = lit(n.id);
-        const cls = ['rg-node', kind, st, !full && 'nw-mini', n.id === sel && 'sel', !on && 'dim', on && (sel || field) && n.id !== sel && 'kin'].filter(Boolean).join(' ');
-        const style = { left: n.x, top: n.y, '--track': color[n.f], '--d': `${(i % 40) * 18}ms`, '--inv': inv };
-        if (!full) {
+        const mini = mode < 2 || (!inView(n) && n.id !== sel);
+        const cls = ['rg-node', kind, st, mini && 'nw-mini', n.id === sel && 'sel', !on && 'dim', on && (sel || field) && n.id !== sel && 'kin'].filter(Boolean).join(' ');
+        const style = { left: n.x, top: n.y, '--track': color[n.f] };
+        if (mini) {
           return (
             <button key={n.id} className={cls} style={style} onClick={() => onPick(n.id, true)} aria-label={label(n.id)}>
               {kind === 'overview'
-                ? <><ProgressOrb value={progress[n.f]} />{(single || k >= NAMES) && <span className="rg-label nw-field" style={{ translate: `${n.x < L.centre.x - 300 ? 22 : n.x > L.centre.x + 300 ? -22 : 0}% 0` }}><span className="rg-text">{tracks[n.f]?.short || fieldName(tracks[n.f]?.title)}</span></span>}</>
+                ? <><ProgressOrb value={progress[n.f]} />{(single || mode >= 1) && <span className="rg-label nw-field" style={{ translate: `${n.x < L.centre.x - 300 ? 22 : n.x > L.centre.x + 300 ? -22 : 0}% 0` }}><span className="rg-text">{tracks[n.f]?.short || fieldName(tracks[n.f]?.title)}</span></span>}</>
                 : <span className="nw-dot" />}
             </button>
           );
