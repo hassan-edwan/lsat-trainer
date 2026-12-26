@@ -530,6 +530,9 @@ export const NODES = {
   'deep-now-hub': ['now', 1, 'The power you live inside'],
   'deep-th-adwan': ['palestine', 3, 'Kamal Adwan'],
   'deep-th-bishara': ['arabideas', 3, 'Azmi Bishara'],
+  'deep-ad-mahmoud': ['modern', 3, 'The Envelope in the Market'],
+  'deep-ad-method': ['modern', 3, 'Nine Books of the Laws'],
+  'deep-ad-lahbabi': ['modern', 3, 'A Being That Has a History'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -1926,4 +1929,18 @@ export const LINKS = [
   ['deep-hub-poetry', 'deep-essay-qabbani', 'Qabbani\'s love poetry and politics, mentioned here as a poet whose lyrics reached a mass audience through song', 'related'],
   ['deep-hub-poetry', 'deep-essay-darwish', 'Darwish, the Palestinian poet whose state funeral closes this overview\'s account of the poet\'s public office', 'related'],
   ['deep-hub-poetry', 'deep-art-laments', 'Women\'s laments and al-Khansa\', the elegiac line this overview traces from the Jahiliyya onwards', 'related'],
+  ['deep-ad-mahmoud', 'deep-ad-lahbabi', 'Lahbabi, whose 1984 critique of Mahmoud\'s undefined \'Arab\' and his contemporaneity without authenticity is summarised here', 'related'],
+  ['deep-ad-mahmoud', 'deep-th-jabiri', 'Al-Jabiri, whose method of taking the form of the heritage without its content Viersen and von Kügelgen compare with Mahmoud\'s', 'related'],
+  ['deep-ad-mahmoud', 'deep-ph-hanafi', 'Hanafi, Mahmoud\'s former student, whose three hypotheses for the turn to heritage are weighed here', 'related'],
+  ['deep-ad-mahmoud', 'deep-db-secularism', 'The secularism debate in which Tajdid al-fikr al-\'arabi and Mahmoud\'s split between religion and science are taken up', 'related'],
+  ['deep-ad-mahmoud', 'deep-wt-averroism', 'Mahmoud\'s reading of Ibn Rushd and the Arab rationalist heritage he hoped to revive', 'related'],
+  ['deep-ad-method', 'deep-cls-farabi', 'Reads al-Farabi\'s virtuous city itself, including Druart on the lost Ethics commentary', 'related'],
+  ['deep-ad-method', 'deep-wt-maimonides', 'Strauss\'s reading of Maimonides and the Guide, where the esoteric method began', 'related'],
+  ['deep-ad-method', 'deep-th-suhrawardi', 'The Corbin-Nasr and Ziai-Walbridge-Gutas schools on Suhrawardi\'s illumination', 'related'],
+  ['deep-ad-method', 'deep-th-nasr', 'Nasr\'s traditionalism and the case for a sacred science', 'related'],
+  ['deep-ad-method', 'deep-p41', 'The Orientalism debate behind Gutas\'s charge of Orientalist descent', 'related'],
+  ['deep-ad-lahbabi', 'deep-ph-iqbal-europe', 'Iqbal took Bergson\'s duration and faulted it for leaving out the self; Lahbabi, a generation later, rejected Bergson\'s deep self as cut off from the world.', 'related'],
+  ['deep-ad-lahbabi', 'deep-ph-laroui', 'Lahbabi charged Laroui\'s historicism with forcing Arab reality through the Western experience; the Laroui reading sets out that historicism in its own terms.', 'related'],
+  ['deep-ad-lahbabi', 'deep-th-jabiri', 'Another Rabat philosopher who reread the Arab heritage with borrowed European tools, structuralist where Lahbabi\'s were personalist.', 'related'],
+  ['deep-ad-lahbabi', 'deep-ad-mahmoud', 'Lahbabi answered Zaki Najib Mahmud at the 1984 Cairo conference, objecting that Mahmud\'s contrast of a modern West and an antediluvian Arab mind repeated Orientalist discourse.', 'related'],
 ];
