@@ -547,6 +547,7 @@ export const NODES = {
   'deep-lang-davidson': ['lang', 2, 'Kurt Holds It True'],
   'deep-ad-adonis': ['modern', 3, 'The Root and the Wave'],
   'deep-lang-externalism': ['lang', 2, 'The Stuff Around Here'],
+  'deep-ad-turkey': ['modern', 3, 'The Lodge and the Laboratory'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2031,4 +2032,8 @@ export const LINKS = [
   ['deep-lang-externalism', 'deep-lang-davidson', 'Davidson\'s theory of meaning and radical interpretation, which appear here only in the sunburn example and the self-verifying judgements', 'related'],
   ['deep-lang-externalism', 'deep-lang-rules', 'Wittgenstein\'s view that meaning depends on a custom or practice, whose community reading the externalism entry treats as a social externalism before Burge', 'related'],
   ['deep-lang-externalism', 'deep-arg-floatingman', 'Ibn Sina\'s man suspended in the air, sure that he exists while knowing nothing of his body, beside the armchair self-knowledge argued over here', 'related'],
+  ['deep-ad-turkey', 'deep-ph-iqbal-europe', 'Iqbal took Bergson\'s time and creative impulse into Muslim thought in Lahore in the same decades that Tunç and the Dergâh writers took them into Istanbul.', 'related'],
+  ['deep-ad-turkey', 'deep-ad-lahbabi', 'Lahbabi rejected Bergson\'s deep self as cut off from the world, a sharper criticism than the Istanbul Bergsonians made of their master.', 'related'],
+  ['deep-ad-turkey', 'deep-ad-diagne', 'Diagne\'s postcolonial Bergson, read through Senghor and Iqbal, is a later answer to the question of why Bergson appealed so widely beyond Europe.', 'related'],
+  ['deep-ad-turkey', 'deep-ad-mahmoud', 'Reichenbach brought logical empiricism to Istanbul in 1933; Zaki Naguib Mahmoud brought its verification principle into Arabic twenty years later.', 'related'],
 ];
