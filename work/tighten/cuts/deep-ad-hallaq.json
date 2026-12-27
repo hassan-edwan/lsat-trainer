@@ -1,0 +1,7 @@
+{"cut": ["2.5","2.6","11.8","15.2","17.5","21.2","29.4","32.4","41.5","42.3","50.6","51.3","53.6","55","57.1"],
+ "edits": [{"old": "published by Columbia University Press and dated 2012 in some reviews and 2013 in others,", "new": "published by Columbia University Press in 2013,"},
+           {"old": "Paul Kahn's reading of Schmitt", "new": "The Yale legal scholar Paul Kahn's reading of Schmitt"}],
+ "qedits": [
+  {"old": "The ijtihad article is mentioned only to point to another reading; it is not this reading's subject.", "new": "The reading mentions the ijtihad essay only to introduce Hallaq; it reports no such conclusion or concession."},
+  {"old": "The last three paragraphs of 'Bounded law, a plural state and the lament'.", "new": "The paragraph beginning 'Blanch's objection to Restating Orientalism' in 'Bounded law, a plural state and the lament'."}
+ ]}

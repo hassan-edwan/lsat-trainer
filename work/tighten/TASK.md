@@ -36,3 +36,7 @@ At the end, report one line per reading: `<id>: old -> new words`, plus anything
 ## Faults already in the questions
 
 If a question note, explanation or "Where to look" was already wrong before your cuts, fix it with a qedit. Wrong here means it names a heading that does not exist, misstates what the text says, or mentions someone the text never names. Keep the fix minimal and list it in your report.
+
+## Leftover references to other readings
+
+Every reading must stand alone. If you find a leftover reference to another reading, such as "the kalām reading", "told elsewhere" or "the overview of this field", remove it. Use a cut if the whole sentence is a pointer. Otherwise use a minimal edit that deletes just the clause.
