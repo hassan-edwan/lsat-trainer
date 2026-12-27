@@ -567,6 +567,7 @@ export const NODES = {
   'deep-sa-mughals': ['southasia', 2, 'The Mughals'],
   'deep-art-city': ['arts', 2, 'The Islamic city'],
   'deep-lang-arabizi': ['lang', 2, 'Arabizi and Arabic online'],
+  'deep-mod-press': ['modern', 2, 'Print, press and university'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2173,4 +2174,9 @@ export const LINKS = [
   ['deep-lang-modern', 'deep-lang-arabizi', 'The computing of standard Arabic words, and what happens when the dialects arrive as data.', 'related'],
   ['deep-lang-arabizi', 'deep-now-platforms', 'The platforms where Arabizi and dialect are written, and how their moderation reads Arabic.', 'related'],
   ['deep-lang-arabizi', 'deep-db-language', 'The older quarrel over fuṣḥā, the dialects and the letters, which online writing reopens.', 'related'],
+  ['deep-mod-hub', 'deep-mod-press', 'The institutions that carried modern Muslim thought, the press, the newspaper, al-Azhar and the university, and who controlled them.'],
+  ['deep-db-nahdaorigins', 'deep-mod-press', 'The two stories of where the Nahda came from are tested here against the history of the printing press that both stories credit.', 'related'],
+  ['deep-mod-press', 'deep-now-platforms', 'This reading ends with Arab media owned by a few states; the platforms that now carry Arab speech are taken up there.', 'related'],
+  ['deep-mod-press', 'deep-th-tahtawi', 'Tahtawi ran the School of Languages whose translations Bulaq printed, and his own work is read there.', 'related'],
+  ['deep-mod-press', 'deep-db-jahili', 'The 1926 affair over Taha Husayn\'s book is told here as a test of the university; the book\'s argument is read there.', 'related'],
 ];
