@@ -1,3 +1,42 @@
-{"cut": ["3","5.3","5.4","8.4","9.4","11.5","13.3","14.4","15.2","22.4","24.3","27.4","29.1","41.3","47.6","48","54.3","55.2"],
- "edits": [{"old": "Nicholson, following Goldziher again, names", "new": "Nicholson, following the Hungarian scholar Ignaz Goldziher, names"}],
- "qedits": []}
+{
+ "cut": [
+  "3",
+  "5.3",
+  "5.4",
+  "8.4",
+  "9.4",
+  "11.5",
+  "13.3",
+  "14.4",
+  "15.2",
+  "22.4",
+  "24.3",
+  "27.4",
+  "29.1",
+  "41.3",
+  "47.6",
+  "48",
+  "54.3",
+  "55.2"
+ ],
+ "edits": [
+  {
+   "old": "Nicholson, following Goldziher again, names",
+   "new": "Nicholson, following the Hungarian scholar Ignaz Goldziher, names"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the closing section, 'What it adds up to'",
+   "new": "the closing section, 'Model or memory'"
+  },
+  {
+   "old": "it says the poems were oral and written down two or three centuries later",
+   "new": "it says the poems were oral and survived two centuries without writing"
+  },
+  {
+   "old": "is attached to 'Abd al-Rahman's palm and al-Mu'tamid, and",
+   "new": "is attached to 'Abd al-Rahman's palm, and"
+  }
+ ]
+}

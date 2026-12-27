@@ -32,3 +32,7 @@ The user approved the Jordan sample: it is about 12% shorter, made by cutting wh
 - Keep any scratch files in a scratchpad subfolder named after your group, such as `g07/`.
 
 At the end, report one line per reading: `<id>: old -> new words`, plus anything you were unsure about.
+
+## Faults already in the questions
+
+If a question note, explanation or "Where to look" was already wrong before your cuts, fix it with a qedit. Wrong here means it names a heading that does not exist, misstates what the text says, or mentions someone the text never names. Keep the fix minimal and list it in your report.
