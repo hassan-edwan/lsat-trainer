@@ -10,7 +10,7 @@ The reader is one person on a phone who reads these essays for pleasure and to t
 - Specific beats general: names, dates, places, numbers, the actual words of a source.
 - Vary sentence length. Plenty of short declarative sentences. Avoid strings of subordinate clauses.
 - Explain a technical term the first time it appears, briefly, inside the sentence.
-- Do not point to other readings in the text ("the reading on X covers…"). The map does that.
+- Every reading stands alone. Never refer to other readings, before, after or beside it: no "the reading on X", "told elsewhere", "this one keeps to…", "the overview of this field", "in this collection". The map does that.
 
 ## Banned patterns
 
