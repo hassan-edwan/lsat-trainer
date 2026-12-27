@@ -12,3 +12,4 @@ Latest draft: draft.md (FULL draft, style+quote pass done, 28 quotes incl. label
 Anchor: Padela 2022. Supports: Grundmann 2005 (<=150 qw), Bouzenita 2011 (<=150 qw), Willoughby forum 2016, Hashmi x2, Rodwell, Lane.
 Gaps to report: Sunni-Shi'i donor split (Inhorn) and Iran kidney market not covered (no source); "Amman" venue not in any saved source -> say "third session, October 1986".
 Sections: opening (1986 decision, Gulf ICUs) / Two words for a method / The respirator question in 1986 / Mecca academy 1987 / Is a brain-dead patient dead? / The pregnant patient at nineteen weeks / When does the embryo become a person? / The test-tube baby and the third party / Who owns a kidney? / Cloning, CRISPR and "the creation of God" / Maqasid or fiqh at the bedside? / What remains open
+Questions: questions.json written (6). Next: build out json.
