@@ -565,6 +565,7 @@ export const NODES = {
   'deep-now-gerd': ['now', 2, 'The Nile dam'],
   'deep-ch-umayyads': ['history', 2, 'The Umayyads'],
   'deep-sa-mughals': ['southasia', 2, 'The Mughals'],
+  'deep-art-city': ['arts', 2, 'The Islamic city'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2159,4 +2160,10 @@ export const LINKS = [
   ['deep-sa-mughals', 'deep-law-codes', 'Was the Fatawa-yi \'Alamgiri a code? The later codifications of Islamic law, from the Mecelle on.', 'related'],
   ['deep-ir-safavid', 'deep-sa-mughals', 'The neighbouring empire of the same centuries, which made Iran Shi\'i while the Mughals tried universal peace.', 'related'],
   ['deep-sa-mughals', 'deep-essay-iqbal', 'The poet who called Aurangzeb the last arrow in the quiver, and his philosophy of the self.', 'related'],
+  ['deep-art-mosque', 'deep-art-city', 'From the building to the city around it: the claim that the great mosque gave Muslim cities their shape, tested on Baghdad, Cairo and Fez.'],
+  ['deep-art-city', 'deep-p41', 'Abu-Lughod\'s charge that the Islamic city was built by a chain of Western authorities is one case of the wider Orientalism debate.', 'related'],
+  ['deep-art-city', 'deep-ch-mamluks', 'Mamluk Cairo, counted by its mosques and rebuilt by its emirs\' endowments, is the main case for the waqf argument here.', 'related'],
+  ['deep-art-city', 'deep-ch-abbasid', 'Al-Mansur\'s Round City of Baghdad was the new Abbasid dynasty\'s capital, founded in 762.', 'related'],
+  ['deep-art-city', 'deep-law-liberty', 'The market inspector\'s office rests on hisba, the duty to command right and forbid wrong, whose legal history that reading follows.', 'related'],
+  ['deep-art-city', 'deep-now-cities', 'The old quarters and dual cities described here are the starting point for the arguments over today\'s Cairo and Gulf cities.', 'related'],
 ];

@@ -34,3 +34,33 @@ Saved: ora-tipping.pdf/.txt/-flat.txt. Read: intro, path-dependence section, 196
 ## S6 Ahmed Ezzeldin Mohamed, "The relationship between state-provided Islamic education and Islamism", Politics and Religion 17 (2024): 468-493. CC BY 4.0.
 URL: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/959AAD8EF05851ED30CECC64179677B1/S1755048324000129a.pdf/the-relationship-between-state-provided-islamic-education-and-islamism.pdf
 Saved: polrel.pdf/.txt/-flat.txt. Read: historical overview (1961 law, Nasser, Sadat), quotes Zeghal 2007.
+
+## S7 Pierre Cachia, "Taha Husayn: his place in the Egyptian literary renaissance", PhD thesis, University of Edinburgh, May 1951.
+URL: https://era.ed.ac.uk/bitstreams/cbf7a0f0-4d65-4acf-9e67-baaae71fea85/download (record https://era.ed.ac.uk/items/37573553-6abc-4230-ba58-0ddba3de9345)
+Legitimacy: institutional repository. Support (<=150 words). Saved cachia.pdf/.txt/-flat.txt. Read: pp. 72-77 (1926 pre-Islamic poetry affair, University's stand, 1932 transfer, strikes, Lutfi al-Sayyid's resignation).
+
+## S8 M. S. H. Soliman, "Planning for reform of university education in Egypt, with special reference to its role in national development, students admission and policy of expansion", PhD thesis, Institute of Education, University of London, 1980. Vol. 2.
+URL: https://discovery.ucl.ac.uk/id/eprint/10020110/2/__d6_Shared$_SUPP_Library_User%20Services_Circulation_Inter-Library%20Loans_IOE%20ETHOS_ETHOS%20digitised%20by%20ILL_SOLIMAN,%20M.S.H.%20Vol%202.pdf
+Legitimacy: UCL Discovery (institutional repository, digitised thesis). Support. Saved soliman2.pdf/.txt/-flat.txt. Read: ch. 7 (1908 private university, 1925 state, staff ratios, 1961 Azhar law 103, 1962 employment guarantee).
+
+## S9 Jessica Watkins, "Satellite Sectarianisation or Plain Old Partisanship? Inciting Violence in the Arab Mainstream Media", LSE Middle East Centre Report, April 2019.
+URL: https://researchonline.lse.ac.uk/id/eprint/100536/1/Watkins_J_Satellite_Sectarianisation_Author_2019.pdf
+Legitimacy: LSE institutional repository, free. Support. Saved watkins2019.*. Read: intro, "Politics of Arab Satellite News Channels".
+
+## S10 Fatima el Issawi, "Egyptian Media Under Transition: In the Name of the Regime... In the Name of the People?", POLIS, LSE, 2014.
+URL: https://researchonline.lse.ac.uk/id/eprint/59868/1/El-Issawi_Egyptian-Media-Under-Transition_2014_pub.pdf
+Legitimacy: LSE repository. Support. Saved elissawi2014.*. Read: ch.1 historical background, press regulations, editors and self-censorship, independent press.
+
+## S11 Yezid Sayigh, "Praetorian Spearhead: The Military Role in the Evolution of Egypt's State Capitalism 3.0", LSE Middle East Centre Paper Series 43, January 2021.
+URL: https://eprints.lse.ac.uk/108516/2/PraetorianSpearhead.pdf
+Legitimacy: LSE repository. Support. Saved praetorian.*. Read: passages on media acquisitions.
+
+## S12 Onur Fatih Yazıcıgil and Borna Izadpanah, "Crafting global typography: origins, dissemination, and adaptation of naskh types from Istanbul", Journal of the Royal Asiatic Society, publ. online 30 April 2026. CC BY.
+URL: https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/crafting-global-typography-origins-dissemination-and-adaptation-of-naskh-types-from-istanbul/8B34BD1F60DD72A19497D4A5523D82BF
+Saved jras.html/jras.txt. Read: Historical foundations (Müteferrika, scribes' costs), fn 8 (Schwartz), Beirut Imprimerie Catholique 1876, al-Yaziji.
+
+## S13 Lane, Arabic-English Lexicon (public domain), Perseus. URL pattern https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2002.02.00NN%3Aroot%3DXXX
+- TbE (doc 0030): matba'a, tiba'a. Saved lane-TbE.html/.txt
+- SHf (doc 0028): sahafi, sahifa, tashif. Saved lane-SHf.*
+- jmE (doc 0019): jami', jami'a. Saved lane-jmE.*
+- nsx (doc 0039): nuskha, nasikh. Saved lane-nsx.*
