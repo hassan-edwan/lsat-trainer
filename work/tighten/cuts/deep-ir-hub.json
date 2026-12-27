@@ -1,0 +1,56 @@
+{
+ "cut": [
+  "4.7",
+  "5.3",
+  "9.3",
+  "9.4",
+  "12.3",
+  "12.8",
+  "16.4",
+  "16.7",
+  "24.5",
+  "26.4",
+  "32.7",
+  "33.4",
+  "33.6",
+  "35.4",
+  "36.1",
+  "40.1",
+  "40.4",
+  "51.6",
+  "55.7",
+  "59"
+ ],
+ "edits": [
+  {
+   "old": "the one in Malcolm's sentence of 1830",
+   "new": "the one in Sir John Malcolm's sentence of 1830"
+  },
+  {
+   "old": "Benjamin's thesis studies the diplomats",
+   "new": "Brenden Benjamin's 2025 St Andrews thesis studies the diplomats"
+  },
+  {
+   "old": "twelve or fourteen thousand Tehranis",
+   "new": "fourteen thousand Tehranis"
+  },
+  {
+   "old": "a treatise of 1908 or 1909",
+   "new": "a treatise of 1909"
+  },
+  {
+   "old": "changed masters five or six times",
+   "new": "changed masters six times"
+  },
+  {
+   "old": "a boy of thirteen or fourteen named",
+   "new": "a boy of fourteen named"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'is a different reed from the one in Malcolm's sentence of 1830'",
+   "new": "'is a different reed from the one in Sir John Malcolm's sentence of 1830'"
+  }
+ ]
+}
