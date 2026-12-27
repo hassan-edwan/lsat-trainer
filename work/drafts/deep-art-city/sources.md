@@ -37,3 +37,7 @@
 - Saved: dur-hisba.pdf/.txt. Read 2.2.1-2.2.2 (origins of hisba, Buckley on amil 'ala al-suq, al-Mansur 774).
 
 ## (not used yet) Oliver Leaman, "The Islamic City, Civilization and the Politics of Nostalgia", SDU Ilahiyat Fakultesi Dergisi 31 (2013), dergipark open access. https://dergipark.org.tr/en/download/article-file/794354 ; leaman.txt
+
+## S9 Esra Demirci Akyol, "Discussing the Concept of 'Islamic City' Through the Avariz and Cizye Registers of Aleppo in the Seventeenth Century", OTAM 42 (Fall 2017): 71-95.
+- URL: https://dergipark.org.tr/en/download/article-file/2160297 (DergiPark, publisher's open-access platform for OTAM, Ankara University)
+- Saved: otam.pdf/otam.txt. Read pp. 72-82 (Weber, model, Stern, guilds, Lapidus, ulama, Inalcik, mahalles, Sauvaget) and pp. 88-90 (houses, climate, Raymond, Grabar, Judayda).
