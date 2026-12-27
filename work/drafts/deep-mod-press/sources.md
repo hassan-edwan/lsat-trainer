@@ -64,3 +64,7 @@ Saved jras.html/jras.txt. Read: Historical foundations (Müteferrika, scribes' c
 - SHf (doc 0028): sahafi, sahifa, tashif. Saved lane-SHf.*
 - jmE (doc 0019): jami', jami'a. Saved lane-jmE.*
 - nsx (doc 0039): nuskha, nasikh. Saved lane-nsx.*
+
+## S14 Kathryn A. Schwartz, "The Political Economy of Private Printing in Cairo as Told from a Commissioning Deal Turned Sour, 1871", IJMES (publ. online 20 Jan 2017). ABSTRACT ONLY (paywalled), publisher page.
+URL: https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/political-economy-of-private-printing-in-cairo-as-told-from-a-commissioning-deal-turned-sour-1871/44AA3718627CFE80D60D00A706837F18
+Saved ijmes.html. Used for: commissioning model, Musa Kastali's 1871 treatise, his dispute with a famous Azhari commissioner. Paraphrase only, no quotes.

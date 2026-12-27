@@ -42,3 +42,37 @@
 
 ## S10 Lane, Arabic-English Lexicon (public domain), Perseus. URL pattern https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2002.02.00NN%3Aroot%3DXXX
 - rqm (0024) -> lane-rqm.txt ; fSH (0034) -> lane-fSH.txt ; lhj (0037) -> lane-lhj.txt ; Em (0032) -> lane-Em.txt (Emm returned empty)
+
+
+## QUOTES USED (verbatim, checked by qcheck.py against saved files)
+- [bies2014.txt] "the Latin character (as used in English and French) that best approximates phonetically the Arabic letter that one wants to express"
+- [bies2014.txt] "because it looks like a mirror reflection of the letter"
+- [darwish2014.txt] "Ana 3awez aroo7 men America leh Canada"
+- [darwish2014.txt] "I want to go from America to Canada"
+- [darwish2014.txt] "Arabizi has grown out of a need to write Arabic on systems that do not support Arabic script natively."
+- [darwish2014.txt] "continues to be popular due to the familiarity of users with it and the higher proficiency of users to use an English keyboard compared to an Arabic keyboard."
+- [bies2014.txt] "from lack of good input methods on some mobile devices to writers’ unfamiliarity with Arabic keyboard"
+- [bouhajra.txt] "just one key for Hamza, which can be activated with a simple double-tap on the letter carrying it"
+- [keleg.txt] "a high variety linked to higher prestige and a low variety perceived to be of lower status"
+- [keleg.txt] "Perhaps the collection of data and more profound study will drastically modify the impressionistic remarks of this paper."
+- [zaidan2014.txt] "from a scientific point of view, the dialects can be considered separate languages in their own right"
+- [zaidan2014.txt] "consider dialects, including their own, to be simply imperfect, even “corrupted,” versions of MSA, rather than separate languages."
+- [keleg.txt(nosp)] "a kind of communally-owned reservoir which they can dip into when they need to – a word here, a borrowed phrase there"
+- [keleg.txt] "in the language of all the Tunisians"
+- [keleg.txt] "has the ability to use the three levels: the second, the third, and the fourth, each in its suitable situations"
+- [keleg.txt] "could reinforce existing biases that consider some varieties of colloquial Arabic more prestigious than others"
+- [keleg.txt] "he does not say it"
+- [keleg.txt] "Arabic speakers use their intuition to write dialectal terms based on pronunciation."
+- [keleg.txt] "he does not say it"
+- [coda2012.txt] "DA writers are often inconsistent even with themselves,"
+- [coda2012.txt] "The issue of standardization of DA orthography is politically loaded,"
+- [coda2012.txt] "since it is seen by many as an attack on MSA hegemony and Arab nationalism."
+- [zaidan2014.txt] "more individual-driven and less institutionalized than other venues"
+- [wiki-arz.txt] "grounded in folk belief about language"
+- [keleg.txt] "75% of the tweets could have originated from two countries or more."
+- [alqasida.txt] "not because their DA fluency is poor, but because they are reluctant to generate DA."
+- [alqasida.txt] "often have to perform extensive prompt acrobatics to coerce the LLM to use the dialect."
+- [alqasida.txt] "such disparity may exacerbate existing inequalities."
+- [keleg.txt] "does not have Arabic sentences written in Latin script"
+- [dergi1518314.txt] "the biggest which is threatening the Classical Arabic language is this linguistic phenomenon that has spread with the widespread use of smart phones and tablets in the Arabic world."
+- Lane glosses: see :::words block in draft.md (lane-rqm/fSH/lhj/Em.txt)

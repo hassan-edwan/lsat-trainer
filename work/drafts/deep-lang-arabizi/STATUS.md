@@ -2,7 +2,7 @@
 - [x] Read brief/style/queue (Q11). Neighbours read (titles/sections): deep-lang-token covers BPE/token tax in depth -> keep tokenisation short; deep-lang-modern covers Tammam Hassan & morph analysers; deep-lang-script covers script history/diacritics; deep-now-platforms covers moderation.
 - [x] Anchor: Keleg 2026 Edinburgh thesis (keleg.txt). Support: Darwish 2014.
 - [x] Support gathered: Darwish, Bies, Zaidan, CODA, AL-QASIDA, Petrov, Kessas, Bouhajra, Wikipedia x2, Lane x4 (see sources.md)
-- [ ] Draft (draft.md): opening + s1 + words + s2 written
+- [ ] Draft (draft.md): FULL DRAFT written; quotes checked (qcheck.py, ~26 substantive). Next: questions + JSON
 - [ ] Quote check, questions, JSON out
 Hosts: arxiv & utexas blocked; aclanthology.org and era.ed.ac.uk work.
 Title idea: "Ta7rir, t7rir, tahrir: Arabizi, dialect writing and Arabic on the internet" (Darwish's spellings of 'liberty').
