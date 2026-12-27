@@ -7,7 +7,7 @@ f = 'public/samples/deep-readings.json'
 d = json.load(open(f))
 by = {p['id']: (s, p) for s in d['tests'][0]['sections'] for p in s['passages']}
 done = skip = 0
-for fx in sorted(glob.glob('work/xref/fix-*.json')):
+for fx in (sys.argv[1:] or sorted(glob.glob('work/xref/fix-*.json'))):
     for x in json.load(open(fx)):
         s, p = by[x['id']]
         t, old, new = p['text'], x['old'], (x['new'] if x['new'].strip() else '')
