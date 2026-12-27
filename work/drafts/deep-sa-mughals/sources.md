@@ -34,3 +34,27 @@ Quote checking: archive.org OCR texts are noisy; quotations are checked with a f
 8. H. M. Elliot and J. Dowson, The History of India as Told by Its Own Historians vol. VII (London 1877). Public domain. Digital Library of India scan, archive.org item in.ernet.dli.2015.501804.
    URL: https://archive.org/stream/in.ernet.dli.2015.501804/2015.501804.The-History_djvu.txt  Saved: ed7.txt (OCR)
    Sections read: Bakhtawar Khan, Mir-at-i 'Alam (pp. 157-161: music, temples, compilation of the Fatawa); Khafi Khan (pp. 281-283: music's funeral, jizya 1679).
+
+9. ANCHOR. Audrey Truschke, "A much-maligned Mughal" (Aeon essay, 2017; URL slug "the-great-aurangzeb-is-everybodys-least-favourite-mughal"). Aeon publishes free online (rights holder offers it free). In copyright: up to ~800 quoted words.
+   URL: https://aeon.co/essays/the-great-aurangzeb-is-everybodys-least-favourite-mughal  Saved: aeon-truschke.txt
+   Read: whole essay.
+
+10. Kusha Anand and Marie Lall, "The debate between secularism and Hindu nationalism - how India's textbooks have become the government's medium for political communication", India Review 21:1 (2022) 77-107. Open access CC BY-NC-ND. UCL Discovery.
+   URL: https://discovery.ucl.ac.uk/id/eprint/10148572/1/The%20debate%20between%20secularism%20and%20Hindu%20nationalism%20how%20India%20s%20textbooks%20have%20become%20the%20government%20s%20medium%20for%20political%20communication.pdf  Saved: ucl-textbooks.txt
+   Read: textbook revisions section (pp. 88-91), citizenship section.
+
+11. Vikrant Dadawala, "Ruins upon Ruins", The Point (17 Dec 2023). Free online from the publisher.
+   URL: https://thepointmag.com/politics/ruins-upon-ruins/  Saved: point-ruins.txt
+   Read: sections on Goel, 1992, 2019, 2023 Maharashtra riots.
+
+12. Munis D. Faruqui, Aurangzeb 'Alamgir and the Mughal Empire: A History Retold (Cambridge UP, 2026), chapter summary page (free from publisher).
+   URL: https://www.cambridge.org/core/books/abs/aurangzeb-alamgir-and-the-mughal-empire/introduction/C6DC96E555483174C1B4979A1D1A8DE1  Saved: cup-faruqui-intro.txt
+
+13. Katherine Butler Brown, "Did Aurangzeb Ban Music? Questions for the Historiography of his Reign", Modern Asian Studies 41:1 (2007). Only the publisher's free extract page (epigraphs) read; full text unreachable (kclpure host blocked). Title cited only.
+   URL: https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/did-aurangzeb-ban-music-questions-for-the-historiography-of-his-reign/68F5344C67B74EC31ADEDD75553ABBCA
+
+14. Muhammad Iqbal, Rumuz-i Bekhudi (1918), section 8 "Hikayat-i sher va shahanshah 'Alamgir". Public domain (author d. 1938). Ganjoor.
+   URL: https://ganjoor.net/iqbal/romooz-bikhodi/sh8  Saved: ganjoor-rumuz8.txt
+   Translation of lines quoted: this reading's own.
+
+15. Lane, Arabic-English Lexicon (public domain), Perseus. Roots SlH (doc 2002.02.0028), jzy (0019), lHd (0037), gzw (0033). URL pattern https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2002.02.00NN%3Aroot%3DXXX . Saved lane-*.txt. (fty/ftw under 0034 gave invalid query; fatwa not used.)

@@ -10,3 +10,6 @@
 - Next: write draft.md.
 - draft.md: opening + sections 1-3 written (Whose history; Mu'awiya's Syria; A sermon without a preface) + word block. Quotes so far 11. Budget: ~14 for remaining 8 sections.
 - draft.md: sections 4-6 written (dinar, diwan, dome). Quotes 16. Next: God's caliph, Clients at the gate, Blood-shedder, revisionists, Cordoba, open.
+- draft.md: sections 7-9 written (God's caliph; Clients at the gate; Blood-shedder). Quotes 24. Next: revisionists and the stones, palm tree at Cordoba, What remains open; then fact/style pass, questions, JSON.
+- sections 10-11 + What remains open written; fact pass 1 done. Quotes 26 (25 checked + Wellhausen footnote eye-checked). ~6950 words. Next: questions.json, build JSON.
+- questions.json written (6 Qs: B D A E C B). Next: build JSON with links.
