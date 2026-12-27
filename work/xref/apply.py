@@ -10,7 +10,7 @@ done = skip = 0
 for fx in sorted(glob.glob('work/xref/fix-*.json')):
     for x in json.load(open(fx)):
         s, p = by[x['id']]
-        t, old, new = p['text'], x['old'], x['new'].strip()
+        t, old, new = p['text'], x['old'], (x['new'] if x['new'].strip() else '')
         if t.count(old) != 1:
             print('SKIP not unique/found', x['id'], old[:70]); skip += 1; continue
         if new:

@@ -41,6 +41,11 @@
  },
  {
   "id": "deep-cls-property",
+  "old": "The history of land law in Palestine has its own readings in this library.",
+  "new": ""
+ },
+ {
+  "id": "deep-cls-property",
   "old": "How peasants lost formal title under the Ottoman code and the Mandate is the subject of the reading on deeds and ploughs.",
   "new": "Peasants lost formal title under the Ottoman code and the Mandate."
  },
@@ -72,6 +77,11 @@
  {
   "id": "deep-col-negritude",
   "old": "The story of the coinage and of Césaire's Notebook of a Return to My Native Land, begun in 1935, belongs to the reading on his Discourse on Colonialism.",
+  "new": ""
+ },
+ {
+  "id": "deep-col-negritude",
+  "old": "This section follows what the new paper argued.",
   "new": ""
  },
  {
@@ -201,8 +211,18 @@
  },
  {
   "id": "deep-country-libya",
+  "old": "Here the effect that matters is on the federation, which stood between the new revenue and whoever held the centre.",
+  "new": "The effect fell on the federation, which stood between the new revenue and whoever held the centre."
+ },
+ {
+  "id": "deep-country-libya",
   "old": "This collection's reading on Qadhafi covers the officers' Libya: the coup of 1 September, the Revolutionary Command Council, the Green Book, the Jamahiriya proclaimed at Sabha in 1977, the Revolutionary Committees, Lockerbie and the long rapprochement with the West.",
   "new": "The officers' Libya followed: the coup of 1 September, the Revolutionary Command Council, the Green Book, the Jamahiriya proclaimed at Sabha in 1977, the Revolutionary Committees, Lockerbie and the long rapprochement with the West."
+ },
+ {
+  "id": "deep-country-libya",
+  "old": "Those forty-two years are not retold here.",
+  "new": ""
  },
  {
   "id": "deep-country-libya",
@@ -271,6 +291,11 @@
  },
  {
   "id": "deep-country-uae",
+  "old": "Here it is enough that the federation's two populations meet the state on different terms, since citizens receive its services and foreigners its permission.",
+  "new": "The federation's two populations meet the state on different terms: citizens receive its services and foreigners its permission."
+ },
+ {
+  "id": "deep-country-uae",
   "old": "The petition of March 2011, the pay rises and the arrests of Islah members that followed are told in the reading on the rentier state.",
   "new": "A petition in March 2011 was followed by pay rises and by arrests of Islah members."
  },
@@ -335,13 +360,28 @@
   "new": ""
  },
  {
+  "id": "deep-cv-atman",
+  "old": "Nagarjuna's radicalisation of not-self into the emptiness of all things belongs to another.",
+  "new": ""
+ },
+ {
   "id": "deep-cv-china",
   "old": "That quarrel has its own reading, introduced at the end of this one.",
   "new": ""
  },
  {
   "id": "deep-cv-china",
+  "old": "Here it is enough that both sides kept the Confucian programme of ritual and teaching while disagreeing about why it works.",
+  "new": "Both sides kept the Confucian programme of ritual and teaching while disagreeing about why it works."
+ },
+ {
+  "id": "deep-cv-china",
   "old": "## The readings beneath\n\nThis reading has touched three large questions only in passing, and each has a reading of its own.",
+  "new": ""
+ },
+ {
+  "id": "deep-cv-china",
+  "old": "The Bare Mountain and the Crooked Board: Mencius, Xunzi and the goodness of human nature follows the Confucians' own great quarrel.",
   "new": ""
  },
  {
@@ -350,9 +390,19 @@
   "new": "Wang Bi's other great idea was a ladder of words, images and meaning drawn from Zhuangzi's fish trap."
  },
  {
+  "id": "deep-cv-daodejing",
+  "old": "For this reading it is enough that the metaphysical reading of the Laozi has a long and distinguished pedigree, and that it is one reading among several.",
+  "new": "The metaphysical reading of the Laozi has a long and distinguished pedigree, and it is one reading among several."
+ },
+ {
   "id": "deep-cv-epicurus",
   "old": "The twelfth-century heresiographer al-Shahrastani, in his survey of religions and sects, al-Milal wa-l-nihal, has a short paragraph on Epicurus, whose opening clause the reading on classical Greece quotes.",
   "new": "The twelfth-century heresiographer al-Shahrastani, in his survey of religions and sects, al-Milal wa-l-nihal, has a short paragraph on Epicurus."
+ },
+ {
+  "id": "deep-cv-epicurus",
+  "old": "The paragraph continues with the void and the bodies, both without limit, «إلا أن لها ثلاثة أشياء الشكل والعظم والثقل», 'except that they have three things: shape, size and weight'.",
+  "new": "The paragraph describes the void and the bodies, both without limit, «إلا أن لها ثلاثة أشياء الشكل والعظم والثقل», 'except that they have three things: shape, size and weight'."
  },
  {
   "id": "deep-cv-epicurus",
@@ -401,6 +451,11 @@
  },
  {
   "id": "deep-cv-greece",
+  "old": "For this reading the shape of the claim is enough.",
+  "new": ""
+ },
+ {
+  "id": "deep-cv-greece",
   "old": "Only written laws had force, and no magistrate was to enforce an unwritten law at all, a rule whose meaning for Antigone's unwritten laws is traced in the reading on that play.",
   "new": "Only written laws had force, and no magistrate was to enforce an unwritten law at all."
  },
@@ -413,6 +468,11 @@
   "id": "deep-cv-greece",
   "old": "The full argument, with Protagoras' doctrine that man is the measure of all things and Antiphon's own version of the contrast between law and nature, belongs to the reading on the Sophists.",
   "new": ""
+ },
+ {
+  "id": "deep-cv-greece",
+  "old": "This reading needs only the outline, because the outline shows why the quarrel was political.",
+  "new": "The outline shows why the quarrel was political."
  },
  {
   "id": "deep-cv-greece",
@@ -656,8 +716,18 @@
  },
  {
   "id": "deep-db-decline",
+  "old": "For this reading the relevant point is that Renan's case was about religion itself.",
+  "new": "Renan's case was about religion itself."
+ },
+ {
+  "id": "deep-db-decline",
   "old": "That book has its own reading in this collection, and so does his Incoherence of the Philosophers, so neither is retold here.",
   "new": ""
+ },
+ {
+  "id": "deep-db-decline",
+  "old": "The page both sides lean on, however, has to be read whole.",
+  "new": "The page both sides lean on has to be read whole."
  },
  {
   "id": "deep-db-decline",
@@ -678,5 +748,260 @@
   "id": "deep-db-jahili",
   "old": "He quoted the Kufan scholar al-Mufaddal al-Dabbi on Hammad, and the quotation is the best short description of the problem in the whole literature: فلا يزال يقول الشعر يشبه به مذهب رجل ويدخله في شعره ويحمل ذلك عنه في الآفاق، فتختلط أشعار القدماء، ولا يتميز الصحيح منها إلا عند عالم ناقد، وأين ذلك؟ ‘he keeps composing poetry in imitation of a man's manner, inserting it into his poetry, and it is carried from him to the horizons, so that the poems of the ancients are mixed together and the genuine can be told apart only by a learned critic; and where is such a one?’ Khalaf's confessions, and the Lamiyya of the outlaw al-Shanfara that some ascribed to him, are weighed elsewhere in this collection, in the argument over the ode's unity, and this reading follows only the use Husayn made of them.",
   "new": "He quoted the Kufan scholar al-Mufaddal al-Dabbi on Hammad, and the quotation is the best short description of the problem in the whole literature: فلا يزال يقول الشعر يشبه به مذهب رجل ويدخله في شعره ويحمل ذلك عنه في الآفاق، فتختلط أشعار القدماء، ولا يتميز الصحيح منها إلا عند عالم ناقد، وأين ذلك؟ ‘he keeps composing poetry in imitation of a man's manner, inserting it into his poetry, and it is carried from him to the horizons, so that the poems of the ancients are mixed together and the genuine can be told apart only by a learned critic; and where is such a one?’ Some ascribed to Khalaf the Lamiyya of the outlaw al-Shanfara."
+ },
+ {
+  "id": "deep-db-language",
+  "old": "The Pharaonist and Phoenician background belongs to the reading on Pharaohs and Phoenicians, and the first grammarians to the reading on Sibawayh.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-language",
+  "old": "He drafted the first plan of an Egyptian constitution in Paris in 1920 and led the Liberal Constitutionalist Party, and as minister of justice in 1925 he refused to ratify al-Azhar's verdict stripping 'Ali 'Abd al-Raziq of his degree for the book on Islam and government that the reading on that controversy follows.",
+  "new": "He drafted the first plan of an Egyptian constitution in Paris in 1920 and led the Liberal Constitutionalist Party, and as minister of justice in 1925 he refused to ratify al-Azhar's verdict stripping 'Ali 'Abd al-Raziq of his degree for his book on Islam and government."
+ },
+ {
+  "id": "deep-db-language",
+  "old": "The Phoenician claim behind it, that Lebanon was heir to a civilisation older than the Arabs, belongs to the reading on Pharaohs and Phoenicians, and this reading deals with the alphabet.",
+  "new": "The Phoenician claim behind it was that Lebanon was heir to a civilisation older than the Arabs."
+ },
+ {
+  "id": "deep-db-nahdaorigins",
+  "old": "Rifa'a al-Tahtawi, Muhammad 'Abduh and Egypt's political history from the beys to the khedives have their own readings.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-nahdaorigins",
+  "old": "The political story of the Pasha belongs to the reading on Egypt from the beys to the khedives.",
+  "new": "The Pasha divides historians."
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "The idea of the one Arab nation, the Copts, the origins of the Nahda and Egypt's history have their own readings.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "The English Wikipedia credits Rifa'a al-Tahtawi, whose life has its own reading here, with a history of ancient Egypt published in 1868 that used the newly deciphered past as a symbol of national pride, and Miller notes that the Pharaonic appears in Mustafa Kamil's speeches as early as 1902 and in Haykal's novel Zaynab of 1913.",
+  "new": "The English Wikipedia credits Rifa'a al-Tahtawi with a history of ancient Egypt published in 1868 that used the newly deciphered past as a symbol of national pride, and Miller notes that the Pharaonic appears in Mustafa Kamil's speeches as early as 1902 and in Haykal's novel Zaynab of 1913."
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "He was candid about the purpose: إن درس الفراعنة هو في النهاية الدعاية للفراعنة, ‘the study of the Pharaohs is, in the end, propaganda for the Pharaohs.’ In his Ma hiya al-nahda, What Is the Renaissance?, which has its place in the reading on the origins of the Nahda, Musa calls the Pharaoh Psamtik's call to go back to the age of the pyramids the slogan of bankruptcy.",
+  "new": "He was candid about the purpose: إن درس الفراعنة هو في النهاية الدعاية للفراعنة, ‘the study of the Pharaohs is, in the end, propaganda for the Pharaohs.’ In his Ma hiya al-nahda, What Is the Renaissance? Musa calls the Pharaoh Psamtik's call to go back to the age of the pyramids the slogan of bankruptcy."
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "Al-Husri's reply, asking whether Arabism really required the destruction of the Sphinx, belongs to the reading on Arab nationalism, and Sylvia G.",
+  "new": "Al-Husri replied by asking whether Arabism really required the destruction of the Sphinx, and Sylvia G."
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "He had already lived through one scandal, over his book on pre-Islamic poetry in 1926, which has its own reading.",
+  "new": "He had already lived through one scandal, over his book on pre-Islamic poetry in 1926."
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "Sayyid Qutb's long review of April 1938, which granted much of the educational programme but insisted that Egypt's spirit was Eastern, is told in the reading on Qutb.",
+  "new": "Sayyid Qutb's long review of April 1938 granted much of the educational programme but insisted that Egypt's spirit was Eastern."
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "The Phoenician ancestors who fought in the civil war, and the Lebanon \"eternal\" that its Christian parties imagined, appear in this collection's readings on Lebanon and its war.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-pharaonism",
+  "old": "Miller follows Ragheb 'Ayyad into the Nasser years, after the constitution of 1956, as the reading on Arab nationalism recalls, had declared the Egyptian people part of the Arab nation.",
+  "new": "Miller follows Ragheb 'Ayyad into the Nasser years, after the constitution of 1956 had declared the Egyptian people part of the Arab nation."
+ },
+ {
+  "id": "deep-db-raziq",
+  "old": "How Muhammad 'Abduh's pupils split between Rida and 'Abd al-Raziq, and how the quarrel fits the history of ijtihad, are told in other readings.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-sectarian",
+  "old": "The reading on Ali Shariati follows how a twentieth-century Iranian thinker made Karbala a paradigm of revolution, and the reading on Kanafani and Harlow notes the word in the vocabulary of resistance.",
+  "new": "In the twentieth century the Iranian thinker Ali Shariati made Karbala a paradigm of revolution."
+ },
+ {
+  "id": "deep-db-sectarian",
+  "old": "728/1328), the Hanbali scholar of Damascus whose life and method have a reading of their own.",
+  "new": "728/1328), the Hanbali scholar of Damascus."
+ },
+ {
+  "id": "deep-db-sectarian",
+  "old": "The reading on Iraq stages this pole against its opposite for one country.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-sectarian",
+  "old": "Therefore it can be changed.\" The reading on Lebanon follows that thesis into the twentieth century, so it needs no retelling here.",
+  "new": "Therefore it can be changed.\""
+ },
+ {
+  "id": "deep-db-secularism",
+  "old": "How the Moroccan philosopher Taha 'Abd al-Rahman later took apart the Islamist version of the civil state is told in the reading on Taha.",
+  "new": "The Moroccan philosopher Taha 'Abd al-Rahman later took apart the Islamist version of the civil state."
+ },
+ {
+  "id": "deep-db-secularism",
+  "old": "Antun's quarrel with Muhammad 'Abduh over Ibn Rushd is told in the reading on Latin Averroism, 'Abd al-Raziq's argument that the caliphate is no part of the faith in the reading on his book, and Taha Husayn's trial for his book on pre-Islamic poetry in the reading on that storm of 1926.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-secularism",
+  "old": "His critique of the philosopher Hasan Hanafi is told in the reading on Hanafi.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-secularism",
+  "old": "Al-'Azma's view of how secularists should have defended him is given below, while the case itself, its theory of the Qur'an as text and its aftermath belong to the reading on Abu Zayd.",
+  "new": "Al-'Azma's view of how secularists should have defended him is given below."
+ },
+ {
+  "id": "deep-db-secularism",
+  "old": "The argument is set out in the reading on Elmessiri, and Talal Asad's question whether the secular is a neutral ground at all in the reading on the post-secular.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-shuubiyya",
+  "old": "(His treatise on the glories of the Black peoples, and the question whether it makes him a Shu'ubi, belong to the reading on slavery and the Zanj; here the subject is his answer to the Persians.) The third part of his Book of Eloquence and Exposition, al-Bayan wa-l-tabyin, opens with what he calls مذهب الشعوبية ومن يتحلى باسم التسوية, ‘the doctrine of the Shu'ubiyya and of those who adorn themselves with the name of levelling’, and with their mockery of the Arab orator who spoke holding a staff, leaning on a bow or a lance, drawing lines in the ground with its tip.",
+  "new": "The third part of his Book of Eloquence and Exposition, al-Bayan wa-l-tabyin, opens with what he calls مذهب الشعوبية ومن يتحلى باسم التسوية, ‘the doctrine of the Shu'ubiyya and of those who adorn themselves with the name of levelling’, and with their mockery of the Arab orator who spoke holding a staff, leaning on a bow or a lance, drawing lines in the ground with its tip."
+ },
+ {
+  "id": "deep-db-shuubiyya",
+  "old": "Gardner published \"Al-Shu‘ubiyah Updated\", and in 1972 the Dutch scholar Leonard Biegel coined \"Neo-Shu'ubiyya\" for the non-Arab and often non-Muslim nationalisms of the region, Kurdish, Assyrian, Berber, Coptic, Pharaonic and Phoenician (the Egyptian and Lebanese cases have their own reading).",
+  "new": "Gardner published \"Al-Shu‘ubiyah Updated\", and in 1972 the Dutch scholar Leonard Biegel coined \"Neo-Shu'ubiyya\" for the non-Arab and often non-Muslim nationalisms of the region, Kurdish, Assyrian, Berber, Coptic, Pharaonic and Phoenician."
+ },
+ {
+  "id": "deep-db-shuubiyya",
+  "old": "The reading on Saddam Husayn follows what that meant for Iraqis expelled as an enemy within.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-slavery",
+  "old": "Ibn al-Rumi's elegy for the burned city of Basra has its own reading in this collection, and three scholars traced its borrowings from the Qur'an and older verse in the Algerian journal al-Dhakira in 2022.",
+  "new": "Three scholars traced the borrowings of Ibn al-Rumi's elegy for the burned city of Basra from the Qur'an and older verse in the Algerian journal al-Dhakira in 2022."
+ },
+ {
+  "id": "deep-db-slavery",
+  "old": "Here it is enough to say that the poem laments the city and not the rebels.",
+  "new": "The poem laments the city and not the rebels."
+ },
+ {
+  "id": "deep-db-slavery",
+  "old": "How the jurists understood concubinage, and what it meant for women, has its own reading in this collection.",
+  "new": ""
+ },
+ {
+  "id": "deep-db-slavery",
+  "old": "So does the poet al-Mutanabbi, whose praise and satire of the Egyptian ruler Kafur al-Suyuti quotes both, in an entry that, following al-Dhahabi, calls Kafur a Black Abyssinian bought for eighteen dinars.",
+  "new": "Al-Suyuti quotes both the praise and the satire that the poet al-Mutanabbi wrote of the Egyptian ruler Kafur, in an entry that, following al-Dhahabi, calls Kafur a Black Abyssinian bought for eighteen dinars."
+ },
+ {
+  "id": "deep-emp-imperialism",
+  "old": "Amin's version of the argument, centre and periphery and the case for delinking, has its own reading in deep-pe-amin.",
+  "new": ""
+ },
+ {
+  "id": "deep-emp-imperialism",
+  "old": "The story of the Khedive Isma'il's loans, the 1876 bankruptcy and the international debt commission, the Caisse de la Dette, is told in deep-pe-debt.",
+  "new": "Egypt's story ran through the Khedive Isma'il's loans, the 1876 bankruptcy and the international debt commission, the Caisse de la Dette."
+ },
+ {
+  "id": "deep-emp-imperialism",
+  "old": "Mitchell turns the rentier-state thesis, discussed in deep-arg-rentier, on its head: large unaccountable oil incomes are \"not a cause of the problem of democracy and oil, but the outcome of particular ways of engineering political relations out of flows of energy\".",
+  "new": "Mitchell turns the rentier-state thesis on its head: large unaccountable oil incomes are \"not a cause of the problem of democracy and oil, but the outcome of particular ways of engineering political relations out of flows of energy\"."
+ },
+ {
+  "id": "deep-emp-imperialism",
+  "old": "The claim is contested, and the economics of the oil revolution itself are set out in deep-pe-oil.",
+  "new": "The claim is contested."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "The idea of one Arab nation, the defeat of June 1967 and the Beirut New Left have their own readings in this collection.",
+  "new": ""
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "Shibli Shumayyil, the doctor who made Darwin into a whole philosophy in Arabic, has a reading of his own in this collection, so his evolutionism is not retold here.",
+  "new": "Shibli Shumayyil was the doctor who made Darwin into a whole philosophy in Arabic."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "Antun's other great quarrel, with Muhammad 'Abduh over Ibn Rushd, has its own reading here.",
+  "new": ""
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "Its early history, and the tobacco worker and the intellectual who founded it, appear in this collection's reading on Lebanon.",
+  "new": "Its founders were a tobacco worker and an intellectual."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "In Damascus the same moment produced a defection that has its own place in this collection.",
+  "new": "In Damascus the same moment produced a defection."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "After the revolution of 14 July 1958, whose course has its own place in the reading on Iraq, the party emerged, in the historian Charles Tripp's words quoted by Robin-D'Cruz, as \"the best-organised party in the country\", with roots in the towns, among the peasants of the south and in Kurdistan.",
+  "new": "After the revolution of 14 July 1958 the party emerged, in the historian Charles Tripp's words quoted by Robin-D'Cruz, as \"the best-organised party in the country\", with roots in the towns, among the peasants of the south and in Kurdistan."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "The Iraq reading in this collection records the scholarly suggestion of American involvement.",
+  "new": "Some scholars have suggested American involvement."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "His shock at the defeat of 1967, and his part in the Ba'th's Sixth National Congress of 1963, appear in the reading on 1967.",
+  "new": "He took part in the Ba'th's Sixth National Congress of 1963 and was shaken by the defeat of 1967."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "His life and his murder in Beirut on 17 February 1987 appear in the readings on Lebanon and on Laroui and Mahdi 'Amil, so they are not retold here.",
+  "new": "He was murdered in Beirut on 17 February 1987."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "Its story belongs to Saleh's thesis and to this collection's reading on Lebanon: the Shi'i students, teachers and professionals who found in the party a way out of the sectarian system, the clerical alarm that met them, and the war that sorted them back into sects.",
+  "new": "Saleh's thesis tells its story: the Shi'i students, teachers and professionals who found in the party a way out of the sectarian system, the clerical alarm that met them, and the war that sorted them back into sects."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "When Muruwwa was killed, his comrade Mahdi 'Amil asked in a eulogy, quoted in the reading on Laroui and 'Amil, whether he had been murdered for being Shi'i-Shuyu'i, Shi'i-Communist.",
+  "new": "When Muruwwa was killed, his comrade Mahdi 'Amil asked in a eulogy whether he had been murdered for being Shi'i-Shuyu'i, Shi'i-Communist."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "Anselmetti holds that the culprits are well known and names the sectarian parties and their Syrian patrons, while other accounts in this collection report only a wide belief that Islamist militants did it and say that the killers were never caught.",
+  "new": "Anselmetti holds that the culprits are well known and names the sectarian parties and their Syrian patrons, while other accounts report only a wide belief that Islamist militants did it and say that the killers were never caught."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "Georges Tarabishi, who died in 2016, went from the Ba'th to Sartre and Marxism and then out of both, a path the reading on 1967 follows.",
+  "new": "Georges Tarabishi, who died in 2016, went from the Ba'th to Sartre and Marxism and then out of both."
+ },
+ {
+  "id": "deep-essay-arableft",
+  "old": "In Iraq they built a mass party that, as the reading on Iraq notes, cut across sect and ethnicity.",
+  "new": "In Iraq they built a mass party that cut across sect and ethnicity."
+ },
+ {
+  "id": "deep-essay-citizens48",
+  "old": "The legal machinery of the absentee laws has a reading of its own, on land and law after 1948, and here it is enough to see what the category did to a person.",
+  "new": ""
+ },
+ {
+  "id": "deep-essay-citizens48",
+  "old": "Habiby's novel The Secret Life of Saeed the Pessoptimist, read closely in its own reading, turns this world of informers and military governors into satire.",
+  "new": "Habiby's novel The Secret Life of Saeed the Pessoptimist turns this world of informers and military governors into satire."
+ },
+ {
+  "id": "deep-essay-citizens48",
+  "old": "The poem that gave that ethic its slogan, Zayyad's \"Here We Shall Stay\", is read in the reading on exile and memory.",
+  "new": "The poem that gave that ethic its slogan was Zayyad's \"Here We Shall Stay\"."
  }
 ]

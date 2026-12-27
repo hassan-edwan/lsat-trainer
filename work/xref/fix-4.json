@@ -1,0 +1,812 @@
+[
+ {
+  "id": "deep-lang-lexicon",
+  "old": "How Sibawayh then refined this map, dividing the throat into three zones and putting the glottal stop deepest, belongs to the reading on Sibawayh.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-lexicon",
+  "old": "The question here is the narrower and stranger one of why ʿayn comes first.",
+  "new": "The question here is why ʿayn comes first."
+ },
+ {
+  "id": "deep-lang-lexicon",
+  "old": "The reading on derivation, which follows Ibn Jinni's theory that the orders of a root share a meaning, has already set out al-Khalil's counting from the preface: a two-letter word turns two ways, a three-letter word six, four letters twenty-four, five letters a hundred and twenty.",
+  "new": "Al-Khalil's preface sets out the counting: a two-letter word turns two ways, a three-letter word six, four letters twenty-four, five letters a hundred and twenty."
+ },
+ {
+  "id": "deep-lang-lexicon",
+  "old": "The reading on the root and the machine takes up what happened when Arabic roots were counted by computer.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "Arabisation as a state programme belongs to the readings on the Amazigh and Kurdish questions and on Algeria, and the fight between fuṣḥā and the dialects to the reading on Arabic's letters.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "That quarrel between Arab and Persian pride has its own reading, on the Shuʿubiyya.",
+  "new": "The charge belongs to the quarrel between Arab and Persian pride, the Shuʿubiyya."
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "A foreign word could breed Arabic words, but Arabic words must not be derived from foreign ones, a warning from Ibn al-Sarraj that the reading on Ibn Jinni's greater derivation quotes in full.",
+  "new": "A foreign word could breed Arabic words, but Arabic words must not be derived from foreign ones, a warning from Ibn al-Sarraj."
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "The reading on al-Shafi'i's Risala follows his argument, from the dispute that provoked it to the claim that no one but a prophet encompasses the whole Arabic language.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "One sentence that reading does not quote shows exactly what al-Shafi'i denied and what he allowed.",
+  "new": "One sentence shows exactly what al-Shafi'i denied and what he allowed."
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "The story of Ferdowsi's Shahnameh, which avoided Arabic as far as it could, belongs to the readings on Iran and on that poem.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "Its politics belong to the reading on the two Pahlavi shahs.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "The history of the Arabic language academies belongs to the reading on fuṣḥā and the dialects, and the struggle over what to call linguistics itself, with ʿAbd al-Salam al-Masaddi's dictionary of terms, to the reading on modern Arab linguistics.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "ʿAbd al-Rahman al-Hajj Salih, whose ‘Khalilian’ theory the reading on modern Arab linguistics describes, starts from heritage.",
+  "new": "ʿAbd al-Rahman al-Hajj Salih starts from heritage."
+ },
+ {
+  "id": "deep-lang-loanwords",
+  "old": "Whether words carry a worldview with them, the question that the reading on Zhuangzi and Whorf asks of language in general, gets a divided answer here, and the sources supply evidence for both sides.",
+  "new": "Whether words carry a worldview with them gets a divided answer here, and the sources supply evidence for both sides."
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "The reading on Mahmoud Darwish has already traced majāz to the verb ‘to cross over’, and the reading on Ibn Taymiyya has told his life and the theology of his Darʾ taʿāruḍ, so this one keeps to language.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "The theology these readings serve belongs to the reading on Ibn Taymiyya.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "This one is concerned with the method, by which Ibn Taymiyya can reach readings a rhetorician would call figurative and still deny that he has left the literal.",
+  "new": "The concern here is the method, by which Ibn Taymiyya can reach readings a rhetorician would call figurative and still deny that he has left the literal."
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "The reading on Ibn Taymiyya follows this distinction, between a meaning we share and a reality we do not, into theology.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "For language the interest lies in its form, since Ibn Taymiyya defends the Qur'an against majāz by insisting on the history of a word.",
+  "new": "What matters for language is the form of the argument, since Ibn Taymiyya defends the Qur'an against majāz by insisting on the history of a word."
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "Ibn Qayyim quotes ‘their theologian’ listing the ten conditions verbal proof must meet before it yields certainty, among them the absence of majāz, a list the reading on the principles of law traces from al-Razi onward.",
+  "new": "Ibn Qayyim quotes ‘their theologian’ listing the ten conditions verbal proof must meet before it yields certainty, among them the absence of majāz."
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "The reading on Darwish has already set Lakoff beside Arabic rhetoric.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-majaz",
+  "old": "What the article adds here are two observations it draws from Lakoff: expressions can pass from figurative to literal as they become conventional, and whether a meaning is literal or figurative usually depends on context.",
+  "new": "The article draws two observations from Lakoff: expressions can pass from figurative to literal as they become conventional, and whether a meaning is literal or figurative usually depends on context."
+ },
+ {
+  "id": "deep-lang-modern",
+  "old": "The readings on Sibawayh and the governor, on al-Jurjani's theory of arrangement and on word vectors, which tells how Hassan learned from J. R. Firth, are taken as read.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-modern",
+  "old": "The reading on Sibawayh tells how the grammarians traced each ending to an 'amil, a word or an abstract force that produced it, and how Ibn Mada' of Cordoba tried to abolish the whole apparatus in the twelfth century.",
+  "new": "The grammarians traced each ending to an 'amil, a word or an abstract force that produced it, and Ibn Mada' of Cordoba tried to abolish the whole apparatus in the twelfth century."
+ },
+ {
+  "id": "deep-lang-modern",
+  "old": "For meaning beyond the sentence, Hassan borrowed Firth's context of situation and called it maqām, a story the reading on word vectors has already told.",
+  "new": "For meaning beyond the sentence, Hassan borrowed Firth's context of situation and called it maqām."
+ },
+ {
+  "id": "deep-lang-modern",
+  "old": "The reading on Sibawayh reports a harder verdict from Al-Liheibi's thesis on the governor, that critics such as Hassan have not yet built a working replacement for it.",
+  "new": "Al-Liheibi's thesis on the governor gives a harder verdict, that critics such as Hassan have not yet built a working replacement for it."
+ },
+ {
+  "id": "deep-lang-modern",
+  "old": "The Arab idiom kathīr al-ramād, much ashes, is a figure for generosity, and Fertas, following al-Jurjani, calls such cases the meaning of the meaning, a notion discussed in the reading on al-Jurjani's theory.",
+  "new": "The Arab idiom kathīr al-ramād, much ashes, is a figure for generosity, and Fertas, following al-Jurjani, calls such cases the meaning of the meaning."
+ },
+ {
+  "id": "deep-lang-octopus",
+  "old": "The problem grew out of John Searle's Chinese room of 1980, the argument that a person following rules to answer Chinese questions understands no Chinese however good the answers, which a separate reading takes up.",
+  "new": "The problem grew out of John Searle's Chinese room of 1980, the argument that a person following rules to answer Chinese questions understands no Chinese however good the answers."
+ },
+ {
+  "id": "deep-lang-octopus",
+  "old": "The question of speakers and intentions, and whether a text without a speaker asserts anything, belongs to the reading on speakerless text.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-quine",
+  "old": "The reading on hadd and rasm sets out that argument at length.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-quine",
+  "old": "The reading on the Baghdad debate follows it in full.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-quine",
+  "old": "The reading on the translator's problem examines the report and its doubtful transmission.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-quine",
+  "old": "Eskandar Sadeghi-Boroujerdi's Oxford doctoral thesis on post-revolutionary Iranian thought judges this a shallow version of the semantic holism of Duhem and Quine, and the reading on Soroush gives the argument and its critics in full.",
+  "new": "Eskandar Sadeghi-Boroujerdi's Oxford doctoral thesis on post-revolutionary Iranian thought judges this a shallow version of the semantic holism of Duhem and Quine."
+ },
+ {
+  "id": "deep-lang-reference",
+  "old": "Where words come from, and Frege's life and logic, have their own readings.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-reference",
+  "old": "(P. F. Strawson's reply, that the King of France sentence is neither true nor false, belongs to the reading on implicature.)",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-reference",
+  "old": "Signification, Ibn Sina wrote in a work called the Easterners' Logic, is that one intends to signify through the expression, \"not that it has in itself the right to signify.\" (The reading on ambiguity follows ʿayn further.) If speakers' intentions do the work, words cannot reach things directly, and they reach them through what is in the soul.",
+  "new": "Signification, Ibn Sina wrote in a work called the Easterners' Logic, is that one intends to signify through the expression, \"not that it has in itself the right to signify.\" If speakers' intentions do the work, words cannot reach things directly, and they reach them through what is in the soul."
+ },
+ {
+  "id": "deep-lang-reference",
+  "old": "That argument, and the grazing sheep on which the jurists tested it, belong to the reading on implicature, which also gives Lane's account of the triad.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-rules",
+  "old": "Wittgenstein's family resemblances, which a separate reading on definition follows, and his language-games, which a reading on distributional semantics follows, both assume that the meaning of a word is fixed by how it is used.",
+  "new": "Wittgenstein's family resemblances and his language-games both assume that the meaning of a word is fixed by how it is used."
+ },
+ {
+  "id": "deep-lang-rules",
+  "old": "Quine's indeterminacy of translation, which a separate reading takes up, since Quine admitted only behavioural evidence and Kripke admits everything.",
+  "new": "Quine's indeterminacy of translation, since Quine admitted only behavioural evidence and Kripke admits everything."
+ },
+ {
+  "id": "deep-lang-rules",
+  "old": "Ibn Taymiyya concluded that each of these meanings is the real, literal sense in its own context, and so rejected the division of language into literal and figurative senses, a quarrel that a separate reading on majāz follows.",
+  "new": "Ibn Taymiyya concluded that each of these meanings is the real, literal sense in its own context, and so rejected the division of language into literal and figurative senses."
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "The proposals to write Arabic in Latin letters, Jacques Derrida's account of speech and writing, the computing of unvowelled Arabic, the origin of language and Sibawayh's grammar have their own readings.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "The fourth answer comes from a different tradition and has its own reading in this collection.",
+  "new": "The fourth answer comes from a different tradition."
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "How Derrida generalised the point, and how Arab critics received it, belongs to the reading on Derrida.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "(The same argument about language itself, from Ibn Faris to Ibn Jinni, is set out in the reading on how words mean, and this one follows only the letters.)",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "How the scholars of hadith built that chain into a theory of testimony is the subject of the reading on the isnad.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "Al-Qalqashandi gives three answers: Abu al-Aswad al-Du'ali, with his red dots above, below and in front of the letter, whose story is told in the reading on Sibawayh; Nasr ibn 'Asim al-Laythi; and Yahya ibn Ya'mur, all three of them, he notes from Abu 'Amr al-Dani, eminent Successors of Basra.",
+  "new": "Al-Qalqashandi gives three answers: Abu al-Aswad al-Du'ali, with his red dots above, below and in front of the letter; Nasr ibn 'Asim al-Laythi; and Yahya ibn Ya'mur, all three of them, he notes from Abu 'Amr al-Dani, eminent Successors of Basra."
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "The modern argument over whether the oral Qur'anic event or the closed written corpus should be the object of study, associated with Mohammed Arkoun and Nasr Hamid Abu Zayd, belongs to the reading on the Qur'an in history.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "The reading on fuṣḥā and the dialects has already studied the words for the script's skeleton, its vowel signs and its dots, and the five here come from the other side of the quarrel.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "The story of the reciter who made God quit of His messenger, told in the reading on Sibawayh, has a printed descendant.",
+  "new": "The story of the reciter who made God quit of His messenger has a printed descendant."
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "The full argument over Latin letters, from 'Abd al-'Aziz Fahmi's proposal to the chat alphabet of today, belongs to the reading on fuṣḥā and the dialects.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-script",
+  "old": "What unvowelled text does to the computer, which must guess the vowels as a reader does, belongs to the reading on Tammam Hassan and the computing of Arabic.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The reading on how etymologists work covers the history of a word's sounds.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "395/1004) is best known for a dictionary organised around the core meaning of each root, which the reading on Arabic derivation follows.",
+  "new": "395/1004) is best known for a dictionary organised around the core meaning of each root."
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The reading on how words mean met the same observation among the rhetoricians, and here it does practical work in a dictionary.",
+  "new": "The rhetoricians made the same observation, and here it does practical work in a dictionary."
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The reading on Arabic derivation met the date in a family of roots, and this one follows its history.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The reading on his denial of majāz follows the larger argument of that book, that the division of speech into literal and figurative was a late convention and that no one witnessed words being 'assigned' to meanings.",
+  "new": "The larger argument of that book is that the division of speech into literal and figurative was a late convention and that no one witnessed words being 'assigned' to meanings."
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The method of the reading on etymology had caught up with the moralist.",
+  "new": "The method of the etymologists had caught up with the moralist."
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The reading on words that travelled used the book's chapters on borrowing, and its chapters on meaning matter here.",
+  "new": "The book's chapters on meaning matter here."
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The Stanford entry describes the structuralism that followed as anti-historicist: “Diachronic accounts are logically posterior to the analysis of the roles synchronically exemplified by words at different stages of the evolution of a language.” On this view a linguist should describe the system at one moment first and only then compare moments, and a word's history explains nothing about what it means now, the scholarly form of the etymological fallacy that the reading on etymology named.",
+  "new": "The Stanford entry describes the structuralism that followed as anti-historicist: “Diachronic accounts are logically posterior to the analysis of the roles synchronically exemplified by words at different stages of the evolution of a language.” On this view a linguist should describe the system at one moment first and only then compare moments, and a word's history explains nothing about what it means now, the scholarly form of the etymological fallacy."
+ },
+ {
+  "id": "deep-lang-semchange",
+  "old": "The newest work measures change instead of classifying it, by comparing the company a word keeps in texts from different decades, as the reading on distributional meaning shows.",
+  "new": "The newest work measures change instead of classifying it, by comparing the company a word keeps in texts from different decades."
+ },
+ {
+  "id": "deep-lang-speaker",
+  "old": "Two earlier readings, on J. L. Austin's speech acts and on Grice's implicature, asked what words do and what they convey beyond their letter.",
+  "new": "J. L. Austin's theory of speech acts and Grice's theory of implicature asked what words do and what they convey beyond their letter."
+ },
+ {
+  "id": "deep-lang-speaker",
+  "old": "The earlier reading Saying and Doing set out their division of speech into khabar, statement, and insha', creation, in the commentary of Sa'd al-Din al-Taftazani, who died in 793 AH, on the Talkhis al-Miftah, and it followed the argument over whether truth is agreement with the world or with the speaker's belief.",
+  "new": "Their division of speech into khabar, statement, and insha', creation, is set out in the commentary of Sa'd al-Din al-Taftazani, who died in 793 AH, on the Talkhis al-Miftah, along with the argument over whether truth is agreement with the world or with the speaker's belief."
+ },
+ {
+  "id": "deep-lang-speech",
+  "old": "(The theory of the command itself is set out in the readings on legal theory and on the jurist John Austin.)",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-testimony",
+  "old": "Hume's account, and the long dispute between those who follow him and those who follow Reid, is set out in the reading on the isnad as a theory of testimony, with C. A. J. Coady's objection that no one has done the fieldwork that Hume's view requires.",
+  "new": "C. A. J. Coady objected that no one has done the fieldwork that Hume's view requires."
+ },
+ {
+  "id": "deep-lang-testimony",
+  "old": "Language models can produce vividly articulated falsehoods, and Magnus, with other writers, calls their output bullshit in Harry Frankfurt's technical sense, speech produced without concern for truth, a charge examined in the reading on hallucination and bullshit.",
+  "new": "Language models can produce vividly articulated falsehoods, and Magnus, with other writers, calls their output bullshit in Harry Frankfurt's technical sense, speech produced without concern for truth."
+ },
+ {
+  "id": "deep-lang-testimony",
+  "old": "A chatbot trained on all kinds of discourse is unlike that model, in Magnus's reply, and has no model of anything apart from its model of discourse, a claim disputed in the reading on whether meaning can come from form alone.",
+  "new": "A chatbot trained on all kinds of discourse is unlike that model, in Magnus's reply, and has no model of anything apart from its model of discourse."
+ },
+ {
+  "id": "deep-lang-testimony",
+  "old": "How the grades from thiqa downward were applied, and whether critics also examined the texts the chains carried, belong to the reading on how a hadith was judged, and whether the chains are history at all to the reading on the authenticity debate from Goldziher to Motzki.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-thought",
+  "old": "That debate has a reading of its own.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-thought",
+  "old": "The second place was theology, where the Muslim schools argued over the speech of God and how it related to the letters and sounds of recitation, a dispute that also has a reading of its own.",
+  "new": "The second place was theology, where the Muslim schools argued over the speech of God and how it related to the letters and sounds of recitation."
+ },
+ {
+  "id": "deep-lang-thought",
+  "old": "The other side has its own reading.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-token",
+  "old": "The readings on Ibn Jinni's greater derivation, on Tammam Hassan and the computing of Arabic words, and on the line from Firth to word vectors are taken as read.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-token",
+  "old": "Behind it stands the old grammar, whose medieval form the reading on Ibn Jinni's greater derivation follows, in which a root carries a core of meaning through all its forms, and Lane's aṣl is that by being which a thing is what it is.",
+  "new": "Behind it stands the old grammar, in which a root carries a core of meaning through all its forms, and Lane's aṣl is that by being which a thing is what it is."
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "The history of the translation movement has its own reading, Wherever This Book Is Read.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "The Baghdad debate on Greek logic in Arabic belongs to the reading on al-Farabi's Book of Letters, and modern Arabic novels in English to the readings on Naguib Mahfouz.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "The reading on al-Kindi follows that circle.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "That debate has its own reading on al-Farabi's Book of Letters.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "Its later sense of a biography, and of a chapter heading, is traced in the reading on translation, polemic and borrowing.",
+  "new": "The word later came to mean a biography, and a chapter heading."
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "Berman appears twice more in this collection, in places this reading only points to.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "His theory that later translations come closer to the letter of the original than first ones is discussed in the reading on the English versions of Children of the Alley, and his list of deforming tendencies in prose translation is applied to Midaq Alley in the reading on that novel.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "His career has its own reading, The Lighthouse and the Boundary Mark.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "A different classical position, al-Shatibi's, holds that the meanings Arabic shares with every language can be translated while those that belong to Arabic alone cannot, and it is examined in the reading on al-Shatibi's Muwafaqat.",
+  "new": "A different classical position, al-Shatibi's, holds that the meanings Arabic shares with every language can be translated while those that belong to Arabic alone cannot."
+ },
+ {
+  "id": "deep-lang-translation",
+  "old": "The reading on FitzGerald's Khayyam follows one poem's crossing into English.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-zhuangzi",
+  "old": "255/869), who appears elsewhere in this collection as a critic of the unity of the ode, and it sits in his Book of Animals, al-Hayawan.",
+  "new": "255/869), in his Book of Animals, al-Hayawan."
+ },
+ {
+  "id": "deep-lang-zhuangzi",
+  "old": "471/1078), not to be confused with the earlier critic al-Qadi al-Jurjani, and his answer is the subject of its own reading in this collection.",
+  "new": "471/1078), not to be confused with the earlier critic al-Qadi al-Jurjani."
+ },
+ {
+  "id": "deep-lang-zhuangzi",
+  "old": "Only its core is needed here, because it changes the terms of the fish trap.",
+  "new": "The core of his answer changes the terms of the fish trap."
+ },
+ {
+  "id": "deep-lang-zhuangzi",
+  "old": "The modern poet Adonis named his journal Mawaqif after this book, as the reading on Arab modernism tells.",
+  "new": "The modern poet Adonis named his journal Mawaqif after this book."
+ },
+ {
+  "id": "deep-lang-zhuangzi",
+  "old": "The reading on Ibn 'Arabi takes up the later Sufi who made this tension into a full theory of language and being.",
+  "new": ""
+ },
+ {
+  "id": "deep-lang-zhuangzi",
+  "old": "The fuller story of Wittgenstein's turn from picture to use belongs to the reading on Saussure, Frege and Wittgenstein.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-austin",
+  "old": "The reading on natural law has already told the story of Austin's man on the gallows and the Ash'ari claim that a ruling is the address of the Lawgiver.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-austin",
+  "old": "The reading on the two theological schools has told how the Mu'tazila held that reason knows certain acts to be good or bad before revelation, while the Ash'aris held that there is no ruling before God's address.",
+  "new": "The Mu'tazila held that reason knows certain acts to be good or bad before revelation, while the Ash'aris held that there is no ruling before God's address."
+ },
+ {
+  "id": "deep-law-austin",
+  "old": "The reading on natural law has quoted al-Ghazali's report of the Mu'tazili three-part scheme, in which some duties are known by reason at once, some by reflection, and some only by revelation.",
+  "new": "Al-Ghazali reports the Mu'tazili three-part scheme, in which some duties are known by reason at once, some by reflection, and some only by revelation."
+ },
+ {
+  "id": "deep-law-austin",
+  "old": "The reading on natural law has quoted his definition of the ruling as the address of the Lawgiver attached to the acts of the responsible.",
+  "new": "He defines the ruling as the address of the Lawgiver attached to the acts of the responsible."
+ },
+ {
+  "id": "deep-law-austin",
+  "old": "Hart had other objections, which the reading on Hart's theory of law takes up.",
+  "new": "Hart had other objections."
+ },
+ {
+  "id": "deep-law-austin",
+  "old": "The history of the word, its coinage in Arabic and its use in Milestones, is told in the reading on that book, and Mawdudi's thought in the reading devoted to him.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "Two neighbouring readings belong alongside this one: the overview of this field, which quotes the Mecelle's first article and its article 1801, and the reading on Wael Hallaq and the gate of ijtihad.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "The reading on Hart and Dworkin quotes the introduction's further admission that the maxims have exceptions and limit one another, and asks whether that makes them rules or principles.",
+  "new": "The introduction further admits that the maxims have exceptions and limit one another."
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "The question here is a different one, about what kind of law the code put at its door.",
+  "new": "The question here is what kind of law the code put at its door."
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "Hallaq's account of the jurists' law, and of how the story of its stagnation helped justify its replacement, is followed in the reading on Hallaq and the gate of ijtihad and is not retold here.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "Kuwait's constitution of 1962, in which, by one thesis's account, he had an unacknowledged hand, has its own reading.",
+  "new": "By one thesis's account, he had an unacknowledged hand in Kuwait's constitution of 1962."
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "Tahani AlTerkait's Durham thesis on Kuwait, which the reading on Kuwait uses, describes al-Sanhuri's work as a balance between shari'a and Western law that most Arab constitutions later copied in a clause naming the shari'a a source of legislation, and finds the balance too unspecific to resolve the tensions it papered over.",
+  "new": "Tahani AlTerkait's Durham thesis on Kuwait describes al-Sanhuri's work as a balance between shari'a and Western law that most Arab constitutions later copied in a clause naming the shari'a a source of legislation, and finds the balance too unspecific to resolve the tensions it papered over."
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "The reading on the methods of Islamic law reports Radwan al-Sayyid's view, through Al Nassar's thesis, that the Muslim Brotherhood used al-Sanhuri's codification, under the banner of the shari'a's purposes, to justify codes from personal status to banking.",
+  "new": "Al Nassar's thesis reports Radwan al-Sayyid's view that the Muslim Brotherhood used al-Sanhuri's codification, under the banner of the shari'a's purposes, to justify codes from personal status to banking."
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "Two neighbouring readings carry the argument further.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "The one on riba, or interest, follows al-Sanhuri's view of it and its critics, and the one on constitutions and courts follows the clause that later made the principles of the shari'a the principal source of Egyptian legislation.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "The reading on Hart and Dworkin takes up the house-foundation sense.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-codes",
+  "old": "The reading on Hallaq follows that line of argument, and Feldman's account of the scholars' lost balance belongs to it.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-constitution",
+  "old": "The court that constitution promised was never built, and the reading on Tunisia's constitutions tells what followed in its absence.",
+  "new": "The court that constitution promised was never built."
+ },
+ {
+  "id": "deep-law-constitution",
+  "old": "The reading on modern Egypt follows the court's political life, from Mubarak-era rulings that, as Ahmed Fahmy Shahin's thesis records, rejected several electoral laws, to 14 June 2012, when, as the English Wikipedia account records, the court disbanded the newly elected, Islamist-dominated parliament, and to July 2013, when its chief justice was installed as interim president.",
+  "new": "The court's political life ran from Mubarak-era rulings that, as Ahmed Fahmy Shahin's thesis records, rejected several electoral laws, to 14 June 2012, when, as the English Wikipedia account records, the court disbanded the newly elected, Islamist-dominated parliament, and to July 2013, when its chief justice was installed as interim president."
+ },
+ {
+  "id": "deep-law-constitution",
+  "old": "The Body of Senior Scholars of al-Azhar stands where the Persian constitution of 1907 had put its committee of five mujtahids with a veto over legislation, a story told in the reading on Iran's Constitutional Revolution.",
+  "new": "The Body of Senior Scholars of al-Azhar stands where the Persian constitution of 1907 had put its committee of five mujtahids with a veto over legislation."
+ },
+ {
+  "id": "deep-law-contract",
+  "old": "(The reading on Thucydides' Melian Dialogue follows Hobbes the translator of Thucydides; this one follows Hobbes the contract theorist.)",
+  "new": ""
+ },
+ {
+  "id": "deep-law-contract",
+  "old": "(The same phrase reappears, glossed by a modern historian, in the reading on Michel Aflaq and the Ba'th.)",
+  "new": ""
+ },
+ {
+  "id": "deep-law-contract",
+  "old": "(His descent through the conditions of the imamate, removing one condition at a time to find what government cannot do without, belongs to the reading on al-Juwayni.) This reading needs only his argument about the number of electors.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-contract",
+  "old": "(That etymology, and Lane's dictionary entry built on it, are set out in the readings on Hasan al-Banna's Message of the Teachings and on Morocco's monarchy, and are not repeated here.)",
+  "new": ""
+ },
+ {
+  "id": "deep-law-contract",
+  "old": "The modern versions are taken further in the readings on Rawls's contract, on 'Abd al-Raziq and Rashid Rida and the caliphate, and on Ibn Taymiyya's governance.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-hart",
+  "old": "The reading on natural law and positivism has already sketched Hart's answer to Kelsen and told the story of the German informer whose case Hart and Fuller argued over in 1958, and the reading on John Austin covers the gunman.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-hart",
+  "old": "The reading on Austin shows how the same insight disposes of law as orders backed by threats.",
+  "new": "The same insight disposes of law as orders backed by threats."
+ },
+ {
+  "id": "deep-law-hart",
+  "old": "The contrast with Hans Kelsen, whose basic norm the reading on natural law already explains, is instructive.",
+  "new": "The contrast with Hans Kelsen is instructive."
+ },
+ {
+  "id": "deep-law-hart",
+  "old": "Others have pressed a different objection, which the reading on natural law reports, that officials must accept the rule for some reason, and the reasons they give are moral ones.",
+  "new": "Others have pressed a different objection, that officials must accept the rule for some reason, and the reasons they give are moral ones."
+ },
+ {
+  "id": "deep-law-hart",
+  "old": "Fuller's book The Morality of Law (1964) later turned these intuitions into eight principles of legality, which the reading on natural law lists with Hart's reply that they could equally describe an inner morality of poisoning.",
+  "new": "Fuller's book The Morality of Law (1964) later turned these intuitions into eight principles of legality, and Hart replied that they could equally describe an inner morality of poisoning."
+ },
+ {
+  "id": "deep-law-hart",
+  "old": "The reading on Wael Hallaq and the gate of ijtihad follows the jurists' own long debate about who may still reason from the sources.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "Austin (1790-1859) published The Province of Jurisprudence Determined in 1832, and the reading on the command theory sets out his theory of law in full.",
+  "new": "Austin (1790-1859) published The Province of Jurisprudence Determined in 1832."
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "The reading on Hart sets out the theory the answer applies: law as the union of primary rules, which impose obligations, and secondary rules, which govern how the primary rules are identified, changed and applied, with the rule of recognition at the base.",
+  "new": "The answer applies Hart's theory of law as the union of primary rules, which impose obligations, and secondary rules, which govern how the primary rules are identified, changed and applied, with the rule of recognition at the base."
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "The reading on al-Shaybani's Siyar already sets Grotius beside the Muslim jurists on the conduct of war, on prisoners and on promises to enemies.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "This reading asks a different question of him, about what made the law of nations bind.",
+  "new": "The question here is what made the law of nations bind."
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "Its rules on who may be killed, on safe-conduct and on prisoners, and the modern argument over whether the label international law fits it, are the subject of the reading on al-Shaybani.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "Two parts of it belong here, because they bear directly on the question Austin raised, of how a treaty binds a ruler who has no superior.",
+  "new": "Two parts of it bear directly on the question Austin raised, of how a treaty binds a ruler who has no superior."
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "Ahmed Al-Dawoody's 2009 Birmingham thesis, the anchor of the reading on al-Shaybani, records a third position, which takes the existence of the United Nations as decisive.",
+  "new": "Ahmed Al-Dawoody's 2009 Birmingham thesis records a third position, which takes the existence of the United Nations as decisive."
+ },
+ {
+  "id": "deep-law-intl",
+  "old": "The mandates themselves are taken up in the readings on the Mandate.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-justice",
+  "old": "Another reading in this collection follows Charles Taylor's use of the overlapping consensus and Talal Asad's reply, and this one asks what it demanded of citizens.",
+  "new": "The question is what it demanded of citizens."
+ },
+ {
+  "id": "deep-law-justice",
+  "old": "The reading on Qutb's Social Justice in Islam follows how he built his justice on that foundation.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-justice",
+  "old": "For this reading what counts is that it leaves no room for an overlapping consensus, since the comprehensive doctrine claims the whole of politics.",
+  "new": "What counts here is that it leaves no room for an overlapping consensus, since the comprehensive doctrine claims the whole of politics."
+ },
+ {
+  "id": "deep-law-justice",
+  "old": "(Arkoun's own reading of Miskawayh's justice has its own essay in this collection and is not retold here.)",
+  "new": ""
+ },
+ {
+  "id": "deep-law-justice",
+  "old": "The essay on Arkoun in this collection sets out Miskawayh's justice as the union of the soul's three virtues and his three laws of God, ruler and money.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-justice",
+  "old": "Two passages it does not use bear directly on the modern debate.",
+  "new": "Two passages bear directly on the modern debate."
+ },
+ {
+  "id": "deep-law-liberty",
+  "old": "Later Shi'i jurists turned that waiting into a theory of the jurist's guardianship over the ‘hisba matters’, a different use of the same word, which the reading on Khomeini's Islamic Government follows.",
+  "new": "Later Shi'i jurists turned that waiting into a theory of the jurist's guardianship over the ‘hisba matters’, a different use of the same word."
+ },
+ {
+  "id": "deep-law-liberty",
+  "old": "The trial itself, and the arguments on both sides, are told in the reading on Abu Zayd, and here the case serves as a test.",
+  "new": "The case serves as a test."
+ },
+ {
+  "id": "deep-law-liberty",
+  "old": "Article 8 of Iran's constitution makes the duty obligatory, and the reading on Khomeini's Islamic Government sets out how that article was drafted.",
+  "new": "Article 8 of Iran's constitution makes the duty obligatory."
+ },
+ {
+  "id": "deep-law-liberty",
+  "old": "The older Saudi committees of the 1920s are traced in the reading on Ibn Taymiyya.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-nature",
+  "old": "The theology behind the treatise, the dispute between the Mu'tazila and the Ash'aris over whether reason knows good and evil, is told in the reading on the two schools, and the Euthyphro dilemma that frames it in the reading on God and morality.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-nature",
+  "old": "Whether the theory of purposes is a natural-law theory belongs to the reading on legal theory, which follows it from al-Ghazali to Ibn 'Ashur.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-nature",
+  "old": "In the reading on God and morality, 'Abd al-Jabbar argues the reverse from the Mu'tazili side, that atheists know the badness of injustice without knowing any prohibition.",
+  "new": "'Abd al-Jabbar argues the reverse from the Mu'tazili side, that atheists know the badness of injustice without knowing any prohibition."
+ },
+ {
+  "id": "deep-law-nature",
+  "old": "The readings on the kalam schools and on God and morality give husn and qubh their basic glosses, and the entries below take the senses that bear on law.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-punish",
+  "old": "Ibn Taymiyya's account of these penalties as God's rights, and of the ruler's duty to apply them to the noble and the weak alike, is treated in the reading on his treatise on governance and is not repeated here.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-punish",
+  "old": "Apostasy, which some of these systems punish, is the subject of the reading on Nasr Hamid Abu Zayd and is left aside here.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-punish",
+  "old": "The reading on modern Qur'anic hermeneutics follows a related argument, that the Qur'an's ‘limits of God’ were never penal at all.",
+  "new": "A related argument holds that the Qur'an's ‘limits of God’ were never penal at all."
+ },
+ {
+  "id": "deep-law-punish",
+  "old": "Lane's separate entry on hadd, treated in the reading on Qur'anic hermeneutics, records both senses the jurists needed: limits God has forbidden people to cross, and penalties that keep the offender from returning to the crime and others from committing it.",
+  "new": "Lane's separate entry on hadd records both senses the jurists needed: limits God has forbidden people to cross, and penalties that keep the offender from returning to the crime and others from committing it."
+ },
+ {
+  "id": "deep-law-shaybani",
+  "old": "International law, as a law student first meets it, begins in Europe, with the work of Hugo Grotius in 1625, the peace treaties of the seventeenth century and the Geneva Conventions of 1949, which the reading on self-determination and the Mandates takes as given.",
+  "new": "International law, as a law student first meets it, begins in Europe, with the work of Hugo Grotius in 1625, the peace treaties of the seventeenth century and the Geneva Conventions of 1949."
+ },
+ {
+  "id": "deep-law-shaybani",
+  "old": "182/798), one of the school's two great early authorities, and the young al-Shafi'i heard a great deal from him in Iraq, as the reading on the Risala recounts.",
+  "new": "182/798), one of the school's two great early authorities, and the young al-Shafi'i heard a great deal from him in Iraq."
+ },
+ {
+  "id": "deep-law-shaybani",
+  "old": "That argument, and Ibn Taymiyya's own list of the protected, belong to the reading on his Governance according to God's Law.",
+  "new": ""
+ },
+ {
+  "id": "deep-law-shaybani",
+  "old": "For this reading a narrower conclusion is enough.",
+  "new": "A narrower conclusion is enough here."
+ },
+ {
+  "id": "deep-ldr-arafat",
+  "old": "The PLO as an institution and the Oslo agreements have their own readings.",
+  "new": ""
+ },
+ {
+  "id": "deep-ldr-arafat",
+  "old": "The text was the Palestinian National Charter of 1968, al-Mithaq al-Watani al-Filastini, revised as the guerrillas rose; the PLO's institutional history is told elsewhere in this collection.",
+  "new": "The text was the Palestinian National Charter of 1968, al-Mithaq al-Watani al-Filastini, revised as the guerrillas rose."
+ },
+ {
+  "id": "deep-ldr-arafat",
+  "old": "The siege of Beirut ended in 1982 with the evacuation of Arafat and the PLO's fighters into exile under the protection of a multinational force; the reading on Mahmoud Darwish's Memory for Forgetfulness follows those weeks from inside the city.",
+  "new": "The siege of Beirut ended in 1982 with the evacuation of Arafat and the PLO's fighters into exile under the protection of a multinational force."
+ },
+ {
+  "id": "deep-ldr-arafat",
+  "old": "Eqbal Ahmad's long argument with him in these years, about the four words recognising Israel that Ahmad wanted him to say, has its own reading in this collection.",
+  "new": "In these years Eqbal Ahmad argued with him at length about the four words recognising Israel that Ahmad wanted him to say."
+ },
+ {
+  "id": "deep-ldr-arafat",
+  "old": "Darwish's own poetry has its reading in this collection.",
+  "new": ""
+ },
+ {
+  "id": "deep-ldr-hafez",
+  "old": "The Alawite community and its fear belong to the reading on Syria's modern history.",
+  "new": ""
+ },
+ {
+  "id": "deep-ldr-hafez",
+  "old": "The reading on Michel Aflaq covers its founders' ideas of Arab unity, freedom and socialism.",
+  "new": ""
+ },
+ {
+  "id": "deep-ldr-hafez",
+  "old": "The reading on Syria's modern history tells that episode and what it meant to the Alawites, but two smaller points belong here.",
+  "new": ""
+ },
+ {
+  "id": "deep-ldr-hafez",
+  "old": "The events of the Lebanese war, including the disputed troop numbers, are told in the reading on that war: Drysdale wrote in 1982 of 30,000 Syrian troops dispatched in June 1976, while Bailey's survey gives 12,000 regulars crossing on 1 June.",
+  "new": "The troop numbers are disputed: Drysdale wrote in 1982 of 30,000 Syrian troops dispatched in June 1976, while Bailey's survey gives 12,000 regulars crossing on 1 June."
+ },
+ {
+  "id": "deep-ldr-hafez",
+  "old": "The reading on Syria's modern history narrates the Brotherhood's armed campaign, from the first assassinations of Alawites in 1976 to the siege of Hama, through the lens of Alawite fear.",
+  "new": ""
+ },
+ {
+  "id": "deep-ldr-hafez",
+  "old": "The reading on Syria's modern history tells of the crisis of 1983-84, when Assad fell ill with heart trouble and the Defence Companies of his brother Rifaat faced the rest of the army in Damascus, and of how Rifaat was sent into exile.",
+  "new": "In the crisis of 1983-84 Assad fell ill with heart trouble and the Defence Companies of his brother Rifaat faced the rest of the army in Damascus, and Rifaat was then sent into exile."
+ },
+ {
+  "id": "deep-ldr-hizbullah",
+  "old": "The reading on Lebanon tells how the Mandate's sectarian system was built and how the cleric Musa al-Sadr later organised the Movement of the Deprived and Amal, and the earlier emirates of the mountain belong to the reading on Greater Syria before the borders.",
+  "new": "Under the Mandate a sectarian system was built, and the cleric Musa al-Sadr later organised the Movement of the Deprived and Amal."
+ },
+ {
+  "id": "deep-ldr-hizbullah",
+  "old": "Both corrections run through the same figure, Muhammad Husayn Fadlallah, a cleric trained in Najaf in Iraq whose political thought has its own section in the reading on Khomeini's guardianship of the jurist.",
+  "new": "Both corrections run through the same figure, Muhammad Husayn Fadlallah, a cleric trained in Najaf in Iraq."
+ }
+]
