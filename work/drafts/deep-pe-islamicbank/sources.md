@@ -62,3 +62,50 @@
 - Sitara Akram, "Riba Reconstructed", PhD thesis, University of Leeds, 2022. URL https://etheses.whiterose.ac.uk/id/eprint/31945/ ; PDF https://etheses.whiterose.ac.uk/id/eprint/31945/1/Akram_S_SLCS_PhD_2022.pdf
 - Legitimacy: White Rose eTheses. Saved akram2022.pdf, akram2022-raw.txt. Leeds notice: quotation with acknowledgement.
 - Read: pp. 36-38 (Mit Ghamr, Warde, hiyal, El-Gamal), p. 62 (Usmani 2007-8 fatwa, AAOIFI review, Kahf's 'new power alliance'). NB riba reading already used Akram's Warde/56-92% passages: avoid.
+
+## Quotations used in the final text (verbatim; all matched by check_quotes.py)
+- [latif2016-raw.txt] "as some type of organic Islamic experiment rather than a candid transcription of an industry erected as an accommodation to power."
+- [latif2016-raw.txt] "totally funded by oil wealth"
+- [latif2016-raw.txt] "new power alliance"
+- [latif2016-raw.txt] "Murabahah with its components of binding promise is not legally permissible in any of the schools of fiqh."
+- [lane-wEd.txt] "He promised"
+- [latif2016-raw.txt] "murabaha syndrome"
+- [wb-global2016-raw.txt] "more than 75 percent of the financing offered by Islamic banks globally is in the form of murābaḥah and deferred sales contracts."
+- [wb-global2016-raw.txt] "it appears that less than 6 percent of global Islamic financing is on a profit-sharing basis."
+- [latif2016-raw.txt] "average markup on murabaha"
+- [latif2016-raw.txt] "functionally equivalent to, or a logical outgrowth of secured real estate lending and inventory and equipment financing, activities that are part of the business of banking."
+- [hamed2017.txt] "not entirely just"
+- [latif2016-raw.txt] "is permissible."
+- [wb-global2016.txt] "Organised tawarruq, where the bank plays both the roles of seller and buyer, is not permissible according to the majority of contemporary fuqaha'"
+- [lloyd2025.txt] "However, in consideration of the ends achieved,"
+- [lloyd2025.txt] "Tawarruq is no different to Bay' al-'Īnah, nor to a Ribawī loan."
+- [lloyd2025.txt] "Tawarruq is only permitted when it is not conducted as Tawarruq."
+- [lloyd2025.txt] "the lack of full observance of the objectives of the prohibition of ribā may render a hybrid contract into a mere superficial cover-up of what is prohibited"
+- [wb-malaysia2022.txt] "followed by the sale of the commodity by the customer for a spot price to a third party for the purpose of obtaining liquidity, provided that there are no links between the two contracts."
+- [lane-Hwl.txt] "concealedly"
+- [lane-Hwl.txt] "but sometimes"
+- [wb-malaysia2020.txt] "the sole authoritative body on Islamic legal matters relating to finance in Malaysia"
+- [hamed2017.txt] "Shariah boards were encouraged to test the boundaries of Shariah law, leading Malaysia to be central to Islamic finance innovation"
+- [wb-sovsukuk2017.txt] "certificates of equal value representing undivided shares in ownership of tangible assets, usufruct and services or (in the ownership of) the assets of particular projects or special investment activity"
+- [wb-kusuma2014.txt] "Sukuk are often designed to mimic the cash flow structure of conventional bonds."
+- [wb-kusuma2014.txt] "defeats the purpose of the profit- or risk-sharing spirit of Islamic finance."
+- [wb-kusuma2014.txt] "In one market,"
+- [wb-kusuma2014.txt] "Sharia compliance may be based on the forms of the transactions (i.e., whether the sukuk are based on identifiable assets or transactions), whereas in others compliance is mainly determined by the intent (i.e., whether the structure adheres to the spirit of risk sharing)."
+- [wb-global2016-raw.txt] "This does not meet AAOIFI sukūk standards,"
+- [wb-global2016-raw.txt] "or conform to the views of the majority of shari'ah scholars"
+- [latif2016-raw.txt] "the existing power and knowledge structures in global finance create an environment in which Islamic finance serves to reproduce these structures rather than to offer an ethical alternative"
+- [latif2016-raw.txt] "This is a global phenomenon,"
+- [latif2016-raw.txt] "essentially anyone can open a bank and call it 'Islamic'."
+- [wb-malaysia2020.txt] "decisions made by a larger, deliberative board are more likely to be carefully considered than those made in isolation by one or two scholars acting alone."
+- [latif2016-raw.txt] "Islamic Economics and the Islamic Subeconomy"
+- [latif2016-raw.txt] "radically shift economic thought"
+- [latif2016-raw.txt] "as a source of inspiration"
+- [hamed2017.txt] "prohibition-driven"
+- [latif2016-raw.txt] "has resulted in unprecedentedly successful financial performance, which, however, has been at the expense of the 'social and economic developmentalist' aspirations of Islamic moral economy"
+- [wb-global2016-raw.txt] "countries where Islamic banking is developing—and hence its impact on growth is measurable—experience faster economic growth than others."
+- [hamed2017.txt] "The central claim of the thesis,"
+- [hamed2017.txt] "is that the practice of Islamic finance is guided by a sufficiency-constrained luck egalitarian principle."
+- [Lane word study] 'I sold him the commodity naming a certain gain, or profit, for every portion of the price'
+- [Lane word study] 'a written order for the payment of subsistence-money, or of a stipend, salary, pension, or allowance; which some persons used to sell, but the selling of which is forbidden'
+- [Lane word study] 'He promised.'
+- [Lane word study] 'a means of attaining to some state concealedly; and it is mostly used of that in which is sin, or offence, or disobedience; but sometimes of that in the exercise of which is wisdom'

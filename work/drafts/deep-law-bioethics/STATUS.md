@@ -6,7 +6,7 @@ Candidate anchor: Padela 2022 or Grundmann 2005 (both AJIS OA).
 Still needed: Inhorn IVF Sunni/Shia (Springer 503 'backend unhealthy' twice - service down, not bot check); Iran kidney market; abortion/ensoulment detail; cloning/gene editing; a source naming Amman as venue of 1986 session.
 Host notes: ar.wikisource.org 429 too -> avoid ALL wikimedia hosts. link.springer.com 503 x3 (backend down). read.dukeupress 403, elischolar 403, cambridge search works but nothing relevant found. ncbi (PMC) not on allowlist; sacred-texts.com (non-www) not allowed; archive.org download nodes blocked, /stream/ works; core.ac.uk 403; mdpi.com 403; brill.com 403 (CloudFront); en.wikipedia.org 429 -> DO NOT request again; deepblue Cloudflare challenge; oapen & doab 403; escholarship search empty; dergipark search JS-only.
 AJIS OJS search works: https://ajis.org/index.php/ajiss/search/search?query=...
-Latest draft: draft.md (FULL first draft complete; next: style pass, quote check script, word count, questions, json)
+Latest draft: draft.md (FULL draft, style+quote pass done, 28 quotes incl. labels; next: questions + json)
 
 ## PLAN (decided)
 Anchor: Padela 2022. Supports: Grundmann 2005 (<=150 qw), Bouzenita 2011 (<=150 qw), Willoughby forum 2016, Hashmi x2, Rodwell, Lane.

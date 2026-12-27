@@ -560,6 +560,7 @@ export const NODES = {
   'deep-thy-calculation': ['theory', 2, 'Wine, Oil and Machine Parts'],
   'deep-thy-rationality': ['theory', 2, 'I Have Corrected an Error'],
   'deep-thy-games': ['theory', 2, 'Game theory'],
+  'deep-pe-islamicbank': ['states', 2, 'Islamic banking in practice'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2126,4 +2127,10 @@ export const LINKS = [
   ['deep-thy-games', 'deep-thy-commons', 'Hardin\'s herdsmen play a many-player prisoner\'s dilemma, and Ostrom\'s commons show cooperation sustained in repeated play.', 'related'],
   ['deep-thy-games', 'deep-arg-oslo', 'Al-Biltaji\'s zero-sum reading of Madrid and Oslo, mentioned here, is set there beside the negotiators\' own accounts.', 'related'],
   ['deep-cv-melian', 'deep-thy-games', 'Von Neumann admired the Melian Dialogue as realist bargaining, and the theory he founded is followed here through its critics.', 'related'],
+  ['deep-pe-riba', 'deep-pe-islamicbank', 'How the banks built on the riba debate actually work: the murabaha and its binding promise, tawarruq, Malaysia\'s state-built system, and sukuk after Usmani\'s 2007 statement.'],
+  ['deep-pe-islamicbank', 'deep-qh-maqasid', 'The quarrel over tawarruq and sukuk is a quarrel over whether a contract is judged by its form or by the purposes of the law.', 'related'],
+  ['deep-pe-oil', 'deep-pe-islamicbank', 'The first Islamic banks in Jeddah, Dubai and Kuwait were founded on the oil money of the 1970s.', 'related'],
+  ['deep-pe-islamicbank', 'deep-country-uae', 'The Dubai Islamic Bank of 1975 and the Nakheel sukuk belong to the history of the emirates.', 'related'],
+  ['deep-pe-islamicbank', 'deep-country-jordan', 'The murabaha that carries most Islamic finance was designed by a banker in Jordan in the late 1970s.', 'related'],
+  ['deep-pe-islamicbank', 'deep-emp-gulfcapital', 'Gulf banks and their sukuk issues are one channel through which Gulf capital moves into the world economy.', 'related'],
 ];
