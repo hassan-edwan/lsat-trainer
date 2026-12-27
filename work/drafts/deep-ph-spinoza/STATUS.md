@@ -11,3 +11,7 @@
 - draft.md: full first draft written (opening + 10 sections + What remains open). Next: word count, quote check (tools/check.py), style check, questions, JSON.
 - Quote check v1: 99 substantive quotes -> far over limit. Saved v1 as draft-v1-overquoted.md; rewriting to ~25 quotes (paraphrase the rest).
 - (v2 rewrite in progress; v1 kept in draft-v1-overquoted.md)
+- draft.md v2 written (quotes cut). Next: rerun check, style check, questions, JSON.
+- v2: Geulincx/Foucher clocks case fixed per Latta intro pp.43-44. Quote check OK (27 incl 2 titles = 25 substantive). Style scan clean. Next: questions + JSON.
+- build.py writes work/out/deep-ph-spinoza.json (6 questions). Remaining: validate links/JSON, final report.
+- DONE: work/out/deep-ph-spinoza.json written by build.py from draft.md (6,732 words, 11 sections, 6 questions, 25 substantive quotes + 2 titles, all verified by tools/check.py). Lane glosses verified. Only the final report remains.

@@ -8,3 +8,6 @@
   opening: Cevdet's account of the 1856 reading (Karlangıç) -> 1 "Life, honour and fortune": the 1839 rescript -> words block (milla, ra'iyya, watan, musawat) -> 2 Mustafa Reşid and the men of the Porte -> 3 "All equal, and equally dear": the 1856 edict -> 4 Did equality dissolve the millets or make them? (Ueno/Braude) -> 5 Damascus and the mountain, 1860 -> 6 Fuad Pasha's justice and the 1861 mountain -> 7 The Clarion of Syria (Bustani; Arsan) -> 8 Şinasi, Kemal and the Young Ottomans (Nur v Mardin) -> 9 Article 113 and the closed chamber, 1876-1878 -> What remains open
 - draft.md: opening + sections 1-3 + words written
 - sections 4-6 written (millets, 1860, Fuad)
+- sections 7-9 + What remains open written (full draft v1). Next: word count, style pass, quote check
+- Quote trim done: 25 substantive, 0 fails (check_quotes.py). 6311 words. Next: read-through, questions, JSON
+- read-through fact fixes done

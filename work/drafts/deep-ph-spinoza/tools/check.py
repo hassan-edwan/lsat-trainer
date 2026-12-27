@@ -1,6 +1,7 @@
 import re,sys,unicodedata,glob,difflib
 SRC='/home/user/lsat-trainer/work/src/deep-ph-spinoza/'
 def norm(s):
+    s=re.sub(r'(\w)-\s*\n\s*(\w)',r'\1\2',s)
     s=unicodedata.normalize('NFKD',s)
     s=''.join(c for c in s if not unicodedata.combining(c))
     s=s.replace('\u2019',"'").replace('\u2018',"'").replace('\u201c','"').replace('\u201d','"').replace('ʿ',"'").replace('ʾ',"'").replace('‘',"'")
@@ -25,9 +26,10 @@ for q in quotes:
         # fuzzy for OCR
         best=0;bf=None
         for f,s in srcs.items():
-            w=nq.split()[:3]; key=' '.join(w)
-            for m in re.finditer(re.escape(key),s):
-                seg=s[m.start():m.start()+len(nq)+40]
+            for key in (' '.join(nq.split()[:3]),' '.join(nq.split()[2:5])):
+             for m in re.finditer(re.escape(key),s):
+                off=0 if key==' '.join(nq.split()[:3]) else len(' '.join(nq.split()[:2]))+1
+                seg=s[max(0,m.start()-off):m.start()-off+len(nq)+40]
                 r=difflib.SequenceMatcher(None,nq,seg[:len(nq)]).ratio()
                 if r>best: best=r;bf=f
         if best>=0.85: where.add('%s~%.2f'%(bf.split('/')[-1],best))
