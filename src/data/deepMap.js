@@ -568,6 +568,7 @@ export const NODES = {
   'deep-art-city': ['arts', 2, 'The Islamic city'],
   'deep-lang-arabizi': ['lang', 2, 'Arabizi and Arabic online'],
   'deep-mod-press': ['modern', 2, 'Print, press and university'],
+  'deep-ph-spinoza': ['modern', 2, 'Spinoza, Leibniz and kalam'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2179,4 +2180,10 @@ export const LINKS = [
   ['deep-mod-press', 'deep-now-platforms', 'This reading ends with Arab media owned by a few states; the platforms that now carry Arab speech are taken up there.', 'related'],
   ['deep-mod-press', 'deep-th-tahtawi', 'Tahtawi ran the School of Languages whose translations Bulaq printed, and his own work is read there.', 'related'],
   ['deep-mod-press', 'deep-db-jahili', 'The 1926 affair over Taha Husayn\'s book is told here as a test of the university; the book\'s argument is read there.', 'related'],
+  ['deep-ph-hub', 'deep-ph-spinoza', 'Before Kant and Hegel had Arab readers, Malebranche, Leibniz and Spinoza were compared with the Muslim theologians and the Sufis, and the comparison is still argued.'],
+  ['deep-arg-tahafut', 'deep-ph-spinoza', 'The fire and the cotton in al-Ghazali\'s seventeenth discussion, and the European occasionalists said to have echoed it.', 'related'],
+  ['deep-wt-maimonides', 'deep-ph-spinoza', 'The Guide\'s report on the mutakallimun and its doctrine of God as intellect were read by Leibniz and Spinoza.', 'related'],
+  ['deep-ph-spinoza', 'deep-th-ibnarabi', 'The Andalusian master whose supposed oneness of being was compared with Spinoza\'s single substance, and his own account of existence.', 'related'],
+  ['deep-ph-descartes', 'deep-ph-spinoza', 'Descartes\'s discrete time and inert matter, the Cartesian road to occasionalism that rivals the route through the kalam.', 'related'],
+  ['deep-th-ashari', 'deep-ph-spinoza', 'The founder of the school whose atoms, instants and doctrine of acquisition became the occasionalism Europe later met.', 'related'],
 ];
