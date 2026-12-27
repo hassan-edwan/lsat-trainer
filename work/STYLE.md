@@ -44,5 +44,5 @@ The reader is one person on a phone who reads these essays for pleasure and to t
 
 ## Numbers
 
-- When sources give figures that differ only slightly, such as 750,000 and 800,000, or 1.2 and 1.3 million, state the larger figure once and do not stage the difference.
+- When sources give figures (counts, amounts) that differ only slightly, such as 750,000 and 800,000, state the larger figure once and do not stage the difference. This does not apply to dates: for a disputed date keep the better source's date, never simply the later one.
 - Stage a difference in figures only when it is large and is itself part of a dispute the reading covers, such as competing death tolls or census quarrels.

@@ -1,0 +1,63 @@
+{
+ "cut": [
+  "3.5",
+  "5.2",
+  "6.3",
+  "6.4",
+  "6.6",
+  "7.5",
+  "8.5",
+  "8.6",
+  "20.4",
+  "21.3",
+  "21.8",
+  "21.9",
+  "25.4",
+  "25.5",
+  "28.8",
+  "31.5",
+  "32.4",
+  "33.5",
+  "33.6",
+  "40.7",
+  "40.8",
+  "40.9",
+  "40.10",
+  "41",
+  "43.4",
+  "43.5",
+  "50.6",
+  "52.4",
+  "52.5",
+  "53.10",
+  "59.5",
+  "61.2",
+  "61.3",
+  "62.9",
+  "62.10"
+ ],
+ "edits": [
+  {
+   "old": "appeared in that last year, and",
+   "new": "appeared in 1955, and"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "especially the paragraph that begins 'Put the steps together'.",
+   "new": "especially the paragraph that begins 'The Discourse reads like a torrent'."
+  },
+  {
+   "old": "The reading says 'the concession is what makes the argument hard to dismiss': Césaire 'is accepting the colonizer's own premise, that contact civilizes, and denying that colonization is contact.' The final section adds that 'the closing appeal depends on the opening concession' and",
+   "new": "The reading says 'The concession makes the argument hard to dismiss': 'Césaire accepts the colonizer's own premise, that contact civilizes, and denies only that colonization is contact.' The final section adds that the closing appeal depends 'on the opening concession that contact itself is good' and"
+  },
+  {
+   "old": "the one that begins 'Now he draws the three cases together'.",
+   "new": "the one that begins 'Césaire then draws the three cases together'."
+  },
+  {
+   "old": "'is owed to his magnanimity, not to anyone's rights,'",
+   "new": "'is owed to his magnanimity and to no one's rights,'"
+  }
+ ]
+}

@@ -44,3 +44,7 @@ Every reading must stand alone. If you find a leftover reference to another read
 ## Re-running
 
 `tool.py` always cuts from the bank as it was before this pass, so `apply` is safe to re-run at any time. The ship script picks up any revised out file.
+
+## Dates are not statistics
+
+The "larger figure" rule applies to counts and amounts only: deaths, people, money, area. It does not apply to dates. When sources give two dates for the same event, keep the date of the primary or better source, or the one the reading's main account uses, and drop the aside. Never pick a date because it is later. If you are unsure which date is right, keep the sentence as it is.

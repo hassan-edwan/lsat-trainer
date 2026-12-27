@@ -1,0 +1,60 @@
+{
+ "cut": [
+  "1.7",
+  "8.3",
+  "11.5",
+  "16.6",
+  "18.10",
+  "23.7",
+  "26.7",
+  "27.5",
+  "32.11",
+  "33.4",
+  "33.5",
+  "36.5",
+  "37.3",
+  "38.5",
+  "38.6",
+  "39.3",
+  "41.2",
+  "41.3",
+  "41.4",
+  "41.5",
+  "42.7",
+  "47.8",
+  "49.4",
+  "49.5"
+ ],
+ "edits": [
+  {
+   "old": "Mechkarini presses on two other fronts.",
+   "new": "Sara Mechkarini presses on two other fronts."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "privilege 'is not solely economic'",
+   "new": "privilege 'reaches beyond economics'"
+  },
+  {
+   "old": "(from 'His conclusion is not')",
+   "new": "(from 'Memmi concludes that assimilation')"
+  },
+  {
+   "old": "\"explanation\": \"The reading says the failure 'comes straight from the premise': the colonizers will not let the colonized in, and assimilation 'could have worked only for a whole people, not for individuals,",
+   "new": "\"explanation\": \"The reading says the failure 'comes straight from the premise': the colonizers will not let the colonized in, and assimilation 'could have worked only for a whole people and never for individuals,"
+  },
+  {
+   "old": "The reading explicitly denies this: the failure is 'not' that the colonized must make changes too painful to bear, but that the colonizers will not let them in.",
+   "new": "The reading explicitly denies this: the obstacle lies with the colonizers, who will not let the colonized in, 'rather than in any change too painful for him to make.'"
+  },
+  {
+   "old": "\"explanation\": \"The reading says 'Revolt is necessary; it is not yet freedom':",
+   "new": "\"explanation\": \"The reading says Memmi holds revolt 'necessary while denying that it brings freedom by itself':"
+  },
+  {
+   "old": "This combines the reading's 'necessary... not yet freedom' with",
+   "new": "This combines the reading's 'necessary' but not freedom 'by itself' with"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"cut": ["2.2","4.6","7.8","7.10","9.1","9.3","9.4","10.4","10.5","10.6","10.11","11.4","16.9","17.14","18","21.8","23.10","30.6","30.7","34.5","34.7","34.8","34.9","46.3","47.2","47.5","56.3"],
+"edits": [],
+"qedits": [
+ {"old": "says that the reading 'was not his invention. Tabari lists", "new": "says that 'Ibn Rushd did not invent the reading he chose. Tabari lists"},
+ {"old": "The paragraph beginning 'Now the treatise can answer al-Ghazali' explains", "new": "The paragraph beginning 'Al-Ghazali had charged the philosophers' explains"},
+ {"old": "'The answer to al-Ghazali', the paragraph beginning 'Now the treatise can answer al-Ghazali'.", "new": "'The answer to al-Ghazali', the paragraph beginning 'Al-Ghazali had charged the philosophers'."},
+ {"old": "the next paragraph of the reading notes", "new": "a later paragraph of the reading notes"},
+ {"old": "it quotes de Boer only for his account of the harmony and for how it can sound.", "new": "it cites de Boer for the Marrakesh scene and for his account of the harmony, not for any claim of irony."},
+ {"old": "'Gauthier is right about the rationalism, and that is the trouble with it.'", "new": "'A critic like Fakhry grants that Gauthier is right about the rationalism and objects to the rationalism itself.'"},
+ {"old": "The reading says Fakhry does not dispute Ibn Rushd's honesty in this; the disguise thesis is Renan's.", "new": "The reading says Fakhry read the treatise much as Gauthier did, as making reason the final judge; the disguise thesis is Renan's."}
+]}
