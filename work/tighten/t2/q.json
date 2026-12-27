@@ -1,0 +1,308 @@
+[
+ {
+  "passageId": "deep-country-jordan",
+  "stimulus": "",
+  "stem": "Which one of the following most accurately expresses the main point of the reading?",
+  "choices": [
+   "Jordan survived only because Britain and then the United States paid for its army, and every other explanation of the monarchy's survival is a form of royal propaganda.",
+   "The 1952 constitution created a genuine parliamentary democracy in Jordan that the Muslim Brotherhood has since tried to replace with an Islamic state.",
+   "Jordan's Hashemite monarchy, founded in a territory widely called artificial, has outlasted wars, the loss of the West Bank and repeated protest, and scholars dispute whether coercion, the tribes, foreign aid or a legitimacy the monarchy built out of Arabism, Islam and tribal identity best explains why.",
+   "The disengagement of 1988 solved the question of who is Jordanian, so that East Bankers and Jordanians of Palestinian origin now share a single settled national identity.",
+   "Abdul-Hadi's thesis proves that the Jordanian nation existed before 1921 and that the charge of artificiality was invented by Nasser."
+  ],
+  "answer": "C",
+  "types": [
+   "rc-main-point"
+  ],
+  "difficulty": 2,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The opening asks why the throne held when the state was widely called artificial; the sections follow the kingdom from 1921 to 2026; 'What holds the bird aloft' sets coercion, tribes, money and legitimacy against each other, adds Barari's view that much was decided by Israeli politics, and leaves the ranking contested.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find the statement that covers the whole reading."
+    },
+    {
+     "label": "Where to look",
+     "text": "The opening question and the closing section."
+    }
+   ],
+   "analysis": "The reading tells the kingdom's history to stage a dispute among four explanations of its survival, without settling it.",
+   "choices": [
+    {
+     "note": "The reading presents aid as one explanation among four, and Allinson's reply limits it."
+    },
+    {
+     "note": "The reading quotes Abdul-Hadi's criticism of the king's powers and describes the Brotherhood as a 'loyal opposition'."
+    },
+    {
+     "note": "CORRECT. It names the puzzle, the history and the unresolved dispute."
+    },
+    {
+     "note": "The reading shows the identity question reopening after 1988, through citizenship withdrawals, the Hirak and the 2011 protests."
+    },
+    {
+     "note": "The reading says Jordan had no existence as a country before 1921 and reports Abdul-Hadi's view that it was artificial at least in its origins."
+    }
+   ]
+  },
+  "number": 1
+ },
+ {
+  "passageId": "deep-country-jordan",
+  "stimulus": "",
+  "stem": "According to the reading, Allinson objects to omni-balancing explanations of Jordan's alignments in 1955-1957 chiefly on the ground that they",
+  "choices": [
+   "treat the regime as more independent of the social groups beneath it than it was, so that budget needs explain why Jordan sought aid but not which provider it chose",
+   "ignore the personal quarrel between King Hussein and Glubb Pasha, which Allinson regards as the real cause of the alignment changes",
+   "exaggerate the importance of the British subsidy to the Bedouin, which had ended by the 1930s",
+   "assume that Jordan's rulers were primarily motivated by Arab nationalism rather than by self-interest",
+   "overlook the role of the Soviet Union, which Allinson shows offered Jordan more money than the United States"
+  ],
+  "answer": "A",
+  "types": [
+   "rc-detail"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "In 'The king and the street, 1953 to 1957' Allinson says these accounts endow regimes 'with an autonomy they do not necessarily hold' and that budget security 'does not explain the choice of the particular provider of that aid amongst alternatives'; his answer is the social base built by the subsidy.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find Allinson's stated objection."
+    },
+    {
+     "label": "Where to look",
+     "text": "The paragraph beginning 'Allinson's objection is that'."
+    }
+   ],
+   "analysis": "The objection concerns the regime's assumed autonomy and the limit of budget security as an explanation.",
+   "choices": [
+    {
+     "note": "CORRECT. Both halves are Allinson's words in the reading."
+    },
+    {
+     "note": "The reading attributes no such argument to Allinson; it explains the alignments by social bases, not a personal quarrel."
+    },
+    {
+     "note": "Allinson argues the subsidy shaped the army's loyalty into the 1950s."
+    },
+    {
+     "note": "Omni-balancing assumes rulers act to preserve their regimes, not from Arab nationalism."
+    },
+    {
+     "note": "The reading reports no Soviet offer of money."
+    }
+   ]
+  },
+  "number": 2
+ },
+ {
+  "passageId": "deep-country-jordan",
+  "stimulus": "",
+  "stem": "The reading's discussion of the 1952 constitution most strongly supports which one of the following?",
+  "choices": [
+   "The constitution made the prime minister, not the king, the commander of the armed forces.",
+   "The constitution forbade the king to dissolve the House of Deputies.",
+   "The constitution's guarantee of equality before the law explicitly included equality between men and women.",
+   "The constitution was imposed by the king without any vote of parliament.",
+   "The constitution combined provisions for ministerial responsibility to parliament with wide royal powers, so that observers could call it liberal while criticising the powers given to the monarch."
+  ],
+  "answer": "E",
+  "types": [
+   "rc-inference"
+  ],
+  "difficulty": 2,
+  "skills": [],
+  "flaws": [],
+  "explanation": "In 'Two wings and a constitution' Article 24 (the nation as the source of powers), Article 51 and the House's no-confidence power are set beside Article 26, Article 30 and the king's powers to command the army, appoint and dismiss the prime minister, dissolve the House and declare martial law; Abdul-Hadi reports that it was widely thought liberal but criticises the extent of the monarch's powers.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find what the account supports without going beyond it."
+    },
+    {
+     "label": "Where to look",
+     "text": "The paragraph beginning 'Read further and the constitution argues with itself'."
+    }
+   ],
+   "analysis": "The reading presents the constitution as divided between parliamentary and royal principles.",
+   "choices": [
+    {
+     "note": "Article 32 makes the king supreme commander."
+    },
+    {
+     "note": "Article 34 lets the king dissolve the House."
+    },
+    {
+     "note": "Article 6 lists race, language and religion and, the reading notes, says nothing about sex."
+    },
+    {
+     "note": "The Wikisource note says the king ratified it after both houses approved it."
+    },
+    {
+     "note": "CORRECT. This is the tension the paragraph describes."
+    }
+   ]
+  },
+  "number": 3
+ },
+ {
+  "passageId": "deep-country-jordan",
+  "stimulus": "",
+  "stem": "The reading quotes Arabic Wikipedia's report of Ahmad al-Shuqayri's view that Jordan is 'a colonial creation with no historical basis' primarily in order to",
+  "choices": [
+   "show that Western scholars invented the charge that Jordan is artificial",
+   "show that the charge of artificiality was also a claim made by a rival nationalism, not only an outside scholarly diagnosis",
+   "prove that the PLO intended to overthrow King Hussein in 1964",
+   "explain why the Arab League recognised Jordan's annexation of the West Bank",
+   "illustrate the reading's own conclusion that Jordan has no historical basis"
+  ],
+  "answer": "B",
+  "types": [
+   "rc-method"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "In 'One wing lost' the reading comments that 'the charge of artificiality, which scholars make as a diagnosis, was here a rival nationalism's claim to the land.' The closing section returns to the charge as one the kingdom has outlived.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Identify the role of the quotation."
+    },
+    {
+     "label": "Where to look",
+     "text": "The paragraph beginning 'The Palestinian challenge had not only been military'."
+    }
+   ],
+   "analysis": "The quotation turns the scholarly debate about artificiality into a political claim made by Jordan's Palestinian rivals.",
+   "choices": [
+    {
+     "note": "The reading uses the quotation to show the charge came from a nationalist rival, not from Western scholars."
+    },
+    {
+     "note": "CORRECT. The reading says so in the next sentence."
+    },
+    {
+     "note": "The reading draws no conclusion about plans in 1964 from the quotation."
+    },
+    {
+     "note": "The reading says the Arab League regarded the annexation as illegal and void."
+    },
+    {
+     "note": "The reading reports competing views and does not endorse Shuqayri's claim."
+    }
+   ]
+  },
+  "number": 4
+ },
+ {
+  "passageId": "deep-country-jordan",
+  "stimulus": "",
+  "stem": "Which one of the following, if true, would most weaken Allinson's account of how King Hussein prevailed in April 1957, as the reading presents it?",
+  "choices": [
+   "American officials had promised aid to Jordan before the Nabulsi government fell.",
+   "Some nationalist officers fled the country after the events at Zarqa.",
+   "Hussein had dismissed Glubb Pasha the previous year to satisfy nationalist opinion.",
+   "Most Bedouin rank-and-file soldiers had sided with the nationalist officers at Zarqa and in the suppression of the Nablus congress's strike, and the king prevailed only through units drawn from towns and refugee camps.",
+   "The Muslim Brotherhood supported the king against the nationalist cabinet."
+  ],
+  "answer": "D",
+  "types": [
+   "rc-weaken"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "Allinson's explanation rests on the loyalty of the Bedouin soldiers whose families had lived on the British subsidy: Bedouin regiments refused their nationalist commander's orders and 'Bedouin with blackened faces' and tribal confederations suppressed the strike.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find the fact that undercuts the explanation's key premise."
+    },
+    {
+     "label": "Where to look",
+     "text": "The paragraph beginning 'Allinson's objection is that' and the closing section on coercion."
+    }
+   ],
+   "analysis": "If the Bedouin troops had gone over to the nationalists, the social base Allinson credits could not have saved the throne.",
+   "choices": [
+    {
+     "note": "Aid as 'precondition and reward' fits Allinson's account."
+    },
+    {
+     "note": "The flight of the officers is consistent with the account."
+    },
+    {
+     "note": "Glubb's dismissal is part of the story Allinson explains, not evidence against it."
+    },
+    {
+     "note": "CORRECT. It removes the loyal Bedouin rank and file on which the explanation depends."
+    },
+    {
+     "note": "Allinson notes that Hussein rallied the Brotherhood; this fits the account."
+    }
+   ]
+  },
+  "number": 5
+ },
+ {
+  "passageId": "deep-country-jordan",
+  "stimulus": "",
+  "stem": "According to the reading, the 2002 Jordan First report did which one of the following?",
+  "choices": [
+   "recommended studying the possibility of a constitutional court and asked political parties to adopt Jordan First as their guiding slogan and give up unlawful links abroad",
+   "proposed abolishing the women's quota in parliament as a form of discrimination",
+   "declared that loyalty to the Arab nation must replace loyalty to Jordan",
+   "banned the Muslim Brotherhood and ordered the closure of the Islamic Action Front",
+   "recommended that opposition parties be permitted to challenge the fixed principles of the state"
+  ],
+  "answer": "A",
+  "types": [
+   "rc-detail"
+  ],
+  "difficulty": 2,
+  "skills": [],
+  "flaws": [],
+  "explanation": "In 'Jordan First: the kingdom's own argument' the report proposes studying a constitutional court 'at the appropriate time', says Jordan First should be 'a guiding slogan for political parties', and requires parties to give up unlawful links abroad; the court was created after 2011.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find what the report itself proposed."
+    },
+    {
+     "label": "Where to look",
+     "text": "The paragraph beginning 'The second half of the report'."
+    }
+   ],
+   "analysis": "The report's mechanisms include the court study and rules for parties.",
+   "choices": [
+    {
+     "note": "CORRECT. Both proposals are quoted from the report."
+    },
+    {
+     "note": "The report recommends a temporary women's quota."
+    },
+    {
+     "note": "The report calls loyalty to the homeland the gateway to loyalty to the Arab nation and keeps both."
+    },
+    {
+     "note": "The Brotherhood was banned in April 2025, not by the 2002 report."
+    },
+    {
+     "note": "The report confines opposition to government practices and policies, 'not to the fixed principles of the state'."
+    }
+   ]
+  },
+  "number": 6
+ }
+]
