@@ -569,6 +569,7 @@ export const NODES = {
   'deep-lang-arabizi': ['lang', 2, 'Arabizi and Arabic online'],
   'deep-mod-press': ['modern', 2, 'Print, press and university'],
   'deep-ph-spinoza': ['modern', 2, 'Spinoza, Leibniz and kalam'],
+  'deep-pre-tanzimat': ['states', 2, 'The Tanzimat, 1839-1878'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2186,4 +2187,10 @@ export const LINKS = [
   ['deep-ph-spinoza', 'deep-th-ibnarabi', 'The Andalusian master whose supposed oneness of being was compared with Spinoza\'s single substance, and his own account of existence.', 'related'],
   ['deep-ph-descartes', 'deep-ph-spinoza', 'Descartes\'s discrete time and inert matter, the Cartesian road to occasionalism that rivals the route through the kalam.', 'related'],
   ['deep-th-ashari', 'deep-ph-spinoza', 'The founder of the school whose atoms, instants and doctrine of acquisition became the occasionalism Europe later met.', 'related'],
+  ['deep-pre-hub', 'deep-pre-tanzimat', 'The empire\'s reform decrees of 1839 and 1856, the 1860 massacres and the 1876 constitution, read as a dispute over equal citizenship and the millets.'],
+  ['deep-mw-ottoman', 'deep-pre-tanzimat', 'The communities under the sultan and the decline debate lead into the nineteenth-century reforms that tried to make every subject an equal Ottoman.', 'related'],
+  ['deep-pre-tanzimat', 'deep-law-codes', 'The Tanzimat\'s promise of new laws continued in the codification of Hanafi law in the Mecelle.', 'related'],
+  ['deep-pre-tanzimat', 'deep-pre-sham', 'The 1860 crisis read here as a test of equality sits inside the longer history of Damascus, the mountain and its notables.', 'related'],
+  ['deep-pre-tanzimat', 'deep-country-lebanon', 'The 1861 statute that made sect the basis of the mountain\'s government is where Lebanon\'s confessional system begins.', 'related'],
+  ['deep-db-nahdaorigins', 'deep-pre-tanzimat', 'Butrus al-Bustani\'s Clarion of Syria, a founding text of the Nahda, is read here as a work of Ottoman imperial reform.', 'related'],
 ];

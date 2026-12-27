@@ -53,3 +53,44 @@ Saved: src/dp77224.pdf/.txt. Read: abstract; second term (96 deputies: 56 Muslim
 ## S12 Mehmet Kılıç, "Political Thought in Namık Kemal", Namık Kemal Üniversitesi Sosyal Bilimler MYO Dergisi 7:2 (2025) 14-25. Open access on DergiPark.
 URL: https://dergipark.org.tr/tr/download/article-file/5200299
 Saved: src/kilic.pdf/.txt. Read: biography sections 2.1-2.3 (Şinasi, Tasvir-i Efkar, Paris 1867, London Hürriyet, İbret 1872, Vatan play 1873, Kanun-i Esasi commission, Lesbos). Paraphrase only.
+
+## Quoted passages used in draft.md (verbatim; checked by check_quotes.py against saved files)
+- reorganisation
+- In the last 150 years a succession of accidents and divers causes have arisen which have brought about a disregard for the sacred code of Laws.
+- new institutions
+- the iron grasp
+- Imperial concessions shall extend to all our subjects, of whatever Religion or sect they may be
+- represents and applies the transcendent state's interests and will
+- All equal, and equally dear
+- all my subjects, who in my sight are all equal, and equally dear to me, and who are united to each other by the cordial ties of patriotism
+- The equality of Taxes entailing equality of burdens, as equality of duties entails that of rights.
+- the right to interfere, either collectively or separately
+- system
+- lacks empirical support throughout the empire's history
+- as Christians can never be on an equality with Moslems
+- structured around complex gradations of rank, status and faction – and not around religious difference
+- culture of sectarianism
+- full equality and complete freedom
+- not a single Druse was executed
+- organised score-settling
+- Far from doing away with confessionalism, this document enshrined it as the basis of administrative order.
+- you drink the same water and smell the same breeze, and the language that you speak and the earth on which you dwell and your interests and habits are but the same
+- look equally on every class of subject, granting no recognition to religious sects
+- Far from the liberal, egalitarian dispensation that some have discerned in Bustani's writings, this was a frank endorsement of the munificent authority of an autocratic state.
+- Hubbü'l-vatan mine'l-îmân
+- We believe that the state has no existence apart from the people. It cannot have an interest on its own.
+- Mesele-i Müsâvât
+- All the subjects of the Empire are without distinction called Ottomans no matter what religion they profess.
+- injurious to the safety of the State
+- The flimsy pretext put forward, that it was in accordance with the 113th Article of the Constitution, will not bear the most superficial examination,
+- Ehl-i islama bu bir ağlayacak ve matem edecek gündür
+- Tanzimat'ın temellerini yıkmak mümkün olur
+- bir emr-i gariptir
+- Milleti-i islamiye millet-i hakime iken böyle bir haktan mahrum kaldı
+- Devlet bizi yahudilerle beraber etti. Biz islamın teveffukuna razı idik
+- Müslümanlar bilirler ki tebaa-i gayri müslime dahi vatan karındaşları ve vatanın nef' ve zararında kendilerinin müşterikleridir
+- Ben artık Sultan Mahmud'un yolunda gitmeye mecbur olacağım
+- a way of belief and practice in respect of religion
+- The people ruled or governed; the subjects of a ruler or governor
+- a man's settled place of abode; his place of constant residence; his dwelling; his home
+- It was, or became, equal to it

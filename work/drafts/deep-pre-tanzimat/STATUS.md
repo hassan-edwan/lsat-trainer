@@ -11,3 +11,4 @@
 - sections 7-9 + What remains open written (full draft v1). Next: word count, style pass, quote check
 - Quote trim done: 25 substantive, 0 fails (check_quotes.py). 6311 words. Next: read-through, questions, JSON
 - read-through fact fixes done
+- DONE: out JSON written to work/out/deep-pre-tanzimat.json by drafts/deep-pre-tanzimat/build.py (6 questions B D A C E B). 6336 words, 10 sections, 25 substantive quotes, 0 quote fails.

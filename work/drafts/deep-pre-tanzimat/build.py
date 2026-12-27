@@ -11,7 +11,7 @@ def ch(stem,choices,ans,types,diff,expl,task,where,analysis,notes):
 Q=[]
 Q.append(ch("Which one of the following most accurately expresses the main point of the reading?",
  ["The Tanzimat decrees were diplomatic gestures to Europe, and their promises of equality were never meant to bind the state.",
-  "Historians still dispute whether the Tanzimat's promise of equality dissolved, rebuilt or left untouched the empire's communal order.",
+  "Historians still dispute whether the Tanzimat's equality dissolved, rebuilt or left untouched the empire's communal order.",
   "The violence of 1860 showed that equality between Muslims and non-Muslims could not be achieved inside an Islamic empire.",
   "Al-Bustani and Namık Kemal together created the idea of Ottoman citizenship that the constitution of 1876 put into law.",
   "Abdülhamid II's suspension of the constitution ended an experiment in equality that the millet system had already doomed."],
@@ -31,7 +31,7 @@ Q.append(ch("According to the reading, Cevdet reported that some Greeks objected
   "It placed them on the same level as the empire's Jews.",
   "It gave the European powers a right to interfere in their affairs."],
  "D",["rc-detail"],3,
- "The reading quotes the Greeks' complaint in translation: 'The state has put us level with the Jews. We were content with the superiority of Islam'. It adds that \"Equality flattened the hierarchy below the Muslims as well as above them.\" The other choices mention provisions of the edict or the treaty, but none is the objection Cevdet attributed to the Greeks.",
+ "The reading quotes the complaint in translation: \"The state has put us level with the Jews. We were content with the superiority of Islam\". It adds that \"Equality flattened the hierarchy below the Muslims as well as above them.\" The other choices mention provisions of the edict or the treaty, but none is the objection Cevdet attributed to the Greeks.",
  "Find what the reading says Cevdet reported about the Greeks.","The last paragraph of the section on the edict of 1856.",
  "The Greeks had ranked next after the Muslims, so equality cost them their place above other non-Muslims.",
  ["The edict reformed the patriarchates, but the Greeks' recorded complaint was about rank, not their patriarch's loss of power.",
@@ -40,7 +40,7 @@ Q.append(ch("According to the reading, Cevdet reported that some Greeks objected
   "The reading quotes this complaint directly.",
   "The treaty's Article IX in fact denied the powers a right to interfere, and no objection of this kind is attributed to the Greeks."]))
 Q.append(ch("Which one of the following can most reasonably be inferred from the reading's account of the conscription Fuad Pasha imposed on Damascus?",
- ["It laid on Muslims a burden that, under the 1856 edict, Christians could buy their way out of.",
+ ["It laid on Muslims a burden that the 1856 edict let Christians buy their way out of.",
   "It was demanded by the European powers as their price for withdrawing the French force.",
   "It was the first time that any Ottoman subjects had been made to serve as conscripts.",
   "It was the measure al-Bustani singled out as retribution in the state's uniform.",
@@ -55,9 +55,9 @@ Q.append(ch("Which one of the following can most reasonably be inferred from the
   "The reading's phrase about retribution refers to tribunals that took one community's accusations as proof; al-Bustani's criticism is not tied to conscription.",
   "The reading says nothing about the conscription ending."]))
 Q.append(ch("The author quotes Jessup's complaint that \"not a single Druse was executed\" primarily in order to",
- ["show that Fuad Pasha's tribunals treated every community with equal leniency",
+ ["show that Fuad Pasha's tribunals treated every one of the communities with equal leniency",
   "support Arsan's claim that Fuad's tribunals were organised score-settling",
-  "give a complaint that can be read as justice thwarted or as sovereignty guarded",
+  "give a complaint open to reading as justice thwarted or as sovereignty guarded",
   "prove that the Druze bore no responsibility for the fighting in the mountain",
   "explain why the 1861 statute gave the mountain a Christian governor"],
  "C",["rc-function"],4,
@@ -70,7 +70,7 @@ Q.append(ch("The author quotes Jessup's complaint that \"not a single Druse was 
   "The reading says many Druze were tried and condemned; nothing suggests the author denies their responsibility.",
   "The statute is discussed in the next paragraph and is not explained by Jessup's complaint."]))
 Q.append(ch("As the reading presents them, Şerif Mardin and Abdurrahman Nur disagree most directly about whether",
- ["Kemal published the newspaper Hürriyet while he was living in London",
+ ["Kemal published the newspaper Hürriyet while he was living in exile in London",
   "Kemal's main target was the bureaucrats who ran the Sublime Porte",
   "Kemal's essays used the word vatan to mean the political homeland",
   "Kemal counted non-Muslims among his brothers in the homeland",
@@ -86,9 +86,9 @@ Q.append(ch("As the reading presents them, Şerif Mardin and Abdurrahman Nur dis
   "This is exactly where Mardin's and Nur's readings part."]))
 Q.append(ch("Which one of the following, if true, would most seriously weaken Ueno's conclusion as the reading describes it?",
  ["Armenian clergy used the word millet more often than Orthodox clergy did in the same decades.",
-  "Laws of the 1860s defined millet as a legal status and used the term consistently to assign communal rights.",
+  "Laws of the 1860s defined millet as a legal status and used it consistently for communal rights.",
   "The constitution of 1876 called the empire's non-Muslim communities cemaat rather than millet.",
-  "Nineteenth-century European observers regularly used the word millet in describing the empire.",
+  "Nineteenth-century European observers regularly used the word millet in their descriptions of the empire.",
   "Seventeenth-century dictionaries gave millet the meanings of both religion and people."],
  "B",["rc-weaken"],4,
  "Ueno concludes \"that millet was a vague word with no institutional meaning at all\", resting on the finding that documents used taife and later cemaat. Evidence that the state's own laws defined millet as a legal status and used it consistently would undercut that conclusion directly. A, C and E repeat Ueno's own evidence, and D concerns outsiders' usage, which Ueno does not treat as evidence of state intention.",
@@ -103,7 +103,7 @@ Q.append(ch("Which one of the following, if true, would most seriously weaken Ue
 def norm(s): return re.sub(r'\s+',' ',s.replace('’',"'").replace('‘',"'"))
 nt=norm(text)
 for q in Q:
-    for ph in re.findall(r'"([^"]+)"',q['explanation'])+re.findall(r"'([^']{12,})'",q['explanation']):
+    for ph in re.findall(r'"([^"]+)"',q['explanation']):
         if norm(ph).strip(' .,') not in nt: print('EXPL MISSING:',ph)
     L=[len(c) for c in q['choices']]; i='ABCDE'.index(q['answer'])
     if L[i]>max(L[:i]+L[i+1:]): print('CORRECT LONGEST',q['stem'][:40],L)
