@@ -15,7 +15,11 @@
 """
 import json, re, sys, os
 
-BANK = 'public/samples/deep-readings.json'
+BANK = '/tmp/tighten-orig.json'
+if not os.path.exists(BANK):
+    # The bank as it was before the tightening pass (commit 842aa2d). Always cut from this, never from the live
+    # bank, so re-running apply on an already shipped reading cannot cut it twice.
+    os.system(f'git show 842aa2d:public/samples/deep-readings.json > {BANK}')
 SPLIT = re.compile(r'(?<=[.!?])(?:["\u201d\u2019\')\]]*)(\s+)(?=[A-Z"\u201c\u2018\'(\[])')
 
 

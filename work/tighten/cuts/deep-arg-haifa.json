@@ -1,0 +1,13 @@
+{"cut": ["2.2","2.3","6.5","7","8.4","10.8","13.1","13.5","14.6","15.5","19.5","19.6","20.4","20.5","20.6","20.7","24.2","26.7","42.3","45.2","45.3","48.1","49.3","52.2","53.2","55.7","56.6","56.7","59.2","59.6","61.5","61.8","65.9"],
+ "edits": [
+  {"old": "Qabaha records that Susan Abulhawa", "new": "The scholar Ahmad Qabaha records that Susan Abulhawa"},
+  {"old": "In 1981 the Iraqi director Kassem Hawal", "new": "In 1982 the Iraqi director Kassem Hawal"},
+  {"old": "Hawal's 1981 film, which some listings date to 1982, stayed close to the book.", "new": "Hawal's 1982 film stayed close to the book."},
+  {"old": "in a film Guedjali dates to 1994 and calls al-Mutabaqqi, The Remnant (the English Wikipedia calls it The Survivor and dates it to 1995)", "new": "in a 1995 film Guedjali calls al-Mutabaqqi, The Remnant (the English Wikipedia calls it The Survivor)"}
+ ],
+ "qedits": [
+  {"old": "The opening frames the question of the encounter's language as 'the question of whose story it is'", "new": "The opening ties the question of the encounter's language to 'whose story it is'"},
+  {"old": "'What it adds up to' says each pair is 'held in tension rather than resolved, and every adaptation has had to decide which half to make the ending.'", "new": "'What it adds up to' says the book 'holds each of its key words in tension' and that 'every adaptation has had to decide which half of each pair to make the ending.'"},
+  {"old": "'The famous English line chooses the first; the Arabic keeps all three open.'", "new": "'The famous English line chooses the first, while the Arabic keeps all three open.'"},
+  {"old": "That is Hawal's change (and Dad's Jewish couple also speak Arabic, but the choice is not unique to Dad).", "new": "That is Hawal's change."}
+ ]}

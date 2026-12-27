@@ -40,3 +40,7 @@ If a question note, explanation or "Where to look" was already wrong before your
 ## Leftover references to other readings
 
 Every reading must stand alone. If you find a leftover reference to another reading, such as "the kalām reading", "told elsewhere" or "the overview of this field", remove it. Use a cut if the whole sentence is a pointer. Otherwise use a minimal edit that deletes just the clause.
+
+## Re-running
+
+`tool.py` always cuts from the bank as it was before this pass, so `apply` is safe to re-run at any time. The ship script picks up any revised out file.

@@ -1,0 +1,8 @@
+{"cut": ["4.2","4.5","4.6","5.5","6.3","7.5","7.6","12","16.3","16.4","16.5","16.6","16.7","17.3","19.2","19.3","23.7","29.4","32.5","33.8","34.4","36.4","41.5","42.3","43.2","43.3","46.6","46.7","46.8","47.10","48.8","51.4","56.6","56.7","56.8","56.9"],
+"edits": [
+ {"old": "which Shatz renders as", "new": "which the journalist Adam Shatz renders as"},
+ {"old": "Either way the book was in readers' hands", "new": "The book was in readers' hands"},
+ {"old": "His targets this time included Adonis", "new": "His targets this time included the poet Adonis"},
+ {"old": "Kassab reports Darraj's reflection", "new": "Kassab reports the Palestinian critic Faysal al-Darraj's reflection"}
+],
+"qedits": []}

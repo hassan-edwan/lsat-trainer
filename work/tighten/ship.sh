@@ -12,10 +12,12 @@ new = []
 for s in d['tests'][0]['sections']:
     p = s['passages'][0]
     o = f"work/tighten/out/{p['id']}.json"
-    if p['id'] in done or not os.path.exists(o): continue
-    x = json.load(open(o)); p['text'] = x['text']; s['questions'] = x['questions']; new.append(p['id'])
+    if not os.path.exists(o): continue
+    x = json.load(open(o))
+    if x['text'] == p['text'] and x['questions'] == s['questions']: continue
+    p['text'] = x['text']; s['questions'] = x['questions']; new.append(p['id'])
 json.dump(d, open(f, 'w'), ensure_ascii=False)
-open('work/tighten/SHIPPED.txt', 'a').write(''.join(i + '\n' for i in new))
+open('work/tighten/SHIPPED.txt', 'a').write(''.join(i + '\n' for i in new if i not in done))
 print(' '.join(new))
 PY
 )
