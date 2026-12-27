@@ -1,0 +1,47 @@
+{
+ "cut": [
+  "4.5",
+  "5.8",
+  "26.12",
+  "52.3",
+  "14.10",
+  "18.5",
+  "22.3",
+  "26.6",
+  "31.6",
+  "33.4",
+  "36.6",
+  "37.4",
+  "44.5",
+  "53.6",
+  "55.1",
+  "55.2"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "The second paragraph, 'Three questions across the map' and 'What remains open'.",
+   "new": "The opening paragraphs and 'What remains open'."
+  },
+  {
+   "old": "The third paragraph of 'A challenge no one met'.",
+   "new": "'Why no one answered the challenge'."
+  },
+  {
+   "old": "The second and third paragraphs of 'Witnesses in a chain'.",
+   "new": "'A transmitter in the witness box'."
+  },
+  {
+   "old": "The third paragraph of 'Commentary and abrogation'.",
+   "new": "'When two verses disagree'."
+  },
+  {
+   "old": "The first paragraph of 'The outsiders' doubt'.",
+   "new": "'The more perfect the chain, the later the report'."
+  },
+  {
+   "old": "The second paragraph of 'Three questions across the map'.",
+   "new": "'A transmitter in the witness box'."
+  }
+ ]
+}
