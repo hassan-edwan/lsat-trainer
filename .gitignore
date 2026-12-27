@@ -12,3 +12,8 @@ data/*
 !data/README.md
 progress-summary.json
 voice-kit/work/
+
+# Full source texts saved while writing readings: may be copyrighted, never committed.
+work/src/
+work/batch/
+work/.lock
