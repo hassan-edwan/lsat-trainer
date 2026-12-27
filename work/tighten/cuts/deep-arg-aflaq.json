@@ -1,0 +1,96 @@
+{
+ "cut": [
+  "4.8",
+  "4.9",
+  "4.10",
+  "4.11",
+  "5.3",
+  "5.4",
+  "5.5",
+  "5.6",
+  "6.2",
+  "6.3",
+  "6.4",
+  "6.5",
+  "7.3",
+  "7.7",
+  "9.9",
+  "11.17",
+  "15.3",
+  "17.5",
+  "17.6",
+  "24.4",
+  "29.9",
+  "29.10",
+  "34.4",
+  "39.9",
+  "40.7",
+  "45.4",
+  "47.3",
+  "48",
+  "53.4",
+  "53.5",
+  "56.6",
+  "57.3"
+ ],
+ "edits": [
+  {
+   "old": "The historian Orit Bashkin, cited by Rapone,",
+   "new": "The historian Orit Bashkin, cited by the historian Spenser Rapone,"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'He did not ask them to convert. He asked them to inherit.'",
+   "new": "'He asked them to inherit it, and he did not ask them to convert.'"
+  },
+  {
+   "old": "It closes: 'What remains contested is what was contested in 1943. Was Aflaq's Islam a faith or a culture?'",
+   "new": "It closes: 'Whether Aflaq's Islam was a faith or a culture is still an open question.'"
+  },
+  {
+   "old": "The second paragraph, the paragraph beginning 'Set Haim and Rapone side by side', and the final section.",
+   "new": "The second paragraph, the paragraph beginning 'Haim and Rapone agree', and the final section."
+  },
+  {
+   "old": "'Everything depends on premise two. If God's choice tells us nothing about the Arabs, the conclusion does not follow.' Premise two is that 'a free choice of this kind is not arbitrary; it reflects something in the people chosen and the moment.'",
+   "new": "'Everything depends on the second premise, because if God's choice reveals nothing about the Arabs, the conclusion does not follow.' The second premise is that 'a free choice of this kind reflects something in the people chosen and in the moment, and so is not arbitrary.'"
+  },
+  {
+   "old": "especially the paragraph beginning 'Lay the argument out'.",
+   "new": "especially the paragraph beginning 'Set out step by step'."
+  },
+  {
+   "old": "'Aflaq's lecture begins from it and goes past it'",
+   "new": "'Aflaq's lecture begins from Zuraiq's and goes past it'"
+  },
+  {
+   "old": "'Zuraiq asked Christians to honour Muhammad as a great Arab. Aflaq asked them to take Islam itself, as culture, into their own identity.'",
+   "new": "'Zuraiq asked Christians to honour Muhammad as a great Arab, while Aflaq asked them to take Islam itself, as culture, into their own identity.'"
+  },
+  {
+   "old": "the paragraph beginning 'Notice what Zuraiq kept separate', and the paragraph beginning 'Then he turns to the members of his own community'.",
+   "new": "the paragraph beginning 'Zuraiq kept the two apart', and the paragraph beginning 'He then turns to the members of his own community'."
+  },
+  {
+   "old": "The paragraph beginning 'The closing sentence carries'",
+   "new": "The paragraph beginning 'That closing sentence carries'"
+  },
+  {
+   "old": "and it makes revolution into a kind of return'",
+   "new": "and it turns revolution into a kind of return'"
+  },
+  {
+   "old": "The paragraph beginning 'Here El-Attrache identifies the philosophical engine'",
+   "new": "The paragraph beginning 'El-Attrache finds the philosophical engine'"
+  },
+  {
+   "old": "'Both agree that the lecture makes Islam the soul of Arabism.'",
+   "new": "'Haim and Rapone agree that the lecture makes Islam the soul of Arabism.'"
+  },
+  {
+   "old": "the paragraphs beginning 'Rapone answers Haim directly' and 'Set Haim and Rapone side by side'.",
+   "new": "the paragraphs beginning 'Rapone answers Haim directly' and 'Haim and Rapone agree'."
+  }
+ ]
+}

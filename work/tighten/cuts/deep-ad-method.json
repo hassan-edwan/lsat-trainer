@@ -1,0 +1,35 @@
+{
+ "cut": [
+  "2.7",
+  "2.8",
+  "4.8",
+  "5.7",
+  "6.5",
+  "8.4",
+  "12.3",
+  "16.7",
+  "16.8",
+  "16.9",
+  "17.6",
+  "20.3",
+  "22.3",
+  "24.4",
+  "30.9",
+  "30.10",
+  "32.4",
+  "33.4",
+  "34.8",
+  "38.4",
+  "38.5",
+  "44.6",
+  "46.3",
+  "46.7"
+ ],
+ "edits": [
+  {
+   "old": "Rizvi's entry on Mulla Sadra gives the analytic camp",
+   "new": "Sajjad Rizvi's Stanford Encyclopedia entry on Mulla Sadra gives the analytic camp"
+  }
+ ],
+ "qedits": []
+}

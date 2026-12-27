@@ -1,0 +1,72 @@
+{
+ "cut": [
+  "2.3",
+  "6.7",
+  "6.10",
+  "7.8",
+  "12.7",
+  "14.4",
+  "17.5",
+  "18.7",
+  "19.5",
+  "19.6",
+  "20.4",
+  "20.5",
+  "23.3",
+  "26.8",
+  "27.3",
+  "27.4",
+  "30.3",
+  "31.8",
+  "32.3",
+  "44.5",
+  "50.3",
+  "50.4",
+  "50.5",
+  "57.2",
+  "57.3",
+  "59.7",
+  "61.2",
+  "65.4",
+  "65.5",
+  "67.3",
+  "67.4",
+  "67.5"
+ ],
+ "edits": [
+  {
+   "old": "He records variant verbs",
+   "new": "Kashani records variant verbs"
+  },
+  {
+   "old": "Qaysari, quoting the same saying of ʿAli, concedes more.",
+   "new": "Qaysari concedes more."
+  },
+  {
+   "old": "For him the two hands are pairs",
+   "new": "For Ibn Arabi the two hands are pairs"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The opening 'what this covers' paragraph and 'What the mirror shows'.",
+   "new": "The opening paragraphs and 'What the mirror shows'."
+  },
+  {
+   "old": "The reading explicitly avoids biography and mentions the dream only in passing.",
+   "new": "The reading gives Ibn Arabi's death date and place and nothing else of his life; it follows the chapter's argument."
+  },
+  {
+   "old": "Kashani quotes the saying in support of the objection; the reading never says he questions it.",
+   "new": "The reading mentions no such saying, and nothing in it has Kashani question the authenticity of a saying."
+  },
+  {
+   "old": "'turn out to be one'",
+   "new": "'therefore meet in one'"
+  },
+  {
+   "old": "and does not on this page call them fixed entities'",
+   "new": "and on this page does not call them fixed entities'"
+  }
+ ]
+}
