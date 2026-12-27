@@ -7,3 +7,6 @@
 - Sources gathered (see sources.md). Section plan: opening RAND 1950; 1928/1944 VN-M; Nash 'trivial'; PD at RAND; Schelling Grand Central + deterrence; Axelrod TFT; hawks and doves; Ultimatum fifteen societies + Binmore; Sen stranger and letter; fable/forecast/advice (Spiegler e-mail game, holdup); Madrid/south Lebanon (al-Biltaji, Aumann, Farhat); What remains open.
 - Next: write draft.md section by section.
 - draft.md: opening + sections 1-4 written (board games; Nash trivial; RAND; Grand Central).
+- draft.md: all sections written (full first draft). Next: fact/quote check, style pass, questions, JSON.
+- Fact pass and quote trim done: 25 substantive quotations (+5 titles), all checked by tools/qcheck.py (Lucas quote verified by eye: PDF line break 'cre-/w/ators', Spiegler p.4-5). Words ~7090. quotes.txt lists them.
+- Next: questions, JSON to work/out/deep-thy-games.json.

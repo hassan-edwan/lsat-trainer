@@ -57,3 +57,8 @@
 - URL: https://openknowledge.worldbank.org/handle/10986/27536 ; txt https://openknowledge.worldbank.org/server/api/core/bitstreams/9fcf36a1-658d-5c85-96c8-b44016746b35/content
 - Legitimacy: World Bank OKR, free from publisher. Saved wb-sovsukuk2017.txt
 - Read: sec. 2 (AAOIFI definition 2008, features, n.3), sec. 3 history (1990 first ringgit sukuk, Bahrain 2001, Malaysia 2002, GCC growth, Saxony-Anhalt 2004), conclusion (Nakheel).
+
+## S10 Akram 2022 (Leeds PhD)
+- Sitara Akram, "Riba Reconstructed", PhD thesis, University of Leeds, 2022. URL https://etheses.whiterose.ac.uk/id/eprint/31945/ ; PDF https://etheses.whiterose.ac.uk/id/eprint/31945/1/Akram_S_SLCS_PhD_2022.pdf
+- Legitimacy: White Rose eTheses. Saved akram2022.pdf, akram2022-raw.txt. Leeds notice: quotation with acknowledgement.
+- Read: pp. 36-38 (Mit Ghamr, Warde, hiyal, El-Gamal), p. 62 (Usmani 2007-8 fatwa, AAOIFI review, Kahf's 'new power alliance'). NB riba reading already used Akram's Warde/56-92% passages: avoid.

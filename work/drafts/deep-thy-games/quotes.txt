@@ -1,0 +1,31 @@
+Ten sentences of Nash's comments are reproduced verbatim as a footnote in the final report,
+Zur Theorie der Gesellschaftsspiele
+On the Theory of Board Games
+That's trivial, you know
+an equilibrium point is an n-tuple such that each player's mixed strategy maximizes [their] payoff if the strategies of the others are held fixed. Thus each player's strategy is optimal against those of the others.
+That's trivial, you know. That's just a fixed-point theorem.
+economists probably knew for a long time before 1950 that jointly dominating strategies could be Pareto inefficient
+noon at (the information booth at) Grand Central Terminal
+can often concert their intentions or expectations with others if each knows that the other is trying to do the same.
+If you are publicly invited to play chicken and say you would rather not, you have just played.
+for having enhanced our understanding of conflict and cooperation through game-theory analysis.
+widely cited Evolution of Cooperation is misleading on the subject of repeated games,
+finished only fourteenth out of the fifty strategies submitted.
+The Logic of Animal Conflict
+[p]aradoxically, it has turned out that game theory is more readily applied to biology than to the field of economic behaviour for which it was originally designed.
+The modal offer in low-stakes experiments is a fifty-fifty split of the surplus. In the rare occasions that an offer gets dangerously close to the standard prediction, the responder usually rejects it.
+only economists find the Ultimatum Game surprising.
+Economic Man - or Straw Man?
+the refuting of propositions that your opponent does not maintain.
+that people come equipped with mental cash registers that respond only to dollars.
+justified in criticizing Henrich et al for rhetoric suggesting that their empirical work embarrasses orthodox theory,
+game theory could not be refuted by any empirical observations, since it is not an empirical theory in the first place.
+Rational Fools: A Critique of the Behavioural Foundations of Economic Theory
+'Where is the railway station?' he asks me. 'There,' I say, pointing at the post office, 'and would you please post this letter for me on the way?' 'Yes,' he says, determined to open the envelope and check whether it contains something valuable.
+Strictly speaking, 'utility' is an empty placeholder which includes anything that might make an agent choose one option over another,
+are basically story-tellers, creators of make-believe economic systems.
+It is not a scientific response but an 'artistic' one,
+It is in fact a marvelous joke,
+we seem to have this tacit agreement not to mix these two pieces of knowledge.
+yield to blackmail due to the perception that it will leave the negotiating room with nothing if it is inflexible.
+eye for an eye
