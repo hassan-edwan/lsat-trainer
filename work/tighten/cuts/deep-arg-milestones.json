@@ -1,0 +1,71 @@
+{
+ "cut": [
+  "3",
+  "5.3",
+  "7.1",
+  "7.5",
+  "11.6",
+  "16.3",
+  "17.7",
+  "17.8",
+  "19.4",
+  "27.3",
+  "35.3",
+  "35.4",
+  "35.5",
+  "43.8",
+  "44.6",
+  "53.5"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "The opening paragraph that says what the reading covers, the paragraph beginning 'Step back, and the chain is plain', and the final section.",
+   "new": "The opening paragraphs, the paragraph beginning 'Laid out whole, the chain is plain', and the final section."
+  },
+  {
+   "old": "and the paragraph beginning 'Step back, and the chain is plain.'",
+   "new": "and the paragraph beginning 'Laid out whole, the chain is plain.'"
+  },
+  {
+   "old": "The reading says 'Qutb went further than his teacher', collapsing",
+   "new": "The reading says Qutb 'went further than any of his contemporaries', collapsing"
+  },
+  {
+   "old": "The reading says these societies are jahili 'not because their people worship idols but because of their institutions', namely assemblies that legislate. It then states: 'Deny the first equation, that obedience to human law is a kind of worship, and the rest does not follow.'",
+   "new": "The reading says of these societies that 'Their people do not worship idols, and what makes them jahili is their institutions', namely assemblies that legislate. It then states: 'If the first equation fails, the claim that obedience to human law is a kind of worship, the rest does not follow.'"
+  },
+  {
+   "old": "The reading says the opposite: they are jahili 'not because their people worship idols but because of their institutions.'",
+   "new": "The reading says the opposite: 'Their people do not worship idols, and what makes them jahili is their institutions.'"
+  },
+  {
+   "old": "adds 'Hold on to it. A later reader would take the withdrawal literally', and returns to it in the Shukri Mustafa paragraph: 'Here is the phrase worth holding on to. Where Qutb had counselled a withdrawal of the heart, Shukri concluded that jahili society had to be abandoned completely'",
+   "new": "adds 'A later reader would take the withdrawal literally', and returns to it in the Shukri Mustafa paragraph: 'Where Qutb had counselled a withdrawal of the heart, Shukri led his followers into physical isolation'"
+  },
+  {
+   "old": "The paragraph beginning 'That sentence about distance and ties' and the paragraph beginning 'Others took the other road.'",
+   "new": "The paragraph beginning 'The most important instruction in Milestones' and the paragraph beginning 'Other readers took the book as a warrant for action.'"
+  },
+  {
+   "old": "says 'Here the two readers divide': LaRossa",
+   "new": "says 'The two readers divide over this evidence': LaRossa"
+  },
+  {
+   "old": "The paragraph beginning 'Here the two readers divide', and",
+   "new": "The paragraph beginning 'The two readers divide', and"
+  },
+  {
+   "old": "'The same evidence supports both sentences.'",
+   "new": "'The same evidence supports both accounts.'"
+  },
+  {
+   "old": "The reading says the leaders told Qutb they had bought weapons, and that he later tried to cancel a shipment.",
+   "new": "The reading says Qutb let training continue and later tried to cancel an arms shipment."
+  },
+  {
+   "old": "The reading describes regular meetings between Qutb and the network's leaders in 1965.",
+   "new": "The reading describes Qutb meeting the network's leaders in 1965."
+  }
+ ]
+}

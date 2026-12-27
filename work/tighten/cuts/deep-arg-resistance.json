@@ -1,0 +1,12 @@
+{"cut": ["3.5","4.3","4.6","5.2","5.5","5.7","7.3","7.6","11.4","11.7","13.3","15.6","15.8","22.12","22.13","22.14","22.15","22.16","23.9","23.10","25.6","28.5","33.3","33.6","35.6","35.11","38.3","38.6","38.7","39.4","40.5","42.13","46"],
+ "edits": [
+  {"old": "Wallace's 2010 doctoral thesis on modern", "new": "The Irish scholar Bridget Wallace's 2010 doctoral thesis on modern"},
+  {"old": "as Siddiq's chronology records", "new": "as Muhammad Siddiq's chronology records"},
+  {"old": "She connects the change to Fanon's account", "new": "She connects the change to Frantz Fanon's account"},
+  {"old": "Schofield's thesis recalls", "new": "Clemency Schofield's thesis recalls"}
+ ],
+ "qedits": [
+  {"old": "In the passage the reading quotes, Kanafani says the Arab reader and the Palestinian emigrant must study the literature's 'persistent continuation' now 'because it is fundamentally", "new": "In the passage the reading quotes, Kanafani says his history could not wait 'because it is fundamentally"},
+  {"old": "Here a poet takes that definition as a personal pledge.'", "new": "Tuqan takes that definition as a personal pledge.'"},
+  {"old": "'So the elegy was more than a matter of taste. It treated the wound as if the body were already dead. Resistance literature insisted that the body was alive.'", "new": "'The elegy, on this view, treated the wound as if the body were already dead, and resistance literature insisted that the body was alive.'"}
+ ]}

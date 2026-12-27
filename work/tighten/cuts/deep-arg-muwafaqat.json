@@ -1,0 +1,37 @@
+{
+ "cut": [
+  "2.5",
+  "2.6",
+  "4.5",
+  "4.6",
+  "5.4",
+  "8.4",
+  "8.5",
+  "10.4",
+  "16.5",
+  "18.4",
+  "22.6",
+  "26.8",
+  "33.3",
+  "37.5",
+  "37.6",
+  "37.7",
+  "38.5",
+  "38.6",
+  "42.4",
+  "53.5",
+  "53.6"
+ ],
+ "edits": [
+  {
+   "old": "Al-Shatibi adds two Andalusian versions.",
+   "new": "Al-Shatibi adds an Andalusian version."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the last section returns to 'the dream came by ittifāq … and the book asks for muwāfaqa'.",
+   "new": "the word study calls it 'a title that came by coincidence for a book that demands conformity', and the last section returns to a purpose that is muwāfiq to God's."
+  }
+ ]
+}

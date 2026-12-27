@@ -1,0 +1,12 @@
+{"cut": ["2.5","4.9","8.1","9.7","10.3","10.4","13.8","13.11","13.12","15.7","25.10","34.5","45.2","46.4","46.5","47"],
+ "edits": [
+  {"old": "Khoury draws the moral:", "new": "The novelist Elias Khoury draws the moral:"},
+  {"old": "Following al-Musawi, Hindi reads", "new": "Following Muhsin al-Musawi, Hindi reads"}
+ ],
+ "qedits": [
+  {"old": "'movement away ends in death, here a death without meaning'", "new": "'movement away ends in death, here a meaningless death in the infernal interior of a water tank'"},
+  {"old": "notes that 'the broken sentence, marking a frontier it never completes, takes on symbolic weight', and ends: 'The man who could have told him what the river meant is dead, and he remembers only half the sentence.'", "new": "notes that 'the broken sentence marks a frontier it never completes', and ends: 'The man who could have told him what the river meant is dead, and Abu Qais remembers only half the sentence.'"},
+  {"old": "'absorbs that objection rather than denying it'", "new": "'absorbs that objection instead of denying it'"},
+  {"old": "fear 'is, in Siddiq's sentence, exactly why the men are silent', but 'the fear is not offered as an excuse. It is the symptom', so 'the weight in Siddiq's argument therefore rests not on a choice in the last minutes but on the consciousness the men brought into the tank'", "new": "'In Siddiq's sentence, fear is exactly why the men are silent', yet Siddiq 'treats the fear as a symptom rather than an excuse', so 'The weight of Siddiq's argument therefore rests less on any choice in the last minutes than on the consciousness the men brought into the tank'"},
+  {"old": "the paragraphs beginning 'Notice which premise' and 'Siddiq's version absorbs'", "new": "the paragraphs beginning 'Hindi's version depends' and 'Siddiq's version absorbs'"}
+ ]}

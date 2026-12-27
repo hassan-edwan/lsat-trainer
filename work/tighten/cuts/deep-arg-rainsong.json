@@ -1,0 +1,51 @@
+{
+ "cut": [
+  "2.2",
+  "2.3",
+  "4.4",
+  "6.5",
+  "7.4",
+  "7.6",
+  "8.4",
+  "10.5",
+  "11.6",
+  "12.4",
+  "12.5",
+  "20.4",
+  "21.4",
+  "22.3",
+  "36.1",
+  "40.4",
+  "47.3",
+  "55.8",
+  "58.4",
+  "58.5",
+  "58.6",
+  "61.2",
+  "64.4",
+  "70.5",
+  "72.7",
+  "73.2",
+  "73.3",
+  "74.3",
+  "75.5",
+  "83.6",
+  "87"
+ ],
+ "edits": [
+  {
+   "old": "Dahou counted the poem's key words.",
+   "new": "Asia Dahou counted the poem's key words."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "concludes: 'Hunger is not a shortage in this passage... The hunger is a matter of who eats.'",
+   "new": "concludes that the grain is there, 'so the hunger in this passage is a matter of who eats.'"
+  },
+  {
+   "old": "Dahou and Awwas and Keziz describe the metre approvingly; no critic",
+   "new": "Awwas and Keziz say the metre fits the poet's state; no critic"
+  }
+ ]
+}

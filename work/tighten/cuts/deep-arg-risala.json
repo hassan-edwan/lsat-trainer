@@ -1,0 +1,9 @@
+{"cut": ["3.3","5.3","5.4","6.5","6.6","6.7","7.2","11.2","21.5","22.1","22.4","30.2","30.6","36.4","38.5","38.6","39.3","39.4","39.5","42.6","47.1","50.7","56.5","56.7","58.7","58.11","60.2","60.4","63","65"],
+ "edits": [
+  {"old": "Najah Nadi Ahmad treats this definition", "new": "The Oxford scholar Najah Nadi Ahmad treats this definition"},
+  {"old": "Othman reads the same pages more pointedly.", "new": "Othman reads these pages pointedly."},
+  {"old": "Melchert explains what drove it.", "new": "Christopher Melchert explains what drove it."}
+ ],
+ "qedits": [
+  {"old": "\"note\": \"Melchert disputes Hallaq's view of the regional schools.\"", "new": "\"note\": \"The reading reports no such denial by Hallaq, and Melchert accepts only half of Hallaq's case.\""}
+ ]}

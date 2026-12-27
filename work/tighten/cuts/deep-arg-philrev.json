@@ -1,0 +1,10 @@
+{"cut": ["2.5","2.6","5.5","11.5","21.4","24.6","25.5","31.3","31.4","36","39.8","39.9","41.6","44.5","48.6","50.3","52.2","52.3","52.4","52.5","52.6"],
+ "edits": [],
+ "qedits": [
+  {"old": "'matters less than the social position of the two men'", "new": "'matters less than the social position the two men shared'"},
+  {"old": "in August 1953 is a reply to \\\"philosophy of the coup\\\" in August 1952.'", "new": "in August 1953 replies to \\\"philosophy of the coup\\\" in August 1952.'"},
+  {"old": "The reading reports Heikal's claim that Taha Husayn insisted on the word 'revolution', but does not make the title his invention.", "new": "The reading never mentions Taha Husayn; it reports Heikal's claim that he himself proposed the word 'philosophy'."},
+  {"old": "'No note explained the double revolution or the land reform'", "new": "'no note explained the double revolution or the land reform'"},
+  {"old": "The paragraph beginning 'The Arab circle is also where Palestine changes place'", "new": "The paragraph beginning 'In the Arab circle Palestine changes place'"},
+  {"old": "The reading reports this variant from the Birzeit thesis; it does not bear on the shift.", "new": "The month of the strikes does not bear on when the shift took place."}
+ ]}

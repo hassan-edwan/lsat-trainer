@@ -1,0 +1,12 @@
+{"cut": ["3.7","4.3","4.6","6.4","6.5","11.7","16.2","16.7","17.7","17.8","23.8","31.7","34.3","34.7","43.2","47.5","49.7","52.2","52.3","52.4","52.8","52.9"],
+ "edits": [],
+ "qedits": [
+  {"old": "The reading sums it up: 'The mimicry exposes the system; it does not defeat it.'", "new": "The reading sums it up: 'The mimicry exposes the system and leaves it standing.'"},
+  {"old": "CORRECT. This matches 'The mimicry exposes the system; it does not defeat it.'", "new": "CORRECT. This matches 'The mimicry exposes the system and leaves it standing.'"},
+  {"old": " The reading flags that this distinction 'will matter at the end', where Saeed is left on the stake.", "new": ""},
+  {"old": "'Despite all the demythologising, Saeed gains self-respect only when the bloodied fighter mistakes him for one of his own. The book honours the cell as well as the letter.'", "new": "'For all the demythologising, Saeed gains self-respect only when the bloodied fighter mistakes him for one of his own, and the book honours the cell as well as the letter.'"},
+  {"old": "The last paragraph of 'Readers, prizes and a gravestone' and the second paragraph of 'What it adds up to'.", "new": "The paragraph beginning 'The deeper disagreement' in 'Readers, prizes and a gravestone', and the second paragraph of 'What it adds up to'."},
+  {"old": "'The one place this collaborator could never have gone is the place his letters come from.'", "new": "'The letters come from the one place this collaborator could never have gone.'"},
+  {"old": "objection 'in three steps'", "new": "objection in 'three precise steps'"},
+  {"old": "The paragraph says the objection 'comes in three steps'", "new": "The paragraph sets out the objection in 'three precise steps'"}
+ ]}
