@@ -564,6 +564,7 @@ export const NODES = {
   'deep-law-bioethics': ['law', 2, 'Islamic bioethics'],
   'deep-now-gerd': ['now', 2, 'The Nile dam'],
   'deep-ch-umayyads': ['history', 2, 'The Umayyads'],
+  'deep-sa-mughals': ['southasia', 2, 'The Mughals'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2153,4 +2154,9 @@ export const LINKS = [
   ['deep-ch-umayyads', 'deep-ch-andalus', 'The Umayyad emirate and caliphate of Cordoba founded by the prince who swam the Euphrates is followed there as a society.', 'related'],
   ['deep-ch-umayyads', 'deep-art-mosque', 'The Dome of the Rock and the Great Mosque of Damascus are read there as buildings and as messages to Muslims and Christians.', 'related'],
   ['deep-ch-umayyads', 'deep-db-shuubiyya', 'The later argument over Arab and non-Arab standing grew from the clientage and the exclusions of the Umayyad mawali.', 'related'],
+  ['deep-sa-hub-partition', 'deep-sa-mughals', 'The empire before the Raj whose memory both nations of 1947 still fight over: Akbar\'s universal peace and Aurangzeb\'s two reputations.'],
+  ['deep-sa-mughals', 'deep-sa-darashikoh', 'The prince Iqbal blamed for reviving Akbar\'s heresy, and his treatise on Sufism and the Upanishads.', 'related'],
+  ['deep-sa-mughals', 'deep-law-codes', 'Was the Fatawa-yi \'Alamgiri a code? The later codifications of Islamic law, from the Mecelle on.', 'related'],
+  ['deep-ir-safavid', 'deep-sa-mughals', 'The neighbouring empire of the same centuries, which made Iran Shi\'i while the Mughals tried universal peace.', 'related'],
+  ['deep-sa-mughals', 'deep-essay-iqbal', 'The poet who called Aurangzeb the last arrow in the quiver, and his philosophy of the self.', 'related'],
 ];

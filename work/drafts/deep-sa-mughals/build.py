@@ -7,7 +7,7 @@ Q.append({"stem":"Which one of the following most accurately expresses the main 
 "choices":[
 "The Mughal emperors moved steadily away from Babur's holy-war rhetoric, so that Aurangzeb's religious policies were a brief exception that modern politics has exaggerated.",
 "Badauni's hostile history is the only reliable witness to Akbar's reign, and once it is accepted the disputes over Aurangzeb's reign largely disappear.",
-"The Mughals' religious policies, from Babur's victory to Aurangzeb's law book, are recorded by sources that support opposed readings, and those unresolved readings now feed rival Indian and Pakistani politics of memory.",
+"The sources on Mughal religious policy support opposed readings that remain unresolved, and those readings now feed rival Indian and Pakistani politics of memory.",
 "Sarkar's History of Aurangzib has been refuted by Truschke, whose count of temples shows that Mughal rule was never shaped by religion.",
 "Indian and Pakistani nationalists disagree about the Mughals because Pakistani writers rely on Persian poetry while Indian writers rely on court documents."],
 "answer":"C","types":["rc-main-point"],"difficulty":3,"skills":[],"flaws":[],
@@ -26,7 +26,7 @@ Q.append({"stem":"According to the reading, which one of the following is true o
 ["The reading says Blochmann worked through Badauni's text.","That is Abu'l-Fazl's claim, set against the list, not what the list shows.","The reading describes the members as 'nearly all of them already at court'.","Max Müller used Badauni's account. He did not compile the list.","CORRECT. Both facts are stated directly."])})
 Q.append({"stem":"The author mentions that the Mir'at-i 'Alam says the emperor gave repentant musicians an allowance or land primarily in order to",
 "choices":["show that the court historians of Aurangzeb's reign were secretly critical of him",
-"indicate that a source celebrating Aurangzeb's piety also complicates the claim that he banned music for everyone",
+"show that a eulogy of Aurangzeb complicates the claim that he banned all music",
 "prove that Khafi Khan's story of Music's funeral was invented by British translators",
 "explain why the Fatawa-yi 'Alamgiri contains no rulings on music",
 "illustrate Sarkar's theory that an Islamic state must persecute its non-Muslim subjects"],
@@ -35,19 +35,19 @@ Q.append({"stem":"The author mentions that the Mir'at-i 'Alam says the emperor g
 "breakdown":bd("Ask why the detail is there, not what it says.","The last paragraph of 'Sarkar's Aurangzib'.","It follows 'Its weakness, critics argue, lies in what it does with them' and leads into Brown's question, so it complicates a reading of the evidence.",
 ["The Mir'at-i 'Alam is quoted as a eulogy, not as hidden criticism.","CORRECT. The detail sits between the music ban story and Brown's question.","The reading never says British translators invented Khafi Khan's story.","The reading says nothing about rulings on music in the Fatawa.","The detail cuts against the older view rather than illustrating Sarkar's theory."])})
 Q.append({"stem":"Sood's finding about the four histories written around 1700 would most directly be used to challenge which one of the following claims?",
-"choices":["Akbar abolished the jizya in 1579.","Babur took the title ghazi after his victory at Kanwa.","Abu'l-Fazl was killed in 1602 at the instigation of Prince Salim.","The Mughal past was understood by the empire's own officials chiefly as a contest between Islam and Hinduism.","Aurangzeb commissioned a compilation of Hanafi law."],
+"choices":["Akbar abolished the jizya, the poll tax on non-Muslims, in 1579.","Babur took the title ghazi after his victory over Rana Sanga at Kanwa.","Abu'l-Fazl was killed in 1602 at the instigation of Prince Salim.","Mughal officials saw their past mainly as a Hindu-Muslim contest.","Aurangzeb commissioned a large compilation of Hanafi law around 1670."],
 "answer":"D","types":["rc-inference"],"difficulty":3,"skills":[],"flaws":[],
 "explanation":"Sood finds that 'Islam or Hindu-Muslim distinctions are not fundamental to the interpretations of the Mughal past found in the four histories.' The last section uses this against the premise shared by both nationalisms: 'Sood's officials of 1700, three of them Hindu, did not tell the story that way.'",
 "breakdown":bd("Match the finding to the claim it undercuts.","'Two witnesses' and the last paragraph of 'The last arrow in the quiver'.","The finding is about how officials framed the past, so it bears on a claim about framing, not on dated events.",
 ["The histories themselves discuss the abolition, so the finding does not challenge it.","Nothing in Sood's finding concerns Babur's title.","Abu'l-Fazl's death comes from Blochmann and is not touched by Sood.","CORRECT. The finding is used against exactly this premise.","Sood notes the regime's formal Hanafi adherence, which fits the compilation."])})
 Q.append({"stem":"Which one of the following, if true, would most seriously weaken the explanation the Aeon essay gives for Aurangzeb's destruction of temples?",
-"choices":["Provincial records showed that most temples pulled down after 1669 had patrons with no known link to rebels and were destroyed under the general order alone.",
+"choices":["Most temples pulled down after 1669 turn out to have had patrons with no known link to rebels.",
 "Hindu kings before the seventh century had never attacked one another's temples.",
 "The Mir'at-i 'Alam was in fact written by Muhammad Baqa rather than Bakhtawar Khan.",
 "Aurangzeb issued more orders protecting Jain temples than the essay records.",
 "The proportion of Hindus in the nobility rose even faster under Shah Jahan than under Aurangzeb."],
 "answer":"A","types":["rc-weaken"],"difficulty":4,"skills":[],"flaws":[],
-"explanation":"The essay argues temples were destroyed 'mainly when their patrons supported rebels or otherwise undermined the state'. Evidence that most destroyed temples had no such link, and fell to the general order, attacks that explanation directly.",
+"explanation":"The essay argues temples were destroyed 'mainly when their patrons supported rebels or otherwise undermined the state'. Evidence that most destroyed temples had no such link attacks that explanation directly.",
 "breakdown":bd("Identify the essay's causal claim, then find the choice that cuts the cause from the effect.","The second paragraph of 'A few dozen temples'.","The claim is a motive: political punishment. A weakener shows destruction without that motive.",
 ["CORRECT. It removes the political motive from most cases.","The essay says Hindu kings began the practice 'by the seventh century'. Earlier restraint does not touch the motive claim.","Authorship of the eulogy does not affect why temples were destroyed.","More protective orders would strengthen the essay, not weaken it.","A faster rise under Shah Jahan bears on the nobility argument, not on the temple explanation."])})
 Q.append({"stem":"The reading suggests that Iqbal's poem of 1918 and the Hindu nationalist campaigns described by Dadawala would most likely agree that",

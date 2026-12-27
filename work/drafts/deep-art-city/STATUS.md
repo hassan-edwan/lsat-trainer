@@ -1,9 +1,8 @@
 # STATUS deep-art-city
-Started 2026-12-27. Stage: gathering sources. Nothing drafted yet.
-Next: find open sources (Abu-Lughod 1987 IJMES?, Raymond, Marçais PD?, hisba manuals PD translations, Lane).
-- escholarship.mcgill.ca (Goddard 1999 MA thesis): CAPTCHA bot check. Not used.
-- www.nlc-bnc.ca (Goddard via Theses Canada): not on network allowlist.
-- wrap.warwick.ac.uk (Nassar 2018): not allowlisted.
-- escholarship.org: 202 empty (bot wall), not retried.
-- books.openedition.org: tunnel closed mid-exchange twice (proxy fault); not retried further.
-- journals.openedition.org: same tunnel failure.
+Stage: sources mostly gathered (see sources.md S1-S8). Next: find a source on von Grunebaum/Marcais/Hakim if possible, then plan + draft.
+Draft file: drafts/deep-art-city/draft.md (not yet started).
+Anchor: O'Meara 2004 Leeds thesis (fes.txt; OCR has displaced words: quote only contiguous spans, check with check_quotes.py).
+Opening scene idea: Lane's Mohtesib in Cairo, bread-seller tied to window of the Ashrafiyya mosque (lane-egyptians.txt ~5680).
+Words: suq (swq), muhtasib (Hsb), hara (Hwr), khitta (xT).
+Hosts failed:
+- escholarship.mcgill.ca CAPTCHA; www.nlc-bnc.ca, wrap.warwick.ac.uk, mamluk.uchicago.edu not allowlisted; escholarship.org 202 empty; books.openedition.org and journals.openedition.org tunnel closed (proxy); era.ed.ac.uk bitstream returned nothing once; Perseus doc 0041 wqf not found.

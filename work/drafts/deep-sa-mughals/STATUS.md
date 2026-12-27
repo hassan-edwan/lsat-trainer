@@ -14,3 +14,4 @@
 - draft.md: sections through 'The last arrow in the quiver' written. Next: What remains open, then quote check, questions, JSON.
 - draft complete (all 12 sections). Next: quote check, style check, questions, JSON.
 - Quote check done (29 substantive incl. Iqbal; all verified, OCR ones fuzzy>=0.87). Style check done. Next: questions + JSON.
+- DONE: work/out/deep-sa-mughals.json written (6,6xx words, 12 sections, 6 questions, 29 substantive quotes incl. Iqbal). build.py regenerates the JSON from draft.md. Remaining: report only.
