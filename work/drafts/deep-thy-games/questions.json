@@ -1,0 +1,290 @@
+[
+ {
+  "stem": "Which one of the following most accurately expresses the main point of the reading?",
+  "choices": [
+   "Experiments since 1950 have refuted game theory so thoroughly that its remaining defenders now present its models only as instructive fables.",
+   "Nash's equilibrium settled the question that von Neumann and Morgenstern left open, namely which of a game's many outcomes rational players will reach.",
+   "Players have departed from game theory's predictions since 1950, and what that shows turns on the disputed question of what the theory is for.",
+   "Applications to Arab-Israeli bargaining show that game theory works better as advice to negotiators than as a description of how they actually reasoned.",
+   "Evolutionary game theory ended the dispute over rationality by replacing reasoning players with selection, which explains fairness in the ultimatum game."
+  ],
+  "answer": "C",
+  "types": [
+   "rc-main-point"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The opening states that 'from the first experiment the people who played its games did not play them as the theory said' and that 'The disputed question is what the theory is for.' Each section stages one form of that dispute, and the last section lists it as open. A overstates, B contradicts the equilibrium-selection objection, D and E draw conclusions the reading leaves open.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find the statement that covers the whole reading, not one section."
+    },
+    {
+     "label": "Where to look",
+     "text": "The second paragraph of the opening and the first item under What remains open."
+    }
+   ],
+   "analysis": "The reading follows the theory's failures in experiments and asks whether they matter, which depends on whether the theory describes, prescribes or tells fables. It gives no verdict.",
+   "choices": [
+    {
+     "note": "Too strong. The reading presents the fable view as one of three positions, and Binmore defends the descriptive orthodoxy."
+    },
+    {
+     "note": "The reading says equilibrium 'is a condition, not a forecast' and that many games have many equilibria."
+    },
+    {
+     "note": "CORRECT. It names the recurring gap between play and prediction and the open question of what the theory is for."
+    },
+    {
+     "note": "The reading says it remains open whether the applications describe, recommend or tell stories."
+    },
+    {
+     "note": "The reading reports that evolutionary theory inherited its own equilibrium selection problem."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "According to the reading, in the 2004-2005 tournament that most closely copied Axelrod's rules, tit for tat",
+  "choices": [
+   "finished fourteenth of the fifty strategies entered",
+   "won for a third time against more than sixty rival entries",
+   "lost only to a simpler strategy that never retaliated first",
+   "was withdrawn because it could not cope with random moves",
+   "tied for first place with two more complicated strategies"
+  ],
+  "answer": "A",
+  "types": [
+   "rc-detail"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The reading reports that tit for tat 'finished only fourteenth out of the fifty strategies submitted' and that the two winners were adaptive strategies, far more complicated than Rapoport's.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Locate a stated fact."
+    },
+    {
+     "label": "Where to look",
+     "text": "The section on Axelrod's tournaments, paragraph on later contests."
+    }
+   ],
+   "analysis": "The later tournaments are mentioned once, with a single result for tit for tat.",
+   "choices": [
+    {
+     "note": "CORRECT. This is the result the reading quotes from the encyclopedia."
+    },
+    {
+     "note": "Sixty-three entrants belong to Axelrod's second tournament, which tit for tat did win."
+    },
+    {
+     "note": "The winners were adaptive and more complicated, not simpler."
+    },
+    {
+     "note": "Nothing is said of withdrawal."
+    },
+    {
+     "note": "The two winners were other strategies, and tit for tat ranked far below them."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "Based on the reading, Binmore would be most likely to agree with which one of the following?",
+  "choices": [
+   "Orthodox economic theory assumes that people maximise their own money, so generous ultimatum offers count against it.",
+   "The emphasis on tit for tat is the most reliable lesson of Axelrod's work on the repeated prisoner's dilemma.",
+   "Most experienced subjects in repeated public-goods games keep contributing generously to the shared pot.",
+   "The fieldwork in the fifteen small-scale societies was carried out too carelessly to support any conclusion.",
+   "Generous offers by people new to a one-shot game do not by themselves refute the theory he defends."
+  ],
+  "answer": "E",
+  "types": [
+   "rc-inference"
+  ],
+  "difficulty": 4,
+  "skills": [],
+  "flaws": [],
+  "explanation": "Binmore says orthodox theory has no selfishness axiom, calls the fieldwork 'entirely admirable', reports that about nine in ten experienced subjects end up free riding, and argues that the subjects 'played each game too briefly to learn it'. E follows. A, B, C and D each contradict a stated view.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Infer a view consistent with Binmore's stated positions."
+    },
+    {
+     "label": "Where to look",
+     "text": "Offers in fifteen societies, the paragraphs on the commentary, and the Axelrod section."
+    }
+   ],
+   "analysis": "Binmore's defence rests on revealed preference and on learning. Inexperienced generosity is therefore no refutation.",
+   "choices": [
+    {
+     "note": "Binmore denies that orthodox theory has a selfishness axiom."
+    },
+    {
+     "note": "Binmore calls Axelrod's book misleading because of its emphasis on tit for tat."
+    },
+    {
+     "note": "Binmore reports that about nine in ten subjects end up free riding."
+    },
+    {
+     "note": "Binmore praises the fieldwork and attacks only the interpretation."
+    },
+    {
+     "note": "CORRECT. It follows from Binmore's appeal to learning and to the absence of a selfishness axiom."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "The discussion of Rubinstein's e-mail game functions primarily to",
+  "choices": [
+   "show that laboratory subjects follow backward induction when the stakes are high",
+   "give a result its own author treated as a paradox, not as a forecast",
+   "prove that common knowledge can be reached by sending enough confirmations",
+   "show that Bayes's rule is unnecessary for analysing problems of coordination",
+   "explain why the generals in Spiegler's story would choose to attack together"
+  ],
+  "answer": "B",
+  "types": [
+   "rc-function"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The reading says Rubinstein 'put the word prediction in scare quotes and called the result paradoxical', and Spiegler calls it 'a marvelous joke' that teaches without predicting. The example supports the fable view in the section on what the theory is for.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Identify why the example is included."
+    },
+    {
+     "label": "Where to look",
+     "text": "Fable, forecast or advice?, the paragraphs on the e-mail game."
+    }
+   ],
+   "analysis": "The e-mail game is offered as a result that theorists themselves do not take as a prediction.",
+   "choices": [
+    {
+     "note": "Subjects attack after seeing a large number, against the induction."
+    },
+    {
+     "note": "CORRECT. It is the theorist's own treatment of the result as paradox that the reading stresses."
+    },
+    {
+     "note": "The messages always stop at some point, so common knowledge is never reached."
+    },
+    {
+     "note": "The induction relies on a Bayesian calculation, so this is backwards."
+    },
+    {
+     "note": "The equilibrium is that neither general attacks, and the reading explains why."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "Henrich and colleagues and Binmore, as presented in the reading, disagree most clearly about whether",
+  "choices": [
+   "ultimatum offers differed from one small-scale society to the next",
+   "the fieldwork in the small-scale societies was carefully carried out",
+   "the ultimatum game was first analysed experimentally by Güth and his colleagues",
+   "the subjects' play counts against the orthodox model of economic man",
+   "the French and the English drive on different sides of the road"
+  ],
+  "answer": "D",
+  "types": [
+   "rc-point-at-issue"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "Henrich and colleagues read the results against the selfish model, while Binmore charges them with 'the refuting of propositions that your opponent does not maintain.' Neither disputes the variation, the quality of the fieldwork, or the history of the game.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find the claim one party affirms and the other denies."
+    },
+    {
+     "label": "Where to look",
+     "text": "Offers in fifteen societies."
+    }
+   ],
+   "analysis": "The dispute is over interpretation. Binmore accepts the data and rejects the conclusion drawn from it about economic man.",
+   "choices": [
+    {
+     "note": "The variation is reported by the authors and not contested by Binmore."
+    },
+    {
+     "note": "Binmore calls the fieldwork entirely admirable."
+    },
+    {
+     "note": "This is history that neither party disputes."
+    },
+    {
+     "note": "CORRECT. This is the point at issue between the authors and Binmore."
+    },
+    {
+     "note": "This is Binmore's illustration, not a disputed claim."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "Which one of the following, if true, would most weaken the objection the reading raises against Farhat's use of chicken and the prisoner's dilemma?",
+  "choices": [
+   "Many other scholars have also described the Hezbollah-Israel conflict as following unwritten rules.",
+   "Before 1996, an analyst using the chicken model predicted in writing when the limits would fail.",
+   "Jervis's spiral model was first proposed for conflicts between states rather than other actors.",
+   "The April Understanding of 1996 was negotiated with the help of outside governments.",
+   "Farhat's thesis covers a longer period than most other studies of the same conflict."
+  ],
+  "answer": "B",
+  "types": [
+   "rc-weaken"
+  ],
+  "difficulty": 4,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The objection is that 'A model chosen after the events, with periods assigned to one game or another to fit what happened, cannot easily be shown wrong.' A prediction made in advance from the same model would show that it can be tested against events, which weakens the objection.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Weaken the post-hoc objection."
+    },
+    {
+     "label": "Where to look",
+     "text": "Zero-sum at Madrid, chicken in south Lebanon, last paragraph."
+    }
+   ],
+   "analysis": "The objection says the model only fits the past. Evidence that the model forecast a turn before it happened answers that directly.",
+   "choices": [
+    {
+     "note": "Agreement among other scholars on unwritten rules does not show the model can be tested."
+    },
+    {
+     "note": "CORRECT. A written forecast made before the event shows the model could have been wrong."
+    },
+    {
+     "note": "The origin of the spiral model does not bear on whether this use can be tested."
+    },
+    {
+     "note": "Outside help in negotiation is irrelevant to the objection."
+    },
+    {
+     "note": "A longer period does not make a post-hoc fit testable."
+    }
+   ]
+  }
+ }
+]

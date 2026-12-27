@@ -1,6 +1,6 @@
 {
-  "version": 588,
-  "notes": "Hub rewrite: current-events hub now argues its quarrels",
+  "version": 589,
+  "notes": "New: game theory and its critics, from von Neumann and Nash to the ultimatum game and Arab-Israeli bargaining",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",

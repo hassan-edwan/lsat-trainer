@@ -1,0 +1,404 @@
+{
+ "passages": [
+  {
+   "id": "deep-thy-games",
+   "title": "You Have Just Played: game theory, its equilibria and its critics",
+   "subject": "social-science",
+   "topics": [
+    "game theory",
+    "Nash equilibrium",
+    "prisoner's dilemma",
+    "Schelling",
+    "Axelrod",
+    "evolutionary game theory",
+    "ultimatum game",
+    "homo economicus",
+    "Sen",
+    "Arab-Israeli negotiations"
+   ],
+   "text": "In early 1950 two mathematicians at the RAND Corporation, Merrill Flood and Melvin Dresher, persuaded a pair of colleagues to sit down and play a small game a hundred times in a row. The players were the economist Armen Alchian and the mathematician John Williams. On each round each player chose one of two moves without knowing the other's choice, and the payoffs were arranged so that each did better by betraying the other, whatever the other did, while both did better if both held back. The newest theory of the day said that sensible players would betray each other on every round. Alchian and Williams did not. They often cooperated. Flood and Dresher showed their results to John Nash, whose idea of equilibrium was the theory being tested, and Nash wrote back that a hundred rounds played against the same partner was a different game from one round played once. \"Ten sentences of Nash's comments are reproduced verbatim as a footnote in the final report,\" the Stanford Encyclopedia of Philosophy notes.\n\nThe footnote marks the start of an argument that has lasted three-quarters of a century. Game theory is the mathematics of choices that depend on other people's choices, where what is best for one player turns on what the others will do and they are reasoning the same way. It went on to shape nuclear strategy, the study of animal behaviour, the design of auctions and the analysis of peace talks. Yet from the first experiment the people who played its games did not play them as the theory said. The disputed question is what the theory is for. One side treats it as a description of how people behave, which the experiments can test and have often refuted. A second treats it as a prescription, an account of how a rational person ought to choose, which no experiment can refute. A third, associated with the theorist Ariel Rubinstein, holds that its models are closer to fables, stories that teach without predicting. Each answer has strong defenders, and each changes what the failures at RAND and in later laboratories mean.\n\n## A theory of board games, 1928 and 1944\n\nThe theory began with a paper by the mathematician John von Neumann, published in 1928 under the German title \"Zur Theorie der Gesellschaftsspiele\", which Wikipedia renders \"On the Theory of Board Games\". Von Neumann asked how a player should choose in a game such as poker, where the outcome depends on what an opponent does and the opponent is trying to win. The answer he proved, the minimax theorem, applies to two-person zero-sum games, games in which one player's gain is exactly the other's loss. In such a game each player can choose a strategy, sometimes a random mixture of moves, that guarantees the best result available against an opponent who plays as well as possible. Bluffing at poker becomes a calculated frequency.\n\nIn 1944 Princeton University Press published Theory of Games and Economic Behavior, written by von Neumann with the economist Oskar Morgenstern. The book extended the analysis to games with three, four and more players and to games that are not zero-sum, and an appendix to the second edition of 1947 derived a measure of utility from a few axioms of rational preference. That derivation became the foundation of expected-utility theory, which has its own long quarrel and is set aside here. The reviewers were impressed. Wikipedia reports that the economist Richard Stone called the book the most important publication in economics since Keynes's General Theory of 1936.\n\nThe Stanford Encyclopedia's entry on game theory, written by Don Ross, gives the theory its largest claim. Since at least the late 1970s, the entry says, game theory has been the analyst's most important and useful tool whenever one agent's best action depends on expectations about what others will do. The same entry concedes that limits in von Neumann and Morgenstern's formal framework at first confined the theory to special and narrow conditions. Most of life is not zero-sum. Two drivers approaching a crossroads, two firms setting prices and two states arming against each other can all lose together or gain together. Von Neumann and Morgenstern's solution for games of many players also produced, for many games, a large set of possible outcomes and no way to choose among them.\n\nThe insight is older than the mathematics. The encyclopedia recalls an episode from Plato's Laches and Symposium in which Socrates remembers the Battle of Delium, and describes how some commentators have read it, \"probably anachronistically\", as a soldier's calculation. If the line will hold, the soldier reasons, his own contribution is not needed, and if it will break, staying only gets him killed. Either way he should run. If every soldier reasons so, the line breaks for certain. The structure is the one Flood and Dresher would build into their payoff table. What the 1944 book could not do was say what rational players would choose in such a game, where interests partly clash and partly coincide.\n\n:::words\nلَعِبَ | la'iba | ل ع ب | 'He played, sported, gamed, jested, or joked' (Lane) | Lane sets play against جَدّ, being in earnest, and game theory's whole difficulty is that its games are played in earnest.\nخَطَر | khatar | خ ط ر | 'A bet, wager, stake, or thing wagered' (Lane) | The same Arabic word means peril and the stake laid on a race, which is the double sense of risk in Schelling's games of nerve.\nمُسَاوَمَة | musawama | س و م | 'I contended with him in bargaining, or chaffering, for the commodity, or article of merchandise' (Lane) | Bargaining in this sense is the ultimatum game's subject, an offer, a counter-demand and the chance that no sale is made.\nعَهْد | 'ahd | ع ه د | 'A compact, a contract, a covenant, an agreement, a confederacy, a league, a treaty, an engagement, a bond, an obligation, or a promise' (Lane) | Whether a promise can bind a rational player when breaking it pays is the question Sen put to economics and Schelling put to strategy.\n:::\n\n## \"That's trivial, you know\"\n\nIn 1949 a Princeton graduate student named John Forbes Nash Jr. brought von Neumann an idea. Nash defined what he called an equilibrium point for any game with a finite number of players and moves. In Nash's own words, as Wikipedia quotes them, \"an equilibrium point is an n-tuple such that each player's mixed strategy maximizes [their] payoff if the strategies of the others are held fixed. Thus each player's strategy is optimal against those of the others.\" Put plainly, an outcome is an equilibrium when no player could do better by changing strategy alone, given what everyone else is doing. Nash proved that every such game has at least one equilibrium, if players are allowed to mix their moves at random. The proof used a fixed-point theorem from topology, first Kakutani's in a paper of 1950, then Brouwer's in a fuller article of 1951.\n\nVon Neumann was not impressed. According to the account in Sylvia Nasar's biography, as Wikipedia reports it, von Neumann answered, \"That's trivial, you know. That's just a fixed-point theorem.\" The idea was not wholly new. In 1838 the French mathematician Antoine Augustin Cournot had described firms that each choose their output to maximise profit given the output of the others, and Cournot's resting point is a Nash equilibrium in a special case. Nash's contribution was to define the idea for every finite game and prove that it always exists. The Stanford entry on evolutionary game theory calls it the fundamental solution concept of traditional game theory, the centre of the non-cooperative branch that studies players who cannot sign binding agreements.\n\nThe case for Nash equilibrium as the solution of a game is a case about consistency. If a theory predicts that people will play in a certain way, and everyone knows the theory, then no player should want to deviate from the prediction. Any outcome that is not an equilibrium is one in which at least one player is making a mistake, given what the others are doing. The Stanford Encyclopedia adds that almost all theorists treat the avoidance of strictly dominated strategies as a minimum requirement of economic rationality, a strictly dominated strategy being one that does worse than some alternative whatever the other players do. In a game where eliminating such strategies leaves one outcome standing, that outcome must be the game's unique equilibrium.\n\nThe objection is that equilibrium is a condition, not a forecast. Many games have dozens or infinitely many equilibria, and the theory alone does not say which one people will reach. The Stanford entry on evolutionary game theory, by J. McKenzie Alexander, lists the deficiencies that troubled the field. A Nash equilibrium need not be unique, need not look like a reasonable outcome, and sometimes clashes with intuitions about what a rational outcome should be. A long line of later work, under the name of refinements, tried to choose among equilibria. The deeper difficulty concerns how players are supposed to arrive at one at all. An equilibrium describes a state in which each player's expectations about the others are correct. It says nothing about where correct expectations come from.\n\n## One hundred rounds at RAND\n\nFlood and Dresher's experiment was designed to test whether players would find their way to Nash equilibrium. Flood and Dresher were, in the Stanford Encyclopedia's account, among a group of mathematicians recruited by RAND after the Second World War to think scientifically about military tactics and strategy. Their game was non-cooperative, with no binding agreements possible, and non-zero-sum, so that the players could do well or badly together. In such a game, betrayal was the only equilibrium. The results of the hundred rounds were published in a RAND report by Flood in 1952.\n\nThe story that gave the game its name came a little later. Albert Tucker of Princeton, Nash's doctoral adviser, was asked to explain the game to an audience of psychologists at Stanford and dressed it in a tale of two prisoners. Two suspects are held in separate cells. If both stay silent, both receive short sentences. If one confesses and the other does not, the confessor goes free and the silent one receives a long sentence. If both confess, both receive fairly long sentences. Whatever the other does, each prisoner does better by confessing, so both confess, and both end worse off than if both had kept quiet. The encyclopedia notes that the title itself is often wrongly credited to Tucker. Its earliest use in print is in a 1957 textbook by Duncan Luce and Howard Raiffa, and Tucker's original handout did not carry the subtitle that later reprints added. Raiffa had been running informal experiments with the same structure at the same time, and modestly declined credit for the discovery, saying that \"economists probably knew for a long time before 1950 that jointly dominating strategies could be Pareto inefficient\", meaning that strategies best for each player could leave both worse off.\n\nNash's footnote is the part of the RAND episode that has aged best. According to the encyclopedia, it makes the distinction between a game repeated a known number of times and one repeated indefinitely, describes the strategy now called GRIM (cooperate until the other player defects once, then defect for ever) and notes that it is an equilibrium of the indefinitely repeated game. It also observes that real players cannot be expected to reason backwards through a hundred moves. That last remark matters because of a famous argument called backward induction. If the game will last exactly a hundred rounds, both players should defect on the hundredth, since no future remains to protect. Knowing that, they should defect on the ninety-ninth, and so on back to the first round. The theory therefore predicts betrayal from the start, even in a long game between the same two people. Alchian and Williams did not behave like that, and neither did Raiffa's subjects, \"tutored\" or \"untutored\".\n\nThe defenders of the theory have two replies. The first is Nash's own, that the experiment tested the wrong thing. If cooperation in a repeated game can be sustained by the threat of later punishment, then cooperation between Alchian and Williams was no refutation of the one-shot prediction. The second reply is that the backward-induction argument rests on strong assumptions about what each player knows of the other's rationality, and that once those are weakened, cooperation in all but the last few rounds can be shown to be nearly optimal. The encyclopedia notes that each of these approaches was anticipated in Nash's half page of remarks.\n\nThe objection runs the other way. A theory that can explain both cooperation and betrayal, depending on how the game is redescribed, risks explaining nothing. The prisoner's dilemma has since drawn attention in many disciplines, and the encyclopedia reports that a search for the phrase in 2025 returned 62,000 results. It seems to show a tension between what is rational for each and what is good for all. Whether that tension is a fact about people or an artefact of a particular definition of rationality is the question the later critics pressed.\n\n## Noon at Grand Central\n\nThe economist Thomas Schelling, who also spent time at RAND, approached the same problems from a different side. Schelling's book The Strategy of Conflict, published in 1960 and assembled from articles of 1957 to 1960, argued that most conflicts are also bargaining situations, in which the parties share an interest in avoiding the worst outcome even while they compete over the rest. Where Nash had proved that equilibria exist, Schelling asked how people actually settle on one of many.\n\nThe answer came from a set of informal questions put to students. One asked them to imagine having to meet a stranger in New York City on a given day, with no way of communicating beforehand about the time or the place. Any time and place would serve if both chose it. Most students, Wikipedia reports, gave the same answer: \"noon at (the information booth at) Grand Central Terminal\". Schelling called such a solution a focal point. Nothing about Grand Central pays better than a library or a bar. It is chosen because each person expects the other to choose it, and expects the other to expect the same. Schelling wrote that people \"can often concert their intentions or expectations with others if each knows that the other is trying to do the same.\" Judith Mehta later replicated the informal experiments under controlled conditions with real money at stake.\n\nThe idea answered a question Nash's theory had left open, and it did so with something the mathematics did not contain. The conspicuousness of a focal point, Wikipedia's summary notes, depends on time, place and the people themselves. Grand Central is obvious to New Yorkers and perhaps to no one else. The Strategy of Conflict also introduced the idea of credible commitment, that a player may gain by binding itself in advance so that a threat becomes believable. In the Cold War this was the logic of deterrence. Schelling's 1966 book Arms and Influence, according to Wikipedia, discussed American conduct in the Cuban and Berlin crises as signals as much as preparations, and described the bombing of North Vietnam as coercive as much as tactical, meant to bring the government in Hanoi to negotiate. Conversations among Schelling, the novelist Peter George and the director Stanley Kubrick fed into the 1964 film Dr. Strangelove.\n\nThe game Schelling made famous for the nuclear age was chicken, in which two drivers race towards each other and the one who swerves loses face, while if neither swerves both die. The American University of Beirut thesis by Ahmad Ibrahim Farhat, discussed below, quotes Schelling's remark that chicken is unusual because it needs two not to play: \"If you are publicly invited to play chicken and say you would rather not, you have just played.\" A refusal is itself a move. Michael Kinsley, a former student, summarised Schelling's approach to such games in an image of two people chained together at a cliff edge, each hoping the other will give in. The winning move, in Kinsley's telling, is to start dancing ever closer to the edge, so as to show a readiness to run a larger risk of falling than the other will run.\n\nCritics of deterrence theory answered with a different game. The political scientist Robert Jervis, as Farhat summarises the argument, set a deterrence model, in which any sign of moderation invites aggression, against a spiral model, in which each side arms for defence, the other feels less secure and arms in turn, and the arms built for defence end up used for attack. On the first model chicken is the right picture and firmness is wisdom. On the second the right picture is the prisoner's dilemma, and firmness is the trap. The same behaviour counts as prudence or provocation depending on which game the analyst believes is being played, and the theory does not say which. When Schelling shared the 2005 Nobel prize in economics with Robert Aumann, the citation honoured both \"for having enhanced our understanding of conflict and cooperation through game-theory analysis.\" The citation spoke of understanding and made no claim that the theory predicted what any government would do.\n\n## Axelrod's tournaments\n\nAt the start of the 1980s the political scientist Robert Axelrod tried to settle the repeated prisoner's dilemma by contest. Axelrod invited game theorists to submit computer programs that would play the game against one another. In the first tournament, Wikipedia reports, each strategy met every other for 200 rounds and was scored on its total. The winner was the simplest entry, submitted by Anatol Rapoport and called tit for tat. It cooperates on the first move and then copies whatever the other player did on the move before. Axelrod published the results and held a second tournament, whose sixty-three entrants all knew how the first had gone. Tit for tat won again.\n\nAxelrod explained the victory by four properties, which the Stanford Encyclopedia lists. Tit for tat is nice, never the first to defect, and the eight nice entries in the tournament took the eight highest places. It is retaliatory, so that rules which are not nice cannot exploit it for long. It is forgiving, willing to cooperate again with a player who has defected. And it is clear, so that others can learn what it will do. The decisive condition, in Axelrod's account, was the likelihood that the same players would meet again, which Axelrod called the shadow of the future. When that shadow is short, every encounter is effectively a single game and betrayal pays. When it is long, the value of future cooperation outweighs the gain from betrayal today. Axelrod worked the argument out with the biologist W. D. Hamilton in a 1981 paper in Science, and the book The Evolution of Cooperation followed in 1984. The lesson was attractive far beyond game theory: cooperation could arise among egoists, without a government or a moral law, if only they expected to meet again.\n\nThe strongest objection came from within game theory. The Stanford Encyclopedia notes that Axelrod's ideas were never stated precisely enough to prove that tit for tat is supreme. A result known as the folk theorem, so called because no one knew whom to credit, shows that in an indefinitely repeated game a great many patterns of behaviour, including permanent mutual defection and every degree of partial cooperation, can be Nash equilibria. Tit for tat is one equilibrium among very many, and by a stricter test it fails. The encyclopedia points out that if one tit-for-tat player were to defect once against another, the second would have done better by forgiving at once, which is the mark of a strategy that is not subgame perfect, not optimal at every point the game can reach. The game theorist Ken Binmore, of University College London, states the complaint bluntly. Axelrod's \"widely cited Evolution of Cooperation is misleading on the subject of repeated games,\" Binmore writes, because the stress on tit for tat hides the fact that many Nash equilibria always sustain cooperation.\n\nLater contests weakened the empirical case too. In 2004 and 2005, to mark the twentieth anniversary of Axelrod's book, tournaments were staged at conferences in Portland and Colchester. In the one that most closely copied Axelrod's rules, the encyclopedia reports, tit for tat \"finished only fourteenth out of the fifty strategies submitted.\" The two winners were adaptive strategies, far more complicated than Rapoport's. The encyclopedia concludes that the original success of tit for tat may owe something to features peculiar to Axelrod's setup. Defenders of Axelrod reply that the book never claimed tit for tat was best in every environment, only that reciprocity of its kind does well across many. Binmore concedes one point to Axelrod, that the computer simulations Axelrod pioneered tend to end in fully cooperative equilibria, and calls this the only one of Axelrod's conclusions that looks genuinely robust.\n\n## Hawks and doves\n\nThe theory found its most willing subjects outside economics. In 1961 the biologist R. C. Lewontin made the first explicit application of game theory to evolution. In 1972 the biologist John Maynard Smith introduced the idea of an evolutionarily stable strategy, and a 1973 paper by Maynard Smith and Price, \"The Logic of Animal Conflict\", put it into wide circulation. An evolutionarily stable strategy is one that, once common in a population, cannot be displaced by a rare mutant playing differently. The players are no longer reasoning agents. They are animals following inherited rules, and the payoffs are measured in offspring. Selection does the work that rational calculation does in the older theory.\n\nThe standard example, which the Stanford Encyclopedia sets out, is the hawk-dove game. Two animals compete for a resource. A hawk fights until injured or until the other retreats. A dove retreats at once if attacked and shares the resource if it meets another dove. If the cost of injury is greater than the value of the prize, a population of pure hawks would bleed itself, and a population of pure doves could be invaded by a single hawk. The stable outcome is a mixture, in which each animal plays hawk with a probability equal to the value of the prize divided by the cost of fighting.\n\nMaynard Smith's own judgement on the field is quoted in the encyclopedia: \"[p]aradoxically, it has turned out that game theory is more readily applied to biology than to the field of economic behaviour for which it was originally designed.\" The paradox has an explanation. Animals do not need to understand the game. Natural selection removes strategies that do badly, and over many generations the survivors behave as if they had solved the equations. The theory's strong assumptions about rationality, which strain belief when applied to people, are replaced by an assumption about selection that biologists already accepted. Social scientists then borrowed the move back. The encyclopedia notes that \"evolution\" in this sense may be cultural evolution, the spread of beliefs and norms over time, and that its assumptions often suit the modelling of social systems better than those of classical game theory.\n\nThe borrowing brought old problems with it. The encyclopedia reports that the new theory soon turned out to have its own version of the equilibrium selection problem. Several definitions of evolutionary stability competed, and the fit between the static definitions and the actual dynamics of populations was imperfect. A second objection is philosophical. If an evolutionary model is used to explain why people hold a norm of fairness, critics charge that it either commits the fallacy of deriving an ought from an is or quietly assumes the values it claims to explain. Alexander answers that the theory contains its own normative core, a theory of boundedly rational agents pursuing their interests, and that one may dispute the core without calling the explanation circular.\n\n## Offers in fifteen societies\n\nThe experiment that did most to unsettle economic man was simpler than any tournament. In 1982 the economists Werner Güth, Rolf Schmittberger and Bernd Schwarze published the first analysis of what is called the ultimatum game. A proposer is given a sum of money and offers some share of it to a responder. If the responder accepts, the money is divided as proposed. If the responder refuses, neither gets anything. A responder who cares only about money should accept any positive offer, since something beats nothing. A proposer who knows that should offer the smallest possible amount. The experiments showed nothing of the kind. Ran Spiegler, an economic theorist who signs the book's preface from Tel Aviv, summarises the robust finding in The Curious Culture of Economic Theory (2024): \"The modal offer in low-stakes experiments is a fifty-fifty split of the surplus. In the rare occasions that an offer gets dangerously close to the standard prediction, the responder usually rejects it.\"\n\nSpiegler reports the behavioural economist Colin Camerer's quip that \"only economists find the Ultimatum Game surprising.\" After a period in which economists offered what Spiegler calls \"outlandish explanations\", one explanation won out, in Spiegler's judgement, and it was fairness. The roles of proposer and responder are assigned at random, so the responder does not believe that moving first entitles the proposer to more, and is willing to pay to punish a proposer who acts as if it did. Might, in Spiegler's phrase, does not make right. When the proposer's role is earned in a prior quiz, offers become somewhat less generous, as if the earned advantage made a larger share more acceptable.\n\nThe question of whether this fairness is human nature or local custom was taken up by a team of anthropologists and economists led by Joseph Henrich, Robert Boyd, Samuel Bowles, Colin Camerer, Ernst Fehr and Herbert Gintis. They ran ultimatum, dictator and public-goods games in fifteen small-scale societies in South America, Africa and Asia: in the Stanford Encyclopedia's tally, three groups of foragers, six of slash-and-burn horticulturists, four of nomadic herders and two of small-scale farmers. The results were published as a book in 2004 and in the journal Behavioral and Brain Sciences in 2005. In no society did proposers offer the near-nothing the selfish model predicted. The variation between societies was large. Wikipedia's summary notes that in some gift-giving cultures proposers made high offers and responders rejected high offers too, even under anonymity, while elsewhere low offers were expected and accepted. The authors linked the pattern to two features of each society, how much its economic life depended on cooperation beyond close kin and how far it was integrated into markets. As both rose, the encyclopedia reports, play shifted weakly towards the Nash prediction. The authors concluded that all people value fair outcomes to some degree and that culture sets how much.\n\nBinmore's commentary on the 2005 paper was titled \"Economic Man - or Straw Man?\" It praises the fieldwork as \"entirely admirable\" and attacks the interpretation. The first charge is what philosophers call ignoratio elenchi, \"the refuting of propositions that your opponent does not maintain.\" Orthodox theory, Binmore argues, has no selfishness axiom. It rests on Paul Samuelson's theory of revealed preference, which requires only that people choose consistently and infers their utility from their choices. Economists, Binmore writes, do not argue \"that people come equipped with mental cash registers that respond only to dollars.\" The second charge is selective reporting. In repeated public-goods games, where each player can contribute to a common pot that is multiplied and shared, the much replicated result, Binmore writes, is that about nine subjects in ten end up free riding, contributing nothing once they have learned the game. The subjects in fifteen societies, Binmore argues, played each game too briefly to learn it, and the encyclopedia adds that people facing an unfamiliar one-shot game tend to play it as though it were one of the repeated games of ordinary life.\n\nThe Stanford Encyclopedia sides with Binmore on the rhetoric. Binmore is \"justified in criticizing Henrich et al for rhetoric suggesting that their empirical work embarrasses orthodox theory,\" the entry says, because no axiom of revealed preference entails narrow selfishness. It sides with neither on the deeper question, which it calls a dispute over what the behaviour implies about human evolution. The critics' reply to Binmore turns on what revealed preference makes of the theory. Ross's encyclopedia entry is candid that theorists who follow Samuelson intend the statement that agents maximise utility \"as a tautology\", and draws the consequence: on this interpretation \"game theory could not be refuted by any empirical observations, since it is not an empirical theory in the first place.\" A theory that cannot be refuted, the critics say, cannot be vindicated by the fifteen societies either. Binmore's answer is that the theory still makes sharp predictions once preferences are measured in one setting and used in another, and that the folk theorem explains why different societies settle on different fair norms, much as the French drive on the right and the English on the left.\n\n## The stranger who opens the letter\n\nThe philosophical attack on economic man came earlier, from the economist Amartya Sen, in a 1977 article titled \"Rational Fools: A Critique of the Behavioural Foundations of Economic Theory\". Sen argued that economics went wrong when it assumed that rationality means pursuing one's own interest, and that it should allow for people who make credible commitments to a course of conduct. To show how odd the narrow assumption looks in daily life, Sen imagined two strangers. \"'Where is the railway station?' he asks me. 'There,' I say, pointing at the post office, 'and would you please post this letter for me on the way?' 'Yes,' he says, determined to open the envelope and check whether it contains something valuable.\" Wikipedia's summary presents the example as Sen's demonstration of how absurd the narrow assumption becomes.\n\nSen's distinction between sympathy and commitment is the core of the article. The philosopher Natalie Gold, writing in 2020, explains it. Sympathy is the case in which concern for others directly affects one's own welfare, as when another's pain makes one feel worse. Commitment is the case in which a person acts to bring about an outcome that does not raise that person's own welfare, from a sense of duty or principle. A person who keeps a promise that costs money and brings no pleasure is acting from commitment. Sympathy fits the standard model easily, since another person's welfare can be written into one's own. Commitment, on Gold's account of Sen, is choice that does not promote the chooser's welfare, and so a theory that reads welfare off choice will misread it.\n\nThe reply from orthodox theory is the one Binmore gave the anthropologists. Gold sets it out in its modern form. A utility function, on this account, only represents an agent's goals as a way of predicting action, and the same function could stand for the warm glow of sympathy or for a commitment without sentiment. On this view Sen's committed agent maximises utility as much as the selfish one does, and the theory never claimed that utility meant welfare. Gold also names the cost of that defence. \"Strictly speaking, 'utility' is an empty placeholder which includes anything that might make an agent choose one option over another,\" Gold writes, but in practice it is usually taken to depend on the agent's own consumption. Sen's followers press the gap between the two. Read strictly, utility theory survives Sen's stranger only by saying little about him. Read as economists usually apply it, it predicts that he opens the letter.\n\nThe question bears directly on games. In a prisoner's dilemma with payoffs in money, a player who values keeping faith may cooperate, and if that value is written into the payoffs the game ceases to be a dilemma at all. Whether this is a triumph of the theory's flexibility or an admission that the original dilemma described no one in particular is still disputed. Feminist economists such as Lourdes Benería, Günseli Berik and Maria Floro, as Wikipedia reports, press a related charge, that the rational economic man of the models is an idealised portrait drawn from one kind of life, the market worker without care for children or the old, and presented as universal.\n\n## Fable, forecast or advice?\n\nBehind these arguments lies the disputed question of what the theory is for. The Stanford Encyclopedia divides game theorists into two camps. Normative game theorists treat the theory as part of a general account of rationality, a statement of how players ought to reason. Descriptive game theorists, a label the entry gives to both behavioural and non-psychological theorists, treat it as a tool for predicting what happens in actual games, given the dispositions and expectations that institutions and evolution have shaped. Neither of these descriptive groups intends the theory to be normative, the entry says, though both use it to describe the norms that prevail among groups of players. Descriptive game theorists, it adds, often doubt that a general theory of rationality is a sensible project at all.\n\nEach camp reads the experiments differently. For a descriptive theorist, ultimatum offers of half the pie are data, and a model that predicts near-zero offers has failed and must be revised, by adding fairness to the payoffs or by modelling how people learn. For a normative theorist, the same offers may show that people are making mistakes, or that the money payoffs were never the true payoffs, and neither result touches the theory's account of rational choice. The prescriptive reading has its own difficulty. Advice to defect in a one-shot prisoner's dilemma is advice that, if both players follow it, leaves both worse off than if both had ignored it.\n\nSpiegler's book argues that much of economic theory belongs to neither camp. Spiegler cites the Chicago economist Robert Lucas, who told graduating students in 1988 that economists \"are basically story-tellers, creators of make-believe economic systems.\" Ariel Rubinstein, in Spiegler's account, holds the purest version of this view. For Rubinstein, a successful model works like a good fable: \"It is not a scientific response but an 'artistic' one,\" a recognition that the model represents reality in an edifying way that its admirers cannot or will not put to a properly scientific test.\n\nSpiegler's own example is Rubinstein's e-mail game of 1989. Two generals must attack together or not at all, and only one can see whether the enemy is weak. When the enemy is weak, the first general's computer sends a message, the second's sends a confirmation, the first's confirms the confirmation, and so on, until one message is lost, as eventually one must be. Each general sees only how many messages it sent. Rubinstein proved that, however reliable the e-mail, the game's unique Nash equilibrium is that neither general ever attacks, whatever number is on the screen. Each general must always allow that the last message failed, and by an induction step by step from zero, no number is high enough. Rubinstein, Spiegler notes, put the word prediction in scare quotes and called the result paradoxical. Most people asked would attack after seeing a large number, and laboratory experiments have confirmed that they do.\n\nSpiegler's students respond to the proof by smiling. \"It is in fact a marvelous joke,\" Spiegler writes, and its humour lies in carrying a basically sound logic to an absurd extreme. The joke teaches something real, the role of shared knowledge in coordination, without predicting anything. Spiegler then turns the point against the profession. The theory of the holdup problem, central to the economics of the firm, assumes that a worker who has invested in skills will accept whatever share of the gains the employer offers, because the investment is a sunk cost. That is the ultimatum game with the fairness findings left out. Economists know both results, and, Spiegler writes, \"we seem to have this tacit agreement not to mix these two pieces of knowledge.\" The charge is one of compartmentalised knowledge: a model kept in use as if it forecast behaviour, beside an experiment showing that it does not.\n\n## Zero-sum at Madrid, chicken in south Lebanon\n\nGame theory has been applied by named scholars to the Arab-Israeli conflict and its negotiations from several sides, and the applications show the descriptive and prescriptive uses side by side. The best known came from Robert Aumann, the Israeli-American mathematician who shared the 2005 Nobel prize with Schelling. Aumann, a professor at the Hebrew University of Jerusalem, applied a model known as the blackmailer paradox to Israel's negotiations with Arab states. In that model a player who presents an unyielding demand wins, because the other side gives way rather than leave with nothing. Aumann used the model, in Wikipedia's summary, to argue that giving land to the Arabs was strategically foolish, since an unyielding Arab demand would make Israel \"yield to blackmail due to the perception that it will leave the negotiating room with nothing if it is inflexible.\" Aumann also opposed Israel's 2005 withdrawal of settlers from Gaza, calling it a crime against the settlers and a threat to Israel's security. The application was prescriptive: a theory of bargaining used to recommend a stance. After the prize was announced, Wikipedia reports, critics in the European press objected that Aumann used research to justify political views, and a petition to cancel the prize gathered signatures from about a thousand academics.\n\nGhaida' al-Biltaji, of the Faculty of Arts at the Hashemite University in Jordan, used game theory in the opposite direction. Al-Biltaji's 2019 article in an Algerian open-access journal examines what it calls Israel's strategy of applying game theory in its negotiations with the Palestine Liberation Organization between the Madrid conference of 1991 and the Oslo agreement of 1993. The article's abstract describes a strategy that drew the organisation to a single negotiating table with Israel and led in the end to the signing at Oslo, under which, the abstract states, the PLO made its largest concessions. Al-Biltaji's use is descriptive and critical. Game theory is offered as the logic of the stronger party's conduct and a way to explain the weaker party's losses. Read beside Aumann, the article shows the same theory, applied to the same conflict, telling each side that the other gained by refusing to bend.\n\nA third application, a 2014 master's thesis at the American University of Beirut by Ahmad Ibrahim Farhat, supervised by Waleed Hazbun, reads the conflict between Hezbollah and Israel from 1992 to 2006 through two of the games discussed above. From 1992 until Israel's withdrawal from southern Lebanon in 2000, Farhat argues, the conflict followed Jervis's deterrence model and resembled chicken: each side answered the other's operations in kind, an \"eye for an eye\", and both kept within unwritten limits meant to prevent full-scale war. The thesis treats the unwritten agreement that ended the fighting of 1993 and the April Understanding of 1996 as bargains of the kind Schelling described, rules that both sides could accept as limits. After 2000, Farhat argues, the conflict shifted to the spiral model and the prisoner's dilemma, with less fighting and an arms race on both sides. The wars of 1993, 1996 and 2006 appear in the thesis as exceptions, the moments when neither driver swerved.\n\nThe thesis claims that the models illustrate the conflict almost perfectly, and the claim invites the standard objection. A model chosen after the events, with periods assigned to one game or another to fit what happened, cannot easily be shown wrong. Farhat's own conclusion concedes that the future of the conflict will depend largely on domestic, regional and international contexts that the games leave out. Farhat's defence of the method is that the models find a logical order in events that seem chaotic, showing that the parties kept within stable limits for long periods. That is the fable view again. Whether the three applications describe how Arab and Israeli leaders actually reasoned, recommend how they should have, or tell instructive stories about them remains as open as it is for the theory in general.\n\n## What remains open\n\nWhether game theory is a descriptive science, a theory of rational choice, or a set of fables remains unsettled. The Stanford Encyclopedia's descriptive theorists, Binmore's revealed-preference orthodoxy, Rubinstein's fable view as Spiegler reports it, and Sen's critique each treat the same experiments as different kinds of evidence. A clear test would need agreement on what would count against the theory, and no such agreement exists.\n\nWhether the fairness seen in ultimatum games reflects an evolved human preference, local cultural norms, or unfamiliarity with the game is disputed. Henrich and colleagues read the cross-cultural variation as evidence that culture sets the weight of an inborn taste for fairness. Binmore holds that experienced players learn to maximise income in most games, though not in the ultimatum game, and that the fifteen-society subjects lacked the time to learn. Long repeated play in the small-scale societies themselves, which the 2005 study did not attempt, would bear on the question.\n\nWhether tit for tat deserves its reputation is unresolved. Axelrod's tournaments favoured it. Later tournaments, the folk theorem and Binmore's critique suggest that its success depended on the setup and that many other strategies sustain cooperation as well or better.\n\nWhether Sen's commitment can be absorbed into utility theory, or shows that choice and welfare come apart, divides philosophers and economists. Gold reports the functional reading of utility that absorbs it, and Gold's own remark that utility is strictly an empty placeholder states the cost that Sen's followers press.\n\nWhether economists keep refuted game-theoretic arguments in use by keeping their knowledge in separate compartments, as Spiegler charges with the holdup problem and the ultimatum game, is disputed by theorists who treat such models as useful approximations.\n\nWhether game theory explains or merely redescribes the conduct of Arab and Israeli negotiators and fighters is contested by the applications themselves. Aumann's blackmailer argument, al-Biltaji's account of Israel's strategy from Madrid to Oslo and Farhat's chicken and prisoner's dilemma each fit the record they chose. Evidence of how the decision-makers actually reasoned, from archives and memoirs, would be needed to tell a model that describes from one that only fits.",
+   "sources": [
+    {
+     "author": "Ran Spiegler",
+     "title": "The Curious Culture of Economic Theory (MIT Press, open access, CC BY-NC-ND)",
+     "year": 2024,
+     "note": "Anchor. https://discovery.ucl.ac.uk/id/eprint/10211889/1/book_9780262379038.pdf ; open-access book on UCL Discovery ; read Preface, ch. 1 'Apps and Stories', ch. 2 'The Paradox around the Corner' (coordinated attack, e-mail game, paradox, holdups and ultimatums) ; quoted words used: 79 (including Lucas and the Camerer quip as Spiegler prints them)"
+    },
+    {
+     "author": "Ken Binmore",
+     "title": "Economic Man - or Straw Man? A Commentary on Henrich et al (Behavioral and Brain Sciences 28, 2005; UCL version)",
+     "year": 2005,
+     "note": "Support. https://discovery.ucl.ac.uk/id/eprint/14437/1/14437.pdf ; author's institutional repository ; read in full ; quoted words used: 38"
+    },
+    {
+     "author": "Ahmad Ibrahim Farhat",
+     "title": "Hezbollah and Israel: Norms, Exceptions, and Game Theory (MA thesis, American University of Beirut)",
+     "year": 2014,
+     "note": "Support. https://scholarworks.aub.edu.lb/server/api/core/bitstreams/a66f83c0-1f83-4d55-b58e-eab750bfac28/content ; AUB ScholarWorks institutional repository ; read abstract, ch. I, ch. III (deterrence and spiral models, chicken, prisoner's dilemma), outline of chs. IV-VIII ; quoted words used: 22 (18 of them Schelling's, Arms and Influence p. 118, as the thesis prints them)"
+    },
+    {
+     "author": "Ghaida' al-Biltaji (غيداء البلتاجي)",
+     "title": "al-Istratijiyya al-Isra'iliyya fi istikhdam nazariyyat al-lu'ba ma'a Munazzamat al-Tahrir al-Filastiniyya mundhu 'aqd Mu'tamar Madrid hatta tawqi' ittifaq Oslo (1991-1993), Majallat al-'Ulum al-Ijtima'iyya wa-l-Insaniyya 17 (June 2019), pp. 66-83",
+     "year": 2019,
+     "note": "Support. https://asjp.cerist.dz/en/article/97065 ; ASJP open-access journal platform ; read title page and abstract (the rest of the PDF's text layer is unusable) ; paraphrased only ; quoted words used: 0"
+    },
+    {
+     "author": "Natalie Gold",
+     "title": "How should we reconcile self-regarding and pro-social motivations? A renaissance of 'Das Adam Smith Problem' (Social Philosophy and Policy 37, accepted version)",
+     "year": 2020,
+     "note": "Support. https://eprints.lse.ac.uk/109218/1/adam_smith_problem_origins_of_political_economy_final_version.pdf ; LSE Research Online, CC BY-NC-ND ; read pp. 1-8 (Sen's sympathy and commitment, utility as a functional representation) ; quoted words used: 20"
+    },
+    {
+     "author": "Steven Kuhn; Don Ross; J. McKenzie Alexander",
+     "title": "Stanford Encyclopedia of Philosophy: 'Prisoner's Dilemma'; 'Game Theory'; 'Evolutionary Game Theory'",
+     "year": 2025,
+     "note": "Support (encyclopedia). https://plato.stanford.edu/entries/prisoner-dilemma/ ; https://plato.stanford.edu/entries/game-theory/ ; https://plato.stanford.edu/entries/game-evolutionary/ ; read history, Nash's remarks, Axelrod and post-Axelrod (PD); motivation, Nash equilibrium, revealed preference, descriptive and normative theorists, Henrich et al. (GT); history, hawk-dove, value-ladenness (EGT) ; quoted words used: about 110 across the three, plus Raiffa (17) and Maynard Smith (27) as quoted there"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "title": "Wikipedia: Prisoner's dilemma; Nash equilibrium; Focal point (game theory); Thomas Schelling; Ultimatum game; Homo economicus; Robert Aumann; Theory of Games and Economic Behavior; The Evolution of Cooperation",
+     "year": 2026,
+     "note": "Support (encyclopedia). https://en.wikipedia.org/wiki/<title> ; CC BY-SA ; leads and history sections ; quoted words used: about 150, almost all words of Nash, von Neumann, Schelling, Sen and the Nobel citation as the articles quote them, and one sentence of summary on Aumann"
+    },
+    {
+     "author": "Edward William Lane",
+     "title": "An Arabic-English Lexicon (Perseus Digital Library edition)",
+     "year": 1863,
+     "note": "Word study only. Public domain. https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2002.02.0037%3Aroot%3DlEb (and roots xTr 0021, swm 0026, Ehd 0032) ; glosses quoted in the word block"
+    }
+   ],
+   "track": "theory",
+   "level": 2,
+   "short": "Game theory",
+   "links": [
+    {
+     "from": "deep-thy-rationality",
+     "to": "deep-thy-games",
+     "why": "Expected utility met its paradoxes in single choices; here the same idea of rationality is tested where each choice depends on another player's.",
+     "related": false
+    },
+    {
+     "from": "deep-thy-games",
+     "to": "deep-thy-calculation",
+     "why": "Hayek and the planners argued over what knowledge prices carry, the same question of dispersed expectations that equilibrium theory raises.",
+     "related": true
+    },
+    {
+     "from": "deep-thy-games",
+     "to": "deep-logic-bayes",
+     "why": "Rubinstein's e-mail game turns on a Bayesian calculation of whether the last message failed, worked out with the theorem taught there.",
+     "related": true
+    },
+    {
+     "from": "deep-thy-games",
+     "to": "deep-thy-commons",
+     "why": "Hardin's herdsmen play a many-player prisoner's dilemma, and Ostrom's commons show cooperation sustained in repeated play.",
+     "related": true
+    },
+    {
+     "from": "deep-thy-games",
+     "to": "deep-arg-oslo",
+     "why": "Al-Biltaji's zero-sum reading of Madrid and Oslo, mentioned here, is set there beside the negotiators' own accounts.",
+     "related": true
+    },
+    {
+     "from": "deep-cv-melian",
+     "to": "deep-thy-games",
+     "why": "Von Neumann admired the Melian Dialogue as realist bargaining, and the theory he founded is followed here through its critics.",
+     "related": true
+    }
+   ],
+   "notes": "New: game theory and its critics, with the RAND prisoner's dilemma, Nash, Schelling, Axelrod and the ultimatum game."
+  }
+ ],
+ "questions": [
+  {
+   "stem": "Which one of the following most accurately expresses the main point of the reading?",
+   "choices": [
+    "Experiments since 1950 have refuted game theory so thoroughly that its remaining defenders now present its models only as instructive fables.",
+    "Nash's equilibrium settled the question that von Neumann and Morgenstern left open, namely which of a game's many outcomes rational players will reach.",
+    "Players have departed from game theory's predictions since 1950, and what that shows turns on the disputed question of what the theory is for.",
+    "Applications to Arab-Israeli bargaining show that game theory works better as advice to negotiators than as a description of how they actually reasoned.",
+    "Evolutionary game theory ended the dispute over rationality by replacing reasoning players with selection, which explains fairness in the ultimatum game."
+   ],
+   "answer": "C",
+   "types": [
+    "rc-main-point"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The opening states that 'from the first experiment the people who played its games did not play them as the theory said' and that 'The disputed question is what the theory is for.' Each section stages one form of that dispute, and the last section lists it as open. A overstates, B contradicts the equilibrium-selection objection, D and E draw conclusions the reading leaves open.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Find the statement that covers the whole reading, not one section."
+     },
+     {
+      "label": "Where to look",
+      "text": "The second paragraph of the opening and the first item under What remains open."
+     }
+    ],
+    "analysis": "The reading follows the theory's failures in experiments and asks whether they matter, which depends on whether the theory describes, prescribes or tells fables. It gives no verdict.",
+    "choices": [
+     {
+      "note": "Too strong. The reading presents the fable view as one of three positions, and Binmore defends the descriptive orthodoxy."
+     },
+     {
+      "note": "The reading says equilibrium 'is a condition, not a forecast' and that many games have many equilibria."
+     },
+     {
+      "note": "CORRECT. It names the recurring gap between play and prediction and the open question of what the theory is for."
+     },
+     {
+      "note": "The reading says it remains open whether the applications describe, recommend or tell stories."
+     },
+     {
+      "note": "The reading reports that evolutionary theory inherited its own equilibrium selection problem."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "According to the reading, in the 2004-2005 tournament that most closely copied Axelrod's rules, tit for tat",
+   "choices": [
+    "finished fourteenth of the fifty strategies entered",
+    "won for a third time against more than sixty rival entries",
+    "lost only to a simpler strategy that never retaliated first",
+    "was withdrawn because it could not cope with random moves",
+    "tied for first place with two more complicated strategies"
+   ],
+   "answer": "A",
+   "types": [
+    "rc-detail"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The reading reports that tit for tat 'finished only fourteenth out of the fifty strategies submitted' and that the two winners were adaptive strategies, far more complicated than Rapoport's.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Locate a stated fact."
+     },
+     {
+      "label": "Where to look",
+      "text": "The section on Axelrod's tournaments, paragraph on later contests."
+     }
+    ],
+    "analysis": "The later tournaments are mentioned once, with a single result for tit for tat.",
+    "choices": [
+     {
+      "note": "CORRECT. This is the result the reading quotes from the encyclopedia."
+     },
+     {
+      "note": "Sixty-three entrants belong to Axelrod's second tournament, which tit for tat did win."
+     },
+     {
+      "note": "The winners were adaptive and more complicated, not simpler."
+     },
+     {
+      "note": "Nothing is said of withdrawal."
+     },
+     {
+      "note": "The two winners were other strategies, and tit for tat ranked far below them."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Based on the reading, Binmore would be most likely to agree with which one of the following?",
+   "choices": [
+    "Orthodox economic theory assumes that people maximise their own money, so generous ultimatum offers count against it.",
+    "The emphasis on tit for tat is the most reliable lesson of Axelrod's work on the repeated prisoner's dilemma.",
+    "Most experienced subjects in repeated public-goods games keep contributing generously to the shared pot.",
+    "The fieldwork in the fifteen small-scale societies was carried out too carelessly to support any conclusion.",
+    "Generous offers by people new to a one-shot game do not by themselves refute the theory he defends."
+   ],
+   "answer": "E",
+   "types": [
+    "rc-inference"
+   ],
+   "difficulty": 4,
+   "skills": [],
+   "flaws": [],
+   "explanation": "Binmore says orthodox theory has no selfishness axiom, calls the fieldwork 'entirely admirable', reports that about nine in ten experienced subjects end up free riding, and argues that the subjects 'played each game too briefly to learn it'. E follows. A, B, C and D each contradict a stated view.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Infer a view consistent with Binmore's stated positions."
+     },
+     {
+      "label": "Where to look",
+      "text": "Offers in fifteen societies, the paragraphs on the commentary, and the Axelrod section."
+     }
+    ],
+    "analysis": "Binmore's defence rests on revealed preference and on learning. Inexperienced generosity is therefore no refutation.",
+    "choices": [
+     {
+      "note": "Binmore denies that orthodox theory has a selfishness axiom."
+     },
+     {
+      "note": "Binmore calls Axelrod's book misleading because of its emphasis on tit for tat."
+     },
+     {
+      "note": "Binmore reports that about nine in ten subjects end up free riding."
+     },
+     {
+      "note": "Binmore praises the fieldwork and attacks only the interpretation."
+     },
+     {
+      "note": "CORRECT. It follows from Binmore's appeal to learning and to the absence of a selfishness axiom."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The discussion of Rubinstein's e-mail game functions primarily to",
+   "choices": [
+    "show that laboratory subjects follow backward induction when the stakes are high",
+    "give a result its own author treated as a paradox, not as a forecast",
+    "prove that common knowledge can be reached by sending enough confirmations",
+    "show that Bayes's rule is unnecessary for analysing problems of coordination",
+    "explain why the generals in Spiegler's story would choose to attack together"
+   ],
+   "answer": "B",
+   "types": [
+    "rc-function"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The reading says Rubinstein 'put the word prediction in scare quotes and called the result paradoxical', and Spiegler calls it 'a marvelous joke' that teaches without predicting. The example supports the fable view in the section on what the theory is for.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Identify why the example is included."
+     },
+     {
+      "label": "Where to look",
+      "text": "Fable, forecast or advice?, the paragraphs on the e-mail game."
+     }
+    ],
+    "analysis": "The e-mail game is offered as a result that theorists themselves do not take as a prediction.",
+    "choices": [
+     {
+      "note": "Subjects attack after seeing a large number, against the induction."
+     },
+     {
+      "note": "CORRECT. It is the theorist's own treatment of the result as paradox that the reading stresses."
+     },
+     {
+      "note": "The messages always stop at some point, so common knowledge is never reached."
+     },
+     {
+      "note": "The induction relies on a Bayesian calculation, so this is backwards."
+     },
+     {
+      "note": "The equilibrium is that neither general attacks, and the reading explains why."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Henrich and colleagues and Binmore, as presented in the reading, disagree most clearly about whether",
+   "choices": [
+    "ultimatum offers differed from one small-scale society to the next",
+    "the fieldwork in the small-scale societies was carefully carried out",
+    "the ultimatum game was first analysed experimentally by Güth and his colleagues",
+    "the subjects' play counts against the orthodox model of economic man",
+    "the French and the English drive on different sides of the road"
+   ],
+   "answer": "D",
+   "types": [
+    "rc-point-at-issue"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "Henrich and colleagues read the results against the selfish model, while Binmore charges them with 'the refuting of propositions that your opponent does not maintain.' Neither disputes the variation, the quality of the fieldwork, or the history of the game.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Find the claim one party affirms and the other denies."
+     },
+     {
+      "label": "Where to look",
+      "text": "Offers in fifteen societies."
+     }
+    ],
+    "analysis": "The dispute is over interpretation. Binmore accepts the data and rejects the conclusion drawn from it about economic man.",
+    "choices": [
+     {
+      "note": "The variation is reported by the authors and not contested by Binmore."
+     },
+     {
+      "note": "Binmore calls the fieldwork entirely admirable."
+     },
+     {
+      "note": "This is history that neither party disputes."
+     },
+     {
+      "note": "CORRECT. This is the point at issue between the authors and Binmore."
+     },
+     {
+      "note": "This is Binmore's illustration, not a disputed claim."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Which one of the following, if true, would most weaken the objection the reading raises against Farhat's use of chicken and the prisoner's dilemma?",
+   "choices": [
+    "Many other scholars have also described the Hezbollah-Israel conflict as following unwritten rules.",
+    "Before 1996, an analyst using the chicken model predicted in writing when the limits would fail.",
+    "Jervis's spiral model was first proposed for conflicts between states rather than other actors.",
+    "The April Understanding of 1996 was negotiated with the help of outside governments.",
+    "Farhat's thesis covers a longer period than most other studies of the same conflict."
+   ],
+   "answer": "B",
+   "types": [
+    "rc-weaken"
+   ],
+   "difficulty": 4,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The objection is that 'A model chosen after the events, with periods assigned to one game or another to fit what happened, cannot easily be shown wrong.' A prediction made in advance from the same model would show that it can be tested against events, which weakens the objection.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Weaken the post-hoc objection."
+     },
+     {
+      "label": "Where to look",
+      "text": "Zero-sum at Madrid, chicken in south Lebanon, last paragraph."
+     }
+    ],
+    "analysis": "The objection says the model only fits the past. Evidence that the model forecast a turn before it happened answers that directly.",
+    "choices": [
+     {
+      "note": "Agreement among other scholars on unwritten rules does not show the model can be tested."
+     },
+     {
+      "note": "CORRECT. A written forecast made before the event shows the model could have been wrong."
+     },
+     {
+      "note": "The origin of the spiral model does not bear on whether this use can be tested."
+     },
+     {
+      "note": "Outside help in negotiation is irrelevant to the objection."
+     },
+     {
+      "note": "A longer period does not make a post-hoc fit testable."
+     }
+    ]
+   }
+  }
+ ]
+}

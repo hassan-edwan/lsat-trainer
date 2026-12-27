@@ -25,4 +25,4 @@ Links: parent deep-pe-riba; related deep-qh-maqasid, deep-pe-oil, deep-country-u
 ## Next
 - write sections 6-11 (Malaysia, sukuk, Usmani/AAOIFI, boards, Kuran/El-Gamal, open); then quote check script (check_quotes.py), questions, JSON.
 ## Latest draft file
-- draft.md (intro + sections 1-5 written, ~3650 words)
+- draft.md (FULL DRAFT written, ~7200 words; next: quote check, questions, JSON)

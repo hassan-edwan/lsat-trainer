@@ -559,6 +559,7 @@ export const NODES = {
   'deep-thy-liberty': ['theory', 2, 'The Slave with a Kind Master'],
   'deep-thy-calculation': ['theory', 2, 'Wine, Oil and Machine Parts'],
   'deep-thy-rationality': ['theory', 2, 'I Have Corrected an Error'],
+  'deep-thy-games': ['theory', 2, 'Game theory'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2119,4 +2120,10 @@ export const LINKS = [
   ['deep-thy-rationality', 'deep-thy-polanyi', 'Smith and Polanyi on the market\'s place in society, a different challenge to economic man', 'related'],
   ['deep-thy-rationality', 'deep-thy-keynes', 'Keynes on uncertainty and animal spirits, the macroeconomic side of Knight\'s distinction between risk and uncertainty', 'related'],
   ['deep-thy-rationality', 'deep-mind-replication', 'the replication crisis, which bears on how far the behavioural findings behind the nudge can be trusted', 'related'],
+  ['deep-thy-rationality', 'deep-thy-games', 'Expected utility met its paradoxes in single choices; here the same idea of rationality is tested where each choice depends on another player\'s.'],
+  ['deep-thy-games', 'deep-thy-calculation', 'Hayek and the planners argued over what knowledge prices carry, the same question of dispersed expectations that equilibrium theory raises.', 'related'],
+  ['deep-thy-games', 'deep-logic-bayes', 'Rubinstein\'s e-mail game turns on a Bayesian calculation of whether the last message failed, worked out with the theorem taught there.', 'related'],
+  ['deep-thy-games', 'deep-thy-commons', 'Hardin\'s herdsmen play a many-player prisoner\'s dilemma, and Ostrom\'s commons show cooperation sustained in repeated play.', 'related'],
+  ['deep-thy-games', 'deep-arg-oslo', 'Al-Biltaji\'s zero-sum reading of Madrid and Oslo, mentioned here, is set there beside the negotiators\' own accounts.', 'related'],
+  ['deep-cv-melian', 'deep-thy-games', 'Von Neumann admired the Melian Dialogue as realist bargaining, and the theory he founded is followed here through its critics.', 'related'],
 ];

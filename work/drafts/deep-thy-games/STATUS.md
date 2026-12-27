@@ -10,3 +10,5 @@
 - draft.md: all sections written (full first draft). Next: fact/quote check, style pass, questions, JSON.
 - Fact pass and quote trim done: 25 substantive quotations (+5 titles), all checked by tools/qcheck.py (Lucas quote verified by eye: PDF line break 'cre-/w/ators', Spiegler p.4-5). Words ~7090. quotes.txt lists them.
 - Next: questions, JSON to work/out/deep-thy-games.json.
+- Style/fact pass 2 done. Next: questions + JSON.
+- out/deep-thy-games.json written (7065 words, 11 sections, 6 questions). Remaining: final report only.

@@ -6,4 +6,9 @@ Candidate anchor: Padela 2022 or Grundmann 2005 (both AJIS OA).
 Still needed: Inhorn IVF Sunni/Shia (Springer 503 'backend unhealthy' twice - service down, not bot check); Iran kidney market; abortion/ensoulment detail; cloning/gene editing; a source naming Amman as venue of 1986 session.
 Host notes: ar.wikisource.org 429 too -> avoid ALL wikimedia hosts. link.springer.com 503 x3 (backend down). read.dukeupress 403, elischolar 403, cambridge search works but nothing relevant found. ncbi (PMC) not on allowlist; sacred-texts.com (non-www) not allowed; archive.org download nodes blocked, /stream/ works; core.ac.uk 403; mdpi.com 403; brill.com 403 (CloudFront); en.wikipedia.org 429 -> DO NOT request again; deepblue Cloudflare challenge; oapen & doab 403; escholarship search empty; dergipark search JS-only.
 AJIS OJS search works: https://ajis.org/index.php/ajiss/search/search?query=...
-Latest draft: draft.md (not yet started)
+Latest draft: draft.md (through IVF section; next: kidney, cloning, maqasid vs fiqh, open)
+
+## PLAN (decided)
+Anchor: Padela 2022. Supports: Grundmann 2005 (<=150 qw), Bouzenita 2011 (<=150 qw), Willoughby forum 2016, Hashmi x2, Rodwell, Lane.
+Gaps to report: Sunni-Shi'i donor split (Inhorn) and Iran kidney market not covered (no source); "Amman" venue not in any saved source -> say "third session, October 1986".
+Sections: opening (1986 decision, Gulf ICUs) / Two words for a method / The respirator question in 1986 / Mecca academy 1987 / Is a brain-dead patient dead? / The pregnant patient at nineteen weeks / When does the embryo become a person? / The test-tube baby and the third party / Who owns a kidney? / Cloning, CRISPR and "the creation of God" / Maqasid or fiqh at the bedside? / What remains open

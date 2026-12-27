@@ -27,3 +27,18 @@ Legitimacy: open-access journal (publisher download). Saved src/ajis_3069.txt
 ## Bouzenita, Anke Iman. "The Dilemmas of Islamic Bioethics in the Twenty-first Century" AJISS (2011).
 https://ajis.org/index.php/ajiss/article/view/346 ; PDF https://ajis.org/index.php/ajiss/article/download/346/2195
 Legitimacy: open-access journal. Saved src/ajis_346.txt (note: PDF font maps diacritics oddly, e.g. ÌarËrah = ḍarūrah; avoid quoting such words)
+
+## Willoughby, Jay (rep.). "Reaching Consensus on Organ Donation" (IIIT forum, 20 July 2016). AJISS 33:3 (2016), 154-157.
+https://ajis.org/index.php/ajiss/article/view/932 ; PDF https://ajis.org/index.php/ajiss/article/download/932/265 . Open-access journal. Support. Saved src/ajis_932.txt
+
+## Krawietz, Birgit. Review of Farhat Moazam, Bioethics & Organ Transplantation in a Muslim Society (2006). AJISS 25:2 (2008).
+https://ajis.org/index.php/ajiss/article/view/1473 ; PDF .../download/1473/740 . Open access. Support (paraphrase).
+
+## Hashmi, Heraa. "Gene Editing: The Problem of Progress." Traversing Tradition, 4 March 2019.
+https://traversingtradition.com/2019/03/04/gene-editing-the-problem-of-progress/ . Free on publisher's site. Support. Saved src/tt_gene.txt
+
+## Hashmi, Heraa. "Ethics and Reproductive Technology" (review of Sharmin Islam, Ethics of Assisted Reproductive Medicine, IIIT 2013). Traversing Tradition, 9 March 2020.
+https://traversingtradition.com/2020/03/09/ethics-and-reproductive-technology/ . Free on publisher's site. Support. Saved src/tt_ivf.txt
+
+## Not obtainable this session
+- Inhorn 2006 "Making Muslim Babies" (link.springer.com 503 x3). Iran kidney market: no allowed source found. Arabic text of IFA resolutions: Wikimedia 429.
