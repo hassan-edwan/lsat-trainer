@@ -20,3 +20,7 @@ Rules:
 - `old` must be copied exactly, character for character, from `sentence`.
 - Write `fix-N.json` to disk every 40 items or so, so that work survives a restart. If `fix-N.json` already exists when you start, resume after its last item.
 - Touch nothing else.
+
+## Adjoining sentences
+
+If the `before` or `after` sentence also only makes sense because other readings exist, add a fix for it too, with the full sentence copied exactly from `before`/`after`. Examples: "This one keeps to…", "This reading takes the other side…", "The main source is again…", "What follows concerns…" when it is set against another reading. A plain statement of what this reading covers is fine and should be left alone.
