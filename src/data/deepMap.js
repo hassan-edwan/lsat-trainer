@@ -566,6 +566,7 @@ export const NODES = {
   'deep-ch-umayyads': ['history', 2, 'The Umayyads'],
   'deep-sa-mughals': ['southasia', 2, 'The Mughals'],
   'deep-art-city': ['arts', 2, 'The Islamic city'],
+  'deep-lang-arabizi': ['lang', 2, 'Arabizi and Arabic online'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2166,4 +2167,10 @@ export const LINKS = [
   ['deep-art-city', 'deep-ch-abbasid', 'Al-Mansur\'s Round City of Baghdad was the new Abbasid dynasty\'s capital, founded in 762.', 'related'],
   ['deep-art-city', 'deep-law-liberty', 'The market inspector\'s office rests on hisba, the duty to command right and forbid wrong, whose legal history that reading follows.', 'related'],
   ['deep-art-city', 'deep-now-cities', 'The old quarters and dual cities described here are the starting point for the arguments over today\'s Cairo and Gulf cities.', 'related'],
+  ['deep-lang-hub', 'deep-lang-arabizi', 'How Arabic is written online: Arabizi\'s 3s and 7s, dialects in comment boxes, and language models that answer in fuṣḥā.'],
+  ['deep-lang-script', 'deep-lang-arabizi', 'From the dotted letters of the scribes to Latin letters and digits typed on phones.', 'related'],
+  ['deep-lang-arabizi', 'deep-lang-token', 'How tokenizers cut Arabic words, and why the same sentence costs more in Arabic than in English.', 'related'],
+  ['deep-lang-modern', 'deep-lang-arabizi', 'The computing of standard Arabic words, and what happens when the dialects arrive as data.', 'related'],
+  ['deep-lang-arabizi', 'deep-now-platforms', 'The platforms where Arabizi and dialect are written, and how their moderation reads Arabic.', 'related'],
+  ['deep-lang-arabizi', 'deep-db-language', 'The older quarrel over fuṣḥā, the dialects and the letters, which online writing reopens.', 'related'],
 ];

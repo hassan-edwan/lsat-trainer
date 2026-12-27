@@ -1,0 +1,418 @@
+{
+ "passages": [
+  {
+   "id": "deep-lang-arabizi",
+   "title": "Ta7rir, t7rir, tahrir: Arabizi, dialect writing and Arabic online",
+   "subject": "humanities",
+   "topics": [
+    "Arabizi",
+    "diglossia",
+    "dialect writing",
+    "Arabic NLP",
+    "large language models",
+    "fusha"
+   ],
+   "text": "In October 2014, at a workshop in Doha, the computer scientist Kareem Darwish presented a paper on a writing system that has no rulebook. To show the problem, Darwish took a single word of Modern Standard Arabic, the word for liberty, and listed how people actually typed it on social media in Latin letters: ta7rir, t7rir, tahrir, ta7reer, tahreer, \"etc.\" Three years after crowds filled Tahrir Square in Cairo, the word that named the square had at least five spellings, two of them with a digit in the middle. The 7 stood for the Arabic letter ḥā', a breathy h that English spelling lacks. Darwish's paper also recorded a date. Internet Explorer 5.0, released in March 1999, was the first version of that browser to display Arabic natively, and Android did not support Arabic, except through third-party add-ons, until version 3.\n\nThis way of writing is called Arabizi, a blend of the Arabic words for \"Arabic\" and \"English\", and also Arabish or Franco-Arab. It uses Latin letters for the sounds they can carry and numerals for the sounds they cannot. It is one part of a larger change. For most of the history of Arabic writing, what people wrote was the standard language, fuṣḥā, and what they spoke at home was a regional dialect that rarely reached paper. Online, the dialects are written every day, in Arabic script and in Latin script, mixed with English and French, by people who would never write them in a letter to a ministry.\n\nThe dispute is over what this writing is and what it does to the standard. One side, made up largely of Arab educators and language scholars, sees a threat: a hybrid that erodes fuṣḥā and the identity it carries. A second view, common among sociolinguists, sees ordinary people doing what writers have always done, adapting the tools at hand, and treats the strict separation of standard and dialect as a simplification that never held. A third party has joined in the last two decades: computational linguists, who need the dialects as data and must decide how to spell them, label them and teach them to machines. Their choices, including those built into today's large language models, may end up shaping which Arabic gets written online at all.\n\n## A 3 for the 'ayn\n\nArabizi works by approximation. A team at the Linguistic Data Consortium in Philadelphia, which built a parallel corpus of Egyptian text messages in Arabizi and in Arabic script in 2014, described the principle plainly. Most letters take \"the Latin character (as used in English and French) that best approximates phonetically the Arabic letter that one wants to express\". Where no Latin letter comes close, a digit stands in, chosen for its shape. The numeral 3 represents the letter 'ayn, ع, \"because it looks like a mirror reflection of the letter\". The 7 does the same for ḥā', ح. The 2 stands for the glottal stop, hamza, ء. The English Wikipedia's table adds 5 for khā', the throaty kh, and 9 for the emphatic ṣād, while noting that 9 serves for qāf in some places.\n\nAn Algerian scholar, Safia Kessas, collected examples from Facebook for a 2019 article in the journal *Kesit Akademi*: Na3am, yes, El7amdulilah, praise be to God, 3eidek mubarek, a blessed holiday to you, and A7lleme sa3ida, sweet dreams (the glosses are this reading's translation). Kessas also recorded the reverse traffic, English and French abbreviations written into Arabic sentences: OK, LOL, OMG, and B8 for the French *bonne nuit*, good night, where the 8, *huit*, completes the sound of the word.\n\nThere is no single correct form, the Philadelphia team stressed, and it gave the reasons for the variety. Pronunciation differs by region, so the letter jīm is written j by a Levantine speaker and g by an Egyptian, whose dialect pronounces it hard. The second language of the writer matters too: sh for the letter shīn in countries once dominated by English, ch in North Africa and Lebanon, where French spelling shaped the habit. A Moroccan writing Darija, the Moroccan dialect, and a Jordanian writing about the same dinner can produce Arabizi that looks like two different systems.\n\nThe variety makes Arabizi hard to read by machine, and hard to tell apart from English. Darwish's paper gave an Egyptian sentence, \"Ana 3awez aroo7 men America leh Canada\", \"I want to go from America to Canada\". The word *men*, \"from\", is also an English word. The Philadelphia corpus met the same problem with *mesh*, which can be English or the Egyptian negative مش, \"not\". Context usually settles the question for a human reader. For software it is a classification task, and Darwish's system, trained on word-level and sentence-level features, reached 98.5 percent accuracy at picking out Arabizi words from English ones, and 88.7 percent at converting them back into Arabic script.\n\nUse is uneven across the Arab world. Keleg's thesis, citing earlier studies, describes Arabizi as prominent in the Maghreb and used to a lesser extent in Lebanon and Egypt. In the Maghreb the influence of French shows in the letters themselves. The Wikipedia article notes that the chat alphabet has spread beyond the young and beyond private messages into public advertising by multinational companies, and that Google and Microsoft built tools to convert it into Arabic script. It also records the limit: the chat alphabet is never used in formal settings and rarely for long texts. Arabizi lives in the short message, the comment and the caption.\n\nWhat turns on these details is the status of the system. If Arabizi is a set of improvised substitutions, each writer reinventing it, it is a stopgap that should fade as Arabic script becomes easy to type. If it is a convention with stable rules that readers learn, it is a script in its own right, with its own regional standards. The Wikipedia article cites a 2020 study from around Nazareth that reported a high degree of standardisation in Arabizi spelling. The Philadelphia team, working on Egyptian messages, found enough variation to need detailed guidelines for every transliterator. Both findings can be true of different places, and the sources do not say which pattern is the more common across the Arab world.\n\n:::words\nرقم | raqm | ر ق م | 'He marked the writing with the dots, or points, (JK, K, TA,) and made its letters distinct, or plain.' and 'The Indian notation of numerals; adopted by the Arabs; whence is formed the notation which we term “ the Arabic. ”' (Lane) | The word for a written mark is also the word for a numeral, and Arabizi brings the two senses together by writing letters with digits.\nفصح | faṣuḥa | ف ص ح | 'said of milk, It became divested of the froth' and 'A thing's becoming clear of what was mixed with it.' (Lane) | Fuṣḥā, the standard language, takes its name from this root, so the very word for the standard carries an image of purity from admixture, which is what its defenders fear online writing destroys.\nلهجة | lahja | ل ه ج | 'The tongue, or dialect, or language, which a person speaks by nature and custom and education.' (Lane) | The modern word for a regional dialect is the speech a person acquires by nature and habit, which is why dialect writing feels to many users more like their own voice than the standard does.\nعامّيّ | 'āmmiyy | ع م م | 'Of, or relating to, the عَامَّة [or common people; common; or vulgar; often applied to a word, or phrase].' (Lane) | 'Āmmiyya, the other common name for colloquial Arabic, marks the dialect as the speech of the common people, a social label that the online debate inherits.\n:::\n\n## Keyboards, or a habit?\n\nWhy did people write Arabic in Latin letters at all? The first answer is technical. Darwish wrote that \"Arabizi has grown out of a need to write Arabic on systems that do not support Arabic script natively.\" Early mobile phones, chat programs and web browsers were designed in the United States and Europe for the Latin alphabet. Kessas makes the same point in her article: the first smartphones sold in Arab countries were made in Western countries that write in Latin letters, chief among them the United States, and their screens and keys were not Arabized at launch, so people who did not know English wrote Arabic sounds with Latin letters (this reading's paraphrase).\n\nThe technical answer has a weakness, and the sources that give it also record it. Arabic support arrived on browsers in 1999 and on Android in the early 2010s, yet Arabizi did not disappear. Darwish's explanation is habit and skill: Arabizi \"continues to be popular due to the familiarity of users with it and the higher proficiency of users to use an English keyboard compared to an Arabic keyboard.\" The Philadelphia team listed a range of causes, \"from lack of good input methods on some mobile devices to writers’ unfamiliarity with Arabic keyboard\", and added a social one: Latin letters make it easier to switch into English or French in mid-sentence, a habit common among educated Arabic speakers.\n\nKessas reports a further reason, which she presents as a cause of the danger. Arabizi spread even after phone keys were Arabized, she writes, perhaps because its users feel at ease with Latin letters, since writing in them is subject to no spelling check and no standard of right and wrong, unlike Arabic, which demands attention to its grammar and spelling (this reading's paraphrase). On this account the Latin alphabet is attractive because it releases the writer from the standard.\n\nA specialist in Arabic computing offers a different diagnosis of the same keyboards. Abd al-Malik Bouhajra of the University of Jijel, writing in the journal of the Algerian Academy of the Arabic Language in 2023, argued that the first attempts to put Arabic into computers had purely commercial motives rather than scientific ones. The algorithms that join separately typed letters into connected script, he wrote, were not the result of deep research into the role of each letter, and the layout of letters on the keyboard was never logically designed (this reading's paraphrase). His own remedy concerns the hamza, the glottal stop that Arabic spelling writes in several different ways depending on its position, and which Bouhajra calls perhaps the greatest obstacle to studying and using Arabic. His proposed layout reserves \"just one key for Hamza, which can be activated with a simple double-tap on the letter carrying it\", and a later version lets the computer pick the correct form itself.\n\nThe coincidence is suggestive. The hamza that Bouhajra finds hardest to type is the letter that Arabizi writes simply as 2. An Arabizi writer never has to decide whether the hamza sits on an alif, a wāw or a yā', because the digit has only one form. Read one way, this shows that Arabizi spreads because Arabic input remains awkward, and that better keyboards would bring writers back. Read the other way, it supports Kessas: what Arabizi offers is escape from spelling rules, and no keyboard can compete with a system that has none. The two readings predict different things. If keyboards are the cause, Arabizi should decline as predictive text and voice input improve. If escape from the standard is the cause, it should persist among writers with perfect Arabic keyboards. None of the sources measures this directly.\n\n## Ferguson's two varieties\n\nThe scholarly vocabulary for the old arrangement comes from a 1959 article by the American linguist Charles Ferguson, titled simply \"Diglossia\". Amr Keleg, whose 2026 Edinburgh doctoral thesis on the computer modelling of Arabic varieties is the most thorough recent survey of the problem, summarises the concept. Diglossia is a state in which two varieties of a language coexist in one community, \"a high variety linked to higher prestige and a low variety perceived to be of lower status\", each used for different functions. Arabic was one of Ferguson's four examples. The high variety is the standard, which linguists call Modern Standard Arabic, or MSA, the written language of books, newspapers and the news broadcast. The low variety is the local dialect, used at home, in the market and in most of daily life.\n\nFerguson's scheme had a clean division of labour, and Keleg's thesis argues that it was always too clean. Keleg calls the flaw \"the Binarization limitation\": diglossia assumes that speakers use either pure standard or pure dialect, each in its proper place. Even in the most formal settings the line blurs. A preacher in a mosque, the setting in which Ferguson expected only the high variety, may restate an idea in dialect to make it easier to grasp. Ferguson himself, Keleg notes, expected revision: \"Perhaps the collection of data and more profound study will drastically modify the impressionistic remarks of this paper.\" He also acknowledged an unstable middle form, mixing classical and colloquial vocabulary, which his two-part scheme could not explain.\n\nHow different are the two? Omar Zaidan and Chris Callison-Burch, computational linguists at Microsoft Research and the University of Pennsylvania, gave a frank answer in a 2014 article in *Computational Linguistics*. They wrote that the regional dialects are the true \"native languages\" of Arabic speakers, that a Levantine speaker finds spoken Moroccan hard to follow, and that \"from a scientific point of view, the dialects can be considered separate languages in their own right\", much as Norwegian, Swedish and Danish are. A 2025 study of language models went further, reporting that MSA has no native speakers according to the Ethnologue catalogue, and that Arabic speakers learn the standard later, at school, as a second variety.\n\nThe same footnote in which Zaidan and Callison-Burch made the scientific claim also recorded why most Arabic speakers reject it. Speakers hold the standard in high regard, they wrote, and \"consider dialects, including their own, to be simply imperfect, even “corrupted,” versions of MSA, rather than separate languages.\" On this view there is one Arabic language, of which the dialects are local deviations, and the unity of the language is the unity of the people who share it.\n\nThe two positions are not easily reconciled by more data, because they answer different questions. The linguists measure mutual intelligibility and structural distance. The speakers' view concerns allegiance: which language a community regards as its own and teaches its children to honour. Keleg quotes the linguist Clive Holes on how the standard functions in practice, as \"a kind of communally-owned reservoir which they can dip into when they need to – a word here, a borrowed phrase there\", so that speakers from distant countries can understand each other. A reservoir that everyone draws on is a strong argument for unity. It is also an admission that, for daily speech, most people live by the local river.\n\n## Ben Ali's last speech\n\nOn 13 January 2011, with protests spreading across Tunisia, President Zine El Abidine Ben Ali gave the last of three speeches that the linguist Mohamed Lahlali later analysed. Keleg's thesis, drawing on Lahlali's 2011 study, records that his first two speeches were in the standard language. In the third he switched to Tunisian dialect and said so explicitly, telling his audience that he spoke to them \"in the language of all the Tunisians\". In Egypt, by contrast, Hosni Mubarak kept to the standard in all his speeches of the revolution, which Keleg reads as a display of authority and power.\n\nKeleg used these speeches to test a tool. The standard approach in computing, inherited from diglossia, labels each sentence as either standard or dialect. Keleg's thesis proposes instead a continuous score called the Arabic Level of Dialectness, or ALDi, which places each sentence on a scale from 0, pure standard, to 1, highly colloquial. Applied to Ben Ali's speeches, the scorer gave near-zero values to the sentences of 10 January and many intermediate values to those of 13 January. Keleg's interpretation is that Ben Ali kept using formal terms while speaking Tunisian, so his dialect was a learned man's dialect, somewhere between the poles.\n\nA later case shows one speaker moving along the scale within a single event. Keleg scored 659 transcribed speeches by the Egyptian president Abdel Fattah el-Sisi. In a press appearance in July 2022, the edited speech was in the standard language. Answering a first question, on gas prices, el-Sisi tried to keep to the standard but slid between registers. Answering a second, on human rights in Egypt, he spoke more colloquially still, inviting the journalist to visit Egypt in order to make a fair assessment. Three levels appeared in one appearance.\n\nThe idea of levels is older than the software. Keleg cites the Egyptian linguist El-Said Badawi, who in 1973 distinguished five levels in modern Egypt, from a fuṣḥā of the heritage and a fuṣḥā of the present age down through the colloquial of the educated and of the merely literate to the colloquial of the illiterate, and observed that the educated person who has completed university \"has the ability to use the three levels: the second, the third, and the fourth, each in its suitable situations\" (Keleg's translation). Keleg names a cost of Badawi's scheme, which ties each level to a social group and so \"could reinforce existing biases that consider some varieties of colloquial Arabic more prestigious than others\". A continuous score avoids naming classes, but it raises a new question: whose ear sets the scale? Keleg's own data showed systematic differences in the scores that speakers of different dialects gave the same sentences, so that dialectness itself depends partly on where the listener stands.\n\nFor the dispute over online writing, the continuum matters in a specific way. If Arabic speakers were truly diglossic in Ferguson's sense, writing dialect online would be a category error, the low variety intruding on the high variety's domain. If speakers already move along a scale, then online writing extends a range they always used in speech to a medium that, until recently, recorded only one end of it.\n\n## Twenty-seven ways to write \"he does not say it\"\n\nWriting a dialect in Arabic script is easier than writing it in Latin letters, since the alphabet is the one learned at school. It is still writing without rules. Keleg's thesis states the situation in one sentence: \"Arabic speakers use their intuition to write dialectal terms based on pronunciation.\" A 2018 study by Nizar Habash and colleagues, which Keleg cites, found twenty-seven different spellings of a single Egyptian phrase, \"he does not say it\", in search data. The frequencies were uneven, Keleg notes, which shows some regularity even without a standard. Writers often spell a word by its standard origin, keeping the letter qāf, for instance, in a word that Cairenes pronounce with a glottal stop.\n\nIn 2012 Habash, Mona Diab and Owen Rambow, then at Columbia University, proposed a remedy for the computers' sake: CODA, a Conventional Orthography for Dialectal Arabic. The paper is candid about the obstacles. There are no academies for the dialects, and no large edited body of dialect literature with a shared spelling. Even single writers vary: \"DA writers are often inconsistent even with themselves,\" the authors wrote, using DA for dialectal Arabic. CODA's answer is a set of conventions that are consistent, use only the Arabic script, apply to all dialects, and stay close to standard spelling where possible. The authors called it an ad hoc convention, comparable in its compromises to English spelling, which is partly phonetic and partly historical.\n\nThe authors knew that spelling a dialect is never only a technical matter. \"The issue of standardization of DA orthography is politically loaded,\" they wrote, \"since it is seen by many as an attack on MSA hegemony and Arab nationalism.\" They gave two poles. At one, the Lebanese poet Said Akl proposed a Latin-based orthography for Lebanese in the 1960s, as part of an effort to have Lebanese recognised as a language separate from Arabic. At the other, the only system approved by the Arabic Language Academy in Cairo, published by 'Asaakir in 1950, wrote dialect words as standard words with extra diacritics on top. That system, the paper adds, is used only in very limited circles.\n\nCODA itself sides, in its design, with the standard. It writes dialect words with the root letters of their standard cousins wherever it can, so that a Cairene \"palace\", pronounced 'aSr, is still spelled with qāf as qaSr. The choice serves computation, since it lets software link dialect words to the standard dictionary. It also has a cultural effect. A convention that keeps every dialect word tied to its standard spelling treats the dialects as variants of one written language, which is the speakers' view in the Zaidan footnote. Akl's Latin alphabet expressed the opposite view, that Lebanese is a language of its own and should look like one. Arabizi, which most of its users adopted for convenience rather than ideology, happens to land closer to Akl. Kessas treats that convenience as itself a danger to identity, while Darwish and the Philadelphia team treat it as a practical problem for software.\n\n## Comments under the news, and a Wikipedia in Masri\n\nWhere is dialect written? Zaidan and Callison-Burch went looking and found it under the news. They harvested reader comments from the websites of three newspapers, Al-Ghad in Jordan, Al-Riyadh in Saudi Arabia and Al-Youm Al-Sabe' in Egypt, and built the Arabic Online Commentary dataset, 52 million words from 1.4 million comments on 86,100 articles. The articles above the comments were in the standard language. The comments were mixed. When crowdsourced annotators labelled a sample of more than 100,000 sentences, about 40 percent contained dialect, between 37 and 48 percent depending on the newspaper.\n\nThe authors explained why the internet favours the dialects. Online writing is \"more individual-driven and less institutionalized than other venues\", which makes a dialect much more likely to be the writer's choice. The comment box has no editor, no teacher and no official reader. A writer who would use the standard in a letter to a newspaper uses something closer to speech when replying to other readers beneath an article.\n\nThe annotation project also showed how hard it is to be neutral about one's own dialect. Annotators tended to over-identify their own: Levantine annotators chose the Levantine label more often than others did. Zaidan and Callison-Burch called this \"native-dialect bias\". Keleg, reviewing their data a decade later, read it differently. A sentence may be valid in several dialects at once, and an annotator can confidently recognise it as possible in their own dialect while being unsure about others, so the \"bias\" may be a correct answer to a question that the labelling scheme did not allow.\n\nSome writers have gone further than the comment box. The English Wikipedia's article on the Egyptian Arabic Wikipedia, known as Wikipedia Masry, records that it was proposed in March 2008, approved at the Wikimania conference held that year in Alexandria, and launched on 24 November 2008, written in Cairene Egyptian. Its stated aim was an encyclopedia in the language Egyptians use in daily life. The Zaidan footnote cites it as a product of a nationalist movement, an exception to the general view of dialects as corruptions. Opponents called it an attack on the Arabic Wikipedia and on the Arabic language. The scholar Ivan Panović, as the Wikipedia article quotes him, judged the editors to be advocates of an Egyptian territorial nationalism and the opposition to be \"grounded in folk belief about language\".\n\nThe project's later history complicates both readings. In July 2020 Wikipedia Masry became the eighteenth Wikipedia to pass a million articles. Yet in September 2018, according to the same article, only 2 percent of Wikipedia views in Egypt went to it, against 60 percent for the Arabic Wikipedia and 33 percent for the English one. A computational study by Al Sharani and colleagues, summarised there, found that a substantial share of its biographies and geographical entries had been generated automatically from templates, with little prose and few citations. A million articles in Egyptian suggests a written vernacular on a large scale. Two percent of readers and template-built entries suggest a small community of editors and a public that still looks things up in the standard.\n\n## Which dialect is this tweet?\n\nFor engineers, dialect writing first appeared as a sorting problem. Tools built for the standard language performed poorly on dialect text, so researchers needed dialect data, and to collect it they needed software that could tell which variety a sentence was in. The task is called Arabic Dialect Identification. Keleg's thesis surveys two decades of it and finds a recurring assumption, which Keleg calls Disjointedness: that each sentence belongs to exactly one variety.\n\nThe results, as Keleg tabulates them, have been modest. The NADI shared tasks, a series of competitions run from 2020, built datasets from tweets whose authors had tweeted from the same location for ten consecutive months, using the location as the label. In NADI 2022, the best systems reached macro-averaged F1 scores, a measure that weights every dialect equally, of 36.48 and 18.95 percent on two test sets. Most errors confused neighbouring countries.\n\nKeleg's thesis argues that the machines were being asked an ill-formed question. To test this, Keleg collected 1,050 dialectal tweets and asked 33 annotators from 11 Arab countries whether each could have been written by someone from their own country. The lay summary reports the central result: \"75% of the tweets could have originated from two countries or more.\" In an earlier experiment, Keleg found that in 66 percent of the cases where a single-label system made an error, both its prediction and the official label were valid. On this view the dialects overlap heavily in writing, partly because writing hides pronunciation, and a sentence can be Syrian and Jordanian at once.\n\nThe overlap has a practical consequence for building datasets. Researchers often gather dialect text with lists of words thought to be distinctive. Keleg's finding that some terms share a form but carry different meanings in different varieties cuts against this. The thesis gives a vivid case from earlier work: a Levantine phrase wishing good health means, in Moroccan, \"go to hell\".\n\nWho builds these resources also shapes what exists. Keleg's survey records that early dialect projects in the 2000s targeted varieties spoken in regions of conflict, such as Levantine and Iraqi, and that several were funded by agencies outside the Arab world, including the United States Defense Advanced Research Projects Agency. The Philadelphia Arabizi corpus was itself made for a DARPA program called BOLT. Keleg observes that projects aimed at users other than Arabic speakers often did not release their data. Other dialects lack online writers to collect: the thesis cites estimates that in 2025 only 13.2 percent of Chad's population and 35.7 percent of the Comoros' had internet access, and the NADI organisers reported trouble finding enough tweets from the Comoros. Even within a well-connected country, social media favours prestige varieties. Keleg notes that Sa'idi Arabic, the speech of Upper Egypt, is poorly represented online.\n\nThe defenders of single labels have a reasonable case of their own. A taxonomy with fixed classes is simple to annotate and to evaluate, and many tasks, such as choosing which dialect a chatbot should reply in, need a single answer. Keleg concedes that multi-label datasets are harder to build, and that the common belief that overlapping sentences are mostly short has helped keep the single-label framing in place. Keleg's reply is empirical: the thesis found that a sentence's level of dialectness predicts the number of dialects in which it is valid better than its length does.\n\n## Fourteen turns to get Egyptian\n\nLarge language models, the systems behind chatbots such as ChatGPT, learn from vast collections of web text and are then refined by further training on examples of good responses, a stage called post-training. A 2025 study from Cohere and Johns Hopkins University, named AL-QASIDA (*al-qaṣīda* means \"the poem\"), tested nine such models in eight national dialects, from Kuwaiti to Moroccan. Its central finding was that models understand dialect better than they produce it, \"not because their DA fluency is poor, but because they are reluctant to generate DA.\"\n\nThe authors gave an anecdote. Trying to converse with GPT-4o in Egyptian Arabic, one of them needed fourteen turns of conversation before the model replied in the desired dialect. Users who want dialect, the paper says, \"often have to perform extensive prompt acrobatics to coerce the LLM to use the dialect.\" In the systematic tests, most failures were replies in the standard language rather than in the wrong dialect. The models gave pure standard Arabic by default, the authors reported, scoring at or near zero on Keleg's scale.\n\nBeing built for Arabic did not settle the matter. The study included two models specialised in Arabic, AceGPT and SILMA, the latter chosen because it led a public Arabic leaderboard at the time. On the test of producing the right dialect in a monolingual setting, the authors report that AceGPT typically performed worse than the stronger general models and SILMA worst of all. Higher-resourced dialects such as Egyptian and Moroccan fared better than lower-resourced ones such as Kuwaiti. The highest average dialectness any model achieved in the full evaluation was 61.4 percent, by Llama 3.1 on Egyptian tweets. A model can be excellent in the standard, and marketed for Arabic, and still answer a Cairene in the language of the evening news.\n\nTheir explanation points to the training pipeline. Pre-training data, scraped from the web, likely includes many dialects. Post-training data is mostly in a formal register, since labelled datasets are typically in the standard and newly written examples adopt an official tone. The study found that base models, before post-training, sometimes produced dialect more faithfully than the polished versions. Few-shot prompting, giving the model a handful of dialect examples first, helped across dialects. The models also translated poorly between standard and dialect, leading the authors to conclude that the models are not truly diglossic.\n\nThe authors framed the gap as a matter of fairness. Because proficiency in the standard correlates with education and so with socioeconomic advantage, a model that answers only in the standard serves the educated better, and \"such disparity may exacerbate existing inequalities.\" Even for users fluent in the standard, a formal reply to an informal question sounds unnatural.\n\nCost enters at the level of tokens, the pieces into which models cut text. Aleksandar Petrov and colleagues at Oxford reported in 2023 that the tokenizer used by ChatGPT and GPT-4 needed about three times as many tokens for the same text in Arabic as in English, which means higher prices, slower processing and less text fitting into a model's fixed context. Their tests of a dedicated Arabic model gave a more hopeful result for dialects: the ArabicBERT tokenizer was close to parity across dialects, likely because dialects were well represented in its data and are close to the standard.\n\nArabizi raises the stakes. Keleg's multi-dialect dataset, the thesis notes, \"does not have Arabic sentences written in Latin script\", although Arabizi is prominent in the Maghreb and used to a lesser extent in Lebanon and Egypt. The Philadelphia team wrote in 2014 that transliterating Arabizi into Arabic script was a necessary first step, since the existing tools expected Arabic script input. A writer who types in Arabizi, then, meets software that must first convert the text before it can read it, and conversion errors pass into everything downstream.\n\nThe opposing reading of the evidence deserves its full weight. A model that defaults to the standard is doing what most institutions in the Arab world do: answering formally, in the variety every educated reader shares. A Moroccan and an Iraqi can both read a reply in fuṣḥā, while a reply in Moroccan Darija may baffle the Iraqi. On this view the reluctance that AL-QASIDA measured is a sensible default, and the remedy is a better prompt. The study's own authors did not argue this, but their finding that a few examples suffice to switch the model is consistent with it.\n\n## Does the machine keep fuṣḥā?\n\nThe case that online writing endangers the standard is made most fully, among the sources drawn on here, by Kessas. Her 2019 article sorts the Arabic written on social media into four levels. The first is fuṣḥā, used by a minority of specialists and university teachers, often writing to colleagues in other Arab countries, and even their posts show slips with the hamza and punctuation, which she attributes to the speed of typing and to devices that do not help the writer (this reading's paraphrase). The second mixes standard and dialect. The third is pure dialect, which she calls lower than the other two but more used, and warns that it opens the door to colloquial speech and draws writers far from the standard. The fourth is the hybrid, Arabizi, which she calls the level most dangerous to the Arabic language.\n\nHer English abstract puts the claim at full strength: \"the biggest which is threatening the Classical Arabic language is this linguistic phenomenon that has spread with the widespread use of smart phones and tablets in the Arabic world.\" What is at stake for Kessas is identity. Most specialists, she writes, see in the practice more than a choice of letters: a sign of danger to an identity of which language is the most important foundation, and a risk that wider use will lead in time to the rejection of the Arab nation's cultural heritage (this reading's paraphrase). Her proposals are practical: conferences joining specialists in Arabic and in technology, committees on social media to defend Arabic, research in universities, and awareness campaigns run through the same platforms. The English Wikipedia's summary of the criticism describes a wider coalition, with educators mourning the decline of the literary language, and conservative Muslims, pan-Arabists and some Arab nationalists regarding the chat alphabet as a harmful form of Westernisation.\n\nThe strongest form of this case does not depend on counting users. Zaidan and Callison-Burch describe the standard as the variety taught in schools, and Keleg's thesis notes that speaking it spontaneously is not a natural task for most Arabs. A learned variety survives by use. On this reading, which extends Kessas's argument rather than quoting it, a generation that does most of its daily writing in dialect, or in Latin letters, gets less practice in the standard and less contact with the written heritage she fears will be rejected. The risk is to the reservoir in Holes's image: if fewer people draw from it, it may stop being shared.\n\nKessas also records the opposing view, from the Saudi scholar Salih al-Shuwayrikh, writing in a 2014 collection on the language of Arab youth. Some researchers, she reports him as holding, do not see the practice as rebellion, think it poses no danger to the security of Arabic, and believe that elders should respect the young people's new language and not mock it, provided it does not offend public morals (this reading's paraphrase, of a view known here only through Kessas). Al-Shuwayrikh's own explanation, as Kessas quotes it, is that users turned to Arabizi out of need, with no special liking or admiration for it, although some groups have since widened its use (paraphrased). On this view the practice should recede when the need does.\n\nThe computational sources support a version of the moderate view, though for their own reasons. Keleg's thesis treats dialect writing as the visible part of a range of speech styles that Arabs have always used, and it shows political leaders moving along that range at will. Zaidan and Callison-Burch found that even in the freest online space they studied, a majority of sentences in their sample were in the standard. Panović, in the Wikipedia article's quotation, dismisses the alarm about Wikipedia Masry as folk belief. The standard has coexisted with spoken dialects for centuries, as Keleg's survey of the varieties describes. The critics' reply is that writing is exactly what changes the balance, since writing was the standard's own domain.\n\nHere the language models complicate both sides. AL-QASIDA found that the models it tested answer in fuṣḥā by default. If more and more of the Arabic text that people read is generated by such models, then machines may become one of the largest daily producers of written standard Arabic, a source of fuṣḥā on every phone. For defenders of the standard this looks like an unexpected ally. For the authors of AL-QASIDA it is a fault to be corrected, since a model that will not speak a user's dialect serves the less educated poorly. Keleg's work points to a further twist. Efforts to build dialect-capable models depend on dialect identification, and that depends on how dialects are written online. The spellings that millions improvise in comment boxes become, through datasets, the material from which machines learn what Egyptian or Tunisian looks like on a screen.\n\n## What remains open\n\nWhether Arabizi is fading or settling into a stable script is unresolved. Darwish in 2014 attributed its persistence to habit and keyboard skill, the Wikipedia article cites a 2020 study from around Nazareth finding a high degree of standardisation, and the Philadelphia team found enough variation in Egyptian messages to need detailed transliteration rules. Counts of Arabizi use by country and year, compared with the spread of Arabic keyboards and voice input, would settle whether it follows the technology or outlives it.\n\nWhether the dialects are separate languages or varieties of one Arabic remains a dispute over criteria. Zaidan and Callison-Burch hold that on scientific grounds they can be counted as separate languages, while noting that most speakers regard them as imperfect forms of the standard. The supporters and opponents of Wikipedia Masry divide along the same line. Measures of intelligibility will not move speakers whose view rests on allegiance, so evidence about how people choose to identify their speech matters as much as linguistic distance.\n\nWhether diglossia is the right model is contested within linguistics and within computing. Ferguson's two varieties still structure most datasets, which label sentences as standard or dialect. Keleg's thesis argues for a continuous scale of dialectness and for multiple labels per sentence, and supports both with annotation data, while finding that speakers of different dialects score the same sentences differently. Defenders of fixed categories reply that many applications need a single answer. Larger annotation studies with more varied annotators would show how stable the scale is.\n\nWhether CODA-style spelling helps or harms is open. Habash, Diab and Rambow designed a convention that keeps dialect spelling close to the standard for computational convenience, aware that any standardisation is politically loaded. Said Akl's Latin alphabet stood for the opposite choice. The sources do not report whether writers outside research projects adopt such conventions.\n\nWhether language models should default to the standard is a live dispute about purpose. AL-QASIDA treats the default as a bias introduced by post-training, harmful to users less proficient in fuṣḥā, and shows that a few examples reduce it. A defender of the default can argue that the standard is the one written variety every Arabic reader shares. User studies across education levels and countries, asking which replies people find useful, would bear directly on this.\n\nWhether online writing threatens fuṣḥā is the widest question and the least measured. Kessas and the critics summarised by Wikipedia see a danger to identity and heritage, and al-Shuwayrikh, as Kessas reports, sees a passing response to need. The sources offer no long-run evidence on whether people who write mostly in dialect or Arabizi read and write the standard less well, which is the evidence both sides' claims ultimately require.",
+   "sources": [
+    {
+     "author": "Amr Keleg",
+     "title": "Improving the Modeling of Arabic Varieties in NLP (PhD thesis, University of Edinburgh)",
+     "year": 2026,
+     "note": "Anchor. https://era.ed.ac.uk/items/b979d671-d59a-4c7e-9762-edab9b7ac492/full ; Edinburgh Research Archive, the university's open repository, free download (thesis terms: no extensive quotation) ; read: abstract, lay summary, ch. 1, ch. 2 (varieties, orthography, diglossia, code-switching, dialect levels, resourcedness, ADI and NADI), ch. 4.1 (presidential speeches), ch. 7.3-7.4, limitations appendix ; Ferguson, Holes and Badawi quoted second-hand from it ; quoted words used: about 135"
+    },
+    {
+     "author": "Kareem Darwish",
+     "title": "Arabizi Detection and Conversion to Arabic (EMNLP 2014 Workshop on Arabic Natural Language Processing)",
+     "year": 2014,
+     "note": "Support. https://aclanthology.org/W14-3629.pdf ; ACL Anthology open access ; read: abstract, introduction, challenges ; quoted words used: 62"
+    },
+    {
+     "author": "Ann Bies, Zhiyi Song, Mohamed Maamouri, Stephen Grimes, Haejoong Lee, Jonathan Wright, Stephanie Strassel, Nizar Habash, Ramy Eskander and Owen Rambow",
+     "title": "Transliteration of Arabizi into Arabic Orthography: Developing a Parallel Annotated Arabizi-Arabic Script SMS/Chat Corpus (EMNLP 2014 ANLP workshop)",
+     "year": 2014,
+     "note": "Support. https://aclanthology.org/W14-3612.pdf ; ACL Anthology open access ; read: abstract, sections 1, 2.1-2.2, 4 ; quoted words used: 47"
+    },
+    {
+     "author": "Omar F. Zaidan and Chris Callison-Burch",
+     "title": "Arabic Dialect Identification (Computational Linguistics 40:1)",
+     "year": 2014,
+     "note": "Support. https://aclanthology.org/J14-1006.pdf ; open access via the ACL Anthology ; read: abstract, sections 1-2 with footnotes, 2.3, 4 ; quoted words used: 45"
+    },
+    {
+     "author": "Nizar Habash, Mona Diab and Owen Rambow",
+     "title": "Conventional Orthography for Dialectal Arabic (LREC 2012)",
+     "year": 2012,
+     "note": "Support. https://aclanthology.org/L12-1328.pdf ; ACL Anthology open access ; read: abstract, sections 1-2, 4-5 ; quoted words used: 33"
+    },
+    {
+     "author": "Nathaniel R. Robinson, Shahd Abdelmoneim, Kelly Marchisio and Sebastian Ruder",
+     "title": "AL-QASIDA: Analyzing LLM Quality and Accuracy Systematically in Dialectal Arabic (Findings of ACL 2025)",
+     "year": 2025,
+     "note": "Support. https://aclanthology.org/2025.findings-acl.1137.pdf ; ACL Anthology open access ; read: abstract, section 1, 4.1, appendix note to Table 5 ; quoted words used: 36"
+    },
+    {
+     "author": "Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr and Adel Bibi",
+     "title": "Language Model Tokenizers Introduce Unfairness Between Languages (NeurIPS 2023)",
+     "year": 2023,
+     "note": "Support. https://ora.ox.ac.uk/objects/uuid:e15809fa-febd-4b98-aa77-966ec4838851 ; Oxford University Research Archive ; read: section 1, section 4 paragraph on dialects ; quoted words used: 0"
+    },
+    {
+     "author": "Safia Kessas (صافية كساس)",
+     "title": "الاستعمال اللغوي في وسائل التواصل الاجتماعي عند الشباب العربي: الواقع والأسباب والآثار [Language usage in social media among Arab youth: reality, causes and effects] (Kesit Akademi Dergisi 5:18, 29-38)",
+     "year": 2019,
+     "note": "Support. https://dergipark.org.tr/en/download/article-file/1518314 ; DergiPark, the journal's own open-access platform ; whole article read ; al-Shuwayrikh's view known only through it ; quoted words used: 29 (English abstract), Arabic paraphrased and marked"
+    },
+    {
+     "author": "Abd al-Malik Bouhajra (عبد المالك بوحجرة)",
+     "title": "اللوحة المثالية [The Perfect Keyboard] (Majallat al-Majma' al-Jaza'iri li-l-Lugha al-'Arabiyya 19:2, 125-142)",
+     "year": 2023,
+     "note": "Support. https://asjp.cerist.dz/en/article/240608 ; ASJP, the Algerian open-access journal platform ; read: abstracts and introduction ; quoted words used: 18 (English abstract), Arabic paraphrased and marked"
+    },
+    {
+     "author": "Wikipedia contributors",
+     "title": "Arabizi; Egyptian Arabic Wikipedia (English Wikipedia)",
+     "year": 2026,
+     "note": "Support. https://en.wikipedia.org/wiki/Arabizi ; https://en.wikipedia.org/wiki/Egyptian_Arabic_Wikipedia ; encyclopedia, used as support only ; read: whole articles ; Panović and Al Sharani known only through the second ; quoted words used: 6"
+    },
+    {
+     "author": "Edward William Lane",
+     "title": "An Arabic-English Lexicon (London, 1863-93)",
+     "year": 1863,
+     "note": "Support. Public domain, Perseus Digital Library, roots rqm, fSH, lhj, Em ; https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2002.02.0024%3Aroot%3Drqm (and docs 0034, 0037, 0032) ; glosses quoted in the word study"
+    }
+   ],
+   "track": "lang",
+   "level": 2,
+   "short": "Arabizi and Arabic online",
+   "links": [
+    {
+     "from": "deep-lang-hub",
+     "to": "deep-lang-arabizi",
+     "why": "How Arabic is written online: Arabizi's 3s and 7s, dialects in comment boxes, and language models that answer in fuṣḥā.",
+     "related": false
+    },
+    {
+     "from": "deep-lang-script",
+     "to": "deep-lang-arabizi",
+     "why": "From the dotted letters of the scribes to Latin letters and digits typed on phones.",
+     "related": true
+    },
+    {
+     "from": "deep-lang-arabizi",
+     "to": "deep-lang-token",
+     "why": "How tokenizers cut Arabic words, and why the same sentence costs more in Arabic than in English.",
+     "related": true
+    },
+    {
+     "from": "deep-lang-modern",
+     "to": "deep-lang-arabizi",
+     "why": "The computing of standard Arabic words, and what happens when the dialects arrive as data.",
+     "related": true
+    },
+    {
+     "from": "deep-lang-arabizi",
+     "to": "deep-now-platforms",
+     "why": "The platforms where Arabizi and dialect are written, and how their moderation reads Arabic.",
+     "related": true
+    },
+    {
+     "from": "deep-lang-arabizi",
+     "to": "deep-db-language",
+     "why": "The older quarrel over fuṣḥā, the dialects and the letters, which online writing reopens.",
+     "related": true
+    }
+   ],
+   "notes": "New: Arabizi, dialect writing and Arabic online, from the 3 for 'ayn to language models that will not speak Egyptian."
+  }
+ ],
+ "questions": [
+  {
+   "stem": "Which one of the following most accurately expresses the main point of the reading?",
+   "choices": [
+    "Arabizi arose because early phones and browsers could not display Arabic script, and it is now fading steadily as Arabic keyboards and input improve.",
+    "Online writing in Arabizi and dialect has raised disputes about the standard that current evidence, including work on language models, leaves open.",
+    "Computational linguists have shown that the Arabic dialects are separate languages, refuting the view that they are corrupted forms of fuṣḥā.",
+    "Language models that answer in the standard by default are protecting fuṣḥā from the damage that social media writing has done to it.",
+    "Ferguson's model of diglossia has been replaced in both linguistics and computing by a continuous scale of dialectness that all sides accept."
+   ],
+   "answer": "B",
+   "types": [
+    "rc-main-point"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The reading sets out the rival views of online Arabic writing (threat, ordinary adaptation, data for machines), follows them through keyboards, diglossia, spelling, datasets and language models, and ends by listing the disputes as open. B states that. The other choices each assert a verdict the reading withholds.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Find the statement that covers the whole reading rather than one section."
+     },
+     {
+      "label": "Where to look",
+      "text": "The third paragraph of the opening, which states the dispute, and the final section, which lists what remains open."
+     }
+    ],
+    "analysis": "The reading never declares a winner. Its last section says of the widest question that it is 'the least measured'. A correct answer must therefore describe an unresolved dispute across all the sections.",
+    "choices": [
+     {
+      "note": "Too narrow and too confident. The reading treats keyboards as one disputed explanation and says 'None of the sources measures this directly.'"
+     },
+     {
+      "note": "CORRECT. It covers Arabizi, dialect writing and the machines, and matches the reading's refusal to settle the disputes."
+     },
+     {
+      "note": "The reading reports that Zaidan and Callison-Burch hold this view and that most speakers reject it. It does not say the speakers' view was refuted."
+     },
+     {
+      "note": "This is one possible reading raised in the last full section, alongside the AL-QASIDA authors' view that the default is a fault. The reading endorses neither."
+     },
+     {
+      "note": "The reading presents Keleg's scale as contested, noting that defenders of fixed categories reply that many applications need a single answer."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The reading suggests that the AL-QASIDA finding that a few dialect examples improve a model's dialect output is relevant to the dispute over language models because it",
+   "choices": [
+    "proves that post-training data contains no dialect at all",
+    "shows that Arabic-specialised models outperform the general-purpose ones",
+    "establishes that users prefer replies in their own dialect",
+    "fits the view that the default to the standard is easily overridden",
+    "demonstrates that tokenizers treat the dialects unfairly"
+   ],
+   "answer": "D",
+   "types": [
+    "rc-inference"
+   ],
+   "difficulty": 4,
+   "skills": [],
+   "flaws": [],
+   "explanation": "In the section on language models the reading gives the strongest case for the default and adds that the authors' 'finding that a few examples suffice to switch the model is consistent with it.' That view holds that 'the remedy is a better prompt.' D captures this.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Work out why the reading brings up the few-shot result in the argument."
+     },
+     {
+      "label": "Where to look",
+      "text": "The last paragraph of the section 'Fourteen turns to get Egyptian'."
+     }
+    ],
+    "analysis": "The defender of the default argues that answering in the standard is sensible and easy to change. A finding that a handful of examples switch the model supports the second half of that argument.",
+    "choices": [
+     {
+      "note": "The reading says pre-training data 'likely includes many dialects' and says only that post-training data is mostly formal. It never claims there is no dialect."
+     },
+     {
+      "note": "The reading reports the reverse: AceGPT performed worse than the stronger general models and SILMA worst of all."
+     },
+     {
+      "note": "No user-preference study is reported. The reading lists user studies among the evidence that would bear on the question."
+     },
+     {
+      "note": "CORRECT. The reading ties the few-shot result to the view that the default is sensible and can be changed by a prompt."
+     },
+     {
+      "note": "Tokenization is discussed separately, and the reading reports ArabicBERT close to parity across dialects."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The author mentions that the hamza is 'the letter that Arabizi writes simply as 2' primarily in order to",
+   "choices": [
+    "link a keyboard problem to Arabizi's appeal in a way that fits two rival explanations",
+    "show that Bouhajra's proposed keyboard was modelled on Arabizi conventions",
+    "argue that Arabic spelling rules should be simplified to match Arabizi",
+    "prove that Arabizi spread mainly among writers who did not know English",
+    "illustrate how the numerals in Arabizi were chosen for their visual resemblance to letters"
+   ],
+   "answer": "A",
+   "types": [
+    "rc-function"
+   ],
+   "difficulty": 4,
+   "skills": [],
+   "flaws": [],
+   "explanation": "Right after the remark the reading says 'Read one way' this shows Arabizi spreads because Arabic input is awkward, and 'Read the other way, it supports Kessas'. The detail serves to connect Bouhajra's hamza problem with both explanations. A says this.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Identify the role of a detail in the argument of its paragraph."
+     },
+     {
+      "label": "Where to look",
+      "text": "The paragraph beginning 'The coincidence is suggestive' in 'Keyboards, or a habit?'"
+     }
+    ],
+    "analysis": "Function questions ask why the detail is there. Here the paragraph turns the detail into a test that would separate two hypotheses, and then notes that the sources do not run that test.",
+    "choices": [
+     {
+      "note": "CORRECT. The paragraph uses the hamza to bring the keyboard explanation and Kessas's escape-from-rules explanation into contact."
+     },
+     {
+      "note": "The reading says nothing about Bouhajra borrowing from Arabizi."
+     },
+     {
+      "note": "The author recommends no reform of Arabic spelling."
+     },
+     {
+      "note": "The claim about writers who did not know English is Kessas's, made in a different paragraph about early phones."
+     },
+     {
+      "note": "Shape-based choice of digits is described in the first section, about 3 and 7. The hamza remark is about spelling choices, not shape."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Which one of the following, if true, would most seriously weaken the explanation that Arabizi spreads because typing Arabic remains awkward?",
+   "choices": [
+    "Arabizi use fell sharply in the years after Arabic-script support reached Android phones.",
+    "Writers who use Arabizi often switch into English or French in the same message.",
+    "Bouhajra's keyboard was adopted by few users outside Algeria.",
+    "Arabizi is more common in the Maghreb than in Egypt or Lebanon, according to earlier studies.",
+    "Arabizi use stayed level among writers who had Arabic keyboards with predictive text."
+   ],
+   "answer": "E",
+   "types": [
+    "rc-weaken"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The reading states the prediction directly: 'If keyboards are the cause, Arabizi should decline as predictive text and voice input improve.' If Arabizi stayed level among writers with good Arabic input, that prediction fails. E is the result that undercuts the keyboard explanation.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Find the fact that cuts against one causal explanation."
+     },
+     {
+      "label": "Where to look",
+      "text": "The end of 'Keyboards, or a habit?', where the reading sets out what each explanation predicts."
+     }
+    ],
+    "analysis": "The reading pairs each explanation with a prediction. Evidence that matches the rival prediction, persistence among writers with perfect keyboards, weakens the keyboard account.",
+    "choices": [
+     {
+      "note": "This would strengthen the keyboard explanation, since use fell as input improved."
+     },
+     {
+      "note": "Code-switching is a separate social reason the Philadelphia team gave. It does not show that better keyboards fail to reduce Arabizi."
+     },
+     {
+      "note": "Low uptake of one proposed layout says little about whether good Arabic input reduces Arabizi."
+     },
+     {
+      "note": "Regional differences may reflect French influence or other causes and do not test the keyboard explanation."
+     },
+     {
+      "note": "CORRECT. Persistence despite good Arabic input is what the rival explanation predicts and the keyboard explanation does not."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "Which one of the following best illustrates the assumption that Keleg calls Disjointedness?",
+   "choices": [
+    "A dataset that scores each sentence from 0 to 1 by how far it departs from the standard",
+    "An annotator who rates a sentence as more colloquial than a speaker of another dialect does",
+    "A system that labels a tweet only as Jordanian though Syrian readers accept it as their own",
+    "A spelling convention that writes a Cairene word with the letter qāf to match its standard cousin",
+    "A model that replies in the standard language to a question posed in Egyptian dialect"
+   ],
+   "answer": "C",
+   "types": [
+    "rc-application"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The reading defines Disjointedness as the assumption 'that each sentence belongs to exactly one variety', and notes Keleg's view that 'a sentence can be Syrian and Jordanian at once.' Giving a tweet a single country label when it is valid in two applies that assumption. C fits.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Apply a defined term to a new case."
+     },
+     {
+      "label": "Where to look",
+      "text": "The first and third paragraphs of 'Which dialect is this tweet?'"
+     }
+    ],
+    "analysis": "Disjointedness is about exclusive labels for varieties. The right case must show a single variety label hiding a sentence's validity in another variety.",
+    "choices": [
+     {
+      "note": "This describes ALDi, the continuous score Keleg proposes against the Binarization assumption."
+     },
+     {
+      "note": "This is the finding that speakers of different dialects score dialectness differently, a point about the scale, not about exclusive labels."
+     },
+     {
+      "note": "CORRECT. One label for a sentence valid in two dialects is exactly the assumption Keleg criticises."
+     },
+     {
+      "note": "This is CODA's spelling principle, unrelated to dialect labels."
+     },
+     {
+      "note": "This is AL-QASIDA's finding about models defaulting to the standard."
+     }
+    ]
+   }
+  },
+  {
+   "stem": "The reading attributes each of the following to Keleg's thesis EXCEPT:",
+   "choices": [
+    "a proposed continuous score of dialectness for sentences",
+    "the conclusion that language models are not diglossic",
+    "the finding that most tested tweets could come from two or more countries",
+    "the observation that its dataset contained no Latin-script Arabic",
+    "the remark that Sa'idi Arabic is poorly represented online"
+   ],
+   "answer": "B",
+   "types": [
+    "rc-except"
+   ],
+   "difficulty": 3,
+   "skills": [],
+   "flaws": [],
+   "explanation": "The conclusion that the models 'are not truly diglossic' belongs to the AL-QASIDA authors, who reached it after finding that models 'translated poorly between standard and dialect'. Every other choice is credited to Keleg: ALDi, the result that '75% of the tweets could have originated from two countries or more', the dataset that 'does not have Arabic sentences written in Latin script', and the note on Sa'idi Arabic.",
+   "breakdown": {
+    "setup": [
+     {
+      "label": "Task",
+      "text": "Find the one claim not credited to Keleg."
+     },
+     {
+      "label": "Where to look",
+      "text": "The sections on Ben Ali, dialect identification and language models, checking who is named for each claim."
+     }
+    ],
+    "analysis": "EXCEPT questions reward checking attribution. Four choices come from Keleg's thesis. One comes from the 2025 study of language models.",
+    "choices": [
+     {
+      "note": "Keleg's thesis proposes ALDi, which 'places each sentence on a scale from 0, pure standard, to 1, highly colloquial.'"
+     },
+     {
+      "note": "CORRECT. This conclusion is drawn by the AL-QASIDA authors, not by Keleg."
+     },
+     {
+      "note": "The lay summary of Keleg's thesis reports this result."
+     },
+     {
+      "note": "The reading quotes the thesis noting that its multi-dialect dataset lacked Latin-script sentences."
+     },
+     {
+      "note": "The reading says 'Keleg notes that Sa'idi Arabic, the speech of Upper Egypt, is poorly represented online.'"
+     }
+    ]
+   }
+  }
+ ]
+}
