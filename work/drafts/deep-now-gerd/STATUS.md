@@ -6,3 +6,9 @@
 - ora.ox.ac.uk: Cloudflare bot check on search (not bypassed); www.nature.com: not allowed by network.
 - discovery.ucl.ac.uk: Cloudflare bot check on record page (Basheer 2021) - not bypassed, avoid.
 - legal.un.org, press.un.org: not allowed by network.
+- Sources gathered (sources.md). Anchor = Brunnee & Toope 2002 (tor-13be.txt). Lane words: نهضة (nhD), سدّ (sd), احتقاق (Hq), ضرر (Dr).
+- Section plan: [opening: 21 July 2020 Abiy statement + Gedu tweet] 1 A river that falls in three months (hydrology) ; 2 Article III of the 1902 treaty (+word block) ; 3 Fifty-five and a half milliards (1959) ; 4 Equitable use or no harm? (ILC, UNWC 5/7) ; 5 Article 14(b) (CFA to 2024) ; 6 The dam called Renaissance (Ethiopia's development claim; Fedeler) ; 7 "All options are open" (Egypt's case) ; 8 Sudan between ; 9 The Washington draft and the filling (2019-2025, Daza-Clark on courts) ; 10 What remains open.
+- Next: write draft.md section by section.
+- draft.md: opening + sections 1-3 + word block written. Next: sections 4 (law), 5 (CFA), 6 (Ethiopia).
+- draft.md: sections 4-6 written. Next: 7 Egypt, 8 Sudan, 9 Washington/filling, 10 open.
+- draft.md: sections 7-9 written. Next: What remains open, then quote check, questions, JSON.
