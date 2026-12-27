@@ -12,3 +12,7 @@
 - draft.md: opening + sections 1-3 + word block written. Next: sections 4 (law), 5 (CFA), 6 (Ethiopia).
 - draft.md: sections 4-6 written. Next: 7 Egypt, 8 Sudan, 9 Washington/filling, 10 open.
 - draft.md: sections 7-9 written. Next: What remains open, then quote check, questions, JSON.
+- draft.md: FULL FIRST DRAFT complete incl. What remains open. Next: quote check (tools/qcheck.py adapted), count quotes, style pass, questions.json, build JSON.
+- Quote pass done: 25 substantive (+heading label, +'current uses and rights' repeat), all verified (quotes-check.txt; OCR ones by eye). Style pass 1 done. Next: questions.json, build JSON (tools/build.py adapt).
+- questions.json written (6 Qs: C A E B D B). Next: build JSON, run checks.
+- out/deep-now-gerd.json built (7323 words, 10 sections, 6 Qs). Next: final read-through for style/facts, then report.

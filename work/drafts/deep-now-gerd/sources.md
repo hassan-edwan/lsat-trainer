@@ -19,3 +19,32 @@ Verbatim quotations are added under each entry as chosen.
 
 Not used / failed: ORA (Cloudflare check), UCL Discovery Basheer 2021 (Cloudflare), nature.com, legal.un.org, press.un.org, crisisgroup.org, eprints.gla.ac.uk (not allowed by network). ASJP Boukhras 2023 (article 229315): only abstract has a text layer; not used. Lamri & Beribeche (5) checked, not needed.
 Second-hand: date/existence of 2015 Declaration of Principles known only through the Mnuchin statement quoted in Wikipedia ("the principles set out in the DOP").
+
+## Verbatim quotations used in draft (checked by tools/qcheck.py; OCR-garbled matches in tor-13be verified by eye: Egyprian/Egypr, shott/interesrs, inherencly, page break in "seeks to apportion")
+- "We have successfully completed the first dam filling without bothering and hurting anyone else. Now the dam is overflowing downstream,"
+- "the river became a lake... the Nile is ours."
+- "The Nile Basin is water-scarce not because of too many people but because of too much agriculture relative to water supply."
+- "not to construct or allow to be constructed, any works across the Blue Nile, Lake Tana or the Sobat, which could arrest the flow of their waters into the Nile"
+- "Save with [sic] the previous agreement of the Egyptian Government no irrigation or power works or measures are to be constructed or taken which would, in such a manner as to entail prejudice to the interests of Egypt, either reduce the quantities of water arriving in Egypt, or modify the date of its arrival, or lower its level."
+- "has the right and obligation to exploit its water resources for the benefit of present and future generations of its citizens."
+- "Egypt is the Nile and the Nile is Egypt"
+- "The phrase is as misleading as it is accurate."
+- "seeks to apportion the entire flow of the Nile to Egypt and Sudan, excluding the interests of any other riparian, notably Ethiopia."
+- "asks the entirely unreasonable by purporting to divide all of the flow of the Nile between only two of the ten riparians,"
+- "Sudan, especially north of Khartoum, and Egypt have built all their civilization and agriculture on the Nile for 7,000 years or more, so these people have priority."
+- "falls short of achieving the required balance ... in safeguarding the interests of upper riparian States,"
+- "take all appropriate measures to prevent the causing of significant harm to other watercourse states,"
+- "The Watercourses Convention deprives each side of convincing legal arguments for the priority of their claims,"
+- "prioritizing equitable utilization while compromising the enforcement of no significant harm."
+- "sustainable socio-economic development through the equitable utilization of, and benefit from, the common Nile Basin water resources."
+- "not to significantly affect the water security of any other Nile Basin State."
+- "Not to adversely affect the water security and current uses and rights of any other Nile Basin States."
+- "current uses and rights"
+- "tired of first getting permission from Egypt before using river Nile water for any development project like irrigation."
+- "as an expression of the Ethiopian intention to position itself against downstream hydro-political hegemony."
+- "available power output, based on the average of river flow throughout the year and the dam height, is about 2,000 megawatts, not 6,000."
+- "All options are open"
+- "I am telling our brothers in Ethiopia, let's not reach the point where you touch a drop of Egypt's water, because all options are open."
+- "that would be more horrible than one could imagine."
+- "final testing and filling should not take place without an agreement."
+- "inherently unsuited to adjudicative solution"

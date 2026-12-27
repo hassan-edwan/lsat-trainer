@@ -1,0 +1,290 @@
+[
+ {
+  "stem": "Which one of the following most accurately expresses the main point of the passage?",
+  "choices": [
+   "The filling of the Grand Ethiopian Renaissance Dam between 2020 and 2024 showed that Egypt's fears of harm had been exaggerated from the start.",
+   "The 1997 Watercourses Convention settled the Nile dispute in Ethiopia's favour by placing the duty not to cause harm beneath the right of equitable use.",
+   "The dispute rests on open questions about whether long use and colonial treaties confer rights and how equitable use relates to the no-harm duty.",
+   "The dam is best understood as an instrument of authoritarian rule in Ethiopia, and its development benefits are largely a pretext for that purpose.",
+   "Sudan's changing alignments between Egypt and Ethiopia have been the decisive factor in every round of the negotiations over the dam."
+  ],
+  "answer": "C",
+  "types": [
+   "rc-main-point"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The opening frames the dispute as an older question: 'whether a long history of use creates a right, or whether a right to share a river can override the uses that history has made.' The body stages the treaties, the two legal principles and each state's case, and the last section lists these as live disputes. Only C captures that scope without taking a side.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find the statement that covers the whole passage, not one section."
+    },
+    {
+     "label": "Where to look",
+     "text": "The second paragraph's statement of the question and the list in 'What remains open'."
+    }
+   ],
+   "analysis": "The passage gives no verdict. It sets out Egypt's historic-rights and no-harm case, Ethiopia's equitable-use and development case and Sudan's position, and ends with open disputes. A main-point answer must be neutral and must include the legal questions.",
+   "choices": [
+    {
+     "note": "The passage says the first filling was 'helped by heavy rains' and that drought operation 'the filling years did not settle'. It does not say the fears were exaggerated."
+    },
+    {
+     "note": "Brunnée and Toope argue the convention leaves the principles tied together 'without saying which comes first'. Desdous reads a tilt, but the passage does not endorse it."
+    },
+    {
+     "note": "CORRECT. It names both legal questions the passage builds on and stays neutral, as the passage does."
+    },
+    {
+     "note": "This is Fedeler's objection, presented as one side of a dispute in one section, not the passage's main point."
+    },
+    {
+     "note": "Sudan's shifts get one section, and the passage says Sudan 'has so often followed rather than led'."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "According to the passage, Brunnée and Toope regard the 1997 Watercourses Convention as contributing to cooperation on the Nile mainly because it",
+  "choices": [
+   "leaves neither upstream nor downstream states a persuasive legal claim that their favoured principle prevails",
+   "sets out numerical rules for dividing a river's flow that the Nile states were able to adopt in their later negotiations",
+   "codifies the doctrine of prior appropriation, giving existing users a clear claim that upstream states cannot contest",
+   "was ratified by Egypt and Ethiopia soon after its adoption, which gave the two states a shared framework for the dam",
+   "makes the duty not to cause significant harm an absolute rule that no claim of equitable use can override"
+  ],
+  "answer": "A",
+  "types": [
+   "rc-detail"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The passage quotes Brunnée and Toope's view that the convention 'deprives each side of convincing legal arguments for the priority of their claims'. It adds that both sides 'are pushed to negotiate', which is the contribution to cooperation.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Identify the reason the passage attributes to Brunnée and Toope."
+    },
+    {
+     "label": "Where to look",
+     "text": "The fourth paragraph of 'Equitable use or no harm?'."
+    }
+   ],
+   "analysis": "Brunnée and Toope call the convention's circularity its contribution: by tying the principles together without ranking them, it removes each side's claim that the law is simply on its side.",
+   "choices": [
+    {
+     "note": "CORRECT. This restates the quoted sentence and its consequence."
+    },
+    {
+     "note": "The passage says the convention 'does not say how many cubic metres an equitable share is'."
+    },
+    {
+     "note": "Desdous says the convention relegated prior appropriation 'to a secondary consideration'."
+    },
+    {
+     "note": "The passage says both Egypt and Ethiopia abstained in 1997 and gives no ratification by either."
+    },
+    {
+     "note": "The passage says the Article 7 duty is 'one of due diligence' and harm may be lawful within an equitable share."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "It can be inferred from the passage that the entry into force of the Cooperative Framework Agreement in October 2024",
+  "choices": [
+   "obliged Egypt and Sudan to accept the wording of Article 14(b) that the upstream states had proposed",
+   "brought the 1959 agreement to an end for its two parties, since the new treaty replaced it",
+   "settled the dispute over Article 14(b) in favour of the wording Egypt and Sudan had proposed",
+   "was welcomed by Egypt as a first step towards replacing the colonial-era treaties on the river",
+   "left Egypt able to argue about it as Ethiopia had long argued about the 1959 agreement"
+  ],
+  "answer": "E",
+  "types": [
+   "rc-inference"
+  ],
+  "difficulty": 4,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The passage says the entry into force 'reversed the old legal geometry'. Ethiopia had said it was not bound by a treaty it never signed, and 'Now Egypt could say the same of the Cooperative Framework Agreement, and with the same logic.'",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Draw an inference supported by the account of the 2024 entry into force."
+    },
+    {
+     "label": "Where to look",
+     "text": "The last two paragraphs of 'Article 14(b)'."
+    }
+   ],
+   "analysis": "A treaty binds its parties. Egypt and Sudan refused to sign, so they stand towards the framework agreement where Ethiopia stood towards 1959.",
+   "choices": [
+    {
+     "note": "Egypt and Sudan refused to sign, and the passage says the agreement entered into force 'for the states that had ratified it'."
+    },
+    {
+     "note": "Nothing in the passage says the 1959 agreement ended for Egypt and Sudan, who treat the new treaty as unable to 'touch their shares'."
+    },
+    {
+     "note": "The upstream wording, with 'significantly', is the one the signatories adopted."
+    },
+    {
+     "note": "The passage says Egypt and Sudan refused to sign and described the agreement 'as an attempt to reduce their shares'."
+    },
+    {
+     "note": "CORRECT. This is the parallel the passage draws."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "Based on the passage's account of the Washington talks and their aftermath, Egypt and Ethiopia disagree most directly about whether",
+  "choices": [
+   "the dam ought to be built at all, given the risk it poses to Egyptian agriculture during the filling years",
+   "rules for filling and running the dam belong in a binding agreement with fixed terms or in principles",
+   "the Court of Justice of the African Union has jurisdiction because both states have ratified its protocol",
+   "the 1997 Watercourses Convention has entered into force, and so whether its rules apply to the Nile at all",
+   "the dam's capture of silt will lengthen the working life of the dams in Sudan at Roseires and Sennar"
+  ],
+  "answer": "B",
+  "types": [
+   "rc-point-at-issue"
+  ],
+  "difficulty": 3,
+  "skills": [],
+  "flaws": [],
+  "explanation": "Daza-Clark's account, as given in the passage: 'Egypt wanted a formal agreement, and Ethiopia largely wished to establish at most principles, rather than law.' The passage then gives each side's reasons.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find the question on which the two states take opposite positions."
+    },
+    {
+     "label": "Where to look",
+     "text": "The third paragraph of 'The Washington draft and the filling'."
+    }
+   ],
+   "analysis": "The passage calls it 'a quarrel over form as well as substance' and sets Ethiopia's fear of fixed releases in drought against Egypt's fear of principles 'without numbers'.",
+   "choices": [
+    {
+     "note": "By 2021, the passage says, Egypt's position 'was no longer that the dam should not exist'."
+    },
+    {
+     "note": "CORRECT. This is the dispute over form that the passage describes."
+    },
+    {
+     "note": "The passage says Ethiopia has signed the protocol but 'has not ratified', and neither side is said to argue the court has jurisdiction."
+    },
+    {
+     "note": "The passage states the convention entered into force in 2014, and no disagreement about this is reported."
+    },
+    {
+     "note": "The silt benefit to Sudan is reported without dispute."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "The passage's mention of Egypt blocking a loan for Ethiopia's Tana Beles scheme in 1990 serves primarily to",
+  "choices": [
+   "show that Ethiopia's hydropower plans before the Renaissance Dam were too costly to win the support of any lender",
+   "suggest that the African Development Bank shared Egypt's reading of the 1959 agreement as binding on Ethiopia",
+   "explain why Ethiopia later chose to finance the Renaissance Dam with Chinese loans rather than its own bonds",
+   "illustrate how a system protecting downstream use could, in practice, prevent upstream development",
+   "prove that the other riparian states supported Egypt's claim to the river's whole flow"
+  ],
+  "answer": "D",
+  "types": [
+   "rc-function"
+  ],
+  "difficulty": 4,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The example follows the objection that the downstream argument 'rewards whoever builds first', and the passage introduces it as showing 'how the system worked in practice'. Other riparians were angered by it.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Identify why the author includes the example."
+    },
+    {
+     "label": "Where to look",
+     "text": "The last paragraph of 'Fifty-five and a half milliards'."
+    }
+   ],
+   "analysis": "The paragraph stages Egypt's strongest defence and then the upstream objection that it amounts to prior appropriation. The 1990 loan is concrete evidence for that objection.",
+   "choices": [
+    {
+     "note": "The passage gives Egypt's concern over the flow as the reason, not the cost of the scheme."
+    },
+    {
+     "note": "The passage says nothing about the bank's view of the treaty."
+    },
+    {
+     "note": "The passage says the dam was 'financed largely at home', with about a billion dollars from China for equipment, and does not link this to Tana Beles."
+    },
+    {
+     "note": "CORRECT. The example supports the upstream objection."
+    },
+    {
+     "note": "The passage says the action 'angered other riparians'."
+    }
+   ]
+  }
+ },
+ {
+  "stem": "Which one of the following, if true, would most weaken the objection to Egypt's case that is presented in the section titled \"All options are open\"?",
+  "choices": [
+   "Hydropower turns out to supply an even smaller share of Egypt's electricity than the 2010 figures had suggested.",
+   "In a long drought, an operator running the turbines would cut flows at Aswan far below the average-year estimates.",
+   "Egypt has increased its grain imports since 2010, reducing the amount of Nile water that it uses for domestic farming.",
+   "Evaporation from the dam's reservoir proves to be even lower than Ethiopia's engineers had predicted.",
+   "The trapping of silt by the dam lengthens the lives of the Sudanese reservoirs more than expected."
+  ],
+  "answer": "B",
+  "types": [
+   "rc-weaken"
+  ],
+  "difficulty": 4,
+  "skills": [],
+  "flaws": [],
+  "explanation": "The objection holds that 'the threat is smaller than the rhetoric', relying on average effects and Egypt's room to adapt. Egypt's reply is that 'the risk lies in the bad years, not the average ones.' Evidence that drought-year losses are much larger than average-year figures undercuts the objection.",
+  "breakdown": {
+   "setup": [
+    {
+     "label": "Task",
+     "text": "Find the fact that most undermines the objection, not the one that supports it."
+    },
+    {
+     "label": "Where to look",
+     "text": "The fourth and fifth paragraphs of the section."
+    }
+   ],
+   "analysis": "The objection uses averages, the small hydropower share and Egypt's food imports. A weakener must show that the averages hide a serious risk.",
+   "choices": [
+    {
+     "note": "A smaller hydropower share supports the objection."
+    },
+    {
+     "note": "CORRECT. It shows the average-year reasoning understates the risk Egypt fears."
+    },
+    {
+     "note": "More food imports support the claim that Egypt has 'room to adapt'."
+    },
+    {
+     "note": "Lower evaporation supports Ethiopia's claim that the river as a whole loses less water."
+    },
+    {
+     "note": "Sudan's silt benefits do not bear on the objection to Egypt's case."
+    }
+   ]
+  }
+ }
+]

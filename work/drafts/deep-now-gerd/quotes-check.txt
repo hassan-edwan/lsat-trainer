@@ -1,0 +1,28 @@
+OK   20 ['wp-GERD.txt'] | We have successfully completed the first dam filling without bothering and hurti
+OK   9 ['wp-GERD.txt'] | the river became a lake... the Nile is ours.
+OK   21 ['tor-13be.txt'] | The Nile Basin is water-scarce not because of too many people but because of too
+OK   30 ['tor-13be.txt'] | not to construct or allow to be constructed, any works across the Blue Nile, Lak
+MISS 58 0.78 tor-13be.txt | Save with [sic] the previous agreement of the Egyptian Government no irrigation 
+OK   21 ['tor-13be.txt'] | has the right and obligation to exploit its water resources for the benefit of p
+OK   9 ['tor-13be.txt'] | Egypt is the Nile and the Nile is Egypt
+OK   9 ['tor-13be.txt'] | The phrase is as misleading as it is accurate.
+MISS 22 0.67 tor-13be.txt | seeks to apportion the entire flow of the Nile to Egypt and Sudan, excluding the
+OK   22 ['tor-13be.txt'] | asks the entirely unreasonable by purporting to divide all of the flow of the Ni
+OK   27 ['tor-13be.txt'] | Sudan, especially north of Khartoum, and Egypt have built all their civilization
+MISS 16 0.93 tor-13be.txt | falls short of achieving the required balance ... in safeguarding the interests 
+OK   15 ['daza-clark.txt'] | take all appropriate measures to prevent the causing of significant harm to othe
+OK   16 ['tor-13be.txt'] | The Watercourses Convention deprives each side of convincing legal arguments for
+OK   11 ['asjp285019.txt'] | prioritizing equitable utilization while compromising the enforcement of no sign
+OK   17 ['tor-13be.txt'] | sustainable socio-economic development through the equitable utilization of, and
+OK   13 ['wp-NBI.txt'] | not to significantly affect the water security of any other Nile Basin State.
+OK   18 ['wp-NBI.txt'] | Not to adversely affect the water security and current uses and rights of any ot
+OK   4 ['wp-NBI.txt'] | current uses and rights
+OK   18 ['wp-NBI.txt'] | tired of first getting permission from Egypt before using river Nile water for a
+OK   14 ['era-fedeler.txt'] | as an expression of the Ethiopian intention to position itself against downstrea
+OK   23 ['wp-GERD.txt'] | available power output, based on the average of river flow throughout the year a
+OK   4 ['wp-GERD.txt'] | All options are open
+OK   25 ['wp-GERD.txt'] | I am telling our brothers in Ethiopia, let's not reach the point where you touch
+OK   9 ['wp-GERD.txt'] | that would be more horrible than one could imagine.
+OK   11 ['wp-GERD.txt'] | final testing and filling should not take place without an agreement.
+MISS 5 0.92 tor-13be.txt | inherently unsuited to adjudicative solution
+substantive quotes: 27
