@@ -10,3 +10,4 @@ Neighbour deep-pe-riba (read): already covers Mit Ghamr basics (Kahf/Latif versi
 ## Hosts
 - pubs.aeaweb.org: not on allowlist (403).
 - en.wikipedia.org: API answered "too many requests" (rate limit) on first request -> treated as 429, do NOT request again this task.
+- westminsterresearch.westminster.ac.uk: 429 -> stop. eprints.soas.ac.uk: unreachable (502). core.ac.uk, mdpi, escholarship: bot checks, not pursued. etheses.durham search 410.

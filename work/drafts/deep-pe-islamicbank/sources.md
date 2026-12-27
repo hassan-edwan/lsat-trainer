@@ -35,3 +35,25 @@
 - Read: ch.1 (sukuk share 2018, SAC 1997/2009/2019), ch.2.2 (IFSA 2013), ch.3.5, 3.8.1 (Bank Islam 1983, Tabung Haji, Ungku Aziz, n.126 bailout).
 
 ## S6 World Bank 2022, Islamic Finance and the Development of Malaysia's Halal Economy (handle 10986/38043), saved wb-malaysia2022.txt. Glossary only so far.
+
+## S7 Lane, An Arabic-English Lexicon (1863-93), public domain
+- Edward William Lane, An Arabic-English Lexicon. Lane's Lexicon project TEI XML, https://github.com/laneslexicon/xml (raw files https://raw.githubusercontent.com/laneslexicon/xml/master/r0.xml, _S0.xml, w0.xml, _H0.xml).
+- Legitimacy: public domain text; open XML transcription.
+- Saved: work/src/deep-pe-islamicbank/lane-*.xml; extracts lane-rbH.txt (p. 1009), lane-Skk.txt (root Sk, ~p. 1700), lane-wEd.txt (p. 2952-3), lane-Hwl.txt (pp. 673-678). Extractor: drafts/deep-pe-islamicbank/lane_extract.py
+- Glosses used (verbatim):
+  - r-b-h, form 3: "I sold him the commodity naming a certain gain, or profit, for every portion of the price"
+  - s-k-k, sakk: "a debenture, or written acknowledgement of a debt"; "a written order for the payment of subsistence-money, or of a stipend, salary, pension, or allowance; which some persons used to sell, but the selling of which is forbidden"
+  - w-'-d: "He promised."
+  - h-w-l, hila: "a means of attaining to some state concealedly; and it is mostly used of that in which is sin, or offence, or disobedience; but sometimes of that in the exercise of which is wisdom"
+
+## S8 World Bank Group and Islamic Development Bank Group 2016, Global Report on Islamic Finance: Islamic Finance, A Catalyst for Shared Prosperity?
+- Copyright 2016 Islamic Development Bank Group, "Some rights reserved" (CC BY 3.0 IGO). Handle 10986/25738.
+- URL: https://openknowledge.worldbank.org/handle/10986/25738 ; PDF https://openknowledge.worldbank.org/server/api/core/bitstreams/a028f966-129e-507c-8c1b-951cd6db6682/content
+- Legitimacy: free from publisher. Saved wb-global2016.pdf, wb-global2016.txt (layout), wb-global2016-raw.txt (reading order; use for quote check)
+- Read: glossary (tawarruq), ch.3 "Divergence between Theory and Practice" + Box 3.3, ch.4 sukuk sections (maturity, types, IDB sukuk case, IFFIm), notes 8-9 (Malaysia debt trading), ch. on infrastructure (AAOIFI/IFSB roles), shari'ah boards.
+
+## S9 Balibek 2017 (World Bank)
+- Emre Balibek, "Establishing a Legal Framework for Sovereign Sukuk Issuance: A Public Debt Management Perspective", World Bank MFM Discussion Paper No. 18, June 2017. Handle 10986/27536.
+- URL: https://openknowledge.worldbank.org/handle/10986/27536 ; txt https://openknowledge.worldbank.org/server/api/core/bitstreams/9fcf36a1-658d-5c85-96c8-b44016746b35/content
+- Legitimacy: World Bank OKR, free from publisher. Saved wb-sovsukuk2017.txt
+- Read: sec. 2 (AAOIFI definition 2008, features, n.3), sec. 3 history (1990 first ringgit sukuk, Bahrain 2001, Malaysia 2002, GCC growth, Saxony-Anhalt 2004), conclusion (Nakheel).

@@ -15,3 +15,15 @@ https://www.gutenberg.org/cache/epub/2800/pg2800.txt  (saved g2800.txt)
 - 5:32: "he who saveth a life, shall be as though he had saved all mankind alive."
 - 2:173: "But he who shall partake of them by constraint, without lust or wilfulness, no sin shall be upon him."
 - 4:119: "and I will command them, and they shall alter the creation of God."
+
+## Grundmann, Johannes. "Shari`ah, Brain Death, and Organ Transplantation: The Context and Effect of Two Islamic Legal Decisions in the Near and Middle East." American Journal of Islamic Social Sciences 22:4 (2005), 1-25 (trans. of Orient 45 (2004)).
+https://ajis.org/index.php/ajiss/article/view/459 ; PDF https://ajis.org/index.php/ajiss/article/download/459/2220
+Legitimacy: open-access journal (IIIT, OJS, free download from publisher). Support (in copyright, <=150 quoted words). Read: whole article. Saved src/ajis_459.txt
+
+## Padela, Aasim. "Maqāṣidī Models for an 'Islamic' Medical Ethics: Problem-Solving or Confusing at the Bedside?" American Journal of Islam and Society (2022).
+https://ajis.org/index.php/ajiss/article/view/3069 ; PDF https://ajis.org/index.php/ajiss/article/download/3069/2658
+Legitimacy: open-access journal (publisher download). Saved src/ajis_3069.txt
+
+## Bouzenita, Anke Iman. "The Dilemmas of Islamic Bioethics in the Twenty-first Century" AJISS (2011).
+https://ajis.org/index.php/ajiss/article/view/346 ; PDF https://ajis.org/index.php/ajiss/article/download/346/2195
+Legitimacy: open-access journal. Saved src/ajis_346.txt (note: PDF font maps diacritics oddly, e.g. ÌarËrah = ḍarūrah; avoid quoting such words)
