@@ -17,3 +17,20 @@ Quotes: (to be filled)
 - dash.harvard.edu: 202 empty (bot wall) -> Schwartz dissertation not reachable.
 - media.economics.uconn.edu, digitalcommons.chapman.edu, malikazeghal.scholars.harvard.edu: not on allowlist (403 proxy).
 - Cambridge IJMES Schwartz 2017 "Political economy of private printing": abstract only (paywalled).
+
+## S3 E. W. Lane, An Account of the Manners and Customs of the Modern Egyptians (1836; 1890 ed.), public domain
+URL: https://www.gutenberg.org/cache/epub/70796/pg70796.txt (Project Gutenberg #70796). Copied from work/src/deep-art-city/lane-egyptians.txt to src/deep-mod-press/lane-egyptians.txt.
+Read: Azhar (lines ~9179-9235, fn 332), Muslim scruples on printing (12218-12237), Muhammad Ali's printing office (23104-23112), almanac at Boolak (9541).
+
+## S4 Martin Hartmann, The Arabic Press of Egypt (London: Luzac, 1899), public domain
+URL: https://archive.org/stream/arabicpressofegy00hartuoft/arabicpressofegy00hartuoft_djvu.txt (University of Toronto Robarts library scan, digitised by Internet Archive 2007; not a user upload).
+Saved: hartmann.txt, hartmann-flat.txt. Read: pp. 1-15 (Waqa'i' 1832, Ismail, Syrians, liberty from 1879, al-Ahram, al-Muqattam, al-Mu'ayyad, al-Hilal), plus list.
+
+## S5 Masooda Bano, "At the Tipping Point?: al-Azhar's Growing Crisis of Moral Authority" (author's accepted manuscript, Oxford ORA; published IJMES 2018).
+URL: https://ora.ox.ac.uk/objects/uuid:4e5a76d6-633c-4b01-aa48-6e2fbe019c10/files/mb8cf2d07fbb1f00547b5cccb11f3ee2e
+Legitimacy: author's institutional repository. In copyright, support <=150 words.
+Saved: ora-tipping.pdf/.txt/-flat.txt. Read: intro, path-dependence section, 1961 curriculum section, conclusion.
+
+## S6 Ahmed Ezzeldin Mohamed, "The relationship between state-provided Islamic education and Islamism", Politics and Religion 17 (2024): 468-493. CC BY 4.0.
+URL: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/959AAD8EF05851ED30CECC64179677B1/S1755048324000129a.pdf/the-relationship-between-state-provided-islamic-education-and-islamism.pdf
+Saved: polrel.pdf/.txt/-flat.txt. Read: historical overview (1961 law, Nasser, Sadat), quotes Zeghal 2007.
