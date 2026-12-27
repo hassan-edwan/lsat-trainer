@@ -563,6 +563,7 @@ export const NODES = {
   'deep-pe-islamicbank': ['states', 2, 'Islamic banking in practice'],
   'deep-law-bioethics': ['law', 2, 'Islamic bioethics'],
   'deep-now-gerd': ['now', 2, 'The Nile dam'],
+  'deep-ch-umayyads': ['history', 2, 'The Umayyads'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2146,4 +2147,10 @@ export const LINKS = [
   ['deep-now-gerd', 'deep-country-egypt', 'Egypt\'s modern state, whose governments have treated the Nile\'s flow as a matter of national survival.', 'related'],
   ['deep-now-gerd', 'deep-country-sudan', 'Sudan from independence to the present, the state caught between Egypt and Ethiopia in the dam dispute.', 'related'],
   ['deep-now-gerd', 'deep-thy-commons', 'Ostrom\'s theory of shared resources, which bears on whether three states can run one river by agreement.', 'related'],
+  ['deep-ch-hub', 'deep-ch-umayyads', 'The overview of classical history sets out the quarrels over the sources, the civil wars and the Abbasid revolution that frame the Umayyad state.'],
+  ['deep-ch-fitna', 'deep-ch-umayyads', 'Mu\'awiya\'s victory over \'Ali and the killing at Karbala are the founding events whose memory this reading follows into the dynasty\'s reputation.', 'related'],
+  ['deep-ch-umayyads', 'deep-ch-abbasid', 'The revolution in Khurasan that ended the dynasty in 750 is told there, with the mawali who joined it.', 'related'],
+  ['deep-ch-umayyads', 'deep-ch-andalus', 'The Umayyad emirate and caliphate of Cordoba founded by the prince who swam the Euphrates is followed there as a society.', 'related'],
+  ['deep-ch-umayyads', 'deep-art-mosque', 'The Dome of the Rock and the Great Mosque of Damascus are read there as buildings and as messages to Muslims and Christians.', 'related'],
+  ['deep-ch-umayyads', 'deep-db-shuubiyya', 'The later argument over Arab and non-Arab standing grew from the clientage and the exclusions of the Umayyad mawali.', 'related'],
 ];

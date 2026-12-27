@@ -21,3 +21,31 @@ Blocked hosts (not retried): journals.library.columbia.edu, isac.uchicago.edu, a
 9. Stanley Lane-Poole, The Moors in Spain (1886). Public domain. https://www.gutenberg.org/cache/epub/37223/pg37223.txt . Saved pg37223-lanepoole.txt. Read: Abd al-Rahman I's flight, the palm poem, 929 caliphal title.
 10. Pickthall, The Meaning of the Glorious Koran, in Three translations of the Koran side by side (Project Gutenberg 16955). Public domain. https://www.gutenberg.org/cache/epub/16955/pg16955.txt . Saved pg16955-koran3.txt. Q 112 and 9:33 (Pickthall 'P:' lines only).
 11. Abdulla Hassan Haidar, Aspects of Marwanid political thought (Edinburgh PhD 2025), https://hdl.handle.net/1842/43945 : ABSTRACT ONLY (ERA metadata, item JSON saved as haidar-item.json); thesis file embargoed to 2027 and not requested.
+
+## Quotations used in the text (verbatim, all checked by tools/qcheck.py against the saved files)
+- God's Servant Mu'awiya, commander of the faithful
+- The Umaiyids there appear in a quite different, and very much more favourable light than that in which we are accustomed to see them. In the case of the Arabs, their enemies had the last word, and their history in consequence suffered severely.
+- were patently partisans and propagandists for the 'Alid cause
+- Yet in this, there is not much of a bias noticeable, at least not so much as positively to falsify facts.
+- They recognised the legitimacy of the existing rule of man and did not test it by the measure of the Koran and the theocracy.
+- essentially a diplomat and politician, allowing matters to ripen of themselves, and only now and then assisting their progress
+- the peace throughout the world was such that we have never heard, either from our fathers or from our grandparents, or seen that there had ever been any like it
+- He was the first to turn this matter [the caliphate] into mere kingship.
+- I rule you with the authority of God and care for your maintenance out of the wealth of God.
+- The whole thing seems to be a forecast shadow of the events at the beginning of Yazid's reign
+- Say: He is Allah, the One! ... He begetteth not nor was begotten.
+- Coinage was almost nationalized.
+- The Greek and Persian system was, of course, retained and only the language changed
+- The servant of God, Abdulmalik, the Emir of the Faithful, built this Qubba in the year 72.
+- I wanted just to see whether it was not worm-eaten.
+- the Umayyads were kings by right, Caliphs only by courtesy
+- regarded themselves as God's representatives at the head of the community and saw no need to share their religious power with, or delegate it to, the emergent class of religious scholars.
+- Mu'awiya may have introduced the principle of dynastic succession into the ruling tradition of early Islam, but Abd al-Malik made it work
+- Islam alone was not sufficient, for the theocracy was, in fact, a specifically Arab state
+- Islam was in fact regarded as the property of the conquering aristocracy.
+- Ye are barbarians and foreigners ; your place is your towns and villages
+- The Arabs knew no executioner, and the Umaiyids kept none; with the Abbasids he was indispensable.
+- the sole bright spot in a century of godless and bloodstained tyranny
+- of course these sources are hostile [to the conquering Muslims] and from a classical Islamic view they have simply got everything wrong; but unless we are willing to entertain the notion of an all-pervading literary conspiracy between the non-Muslim peoples of the Middle East, the crucial point remains that they have got things wrong on very much the same points.
+- Like me, thou art separated from relations and friends; thou didst grow in a different soil, and now thou art far from the land of thy birth.
+- (Wellhausen footnote, single-quoted in text, checked by eye against wellhausen1927.txt line 5107 where OCR reads 'mean e'): "God" means "State" in the theocracy.

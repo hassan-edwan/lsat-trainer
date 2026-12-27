@@ -13,3 +13,5 @@
 - draft.md: sections 7-9 written (God's caliph; Clients at the gate; Blood-shedder). Quotes 24. Next: revisionists and the stones, palm tree at Cordoba, What remains open; then fact/style pass, questions, JSON.
 - sections 10-11 + What remains open written; fact pass 1 done. Quotes 26 (25 checked + Wellhausen footnote eye-checked). ~6950 words. Next: questions.json, build JSON.
 - questions.json written (6 Qs: B D A E C B). Next: build JSON with links.
+- out/deep-ch-umayyads.json built (6950 words, 12 sections, 6 Qs). quotes.txt + sources.md quotation list written. Remaining: final read-through, report.
+- Read-through and fact pass 2 done. JSON rebuilt (6980 words incl. title line; text ~6960). DONE except report.
