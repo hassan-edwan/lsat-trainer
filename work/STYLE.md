@@ -35,6 +35,7 @@ The reader is one person on a phone who reads these essays for pleasure and to t
 
 ## Concision
 
+- Concision means cutting whole points, side stories and duplicate citations, not squeezing sentences. Keep the prose's natural rhythm: never fold separate sentences into one crowded sentence or a list of names ("Coercion has Allinson's regiments, Awad's kingdom and Yom's autocracy"). The user preferred the fuller sentence to the compressed one.
 - Each point gets the words it needs and no more. Say it once. Do not restate a point in a new sentence, preview what a section will do, or sum up what it just did.
 - Cut throat-clearing ("The question is not simple", "It is here that…", "What matters is that…"), stacked qualifiers and double framings ("argues, in effect, that…").
 - One example per claim unless a second one changes the argument.
