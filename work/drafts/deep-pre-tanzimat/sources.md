@@ -18,3 +18,26 @@ Saved: src/const1876.txt. Read: Arts 1-21, 36-38, 113.
 ## S4 Henry Harris Jessup, Fifty-Three Years in Syria, 2 vols (New York: Revell, 1910), public domain.
 URL: https://archive.org/stream/fiftythreeyears00unkngoog/fiftythreeyears00unkngoog_djvu.txt (Google scan, Univ. of Wisconsin copy; not a user upload).
 Saved: src/jessup.txt. Read: ch. on "The Massacre Summer" 1860 (pre-1860 disabilities, Ibrahim Pasha; Abd el Kadir, Mishaqa's account, Abd el Kadir's reported view of equality; Fuad Pasha's punishments, conscription of Damascus) lines ~11750-14300. A missionary eyewitness; partisan.
+
+## S5 Abdurrahman Nur, "Envisioning a Consultative Umma: An Introduction to Namık Kemal's Constitutional Imaginary", İslam Tetkikleri Dergisi / Journal of Islamic Review 14:1 (2024) 149-169. CC BY-NC 4.0, open access on DergiPark (publisher platform).
+URL: https://dergipark.org.tr/en/download/article-file/3544048
+Saved: src/nur.pdf, nur.txt. Read: whole article (Mardin critique; Tanzimat background, Reşid/Ali/Fuad; four constitutional imaginaries; Kemal on homeland, law, state; millet and citizenship fn 58; conclusion). Support, in-copyright (<=150 quoted words).
+
+## S6 Osman Karlangıç, "Ahmet Cevdet Paşa'ya Göre Tanzimat Dönemi Osmanlı Devlet Ricali", Tarih ve Gelecek Dergisi / Journal of History and Future 3:3 (Dec 2017) 266-?. Open access on DergiPark.
+URL: https://dergipark.org.tr/en/download/article-file/389859
+Saved: src/dp389859.pdf/.txt. Read: intro, 1856 edict reactions (Tezakir I 12-21, II 68-74), Mustafa Reşit section. Quotes of Cevdet's Tezâkir are second-hand via this article. Support (<=150 words).
+
+## S7 Ali Haydar Midhat, The Life of Midhat Pasha (London: John Murray, 1903), public domain. Project Gutenberg #51243.
+URL: https://www.gutenberg.org/cache/epub/51243/pg51243.txt
+Saved: src/midhat.txt. Read: Art. 113 rider (lines ~3950-3980); Ziya Bey letter Jan 1877 (4260-4330); Midhat's banishment 5 Feb 1877 (5060-5110); opening of parliament and its closure (5395-5600). The author is Midhat's son; partisan.
+
+## S8 Masayuki Ueno, "Millet in Ottoman Documents: Religious, Confessional, or Ethnic/National Collectives of Non-Muslims?", Nationalities Papers 54:6 (2026) 1302-1321. CC-BY 4.0 open access, Cambridge UP.
+URL: https://www.cambridge.org/core/product/0D85ED642595B3726C1883E37A613220/core-reader
+Saved: src/cupA.html, millet.txt. Read: whole article (millet system theory, Braude revision, two senses, 18th c., 19th c. shift, 1856 edict cemaat/millet, 1876 cemaat, census laws, conclusion). Support.
+
+## S9 Lane, Arabic-English Lexicon (public domain).
+- r-E-y: Perseus https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2002.02.0024%3Aroot%3DrEy -> src/lane-rEy.html/.txt (ra'iyya)
+- s-w-y: Perseus https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2002.02.0026%3Aroot%3Dswy -> src/lane-swy.html/.txt (musawat, form 3)
+- w-T-n: laneslexicon TEI https://raw.githubusercontent.com/laneslexicon/xml/master/w1.xml -> src/lane-w1.xml, lane-wTn.txt (watan; Buckwalter transliteration in XML)
+- m-l-l: laneslexicon TEI https://raw.githubusercontent.com/laneslexicon/xml/master/m1.xml -> src/lane-m1.xml, lane-ml.txt (milla)
+- n-Z-m: Perseus doc 0039 root nZm returned invalidquery (not used).
