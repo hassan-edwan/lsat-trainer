@@ -9,7 +9,7 @@ def norm(t):
     t=t.replace('"','').replace("'",'')
     return t.lower()
 src={}
-for f in glob.glob('/home/user/lsat-trainer/work/src/deep-ch-umayyads/*.txt'):
+for f in glob.glob('/home/user/lsat-trainer/work/src/deep-ch-umayyads/**/*.txt',recursive=True):
     t=norm(open(f,errors='replace').read()); src[f.split('/')[-1]]=(t, t.replace('-',''), re.sub(r'\s','',t).replace('-',''))
 d=open('/home/user/lsat-trainer/work/drafts/deep-ch-umayyads/draft.md').read()
 d=re.sub(r':::words.*?:::','',d,flags=re.S)

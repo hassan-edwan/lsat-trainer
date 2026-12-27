@@ -562,6 +562,7 @@ export const NODES = {
   'deep-thy-games': ['theory', 2, 'Game theory'],
   'deep-pe-islamicbank': ['states', 2, 'Islamic banking in practice'],
   'deep-law-bioethics': ['law', 2, 'Islamic bioethics'],
+  'deep-now-gerd': ['now', 2, 'The Nile dam'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2139,4 +2140,10 @@ export const LINKS = [
   ['deep-law-bioethics', 'deep-arg-muwafaqat', 'Al-Shatibi\'s five essential interests, the basis of the maqasid models of medical ethics.', 'related'],
   ['deep-law-bioethics', 'deep-tr-usul', 'The legal theory of necessity, benefit and analogy that the fiqh academies applied to brain death.', 'related'],
   ['deep-sci-medicine', 'deep-law-bioethics', 'The medieval hospitals\' heirs: how modern Muslim jurists ruled on intensive care and transplants.', 'related'],
+  ['deep-now-water', 'deep-now-gerd', 'That reading surveys dams and treaties on three river systems; this one follows the Blue Nile dam alone through the colonial treaties, the law of rivers and the filling.'],
+  ['deep-pre-nile', 'deep-now-gerd', 'Sudan and Egypt before 1899, the setting from which the British Condominium and its 1902 and 1929 Nile treaties emerged.', 'related'],
+  ['deep-now-gerd', 'deep-law-intl', 'How international law binds states that never consented, the question behind Ethiopia\'s rejection of the colonial treaties.', 'related'],
+  ['deep-now-gerd', 'deep-country-egypt', 'Egypt\'s modern state, whose governments have treated the Nile\'s flow as a matter of national survival.', 'related'],
+  ['deep-now-gerd', 'deep-country-sudan', 'Sudan from independence to the present, the state caught between Egypt and Ethiopia in the dam dispute.', 'related'],
+  ['deep-now-gerd', 'deep-thy-commons', 'Ostrom\'s theory of shared resources, which bears on whether three states can run one river by agreement.', 'related'],
 ];

@@ -16,3 +16,5 @@
 - Quote pass done: 25 substantive (+heading label, +'current uses and rights' repeat), all verified (quotes-check.txt; OCR ones by eye). Style pass 1 done. Next: questions.json, build JSON (tools/build.py adapt).
 - questions.json written (6 Qs: C A E B D B). Next: build JSON, run checks.
 - out/deep-now-gerd.json built (7323 words, 10 sections, 6 Qs). Next: final read-through for style/facts, then report.
+- Final read-through fixes applied; JSON rebuilt. Remaining: report.
+- DONE. out/deep-now-gerd.json final (7280 words incl. word block, 10 sections, 25 substantive quotes, 6 Qs C A E B D B). Report sent.
