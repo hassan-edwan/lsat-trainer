@@ -41,3 +41,15 @@ Saved: src/cupA.html, millet.txt. Read: whole article (millet system theory, Bra
 - w-T-n: laneslexicon TEI https://raw.githubusercontent.com/laneslexicon/xml/master/w1.xml -> src/lane-w1.xml, lane-wTn.txt (watan; Buckwalter transliteration in XML)
 - m-l-l: laneslexicon TEI https://raw.githubusercontent.com/laneslexicon/xml/master/m1.xml -> src/lane-m1.xml, lane-ml.txt (milla)
 - n-Z-m: Perseus doc 0039 root nZm returned invalidquery (not used).
+
+## S10 Seydi Vakkas Toprak, "İlk Osmanlı Seçimleri ve Parlamentosu", Sosyoloji Dergisi 3:26 (2013/1) 171-192. Open access on DergiPark.
+URL: https://dergipark.org.tr/en/download/article-file/4340
+Saved: src/dp4340.pdf/.txt. Read: intro (Young Ottomans, commission 24 Sept 1876), 80/50 composition, sessions March-June 1877 (Yusuf Ziya of Jerusalem; Montenegro vote, 18 Greek/Armenian deputies; 25 April 1877 Christian deputies condemn Russia; Nakkaş Efendi of Syria; 2 June non-Muslim military service undecided). Support.
+
+## S11 Yılmaz Kızıltan, "I. Meşrutiyetin İlânı ve İlk Osmanlı Meclis-i Mebusan'ı", Gazi Eğitim Fakültesi Dergisi 26:1 (2006) 251-272. Open access on DergiPark.
+URL: https://dergipark.org.tr/en/download/article-file/77224
+Saved: src/dp77224.pdf/.txt. Read: abstract; second term (96 deputies: 56 Muslim, 40 non-Muslim; opened 13 Dec 1877); Yıldız meeting, Ahmet Efendi, Abdülhamid's remark; indefinite prorogation 13 Feb 1878; author's internal/external reasons. Support.
+
+## S12 Mehmet Kılıç, "Political Thought in Namık Kemal", Namık Kemal Üniversitesi Sosyal Bilimler MYO Dergisi 7:2 (2025) 14-25. Open access on DergiPark.
+URL: https://dergipark.org.tr/tr/download/article-file/5200299
+Saved: src/kilic.pdf/.txt. Read: biography sections 2.1-2.3 (Şinasi, Tasvir-i Efkar, Paris 1867, London Hürriyet, İbret 1872, Vatan play 1873, Kanun-i Esasi commission, Lesbos). Paraphrase only.
