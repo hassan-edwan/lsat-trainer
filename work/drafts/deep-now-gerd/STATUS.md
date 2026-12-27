@@ -5,3 +5,4 @@
 - Next: gather sources, list in sources.md.
 - ora.ox.ac.uk: Cloudflare bot check on search (not bypassed); www.nature.com: not allowed by network.
 - discovery.ucl.ac.uk: Cloudflare bot check on record page (Basheer 2021) - not bypassed, avoid.
+- legal.un.org, press.un.org: not allowed by network.

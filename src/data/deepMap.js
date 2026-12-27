@@ -561,6 +561,7 @@ export const NODES = {
   'deep-thy-rationality': ['theory', 2, 'I Have Corrected an Error'],
   'deep-thy-games': ['theory', 2, 'Game theory'],
   'deep-pe-islamicbank': ['states', 2, 'Islamic banking in practice'],
+  'deep-law-bioethics': ['law', 2, 'Islamic bioethics'],
 };
 
 // [from, to, why]: why you'd read `to` after `from`.
@@ -2133,4 +2134,9 @@ export const LINKS = [
   ['deep-pe-islamicbank', 'deep-country-uae', 'The Dubai Islamic Bank of 1975 and the Nakheel sukuk belong to the history of the emirates.', 'related'],
   ['deep-pe-islamicbank', 'deep-country-jordan', 'The murabaha that carries most Islamic finance was designed by a banker in Jordan in the late 1970s.', 'related'],
   ['deep-pe-islamicbank', 'deep-emp-gulfcapital', 'Gulf banks and their sukuk issues are one channel through which Gulf capital moves into the world economy.', 'related'],
+  ['deep-law-hub', 'deep-law-bioethics', 'How the jurists answered the ventilator, the frozen embryo and the kidney trade: brain death, ensoulment and the purposes of the law at the bedside.'],
+  ['deep-law-bioethics', 'deep-qh-maqasid', 'The purposes of the law that the modern bioethicists use to weigh new treatments.', 'related'],
+  ['deep-law-bioethics', 'deep-arg-muwafaqat', 'Al-Shatibi\'s five essential interests, the basis of the maqasid models of medical ethics.', 'related'],
+  ['deep-law-bioethics', 'deep-tr-usul', 'The legal theory of necessity, benefit and analogy that the fiqh academies applied to brain death.', 'related'],
+  ['deep-sci-medicine', 'deep-law-bioethics', 'The medieval hospitals\' heirs: how modern Muslim jurists ruled on intensive care and transplants.', 'related'],
 ];

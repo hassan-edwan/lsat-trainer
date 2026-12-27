@@ -13,3 +13,8 @@ Anchor: Padela 2022. Supports: Grundmann 2005 (<=150 qw), Bouzenita 2011 (<=150 
 Gaps to report: Sunni-Shi'i donor split (Inhorn) and Iran kidney market not covered (no source); "Amman" venue not in any saved source -> say "third session, October 1986".
 Sections: opening (1986 decision, Gulf ICUs) / Two words for a method / The respirator question in 1986 / Mecca academy 1987 / Is a brain-dead patient dead? / The pregnant patient at nineteen weeks / When does the embryo become a person? / The test-tube baby and the third party / Who owns a kidney? / Cloning, CRISPR and "the creation of God" / Maqasid or fiqh at the bedside? / What remains open
 Questions: questions.json written (6). Next: build out json.
+
+## DONE 2026-12-27
+Output written: work/out/deep-law-bioethics.json (6778 words, 11 sections, ~28 quotes incl. 2 short labels, 6 questions C A E B D A).
+Quote check: quotecheck.py draft.md -> all OK except resolution (verified manually: page header splits it) and own marked translation.
+Gaps (reported): Inhorn / Sunni-Shi'i donor split not covered; Iran kidney market not covered; Amman venue not stated (no saved source names it).
