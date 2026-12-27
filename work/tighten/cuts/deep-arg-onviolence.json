@@ -1,0 +1,9 @@
+{"cut": ["2","5.5","7.5","7.9","9.4","9.7","13.4","15.4","18.4","19.3","20.3","20.8","24.5","24.9","25.5","25.6","29.10","32.6","34.8","34.9","34.10","37.9","39.4","40.1","42.10","46.1","46.2","46.3","46.4","46.5","46.6","48.2"],
+ "edits": [],
+ "qedits": [
+  {"old": "The paragraph that begins 'Only now, with the stage set'.", "new": "The paragraph that begins 'The chapter's most famous claim'."},
+  {"old": "The two paragraphs that begin 'To see why Fanon thought' and 'But she also finds'.", "new": "The two paragraphs that begin 'Fanon held that the colonized' and 'Ntalaka also finds the chapter's danger'."},
+  {"old": "Ntalaka 'also finds in this inheritance the chapter's danger'", "new": "Ntalaka 'also finds the chapter's danger in this inheritance'"},
+  {"old": "matches the thesis as stated in the third paragraph", "new": "matches the thesis as stated in the first paragraph of 'A world cut in two'"},
+  {"old": "It explains 'freedom granted is not freedom won'", "new": "It explains why 'any unilateral liberation is flawed'"}
+ ]}
