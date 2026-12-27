@@ -13,3 +13,4 @@
 - draft.md: sections through 'Two witnesses' written (6 sections).
 - draft.md: sections through 'The last arrow in the quiver' written. Next: What remains open, then quote check, questions, JSON.
 - draft complete (all 12 sections). Next: quote check, style check, questions, JSON.
+- Quote check done (29 substantive incl. Iqbal; all verified, OCR ones fuzzy>=0.87). Style check done. Next: questions + JSON.
