@@ -32,3 +32,16 @@ The reader is one person on a phone who reads these essays for pleasure and to t
 ## Ending
 
 `## What remains open` lists the live disputes as plain statements: who holds what, and what evidence would move it. No summary of the essay, no closing flourish.
+
+## Concision
+
+- Each point gets the words it needs and no more. Say it once. Do not restate a point in a new sentence, preview what a section will do, or sum up what it just did.
+- Cut throat-clearing ("The question is not simple", "It is here that…", "What matters is that…"), stacked qualifiers and double framings ("argues, in effect, that…").
+- One example per claim unless a second one changes the argument.
+- Background a reader needs gets one or two sentences, not a paragraph.
+- Length follows content. A level-2 reading may land between 4,500 and 8,000 words. Never pad to reach a count.
+
+## Numbers
+
+- When sources give figures that differ only slightly, such as 750,000 and 800,000, or 1.2 and 1.3 million, state the larger figure once and do not stage the difference.
+- Stage a difference in figures only when it is large and is itself part of a dispute the reading covers, such as competing death tolls or census quarrels.
