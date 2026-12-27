@@ -1,0 +1,6 @@
+deep-logic-conditional
+deep-logic-frege
+deep-logic-liar
+deep-logic-syllogism
+deep-med-framing
+deep-med-propaganda

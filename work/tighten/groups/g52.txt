@@ -1,0 +1,6 @@
+deep-mw-caliphate
+deep-mw-centralasia
+deep-mw-china
+deep-mw-indonesia
+deep-mw-ottoman
+deep-mw-sokoto

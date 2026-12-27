@@ -1,0 +1,6 @@
+deep-lang-cratylus
+deep-lang-davidson
+deep-lang-definition
+deep-lang-distrib
+deep-lang-etymology
+deep-lang-externalism

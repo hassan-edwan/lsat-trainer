@@ -1,0 +1,6 @@
+deep-lang-farabi
+deep-lang-implicature
+deep-lang-inference
+deep-lang-ishtiqaq
+deep-lang-izutsu
+deep-lang-jurjani

@@ -1,0 +1,6 @@
+deep-lang-reference
+deep-lang-rules
+deep-lang-script
+deep-lang-semchange
+deep-lang-sibawayh
+deep-lang-speaker

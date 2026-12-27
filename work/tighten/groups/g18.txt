@@ -1,0 +1,6 @@
+deep-cls-checks
+deep-cls-farabi
+deep-cls-islamecon
+deep-cls-justwar
+deep-cls-machiavelli
+deep-cls-mercantile

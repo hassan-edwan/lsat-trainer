@@ -1,0 +1,6 @@
+deep-sci-history
+deep-sci-isnad
+deep-sci-latin
+deep-sci-math
+deep-sci-medicine
+deep-sci-overview

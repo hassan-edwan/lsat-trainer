@@ -1,0 +1,6 @@
+deep-pe-money
+deep-pe-oil
+deep-pe-riba
+deep-pe-zakat
+deep-ph-arendt
+deep-ph-arkoun

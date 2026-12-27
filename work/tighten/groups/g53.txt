@@ -1,0 +1,6 @@
+deep-mw-swahili
+deep-mw-timbuktu
+deep-mw-turkey
+deep-novel-children
+deep-novel-frankenstein
+deep-novel-memory

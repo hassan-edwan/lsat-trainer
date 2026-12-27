@@ -1,0 +1,6 @@
+deep-lang-speech
+deep-lang-testimony
+deep-lang-thought
+deep-lang-token
+deep-lang-translation
+deep-lang-zhuangzi

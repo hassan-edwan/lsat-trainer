@@ -1,0 +1,6 @@
+deep-cv-stoics
+deep-db-amazighkurd
+deep-db-arabjews
+deep-db-arabrevolt
+deep-db-copts
+deep-db-decline

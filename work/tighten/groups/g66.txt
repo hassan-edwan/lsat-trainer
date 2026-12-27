@@ -1,0 +1,6 @@
+deep-qh-maqasid
+deep-qh-naskh
+deep-qh-orientalist
+deep-qh-sira
+deep-qh-tafsir
+deep-rev-arabspring

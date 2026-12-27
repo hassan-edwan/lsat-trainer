@@ -1,0 +1,34 @@
+# Tightening pass
+
+The user approved the Jordan sample: it is about 12% shorter, made by cutting whole sentences and paragraphs only, and every kept sentence stays word for word. Apply the same method to each reading in your group file (`work/tighten/groups/gNN.txt`). Read `work/STYLE.md` first, especially the "Concision" and "Numbers" sections.
+
+## For each reading id, in order
+
+1. If `work/tighten/out/<id>.json` already exists, skip the reading. It is done.
+2. Run `python3 work/tighten/tool.py show <id>`. It prints the text with every sentence numbered P.S. Lines tagged X are headings and the words block, and cannot be cut. Read the whole reading before deciding anything.
+3. Decide the cuts. Cut whole sentences or whole paragraphs that do one of these:
+   - repeat a point already made;
+   - preview what is coming or recap what came before;
+   - cite a second scholar or source for a claim already made;
+   - tell a side story or give a minor detail that does not move the argument.
+4. Keep these:
+   - the opening scene;
+   - the main argument, and every real dispute with both of its sides;
+   - each named position that the "What remains open" ending mentions;
+   - anything the questions rely on.
+5. Aim for 8 to 20% shorter. Stop where more cutting would lose substance. Some readings will need under 5%, which is fine.
+6. Write `work/tighten/cuts/<id>.json`:
+   - `{"cut": ["P.S", "P", ...], "edits": [...], "qedits": [...]}`
+   - `edits` are tiny exact replacements in the new text only. Use them to repair a dangling "also", "this", "again" or "the same", to name a person in full at first mention if the earlier mention was cut, or to apply the numbers rule: when sources give slightly different figures or dates, keep only the larger figure. Do not reword or merge sentences.
+   - `qedits` are exact replacements in the questions' JSON text. Use them only to repair a question note or "Where to look" that refers to cut material. Prefer keeping the sentence a question needs.
+7. Run `python3 work/tighten/tool.py apply <id>`. Fix every PROBLEM line, either by un-cutting or with a qedit, and re-run until it prints OK.
+8. Re-read the questions against your cuts. Each correct answer must still be supported by the text, and each wrong answer must still be wrong.
+
+## Rules
+
+- Never change a word inside a sentence you keep, beyond the tiny joins above.
+- Never touch quotations, the words block or headings.
+- Do not run git, and do not edit `deep-readings.json`. The tool writes `work/tighten/out/<id>.json`, and that file is the deliverable.
+- Keep any scratch files in a scratchpad subfolder named after your group, such as `g07/`.
+
+At the end, report one line per reading: `<id>: old -> new words`, plus anything you were unsure about.
