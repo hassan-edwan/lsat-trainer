@@ -1,0 +1,26 @@
+{
+ "cut": [
+  "2.10",
+  "6.3",
+  "6.5",
+  "8.3",
+  "12.7",
+  "12.8",
+  "14.1",
+  "22.5",
+  "23.5",
+  "26.3",
+  "26.4",
+  "26.5",
+  "28.5",
+  "46.3",
+  "54.3"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "Former officers enter the story only under Baghdadi after 2010.",
+   "new": "The letter, as the reading reports it, says nothing about former officers, who become central only under Baghdadi after 2010."
+  }
+ ]
+}

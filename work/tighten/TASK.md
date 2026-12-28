@@ -50,3 +50,5 @@ Every reading must stand alone. If you find a leftover reference to another read
 The "larger figure" rule applies to counts and amounts only: deaths, people, money, area. It does not apply to dates. When sources give two dates for the same event, keep the date of the primary or better source, or the one the reading's main account uses, and drop the aside. Never pick a date because it is later. If you are unsure which date is right, keep the sentence as it is.
 
 Leftover pointers like these were missed by the earlier pass, so search each text for "reading" and check every hit: "belongs to another reading", "The other reading tells", "as the career reading explains", "The theme reading on women", "the life reading", "the readings above". Uses of "reading" that mean an interpretation are fine and stay, as in "the mystical reading of the commentators" or "the nihilist reading".
+
+A range or gap is only "slight" if the figures are within about 10% of each other (800,000 against 750,000). A wide range such as "between eight and twenty-five billion" is real uncertainty: keep it as it is.
