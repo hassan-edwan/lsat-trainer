@@ -1,0 +1,68 @@
+{
+ "cut": [
+  "5",
+  "9.3",
+  "10.3",
+  "10.4",
+  "10.5",
+  "11.4",
+  "15.7",
+  "16.3",
+  "26.6",
+  "33.1",
+  "44.4",
+  "45.8",
+  "46.9",
+  "47.1",
+  "51.4",
+  "51.9",
+  "53.3",
+  "58.5",
+  "60.3",
+  "66.6",
+  "67.6",
+  "68.4",
+  "68.5",
+  "68.6",
+  "68.7",
+  "68.8",
+  "72",
+  "77.4",
+  "79.6",
+  "85.2",
+  "96.2",
+  "96.3"
+ ],
+ "edits": [
+  {
+   "old": "Legge's version, with careful brackets",
+   "new": "James Legge's version, with careful brackets"
+  },
+  {
+   "old": "Either way, the first readers who can be documented",
+   "new": "The first readers who can be documented"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The opening 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The opening paragraphs and 'What it adds up to'."
+  },
+  {
+   "old": "'Its strength depends on there being, by 300 BCE, a fuller text to select from. And that is the dating debate.'",
+   "new": "'Its strength depends on there being, by 300 BCE, a fuller text to select from, and that is the question of the dating debate.'"
+  },
+  {
+   "old": "the paragraph beginning 'Notice the form of that last argument'",
+   "new": "the paragraph beginning 'That last argument accepts the absence'"
+  },
+  {
+   "old": "(the paragraph on Plato) and the paragraph beginning 'Set the two political readings side by side'",
+   "new": "(the paragraph on Plato) and the paragraph beginning 'Side by side, the two political readings'"
+  },
+  {
+   "old": "'A book against kings', the paragraph beginning 'Set the two political readings side by side'",
+   "new": "'A book against kings', the paragraph beginning 'Side by side, the two political readings'"
+  }
+ ]
+}

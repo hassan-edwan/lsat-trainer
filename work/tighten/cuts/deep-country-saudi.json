@@ -38,5 +38,18 @@
    "new": "Faisal forbade a branch"
   }
  ],
- "qedits": []
+ "qedits": [
+  {
+   "old": "the kingdom 'was kept stable not by agreement but by separation'",
+   "new": "'separation, rather than agreement, kept the kingdom stable'"
+  },
+  {
+   "old": "Lacroix's 'distinctive claim is that the Gulf War did not create the crisis; it catalysed one already under way.'",
+   "new": "Lacroix's 'distinctive claim is that the Gulf War catalysed the crisis rather than creating it'."
+  },
+  {
+   "old": "scholarship 'has not yet answered' whether",
+   "new": "scholarship 'has not yet settled' whether"
+  }
+ ]
 }

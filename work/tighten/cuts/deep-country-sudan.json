@@ -1,0 +1,30 @@
+{
+ "cut": [
+  "4",
+  "7.2",
+  "8.7",
+  "13.9",
+  "14.5",
+  "19.8",
+  "20.4",
+  "52.10",
+  "52.11",
+  "35.6",
+  "52.9",
+  "38.7",
+  "31.5",
+  "19.7"
+ ],
+ "edits": [
+  {
+   "old": "to Mawdudi and Sayyid Qutb, whose reading lies elsewhere.",
+   "new": "to Mawdudi and Sayyid Qutb."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'fell out over the question Article 144 had posed in 2005: how two armies become one'",
+   "new": "'fell out over the question Article 144 had posed in 2005, which was how two armies become one'"
+  }
+ ]
+}
