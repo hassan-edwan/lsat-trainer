@@ -1,0 +1,12 @@
+{"cut": ["2.6","2.7","5.4","7.4","13.5","16.2","20.4","29.5","29.6","29.7","35.9","36.6","41.4","46.2","46.3","46.4","54.3","54.4","60.4"],
+ "edits": [
+  {"old": "in Pickthall's English, the reply", "new": "in Marmaduke Pickthall's English, the reply"},
+  {"old": "Ahmed counts four challenge verses", "new": "Mukhtiar Ahmed counts four challenge verses"},
+  {"old": "as El-Hadary notes, the challenge", "new": "as Tariq Hassan El-Hadary notes, the challenge"},
+  {"old": "in an open-access study of the doctrine published in 2021", "new": "in a study of the doctrine published in 2021"}
+ ],
+ "qedits": [
+  {"old": "along with criticisms from von Stosch and Leaman", "new": "along with criticisms from Specker and Stewart"},
+  {"old": "reinterpretation reported from El-Hadary and the Wikipedia survey", "new": "reinterpretation reported from El-Hadary"},
+  {"old": "al-Khattabi rejects it citing 17:88", "new": "al-Khattabi rejects it citing the verse that mankind and jinn could not match the Qur'an"}
+ ]}

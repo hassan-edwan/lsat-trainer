@@ -1,0 +1,10 @@
+{"cut": ["2.4","2.5","2.6","5.6","7.6","14.6","16.7","16.8","16.9","19.3","21.9","24.7","26.5","29.8","29.9","29.10","31.5","33.5","39.4","42.5","43.7","50.2"],
+ "edits": [
+  {"old": "Yusoff traces the habit of naming", "new": "Muhammad Fawwaz Yusoff traces the habit of naming"},
+  {"old": "as Movahedifar quotes Motzki", "new": "as Mostafa Movahedifar quotes Motzki"},
+  {"old": "Jonathan Brown, a modern historian of hadith whose arguments reach this account through Yusoff's summaries of them, judged", "new": "Jonathan Brown, a modern historian of hadith, judged"},
+  {"old": "Ibn Ḥibbān's own position, set out in the next section, implies", "new": "Ibn Ḥibbān's own position implies"}
+ ],
+ "qedits": [
+  {"old": "Madadī uses these dictionaries to trace copies of the source books.", "new": "Nothing in the reading says Madadī rejects these dictionaries."}
+ ]}
