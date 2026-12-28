@@ -1,7 +1,64 @@
-{"cut": ["2.3","2.5","5.4","5.5","6.6","7.4","8.3","11.1","19.5","23.1","23.7","26.5","27.4","28.3","30.8","31.5","34.4","37.11","39.1","46.5","47.4","47.5","53.2","55.6","56.5","61.7","61.8","62.2","66.1"],
- "edits": [{"old": "and El-Tobgui dates his death", "new": "and Carl Sharif El-Tobgui dates his death"},
-           {"old": "For him things are the same", "new": "For al-Farabi things are the same"}],
- "qedits": [{"old": "('That is Matta's side... That is much of al-Sirafi's side')", "new": "('That much is Matta's side... That is much of al-Sirafi's side')"},
-            {"old": "the paragraphs beginning 'The deepest answer' and 'Notice how this meets the hall'.", "new": "the paragraph beginning 'The deepest answer' and the one after it."},
-            {"old": "and that 'the Book of Letters is not a description of how language began but an analysis of what it is'.", "new": "and that 'the Book of Letters analyses what language is, an instrument of knowing and of communication, rather than reporting how it began'."},
-            {"old": "the paragraph on tawqif and istilah, and 'What remains contested'.", "new": "the paragraph on tawqif and istilah, and 'What it adds up to'."}]}
+{
+ "cut": [
+  "2.3",
+  "2.5",
+  "5.4",
+  "5.5",
+  "6.6",
+  "7.4",
+  "8.3",
+  "11.1",
+  "23.1",
+  "23.7",
+  "26.5",
+  "27.4",
+  "28.3",
+  "30.8",
+  "31.5",
+  "34.4",
+  "37.11",
+  "39.1",
+  "46.5",
+  "47.4",
+  "47.5",
+  "53.2",
+  "55.6",
+  "56.5",
+  "61.7",
+  "61.8",
+  "62.2",
+  "66.1"
+ ],
+ "edits": [
+  {
+   "old": "and El-Tobgui dates his death",
+   "new": "and Carl Sharif El-Tobgui dates his death"
+  },
+  {
+   "old": "For him things are the same",
+   "new": "For al-Farabi things are the same"
+  },
+  {
+   "old": "the root's first sense, casting something out of the mouth, is read in the reading on Zhuangzi; here",
+   "new": "the root's first sense is casting something out of the mouth; here"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "('That is Matta's side... That is much of al-Sirafi's side')",
+   "new": "('That much is Matta's side... That is much of al-Sirafi's side')"
+  },
+  {
+   "old": "the paragraphs beginning 'The deepest answer' and 'Notice how this meets the hall'.",
+   "new": "the paragraph beginning 'The deepest answer' and the one after it."
+  },
+  {
+   "old": "and that 'the Book of Letters is not a description of how language began but an analysis of what it is'.",
+   "new": "and that 'the Book of Letters analyses what language is, an instrument of knowing and of communication, rather than reporting how it began'."
+  },
+  {
+   "old": "the paragraph on tawqif and istilah, and 'What remains contested'.",
+   "new": "the paragraph on tawqif and istilah, and 'What it adds up to'."
+  }
+ ]
+}

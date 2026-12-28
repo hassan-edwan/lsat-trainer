@@ -1,0 +1,79 @@
+{
+ "cut": [
+  "3.5",
+  "3.6",
+  "3.7",
+  "3.8",
+  "5.2",
+  "5.4",
+  "5.8",
+  "7.7",
+  "9.3",
+  "10.1",
+  "10.3",
+  "10.4",
+  "10.5",
+  "10.6",
+  "16.3",
+  "17.7",
+  "19.3",
+  "21.8",
+  "22.5",
+  "28.4",
+  "30.3",
+  "31.4",
+  "32",
+  "45.1",
+  "47.4",
+  "50.1",
+  "55.6"
+ ],
+ "edits": [
+  {
+   "old": "in 1918 according to the English and Arabic Wikipedia entries (the Ouargla article gives 1916).",
+   "new": "in 1918 according to the English and Arabic Wikipedia entries."
+  },
+  {
+   "old": "and the computer, as the next sections show, found",
+   "new": "and the computer found"
+  },
+  {
+   "old": "coverage rose to about eighty-two per cent, and the thesis's own discussion puts it at about eighty-five.",
+   "new": "coverage rose to about eighty-five per cent."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The opening paragraphs and 'What it adds up to'."
+  },
+  {
+   "old": "The press and the computer frame the reading, and the last paragraph returns to Postel's letters.",
+   "new": "The press and the computer frame the reading, and the closing section returns to Postel's letters."
+  },
+  {
+   "old": "The hook calls the press 'the first great machine that Europe turned on Arabic'; the second paragraph contrasts the computer's question about roots; the last paragraph returns: 'Postel could not get the letters right on the page' while the machines still learn which letters are the root.",
+   "new": "The hook sets Postel's badly formed letters on the page; the second paragraph contrasts the computer's question about roots; the closing section returns: 'Postel's press failed on the shapes of the letters, and Anis's computer was asked from the first about roots', and the last paragraph says the machines are still learning which letters are the root."
+  },
+  {
+   "old": "The first two paragraphs and the last paragraph.",
+   "new": "The first two paragraphs and 'What it adds up to'."
+  },
+  {
+   "old": "'The reason is theory.'",
+   "new": "'The disagreement comes from theory.'"
+  },
+  {
+   "old": "fastText belongs to Alosaimy's thesis and is discussed in another reading.",
+   "new": "The reading mentions no such embeddings in Sawalha's thesis."
+  },
+  {
+   "old": "Segmentation into five parts is described as part of the tagger's analysis, not its failing.",
+   "new": "The reading reports no such failing; the cause it gives is working without context."
+  },
+  {
+   "old": "The thesis 'names the reason: the tagger looks at words one at a time, without contextual rules, and the missing short vowels hide exactly the features, like case, that context reveals.'",
+   "new": "The thesis names the reason: 'The tagger looks at words one at a time, without contextual rules, and the missing short vowels hide exactly the features, like case, that context reveals.'"
+  }
+ ]
+}
