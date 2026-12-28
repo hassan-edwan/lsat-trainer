@@ -67,3 +67,9 @@ deep-arg-rainsong
 deep-arg-resistance
 deep-arg-risala
 deep-arg-rundi
+deep-arg-rentier
+deep-arg-shurut
+deep-arg-siyasa
+deep-arg-socialjustice
+deep-arg-tabai
+deep-art-alhambra

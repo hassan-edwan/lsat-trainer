@@ -1,0 +1,12 @@
+{"cut": ["5.4","6.2","6.8","7.6","7.7","7.9","8","9.5","13.4","17.3","18.4","20.2","21.3","24.9","25.2","30.4","31.8","32.4","37.3","37.4","38.3","38.4","40.6","41.4","43.4","43.5","43.6","48.6","49.6"],
+ "edits": [
+  {"old": "By then the Algerian university", "new": "By the 1980s the Algerian university"}
+ ],
+ "qedits": [
+  {"old": "the close says being understood 'turns out to mean many things'.", "new": "the close says being understood 'has meant many things'."},
+  {"old": "\"'Only now, near the end of the book, does the famous word get its chapters'; Dhib's", "new": "\"'The book's most famous word gets its chapters only near the end'; Dhib's"},
+  {"old": "\"'A guided missile has energy of its own; it is the guidance that is foreign... The remedy is therefore self-knowledge first.'\"", "new": "\"'A guided missile has energy of its own, and only its guidance comes from outside... The remedy is therefore self-knowledge first.'\""},
+  {"old": "'the book that called politics a mirage has become a manual...'; the reading notes some readers take him 'to the pharmacy of development economics'.", "new": "'The book that called politics a mirage has here become a manual...'; the reading notes some readers take him 'into the pharmacy of development economics'."},
+  {"old": "\"B restates the contrast the section draws.\"", "new": "\"E restates the contrast the section draws.\""},
+  {"old": "\"'The ASJP articles... are in one sense the fulfilment of that promise. Being understood, though, turns out to mean many things.'\"", "new": "\"'In one sense the ASJP articles quoted in this reading, from 2017 to 2025, fulfil that promise.' 'Being understood, though, has meant many things.'\""}
+ ]}

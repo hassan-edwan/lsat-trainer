@@ -1,0 +1,51 @@
+{
+ "cut": [
+  "4.3",
+  "5.4",
+  "6.6",
+  "7.4",
+  "8.7",
+  "11.1",
+  "19.2",
+  "19.5",
+  "21.5",
+  "29",
+  "32.2",
+  "35.3",
+  "39.3",
+  "41.3",
+  "44.1",
+  "44.2",
+  "46.5",
+  "46.6",
+  "47.4",
+  "51.4",
+  "56.4",
+  "61.6",
+  "40.6",
+  "44.4",
+  "49.1",
+  "49.2",
+  "53.4"
+ ],
+ "edits": [
+  {
+   "old": "stories told by Mateo,",
+   "new": "stories told by Mateo Ximenes,"
+  },
+  {
+   "old": "His account of Boabdil's departure",
+   "new": "Irving's account of Boabdil's departure"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "apparently ordered by his brother Nasr,",
+   "new": "apparently ordered by his brother,"
+  },
+  {
+   "old": "He says the Alhambra is no more characteristic of Arab work than Milan Cathedral is of Gothic.",
+   "new": "He excludes the Alhambra from his praise of Arab invention and calls its ornament detestable."
+  }
+ ]
+}

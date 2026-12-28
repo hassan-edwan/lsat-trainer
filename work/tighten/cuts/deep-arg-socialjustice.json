@@ -1,0 +1,19 @@
+{"cut": ["3","5.4","6.3","6.6","6.8","7.3","11","12.7","13.4","13.5","17.6","23.5","23.6","23.7","23.8","30.2","31.7","35.3","35.4","36.5","36.6","36.7","38.11","43.9","46.2","46.3","46.4","60.3","60.4","60.5"],
+ "edits": [
+  {"old": "Lane's classical dictionary knows it", "new": "Edward Lane's classical dictionary knows it"},
+  {"old": "Al-Tabari records what the verse first governed.", "new": "Al-Tabari, the great tenth-century exegete, records what the verse first governed."}
+ ],
+ "qedits": [
+  {"old": "\"The opening asks 'which Social Justice in Islam?'; the middle sections read the argument (theory, foundations, property, zakat, government); the last sections stage the socialism and continuity debates and conclude that both are 'arguments over a moving target'.\"", "new": "\"The opening says both arguments 'depend partly on which edition they read'; the middle sections read the argument (theory, foundations, property, zakat, government); the last sections stage the socialism and continuity debates and conclude that both are 'arguments about a text that kept changing'.\""},
+  {"old": "\"The reading reports that Qutb revised the book for fifteen years and that the Brotherhood reprinted it; it does not say he abandoned it on joining.\"", "new": "\"The reading reports that Qutb went back to the book for fifteen years; it does not say he abandoned it on joining.\""},
+  {"old": "\"The paragraph beginning 'Two scholars weigh this opening differently.'\"", "new": "\"The paragraph beginning 'Calvert and Asyraf weigh this opening differently.'\""},
+  {"old": "\"Al-Jabarti is Calvert's example of the older idea, not Qutb's source.\"", "new": "\"The reading never mentions al-Jabarti.\""},
+  {"old": "justice 'emerges naturally from an inner conviction of the spirit'.", "new": "justice 'grows naturally out of an inner conviction of the spirit'."},
+  {"old": "'lifted the phrase out of its first setting and made it a rule for wealth in general'", "new": "'lifted the phrase out of that setting and made it a rule for wealth in general'"},
+  {"old": "\"In 'Islamic socialism?' the reading says: 'Al-Bazzaz praised the book because it was socialist; the Saudi publishers trimmed it for the same reason.'\"", "new": "\"In 'Islamic socialism?' the reading says: 'al-Bazzaz praised the book for being socialist and the Saudi publishers trimmed it for the same reason.'\""},
+  {"old": "\"The paragraphs on al-Bazzaz and on Lacroix, and 'Notice the symmetry'.\"", "new": "\"The paragraphs on al-Bazzaz and on Lacroix, and the paragraph beginning 'The two responses mirror each other'.\""},
+  {"old": "\"CORRECT. This is the 'symmetry' the reading names.\"", "new": "\"CORRECT. This is the mirroring the reading names.\""},
+  {"old": "Characterise how the anchor treats Shepard's statistic.", "new": "Characterise how Asyraf treats Shepard's statistic."},
+  {"old": "'The executor used the gap to protect the late Qutb from the early one; the critic used it", "new": "'The executor used the gap to protect the late Qutb from the early one, and the critic used it"},
+  {"old": "\"The paragraph that calls this 'the debate's strangest feature'.\"", "new": "\"The paragraph beginning 'Oddly, the case for rupture has been made from opposite sides.'\""}
+ ]}

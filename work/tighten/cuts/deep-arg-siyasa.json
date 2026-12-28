@@ -1,0 +1,15 @@
+{"cut": ["2.2","3","5.3","5.4","8.6","20.5","20.6","27.1","27.2","27.3","36.3","37","38.5","40.4","43.5","43.6","45","47.4","47.5","51.3","58.5","66","73","74.6","80"],
+ "edits": [
+  {"old": "Lane records the double life", "new": "Edward Lane's lexicon records the double life"},
+  {"old": "after Cook and Rosenthal", "new": "after Michael Cook and Rosenthal"}
+ ],
+ "qedits": [
+  {"old": "are 'two halves of one argument' whose pairing", "new": "'belong to one argument', a pairing"},
+  {"old": "\"The reading says 'the hired man returns, and he turns out to be an argument': rulers", "new": "\"The reading says 'Ibn Taymiyya then turns the hired man into an argument': rulers"},
+  {"old": "\"The paragraph beginning 'Now the hired man returns'.\"", "new": "\"The paragraph beginning 'Ibn Taymiyya then turns the hired man into an argument'.\""},
+  {"old": "\"The paragraph beginning 'Then the difficulty'.\"", "new": "\"The paragraph beginning 'The heart of the chapter is what to do when the two qualities part'.\""},
+  {"old": "'the sixty years are the floor, not the ideal.'", "new": "the sixty years 'mark the lowest acceptable state of affairs.'"},
+  {"old": "\"The reading calls the sixty years the floor, not the ideal.\"", "new": "\"The reading says the sixty years mark the lowest acceptable state of affairs, not the ideal.\""},
+  {"old": "the line is in the edition and in the parent reading's edition.", "new": "the line is in the edition read here."},
+  {"old": "\"The paragraph beginning 'But the treatise could also be turned against the princes'.\"", "new": "\"The paragraph beginning 'The treatise could also be turned against the princes'.\""}
+ ]}
