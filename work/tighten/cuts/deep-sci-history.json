@@ -1,0 +1,12 @@
+{"cut": ["2.3", "3", "7.5", "12.3", "17.5", "17.6", "17.7", "18.1", "23.1", "25.4", "25.5", "27.2", "29.1", "30.6", "32.4", "40.2", "40.3", "40.6", "48.1", "51.1", "52.3", "52.4", "60.1", "60.4", "62.6", "64.3", "64.4"],
+ "edits": [
+  {"old": "The second example shows the method's risk.", "new": "A second example shows the method's risk."},
+  {"old": "Sayigh describes oral history in Europe", "new": "Rosemary Sayigh describes oral history in Europe"},
+  {"old": "in the introduction to that book, in a passage", "new": "in the introduction to his book The Birth of the Palestinian Refugee Problem, in a passage"}
+ ],
+ "qedits": [
+  {"old": "it never says the handbooks added nothing, and it notes the limits Qirwan finds in his method.", "new": "it never says the handbooks added nothing, and it notes that his test of possibility carries the tester's picture of society."},
+  {"old": "'the useful question is not which kind of source to trust, but what errors each kind of source tends to make and what can catch them'", "new": "'the useful question is what errors each kind tends to make and what can catch them, rather than which kind to trust'"},
+  {"old": "'whether they are describing the same thing'", "new": "'whether two witnesses are describing the same thing'"},
+  {"old": "The reading mentions the scholars of tradition elsewhere and points to another reading for them; the Tubba'", "new": "The reading mentions the scholars of tradition elsewhere; the Tubba'"}
+ ]}

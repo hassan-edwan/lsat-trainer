@@ -1,0 +1,12 @@
+{"cut": ["3", "5.2", "5.3", "9.5", "10.4", "11.2", "13.6", "13.7", "13.8", "16.5", "16.6", "16.7", "17.3", "18.6", "21.7", "23.1", "28.6", "28.7", "30.3", "36.3", "37.10", "47", "49.6", "53.1", "53.2", "55"],
+ "edits": [
+  {"old": "Yafeng Shan and Jon Williamson, whose 2023 book Evidential Pluralism in the Social Sciences anchors this reading, put", "new": "Yafeng Shan and Jon Williamson, in their 2023 book Evidential Pluralism in the Social Sciences, put"},
+  {"old": "It also makes it easier to hide", "new": "Proper randomisation also makes it easier to hide"},
+  {"old": "Ibn Sina offers a more ambivalent ancestor.", "new": "Ibn Sina offers an ambivalent ancestor."}
+ ],
+ "qedits": [
+  {"old": "calls this 'the problem in miniature: a cure, a drug, and a hidden third thing', and later says the structure is 'the structure of every confounded study since'.", "new": "and in the second condition says 'Every confounded study since has the same structure': an exposure, an outcome and a third factor."},
+  {"old": "The case is introduced as confounding in miniature and recalled in the conclusion.", "new": "The case is presented as the structure of every confounded study and recalled in the conclusion."},
+  {"old": "The paragraph beginning 'Here the two challengers meet and part'.", "new": "The paragraph beginning 'The two challengers meet at one point and part at another'."},
+  {"old": "The reading says Hill probably did not read Ibn Sina and that the overlap shows convergence", "new": "The reading finds no evidence that Hill read Ibn Sina and says the overlap shows convergence"}
+ ]}

@@ -1,0 +1,69 @@
+{
+ "cut": [
+  "1.3",
+  "2.2",
+  "2.3",
+  "2.4",
+  "6.8",
+  "7.3",
+  "10.6",
+  "15.3",
+  "16.7",
+  "16.8",
+  "16.10",
+  "17.3",
+  "19.4",
+  "27.4",
+  "31.3",
+  "33.4",
+  "33.5",
+  "38.5",
+  "41.5",
+  "43.7",
+  "43.8",
+  "52.7",
+  "55.6",
+  "56.6",
+  "59.4"
+ ],
+ "edits": [
+  {
+   "old": "and Van Dyck, who ran the college's publications",
+   "new": "and Cornelius Van Dyck, who ran the college's publications"
+  },
+  {
+   "old": "(both this reading's translation)",
+   "new": "(this reading's translation)"
+  },
+  {
+   "old": "is a believer's version of the confidence in method that runs through every reading on how we know.",
+   "new": "is a believer's version of the confidence in method."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The opening paragraphs and 'What it adds up to'."
+  },
+  {
+   "old": "The paragraph beginning 'Ben Hebri does not simply admire.'",
+   "new": "The paragraph beginning 'Ben Hebri's admiration has limits.'"
+  },
+  {
+   "old": "The reading says Ben Hebri 'does not simply admire' and finds",
+   "new": "The reading says Ben Hebri's admiration 'has limits' and that the article finds"
+  },
+  {
+   "old": "and its closing calls him 'a human exceptionalist'.",
+   "new": "and the reading calls him 'a human exceptionalist'."
+  },
+  {
+   "old": "The reading reports the students' demands as largely academic, such as an Arabic examination.",
+   "new": "The reading reports that the students' demands concerned their careers, such as an examination in Arabic."
+  },
+  {
+   "old": "'Four answers to one question' and al-Afghani's late view",
+   "new": "'Four answers to one question'; al-Afghani's late view"
+  }
+ ]
+}
