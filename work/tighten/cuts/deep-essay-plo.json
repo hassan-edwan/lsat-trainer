@@ -1,0 +1,66 @@
+{
+ "cut": [
+  "1.4",
+  "6.3",
+  "9.4",
+  "13.3",
+  "20.2",
+  "26.3",
+  "28.4",
+  "31.7",
+  "34.6",
+  "36.7",
+  "41.3",
+  "47.9",
+  "48.5",
+  "12.3",
+  "28.11"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "the paragraph beginning 'This is the moment to hear the leadership's case', and the paragraph beginning 'Put the two halves together'.",
+   "new": "the paragraph beginning 'The leadership's case deserves a hearing at full strength', and the paragraph beginning 'Putting the two halves together'."
+  },
+  {
+   "old": "The paragraphs beginning 'Why should a people's freedom take the shape of a state at all?' and 'Notice what this does to the story', in the section",
+   "new": "The paragraphs beginning 'That a people's freedom should take the shape of a state at all' and 'If the equation of freedom with statehood was an accident', in the section"
+  },
+  {
+   "old": "The reading says Said's 'complaint was not that the PLO had sought a state. It was that it had settled too late and too low'",
+   "new": "The reading says Said did not fault the PLO for seeking a state, and that his 'complaint was that the PLO had settled too late and too low'"
+  },
+  {
+   "old": "The paragraph beginning 'Every gain has a price' (in 'The interim authority and its critics') and the paragraph beginning 'The sharpest form of the waste charge' (in 'Oslo: surrender or harvest').",
+   "new": "The paragraph beginning 'The gains came at a price' (in 'The interim authority and its critics') and the paragraph beginning 'Said did not fault the PLO for seeking a state' (in 'Oslo: surrender or harvest')."
+  },
+  {
+   "old": "The paragraphs beginning 'An argument this ambitious strains in places' and",
+   "new": "The paragraphs beginning 'Farsakh holds that the state has run its course' and"
+  },
+  {
+   "old": "The twist paragraph says",
+   "new": "The paragraph on the 'opposition-integration dilemma' says"
+  },
+  {
+   "old": "'None of this settles whether the leadership chose wisely. It shows why the question was never put to a real test.'",
+   "new": "'None of this settles whether the leadership chose wisely, but it shows why the question was never put to a real test.'"
+  },
+  {
+   "old": "The paragraph beginning 'But Leopardi adds a twist' (in",
+   "new": "The paragraph beginning 'The Popular Front denounced the leadership's turn' (in"
+  },
+  {
+   "old": "The reading says 'None of this settles whether the leadership chose wisely.'",
+   "new": "The reading says 'None of this settles whether the leadership chose wisely'."
+  },
+  {
+   "old": "The paragraph beginning 'Why would donors pour money into such an apparatus?' in",
+   "new": "The paragraph beginning 'Donors poured money into such an apparatus' in"
+  },
+  {
+   "old": "in 'Guns, donors and the end of the road.'",
+   "new": "in 'Guns, donors and the end of the road'."
+  }
+ ]
+}

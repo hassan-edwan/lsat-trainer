@@ -1,0 +1,52 @@
+{
+ "cut": [
+  "2.2",
+  "2.3",
+  "4.6",
+  "6.2",
+  "6.7",
+  "8.4",
+  "8.5",
+  "9.7",
+  "10.7",
+  "10.8",
+  "13.9",
+  "19.7",
+  "20.6",
+  "23.9",
+  "26.1",
+  "37.3",
+  "42.2",
+  "43.4",
+  "49.4",
+  "49.5",
+  "54.2",
+  "25.3",
+  "25.4",
+  "23.5",
+  "23.6"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "presents them as the fourth link 'put to work'",
+   "new": "presents them as the last link 'put to work'"
+  },
+  {
+   "old": "The post-Saidian theory 'does not give up the claim that exile grounds Palestinian culture'.",
+   "new": "The post-Saidian theory 'holds on to the claim that exile grounds Palestinian culture'."
+  },
+  {
+   "old": "and calls the passage 'a warning against getting used to it, not an endorsement'.",
+   "new": "and concludes that, read to its end, 'the paragraph warns against getting used to exile.'"
+  },
+  {
+   "old": "The reading says the duel 'turns on how far you keep reading'.",
+   "new": "The reading says the duel 'turns on how far each reader reads'."
+  },
+  {
+   "old": "'Here Mattar's own position needs stating carefully'",
+   "new": "'Mattar's own position needs stating carefully'"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"cut": ["4.2","5","6.1","6.5","9.7","9.8","17.3","18.5","18.7","19.1","24.6","29.3","34.9","35.5","40.6","42.4","47.6","47.7","47.11"],
+ "edits": [],
+ "qedits": [
+  {"old": "The paragraph beginning 'Now the three movements can be seen as one structure' sums it up", "new": "The paragraph beginning 'Taken together, the three movements form one structure' sums it up"},
+  {"old": "\"The opening section, and the paragraph beginning 'Now the three movements can be seen as one structure'.\"", "new": "\"The opening section, and the paragraph beginning 'Taken together, the three movements form one structure'.\""},
+  {"old": "'before shifting the weight'", "new": "'before shifting its weight'"},
+  {"old": "'A good one rules by care. A bad one, as the next movement shows, rules by envy and fear.'", "new": "'A good one rules by care, and a bad one, as the next movement shows, rules by envy and fear.'"},
+  {"old": "'In scripture Satan and Adam are not kin. In the alley they are brothers'", "new": "'In scripture Satan and Adam are not kin, while in the alley they are brothers'"},
+  {"old": "'Evil is placed outside humanity by the novel's moral judgment and inside the family by its plot.'", "new": "'The novel's moral judgment places evil outside humanity, while its plot places it inside the family.'"},
+  {"old": "The paragraph beginning 'The second strain is about evidence'.", "new": "The paragraph beginning 'The second concerns evidence'."},
+  {"old": "three movements that 'can be seen as one structure'", "new": "three movements that 'form one structure'"},
+  {"old": "'The political meaning does not replace the private story; it grows out of it, because the bond under examination is one the society itself already used to describe its politics'", "new": "'The political meaning grows out of the private story instead of replacing it, because the society itself already used the bond under examination to describe its politics'"},
+  {"old": "The paragraph beginning 'The third strain is the most serious'.", "new": "The paragraph beginning 'The third is the most serious'."},
+  {"old": "the closing section says 'Mahfouz's families are not codes for the nation.'", "new": "the reading says the novels 'need not be forced into national allegory'."},
+  {"old": "The paragraph beginning 'The fifth strain concerns the only child'.", "new": "The paragraph beginning 'The fifth concerns the only child'."},
+  {"old": "'The idea emerges from the correction sharper than before.'", "new": "'The correction leaves the idea sharper than before.'"},
+  {"old": "the idea 'emerges from the correction sharper than before'", "new": "'The correction leaves the idea sharper than before'"}
+ ]}
