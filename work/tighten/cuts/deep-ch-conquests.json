@@ -1,0 +1,5 @@
+{"cut": ["4.1","5.1","6.5","10.6","12.1","12.2","12.3","12.4","15.4","15.5","15.6","25.6","30.6","31.1","31.2","37.4","38.6","49.6","52.6","56.1","56.8","57.3","59.3","62","65.1"],
+ "edits": [{"old": "and Donner cites the passage", "new": "and Fred Donner cites the passage"},
+           {"old": "Crone, in the account Wikipedia summarises", "new": "Patricia Crone, in the account Wikipedia summarises"},
+           {"old": "The numbers, dates and speeches in such accounts", "new": "The numbers, dates and speeches in the conquest accounts"}],
+ "qedits": []}
