@@ -1,0 +1,65 @@
+{
+ "cut": [
+  "2.5",
+  "3.2",
+  "3.3",
+  "3.4",
+  "8.7",
+  "14.4",
+  "21.4",
+  "21.5",
+  "21.6",
+  "25.3",
+  "27.5",
+  "31.4",
+  "41.3",
+  "43.3",
+  "44.2",
+  "51.5",
+  "51.6",
+  "55.4",
+  "55.5",
+  "59.6",
+  "5.4",
+  "13.6",
+  "13.7",
+  "47.2",
+  "59.5"
+ ],
+ "edits": [
+  {
+   "old": "so Jani translated the passages the thesis discusses, and this reading follows those passages in paraphrase.",
+   "new": "so Jani translated the passages the thesis discusses."
+  },
+  {
+   "old": "and Cherit, working from the same word,",
+   "new": "and the Algerian critic Badra Cherit, working from the same word,"
+  },
+  {
+   "old": "Either way the line is ironic,",
+   "new": "The line is ironic,"
+  },
+  {
+   "old": "The Arabic criticism read for this essay looks different.",
+   "new": "The Arabic criticism looks different."
+  },
+  {
+   "old": "Wikipedia's summary of Sam Metz draws",
+   "new": "Wikipedia's summary of the critic Sam Metz draws"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "each critic 'rejects the simplest allegory, in which the monster is simply the occupation.'",
+   "new": "all three critics 'reject the simplest allegory, in which the monster stands for the occupation alone.'"
+  },
+  {
+   "old": "The hook says 'the whole novel is folded into that one sentence' and notes what the epigraph 'does not say'; 'What it adds up to' opens 'Return to the saint' and turns",
+   "new": "The opening quotes the legend of a saint's scattered body gathered and sent back into the city; 'What it adds up to' opens by returning to that legend and turns"
+  },
+  {
+   "old": "Publication details appear only in the sources note, not as a dispute.",
+   "new": "Publication details appear only in passing, not as a dispute."
+  }
+ ]
+}

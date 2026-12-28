@@ -1,0 +1,8 @@
+{"cut": ["2.5","2.6","5.2","6.4","10.4","21.2","21.3","26.1","26.2","31.5","32.5","34.3","40.7","41.5","42.6","45.5","49.5","56.5","58.6"],
+ "edits": [
+  {"old": "Ponthieu, interviewed for the Middle East Report in 2018", "new": "Aurélie Ponthieu of Médecins sans Frontières, interviewed for the Middle East Report in 2018"},
+  {"old": "according to the second thesis on which this account rests.", "new": "according to a second thesis."},
+  {"old": "for externalised migration control; McDonnell's analysis of the legal arguments on both sides runs through the rest of this account.", "new": "for externalised migration control."},
+  {"old": "The sources saved for this account do not set out", "new": "The sources used here do not set out"}
+ ],
+ "qedits": []}
