@@ -1,0 +1,8 @@
+{"cut": ["2.2","2.4","6.1","8.5","9.6","10.4","10.5","10.6","13.5","16.5","16.6","20.3","26.8","31.5","33.4","37.5","39.4","39.5","39.6","39.7","42","44.5","44.6","45.3","45.6","46.3","47.8","48.3","50","53.7","54.5","57.3","59.3","61.3","63.2"],
+ "edits": [{"old": "a purge on the Turkish model unrealistic, and the Turkish case is the next story.", "new": "a purge on the Turkish model unrealistic."}],
+ "qedits": [{"old": "'There was also a peacemaker' and the summary of four positions.", "new": "'Is there Persian in the Qur'an?', the peacemakers and the summary of four positions."},
+            {"old": "the paragraph on 'what the Arabic throat left behind'.", "new": "the paragraph on 'what the Arabic consonants left behind'."},
+            {"old": "'The consonant disappeared, and its shadow stayed in the vowel.'", "new": "'The consonant was lost, but the vowel still shows where it had been.'"},
+            {"old": "'speaks directly to the old theory'", "new": "'bears directly on the old theory'"},
+            {"old": "turns up as a result in a phonetics experiment.'", "new": "reappears as a result in a phonetics experiment.'"},
+            {"old": "opens 'Go back to 'Umar's two Persian clerks'", "new": "opens with 'Umar's two Persian clerks"}]}

@@ -1,0 +1,31 @@
+{
+ "cut": [
+  "4.2",
+  "7.6",
+  "13.1",
+  "13.8",
+  "16.3",
+  "20.4",
+  "23.4",
+  "25.3",
+  "27.3",
+  "31.5",
+  "32.6",
+  "45.5",
+  "57.3",
+  "58.4",
+  "60.4",
+  "62.7",
+  "10",
+  "32.7",
+  "60.6",
+  "62.1"
+ ],
+ "edits": [
+  {
+   "old": "Prawitz drew a different lesson, as MacFarlane's entry reports.",
+   "new": "Prawitz drew a different lesson, as John MacFarlane's entry on logical constants reports."
+  }
+ ],
+ "qedits": []
+}

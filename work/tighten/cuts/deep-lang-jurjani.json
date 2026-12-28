@@ -1,0 +1,8 @@
+{"cut": ["5.2","5.3","5.4","5.5","5.7","8.4","8.8","8.9","9.9","11.7","17.9","28.2","29.2","39.9","44.4","45.4","50.3","53.4","53.5","59.4","29.8","38.3","41.8","50.5","31.2"],
+ "edits": [],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph and the closing section.", "new": "The paragraph after the opening scene and the closing section."},
+  {"old": "Al-Jahiz's saying is left to another reading.", "new": "Al-Jahiz's saying belongs to the older form of the quarrel over word and meaning, not to this scene."},
+  {"old": "That debate is mentioned only as belonging elsewhere, and not through this scene.", "new": "The reading does not discuss whether the Qur'an contains metaphor, and this scene concerns arrangement."},
+  {"old": "Shakir notes that sarfa is mentioned only once in the book.", "new": "The reading names 'Abd al-Jabbar's views on word and meaning, not sarfa, as the book's hidden target."}
+ ]}

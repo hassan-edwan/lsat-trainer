@@ -1,0 +1,9 @@
+{"cut": ["3.3","3.4","3.5","5.2","5.6","5.8","7.2","7.6","7.7","8.4","16.2","19.6","21.2","23.6","23.7","28.7","30.4","30.5","31.5","32.4","34.4","37.4","38.4","40.7","40.8","40.9","40.10","45"],
+ "edits": [],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The second paragraph and 'What it adds up to'."},
+  {"old": "The reading says Izutsu's Qur'an coined few words and kept old ones; and al-Raghib's 'became' records a change.", "new": "The reading says Izutsu's Qur'an kept the basic meanings of old words; and al-Raghib's 'became' records a change."},
+  {"old": "The hook says 'two scholars, nine centuries apart, stopped at that word'; the final section returns to 'the beast with fangs' and says", "new": "The opening introduces 'two scholars, nine centuries apart, who explained the change'; the final section returns to the pagan poets' fear of dahr and says"},
+  {"old": "'Abu Hilal splits... Izutsu gathers... Al-Raghib stands between: one root with a core sense from which the uses branch, and a promised second book on the fine differences between near-synonyms.'", "new": "'Abu Hilal splits... Izutsu gathers... Al-Raghib stands between them, with one root whose core sense the uses branch from, and a promised second book on the fine differences between near-synonyms.'"},
+  {"old": "the section adds that the difference 'is not about Izutsu's results, which all three accept, but about what his outsider's standpoint is worth'.", "new": "the section adds: 'All three accept his results, and they differ over what his outsider's standpoint is worth.'"}
+ ]}

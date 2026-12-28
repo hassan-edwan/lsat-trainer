@@ -1,0 +1,42 @@
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "4.6",
+  "7.8",
+  "10.4",
+  "11.6",
+  "44.7",
+  "15.3",
+  "17.6",
+  "21.7",
+  "21.8",
+  "22.5",
+  "30.4",
+  "30.5",
+  "32.7",
+  "33.4",
+  "38.6",
+  "40.6",
+  "40.7",
+  "42.7",
+  "42.8",
+  "51.4",
+  "51.5",
+  "53.1",
+  "58.1",
+  "24.5",
+  "31.4"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and the closing section.",
+   "new": "The opening paragraphs and the closing section."
+  },
+  {
+   "old": "the closing section 'goes back to the town' and notes 'no disagreement at all about what the brothers asked their father to do'.",
+   "new": "the closing section returns to the town and notes that 'none of them disagreed about what the brothers asked their father to do'."
+  }
+ ]
+}
