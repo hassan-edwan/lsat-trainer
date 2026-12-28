@@ -1,0 +1,55 @@
+{
+ "cut": [
+  "2.4",
+  "4.5",
+  "5.7",
+  "7",
+  "8.2",
+  "11.6",
+  "15.3",
+  "18.3",
+  "18.4",
+  "20.3",
+  "24.5",
+  "31.10",
+  "31.11",
+  "32.4",
+  "38.1",
+  "43.6",
+  "45.4",
+  "48.6",
+  "49.6",
+  "51.3"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The second paragraph and 'What it adds up to'."
+  },
+  {
+   "old": "notes that Ibn Taymiyya 'returned it as a charge'; the word study lists it, and the last section begins 'Go back to the sermon' and weighs the word as charge or honesty.",
+   "new": "notes that Ibn Taymiyya turned the word 'into a charge'; the word study lists it, and the last section returns to the sermon and weighs the word as charge or honesty."
+  },
+  {
+   "old": "The reading says the sultan liked to keep learned men about him, not that he studied with al-Razi.",
+   "new": "The reading says only that the sultan heard the sermon and wept, not that he studied with al-Razi."
+  },
+  {
+   "old": "would fall, and with it 'the prophethood of all the prophets';",
+   "new": "would fall, and with it the transmission of every prophet's message;"
+  },
+  {
+   "old": "He discusses the grammar first and offers two ways to read it, without rejecting the theory on grammatical grounds.",
+   "new": "He raises a question of grammar first, but his objection is one 'that no grammar can answer'; he does not reject the theory on grammatical grounds."
+  },
+  {
+   "old": "Barkani lists al-Juwayni and al-Ghazali with those who admit conflict, whose maxim is 'reason is the root of transmission'.",
+   "new": "The reading does not link al-Juwayni or al-Ghazali to this maxim; Barkani gives it as the principle of those who deny conflict, and sets al-Shatibi and Ibn Taymiyya beside al-Razi."
+  },
+  {
+   "old": "On necessary versus speculative knowledge the reading contrasts al-Razi with Abu l-Husayn al-Basri, not these scholars.",
+   "new": "The reading reports al-Razi's own view of tawātur and his debate about it with Abu l-Husayn al-Basri, not a dispute between these scholars."
+  }
+ ]
+}

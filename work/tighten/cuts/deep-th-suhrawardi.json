@@ -1,0 +1,44 @@
+{
+ "cut": [
+  "2.4",
+  "6.5",
+  "12.7",
+  "19.5",
+  "19.6",
+  "21.1",
+  "21.2",
+  "21.3",
+  "25.5",
+  "29.3",
+  "49.7",
+  "51.4",
+  "53.2",
+  "54.5",
+  "57.10",
+  "60.7",
+  "29",
+  "24.8",
+  "57.8",
+  "6.6"
+ ],
+ "edits": [
+  {
+   "old": " (listed on the Algerian journal platform as al-Nabi)",
+   "new": ""
+  },
+  {
+   "old": "and light, as the next section shows, is the same thing as the self.",
+   "new": "and light is the same thing as the self."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and the final section.",
+   "new": "The second paragraph and the final section."
+  },
+  {
+   "old": "The hook says the instructions are 'a fair summary of the puzzle he left'; the last section returns to them: 'They are two conditions, and they correspond to the two halves of everything this reading has set out.'",
+   "new": "The hook says the instructions 'sum up the puzzle he left'; the last section returns to them: they 'correspond to the two halves of everything this reading has set out.'"
+  }
+ ]
+}

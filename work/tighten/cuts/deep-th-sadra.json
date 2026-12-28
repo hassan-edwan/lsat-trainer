@@ -1,0 +1,15 @@
+{"cut": ["5.6","6.6","6.7","6.8","8.4","8.7","10.2","10.3","10.7","16.5","16.6","16.7","20.2","21.5","29.4","42.5","50.5","52","55.4","56.2","59.4","60.6"],
+"edits": [
+{"old": " (this reading's translation; every English rendering of Sadra's Arabic, and of the Arabic scholarship below, is this reading's own unless another translator is named).", "new": "."},
+{"old": "The guide for most of this reading is the Durham", "new": "The main guide here is the Durham"},
+{"old": "and then, as the section on the critics shows, tries to repair it.", "new": "and then tries to repair it."},
+{"old": "Sadra's critics in this reading come from", "new": "Sadra's critics come from"},
+{"old": "can be seen in the very edition this reading quotes.", "new": "can be seen in the very edition quoted here."},
+{"old": "two senses of opposition, discussed in the Hegel reading.", "new": "two senses of opposition."},
+{"old": "the Arabic edition quoted in this reading reproduces", "new": "the Arabic edition quoted here reproduces"},
+{"old": "Nuwayhid traces one line", "new": "Wissam Nuwayhid traces one line"}
+],
+"qedits": [
+{"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The third paragraph and 'What it adds up to'."},
+{"old": "The paragraph beginning 'He teaches the first half of this'.", "new": "The paragraph beginning 'Sadra teaches the first half of this'."}
+]}

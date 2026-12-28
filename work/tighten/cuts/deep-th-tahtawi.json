@@ -1,0 +1,60 @@
+{
+ "cut": [
+  "5.4",
+  "6.4",
+  "7.2",
+  "9.8",
+  "11.4",
+  "13.7",
+  "14.1",
+  "14.2",
+  "14.3",
+  "14.4",
+  "14.5",
+  "14.6",
+  "25.2",
+  "36.5",
+  "39.8",
+  "41.7",
+  "44.4",
+  "46.5",
+  "52.4",
+  "12.6",
+  "42.7",
+  "44.2",
+  "37.3",
+  "41.4"
+ ],
+ "edits": [
+  {
+   "old": " and openly available on Algeria's journal platform",
+   "new": ""
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The second paragraph says the scene 'shows a second movement under the first' and that Tahtawi 'kept looking for himself' in Europe; Al-Omary reads the man as an ideal blend; 'What it adds up to' begins 'Go back to Marseille' and ends with Tahtawi himself as 'the stranger in the coat'.",
+   "new": "The second paragraph says that in Marseille Tahtawi 'was also looking for himself in Europe'; Al-Omary reads the man as joining the nobility of Islamic tradition to the civilisation of Europe; 'What it adds up to' opens by returning to the meeting in Marseille."
+  },
+  {
+   "old": "a legal status, not a political ideal'",
+   "new": "a legal status rather than a political ideal'"
+  },
+  {
+   "old": "Al-Omary 'notices instead whom the ladder served'",
+   "new": "Al-Omary 'looks instead at whom the ladder served'"
+  },
+  {
+   "old": "The paragraph beginning 'Here the readers divide.'",
+   "new": "The paragraph beginning 'The ladder divides Tahtawi's readers.'"
+  },
+  {
+   "old": "which is 'Tahtawi's own method in reverse'",
+   "new": "which was 'his own method in reverse'"
+  },
+  {
+   "old": "'Each man studied the other's civilisation through its books; each wrote for pupils at home; each was useful to a state. The difference was which state had the army.'",
+   "new": "'Each man studied the other's civilisation through its books, wrote for pupils at home and was useful to a state. The difference lay in which state had the army.'"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"cut": ["2.6", "2.7", "5.6", "6.6", "6.8", "16.8", "18.3", "18.4", "19.4", "22.3", "23.4", "23.5", "23.8", "24.5", "25.7", "28.7", "30.8", "37.3", "40.6", "43.5", "52.7", "52.8", "57"],
+ "edits": [
+  {"old": "Dapprich, whose thesis is the fullest open treatment of the debate among the sources here, points out a paradox in the pairing.", "new": "Dapprich points out a paradox in the pairing."},
+  {"old": "that Hayek and Robbins were demonstrably wrong", "new": "that Friedrich Hayek and Lionel Robbins were demonstrably wrong"},
+  {"old": "in an open-access restatement of Austrian economics", "new": "in a restatement of Austrian economics"},
+  {"old": "in a chapter of the open-access collection Economic Science Fictions", "new": "in a chapter of the collection Economic Science Fictions"},
+  {"old": "in an open-access German volume on black boxes", "new": "in a German volume on black boxes"}
+ ],
+ "qedits": []}

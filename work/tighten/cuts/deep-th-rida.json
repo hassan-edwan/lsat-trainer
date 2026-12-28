@@ -1,0 +1,61 @@
+{
+ "cut": [
+  "3.3",
+  "5.4",
+  "6.2",
+  "11.4",
+  "12",
+  "15.3",
+  "19.3",
+  "21.3",
+  "22.4",
+  "23.6",
+  "25.3",
+  "26.7",
+  "28.7",
+  "31.1",
+  "33.5",
+  "39.1",
+  "42.6",
+  "56.4",
+  "58.4",
+  "23.7",
+  "42.7"
+ ],
+ "edits": [
+  {
+   "old": "The thesis that anchors this reading takes a sharp view",
+   "new": "One doctoral thesis takes a sharp view"
+  },
+  {
+   "old": "The saved sources raise, and do not settle,",
+   "new": "The sources raise, and do not settle,"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "and what 'remains contested'",
+   "new": "and the questions that 'remain open'"
+  },
+  {
+   "old": "the reading calls this 'an exact image of Rida's tajdid, which renewed by cutting away'",
+   "new": "the reading says 'The image fits Rida's tajdid closely, for he renewed by cutting away'"
+  },
+  {
+   "old": "the saved sources differ about",
+   "new": "the sources differ about"
+  },
+  {
+   "old": "The ban is reported by Haim and Wikipedia's account of harassment without any rival account;",
+   "new": "The ban is reported without any rival account;"
+  },
+  {
+   "old": "the reading says the saved sources 'raise and do not settle' it",
+   "new": "the reading says the sources raise it 'and do not settle' it"
+  },
+  {
+   "old": "the paragraph beginning 'A reader can set the thesis'",
+   "new": "the paragraph beginning 'The thesis can be set beside the text it reads'"
+  }
+ ]
+}

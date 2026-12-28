@@ -1,0 +1,9 @@
+{"cut": ["2.9", "5.4", "7.2", "7.5", "9", "11.8", "12.4", "13.11", "14", "22.7", "22.8", "23.4", "25", "29.5", "30.4", "34.5", "36.6", "41.4", "48.6", "52.3", "52.4", "53.8"],
+ "edits": [
+  {"old": "In the translation quoted by Shaun Le Boutillier, whose doctoral thesis is discussed below, \"The", "new": "In the translation quoted by Shaun Le Boutillier, \"The"},
+  {"old": "quoted in the same encyclopedia's entry on methodological individualism", "new": "quoted in the Stanford Encyclopedia of Philosophy's entry on methodological individualism"}
+ ],
+ "qedits": [
+  {"old": "The reading presents Archer's and Stapleton's criticisms of Giddens and Le Boutillier's defence;", "new": "The reading presents Archer's criticism of Giddens and Le Boutillier's defence;"},
+  {"old": "The reading says rock-bottom explanations may sometimes be derived from statistical ones, not always, and that point comes from a different example.", "new": "The reading never says rock-bottom explanations are derived from statistical ones; its crime example suggests a statistical explanation can stand without them."}
+ ]}

@@ -1,0 +1,70 @@
+{
+ "cut": [
+  "7.4",
+  "7.5",
+  "7.6",
+  "7.7",
+  "11.5",
+  "11.8",
+  "16.6",
+  "19.5",
+  "19.8",
+  "20.7",
+  "21.5",
+  "23.8",
+  "26.7",
+  "31.4",
+  "42.4",
+  "47.6",
+  "47.7",
+  "48.2",
+  "48.7",
+  "51.4",
+  "51.6",
+  "54.8",
+  "55.5",
+  "55.6",
+  "19.7",
+  "10.4"
+ ],
+ "edits": [
+  {
+   "old": "The scholar who anchors this reading is Amina Kausar Khan, whose",
+   "new": "The main guide here is Amina Kausar Khan, whose"
+  },
+  {
+   "old": "told a third version, discussed below, in which",
+   "new": "told a third version, in which"
+  },
+  {
+   "old": "by Arberry's count as Khan gives it",
+   "new": "by the translator A. J. Arberry's count as Khan gives it"
+  },
+  {
+   "old": "from Foruzanfar's edition",
+   "new": "from Badi' al-Zaman Foruzanfar's edition"
+  },
+  {
+   "old": "to some twenty-five and a half thousand couplets, though the counts differ, from Khan's 25,577 to Nicholson's 25,700 to Aflaki's 26,660.",
+   "new": "to some 26,660 couplets."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The third paragraph and 'What it adds up to'."
+  },
+  {
+   "old": "and several questions remain contested.",
+   "new": "and four questions 'remain open'."
+  },
+  {
+   "old": "the companion 'wanted no mercy but the blows of the king'",
+   "new": "the companion 'wanted no mercy, only the blows of the king'"
+  },
+  {
+   "old": "The Secrets of the Self and Javid Nama are Persian poems modelled on the Masnavi.",
+   "new": "The reading calls the Secrets of the Self a Persian poem and the Javid Nama a Persian epic."
+  }
+ ]
+}
