@@ -1,0 +1,45 @@
+{
+ "cut": [
+  "9.5",
+  "9.6",
+  "9.7",
+  "9.8",
+  "12.3",
+  "16.7",
+  "18.3",
+  "18.10",
+  "19.3",
+  "21.3",
+  "21.4",
+  "34.4",
+  "36.4",
+  "44.5",
+  "48.10",
+  "50.6",
+  "16.4",
+  "16.5",
+  "16.6",
+  "49.6",
+  "49.7"
+ ],
+ "edits": [
+  {
+   "old": "and al-Baqillani's Tamhid al-awa'il sets out",
+   "new": "and the Ash'ari theologian al-Baqillani's Tamhid al-awa'il sets out"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The closing section opens 'The debate traced here is really three debates'",
+   "new": "The closing section opens by saying the arguments 'are really three separate debates'"
+  },
+  {
+   "old": "'The saved sources do not settle which al-Razi wrote the lost book'",
+   "new": "'The surviving sources do not settle which of these men wrote the lost book'"
+  },
+  {
+   "old": "Baden Powell's distinction is called 'the Barahima's voice objection in nineteenth-century English'",
+   "new": "Baden Powell's distinction is called the Barahima's objection about the voice, 'restated in nineteenth-century English'"
+  }
+ ]
+}

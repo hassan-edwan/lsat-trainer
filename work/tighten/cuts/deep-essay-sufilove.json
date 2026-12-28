@@ -1,0 +1,74 @@
+{
+ "cut": [
+  "4.3",
+  "5.2",
+  "9.7",
+  "12.8",
+  "13.4",
+  "14.6",
+  "16.5",
+  "17.6",
+  "17.7",
+  "19.7",
+  "22.6",
+  "27.7",
+  "30.12",
+  "32.3",
+  "32.4",
+  "32.5",
+  "40.3",
+  "41.9",
+  "46.7",
+  "52.3",
+  "57.10",
+  "45.4",
+  "49.4"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "'Each figure in this story holds the distance",
+   "new": "'Each figure in it holds the distance"
+  },
+  {
+   "old": "The reading says Rabi'a 'never explained how love between God and man works' and left",
+   "new": "The reading says Rabi'a 'had not delved into the intricacies of the process and nature of love between man and God' and left"
+  },
+  {
+   "old": "that 'Al-Ghazali grants it' (the premise that love requires likeness)",
+   "new": "that 'Al-Ghazali grants that love follows likeness'"
+  },
+  {
+   "old": "This reverses the paragraph: al-Ghazali 'grants it' and finds the likeness.",
+   "new": "This reverses the paragraph: al-Ghazali 'grants that love follows likeness' and finds the likeness."
+  },
+  {
+   "old": "'Their scheme of reward in return for obedience is exactly what Rabi'a calls selfish love: obedience paid in expectation of a return'",
+   "new": "'Their reward in return for obedience is exactly what Rabi'a calls selfish love, obedience paid in expectation of a return'"
+  },
+  {
+   "old": "and that 'Rabi'a does not refute the theologians. She reclassifies them.'",
+   "new": "and that she 'leaves the theologians' account standing and moves it down a level'."
+  },
+  {
+   "old": "'Heard alone, this is a mood'",
+   "new": "'Set beside the theologians, this distinction undoes their whole scheme'"
+  },
+  {
+   "old": "and says 'Rabi'a had a motive without a reason. Al-Razi gave her the reason'.",
+   "new": "and says the love of perfection 'supplied the reason Rabi'a's love had lacked'."
+  },
+  {
+   "old": "'The next step came from a Qur'an commentator' and 'Rabi'a had a motive without a reason'",
+   "new": "'Rabi'a had described a love free of reward' and 'The love of perfection, on al-Razi's account'"
+  },
+  {
+   "old": "'passing away is not the end of the lover'",
+   "new": "'passing away does not end the lover'"
+  },
+  {
+   "old": "The reading says Ibn al-Farid thought asceticism alone insufficient and that his own love was a gift, not an achievement.",
+   "new": "The reading sets Ibn al-Farid against the ascetics and says his own love was a gift, not an achievement."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "cut": [
+  "6.6",
+  "6.7",
+  "7.4",
+  "7.5",
+  "8.4",
+  "8.5",
+  "10.4",
+  "14.1",
+  "14.3",
+  "18.9",
+  "19.4",
+  "19.6",
+  "20.7",
+  "24.6",
+  "27.3",
+  "28.8",
+  "29.10",
+  "36.7",
+  "45.7",
+  "49.4",
+  "54.3",
+  "54.4",
+  "63.5",
+  "15",
+  "23.4",
+  "23.5",
+  "25.7",
+  "50.6"
+ ],
+ "edits": [
+  {
+   "old": "in September 1969, at forty-five or forty-six (Wells gives 8 September, the Wikipedia article the 9th).",
+   "new": "in September 1969, at forty-five or forty-six."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "and 'the degree, not the fact, of loyalty to Moscow'.",
+   "new": "and how loyal to Moscow it should be."
+  },
+  {
+   "old": "the reading asks 'Who are the Qalandars? Here the scholars part', giving",
+   "new": "the reading says 'Wells and LaRossa part over whom the Qalandars stand for', giving"
+  },
+  {
+   "old": "The paragraph beginning 'Who are the Qalandars?' and the one after it.",
+   "new": "The paragraph beginning 'Wells and LaRossa part over whom the Qalandars stand for' and the one after it."
+  },
+  {
+   "old": "'The headmaster of 1958 could resign; the teacher of 1967 has nowhere else to go, and leaves the way he came, on a lorry back to town.' The closing returns to both figures.",
+   "new": "'The headmaster of 1958 could resign, but the teacher of 1967 has nowhere else to go, and he leaves the way he came, on a lorry back to town.'"
+  },
+  {
+   "old": "The hook, the end of the paragraph beginning 'This narrator does not stay aloof', and the final paragraph.",
+   "new": "The hook and the end of the paragraph beginning 'This narrator does not stay aloof'."
+  },
+  {
+   "old": "The paragraph beginning 'Wells is severe.'",
+   "new": "The paragraph beginning 'Wells judges the book severely.'"
+  },
+  {
+   "old": "'an almost Sufi sympathy for the faith of ordinary people, never resolved'; the diary 'shows both',",
+   "new": "'an almost Sufi sympathy for the faith of ordinary people', and finds the two never resolved; the diary shows both,"
+  },
+  {
+   "old": "The paragraphs beginning 'What did Al-e Ahmad believe?' and 'The book that shows both'.",
+   "new": "The paragraphs beginning 'Wells calls Al-e Ahmad's religion pragmatic' and 'Both sides show in his diary'."
+  },
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The opening paragraphs and 'What it adds up to'."
+  }
+ ]
+}

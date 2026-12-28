@@ -16,7 +16,16 @@
   "12.3",
   "28.11"
  ],
- "edits": [],
+ "edits": [
+  {
+   "old": "The best guide to that history is Farsakh, who",
+   "new": "The best guide to that history is the scholar Leila Farsakh, who"
+  },
+  {
+   "old": "Many Palestinians, she writes,",
+   "new": "Many Palestinians, Farsakh writes,"
+  }
+ ],
  "qedits": [
   {
    "old": "the paragraph beginning 'This is the moment to hear the leadership's case', and the paragraph beginning 'Put the two halves together'.",

@@ -190,3 +190,16 @@ deep-essay-modernism
 deep-essay-nationalism
 deep-essay-reform
 deep-essay-revolt1936
+deep-essay-novel
+deep-essay-plo
+deep-essay-qabbani
+deep-essay-said
+deep-essay-salafism
+deep-essay-shariati
+deep-essay-sufilove
+deep-god-belief
+deep-god-evil
+deep-god-morality
+deep-god-proofs
+deep-god-prophecy
+deep-ir-aleahmad

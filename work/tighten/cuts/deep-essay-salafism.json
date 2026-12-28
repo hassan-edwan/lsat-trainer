@@ -1,0 +1,47 @@
+{
+ "cut": [
+  "6.5",
+  "7.3",
+  "7.8",
+  "10.8",
+  "12.1",
+  "19.4",
+  "20.2",
+  "22.3",
+  "25.8",
+  "25.9",
+  "29.2",
+  "29.3",
+  "29.5",
+  "30.4",
+  "32.7",
+  "33.4",
+  "33.5",
+  "37",
+  "42.6",
+  "64.2",
+  "4.3",
+  "36.10",
+  "43.4",
+  "54.8"
+ ],
+ "edits": [
+  {
+   "old": "Melchert's paper on al-Albani points out",
+   "new": "The historian Christopher Melchert's paper on al-Albani points out"
+  },
+  {
+   "old": "Lacroix gives the point of contact.",
+   "new": "The political scientist Stéphane Lacroix gives the point of contact."
+  },
+  {
+   "old": "Honohan's thesis gives a stark example",
+   "new": "John Stephen Honohan's 2014 Beirut thesis on the Alexandria movement gives a stark example"
+  },
+  {
+   "old": "in Wiktorowicz's phrase quoted by Selim",
+   "new": "in the political scientist Quintan Wiktorowicz's phrase quoted by Selim"
+  }
+ ],
+ "qedits": []
+}

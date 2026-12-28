@@ -1,0 +1,49 @@
+{
+ "cut": [
+  "3.6",
+  "8.5",
+  "12.1",
+  "16.1",
+  "18.5",
+  "19",
+  "20.4",
+  "20.8",
+  "23.1",
+  "23.4",
+  "23.5",
+  "25.4",
+  "28.5",
+  "28.6",
+  "34",
+  "37.5",
+  "38.8",
+  "41.5",
+  "42.7",
+  "46.5",
+  "49.7",
+  "59.2",
+  "63.4",
+  "66.5",
+  "72.2",
+  "74",
+  "75.7",
+  "78.4",
+  "85.5"
+ ],
+ "edits": [
+  {
+   "old": "Bouhafs draws out the double edge.",
+   "new": "The Algerian scholar Fahima Bouhafs draws out the double edge."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the closing section opens 'Go back to the two children' and reads",
+   "new": "the closing section returns to the two children and reads"
+  },
+  {
+   "old": "The paragraph beginning 'Here is the logical shape of the position'.",
+   "new": "The paragraph beginning 'The claim is conditional' in 'Properly basic'."
+  }
+ ]
+}
