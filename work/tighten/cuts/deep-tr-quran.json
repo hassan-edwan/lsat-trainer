@@ -1,0 +1,13 @@
+{"cut": ["3.6","5.7","9.2","13","15.4","16.6","17.5","22.5","23.6","23.7","23.8","25.4","26.4","28.7","44.3","46.5","47.3","47.4","54.5","55.4","57.6","57.7","58.3"],
+ "edits": [
+  {"old": "Saeed's five categories of value", "new": "the scholar Abdullah Saeed's five categories of value"},
+  {"old": "Abu Zayd's 2006 survey of Islamic reform, published on open access, describes", "new": "Abu Zayd's 2006 survey of Islamic reform describes"},
+  {"old": "belongs in this company, but the sources behind this reading carry him only in outline.", "new": "belongs in this company."}
+ ],
+ "qedits": [
+  {"old": "'did not ... let the historical reading loosen the law'", "new": "'never let the historical reading loosen the law'"},
+  {"old": "The paragraphs beginning 'But al-Tabari does not stop'", "new": "The paragraphs beginning 'Al-Tabari does not stop'"},
+  {"old": "'can only be applied to verses that are plainly tied to a historical event that is known to us'", "new": "'can be applied only to verses plainly tied to a known historical event'"},
+  {"old": "the paragraph beginning 'The first is the limit the thesis states outright'", "new": "the paragraph beginning 'The thesis states the first limit outright'"},
+  {"old": "whoever called them useless because they 'run the course of history' erred", "new": "whoever called the discipline useless because it 'runs the course of history' erred"}
+ ]}

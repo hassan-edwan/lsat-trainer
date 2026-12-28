@@ -1,0 +1,15 @@
+{"cut": ["5.4","7.5","7.6","10.6","11.2","17.6","18.4","23.3","23.4","28.7","29.3","29.6","31.4","35.8","45.4","46.3","46.4","47.9","48.3","55.4","58.6","58.7","62.4"],
+ "edits": [
+  {"old": "thesis on al-Ash'ari and free will, which this reading uses for the Ash'ari side, traces", "new": "thesis on al-Ash'ari and free will traces"},
+  {"old": "in a short book of 2006 published on open access:", "new": "in a short book of 2006:"},
+  {"old": "by Zuhdi Hasan Jarallah, whose typed pages survive only as images (the quotations below were read from the OCR and checked against the images).", "new": "by Zuhdi Hasan Jarallah."},
+  {"old": "Which al-Ash'ari emerged is still argued, and the reading devoted to him takes it up.", "new": "Which al-Ash'ari emerged is still argued."},
+  {"old": "The OpenITI text reads as the later version", "new": "The text quoted here reads as the later version"},
+  {"old": "An act belongs to a person, the commentary explains", "new": "An act belongs to a person, the Basra commentary explains"}
+ ],
+ "qedits": [
+  {"old": "and that God cannot lie 'not because lying is bad, ... but because lying is impossible for Him'.", "new": "and that, asked why God cannot lie, he does not appeal to the badness of lying but answers that lying is impossible for Him."},
+  {"old": "The reading says the opposite: not because lying is bad.", "new": "The reading says the opposite: he does not appeal to the badness of lying."},
+  {"old": "The paragraph ends: 'The people who made thinking the first duty knew where thinking ran out.'", "new": "The paragraph ends: 'The school that made thinking the first duty also marked where thinking stopped.'"},
+  {"old": "'Bhojani's diagnosis is that the obstacles are purely epistemic: the jurists accept that whatever is just is rationally praiseworthy, but demand that a moral judgement be unanimous and certain before it counts.'", "new": "'Bhojani's diagnosis is that the obstacles are purely epistemic. The jurists accept that whatever is just is rationally praiseworthy, but they demand that a moral judgement be unanimous and certain before it counts'."}
+ ]}

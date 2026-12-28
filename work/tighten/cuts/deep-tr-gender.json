@@ -1,0 +1,9 @@
+{"cut": ["3.6","7.3","7.5","7.6","8.3","8.10","13.7","17.5","18.1","20.5","21.3","21.6","22.5","27.4","27.5","28.6","29.5","31.3","33.5","47.4","47.8","50.7","55.3","55.4","55.10","56.5","57.4","62.6"],
+ "edits": [{"old": "three moves took shape, and the readings planned to follow this one take them up in turn.", "new": "three moves took shape."}],
+ "qedits": [
+  {"old": "The opening frames the subject as 'who reads the sources, by what method, and to what end'; the anchor's verdict", "new": "The opening frames the subject as how the sources should be read and who has the standing to read them; Saleem's verdict"},
+  {"old": "and that 'what remains contested is nearly everything that matters'", "new": "and that most of the larger questions remain contested"},
+  {"old": "It joins the framing question, the anchor's verdict and findings", "new": "It joins the framing question, Saleem's verdict and findings"},
+  {"old": "'the report, read in its language, confirms that the hijab was theirs'", "new": "'the report, read in its own language, confirms that the hijab was theirs'"},
+  {"old": "'points to the next two arguments'", "new": "'points ahead to the next two arguments'"}
+ ]}
