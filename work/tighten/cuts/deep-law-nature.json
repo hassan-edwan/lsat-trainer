@@ -1,0 +1,47 @@
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "16.7",
+  "21.1",
+  "29.3",
+  "31.6",
+  "40.3",
+  "49.3",
+  "54.9",
+  "60.4",
+  "60.5",
+  "14.5",
+  "39.2",
+  "44.7",
+  "46.3",
+  "52"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "closes with a list of what 'remains contested', from",
+   "new": "closes with a list of the disagreements that remain, from"
+  },
+  {
+   "old": "each sentence 'first grants that the thing is in some respects what it is called and then denies that it is so in the respects that matter'",
+   "new": "each sentence 'grants that the thing is in some respects what it is called and denies that it is so in the respects that matter'"
+  },
+  {
+   "old": "The reading reports Finnis's view that Hart's polemic overlooked the point; it says nothing of deliberate misquotation.",
+   "new": "The reading reports Finnis's reading of Aquinas; it says nothing of Hart misquoting him."
+  },
+  {
+   "old": "'The two arguments have the same form, and the parallel shows that the form proves nothing on either side.'",
+   "new": "'The two arguments have the same form, and setting them side by side shows that the form proves nothing for either side.'"
+  },
+  {
+   "old": "The paragraph beginning 'Second, the question that most excited the jurists'.",
+   "new": "The paragraph beginning 'The second limit'."
+  },
+  {
+   "old": "The paragraph beginning 'Third, al-Ghazali attacks'.",
+   "new": "The paragraph beginning 'The third limit'."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cut": [
+  "3.8",
+  "3.9",
+  "7",
+  "11.7",
+  "13.4",
+  "15.5",
+  "17.2",
+  "23.1",
+  "26.8",
+  "33.6",
+  "36.3",
+  "42.2",
+  "44.4",
+  "46.8",
+  "48.6",
+  "50.2",
+  "50.5",
+  "50.7",
+  "50.8",
+  "52.9",
+  "56.4"
+ ],
+ "edits": [
+  {
+   "old": "Maribel Fierro, also cited in the thesis,",
+   "new": "Maribel Fierro, cited in the thesis,"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "Al-Ramli's principle that human rights",
+   "new": "The Shafi'i and Hanbali principle that human rights"
+  },
+  {
+   "old": "The reading says the Shafi'is and Hanbalis 'sit against' Beccaria.",
+   "new": "The reading says the Shafi'is and Hanbalis 'side against' Beccaria."
+  },
+  {
+   "old": "The reading states that 'the Hanafis sit with Beccaria'.",
+   "new": "The reading states that 'the Hanafis side with Beccaria'."
+  },
+  {
+   "old": "the reading says the Hanafis sit with Beccaria on this point",
+   "new": "the reading says the Hanafis side with Beccaria on this point"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "cut": [
+  "2.3",
+  "2.4",
+  "2.5",
+  "4",
+  "7.4",
+  "9.4",
+  "9.5",
+  "12.7",
+  "12.8",
+  "13.6",
+  "13.7",
+  "19.7",
+  "20.8",
+  "23.3",
+  "26.5",
+  "28.3",
+  "30.8",
+  "32.5",
+  "36.4",
+  "45.3",
+  "46.8",
+  "46.9",
+  "49.9",
+  "51.5",
+  "12.6",
+  "18.5",
+  "18.6",
+  "21.10",
+  "21.11",
+  "43.4",
+  "45.5"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "The reading describes Islamic Jihad's members as Shi'i fighters, many trained with the PLO and linked by family ties; nothing makes it Sunni.",
+   "new": "The reading describes Islamic Jihad as a cell of experienced fighters, many trained with the PLO and bound by family ties; nothing makes it Sunni."
+  },
+  {
+   "old": "so the decision 'was taken in the name of the jurist, not against him'.",
+   "new": "so the decision 'was taken in the name of the jurist'."
+  },
+  {
+   "old": "refusing flexibility on its 'red-line' status in 2009",
+   "new": "proposing in 2009 a national defence strategy that justified the weapons,"
+  }
+ ]
+}

@@ -11,3 +11,6 @@
 - deep-ad-khayyam 82.2 (deep-ir-khayyam): credits "the little more than eleven" to al-Bustani; 29.5 gives it to an unnamed scholar.
 - deep-db-salafism: "the Arabic biography" (Arabic Wikipedia on al-Albani) never introduced.
 - deep-art-mosque: Bloom's book summarised from Wikipedia (fixed by cut).
+- deep-lib-civil: "Norman" in 39.3 before "the scholar Julie Norman" in 40.6.
+- deep-lib-defection: "Graham's study" in 35.1, one sentence before Graham is introduced in 35.2.
+- deep-ldr-saddam 57.2: "the Libyan general who named a son Saddam" appears nowhere else.

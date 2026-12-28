@@ -1,0 +1,67 @@
+{
+ "cut": [
+  "2",
+  "7.3",
+  "7.5",
+  "7.8",
+  "9.5",
+  "12.4",
+  "18.3",
+  "21.4",
+  "35.4",
+  "36.4",
+  "36.6",
+  "38.4",
+  "39.3",
+  "40.6",
+  "42.6",
+  "42.7",
+  "42.8",
+  "46.8",
+  "48.6",
+  "56.5",
+  "57.9",
+  "59.4",
+  "9.4",
+  "22.4",
+  "28.9",
+  "44.2",
+  "45.3"
+ ],
+ "edits": [
+  {
+   "old": "St John replied that",
+   "new": "The scholar Ronald Bruce St John replied that"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The first section tells the reader to 'Hold on to the words نيابة عن الشعب' and says the book's 'central slogan was their negation';",
+   "new": "The first section says Qadhafi would write 'a book whose central slogan negated the words نيابة عن الشعب';"
+  },
+  {
+   "old": "later 'kept the army'.",
+   "new": "later 'kept command of the army'."
+  },
+  {
+   "old": "and notes that 'The objection is not that parliaments are badly elected but that they exist';",
+   "new": "and notes that the book objects to parliament's 'very existence, however fairly it is elected';"
+  },
+  {
+   "old": "the paragraph beginning 'What do the jokes do?'",
+   "new": "the paragraph beginning 'Capasso's account of what the jokes did'"
+  },
+  {
+   "old": "The interviewees say 'We were pretending';",
+   "new": "The interviewees describe themselves as 'pretending to believe';"
+  },
+  {
+   "old": "adding 'that sets Capasso's school against the Arabic articles' account of a tribal regime'.",
+   "new": "adding 'This sets Capasso's school against the Arabic articles' account of a tribal regime'."
+  },
+  {
+   "old": "'Thawra is the dust that rises when something is stirred up. The Green Book had warned that a stirred-up minority acting in the people's name was the entrance of dictatorship. Within two years of Sabha, the regime had an organisation of exactly that,'",
+   "new": "'Thawra is the dust that rises when something is stirred up. The Green Book had warned that a stirred-up minority acting in the people's name was the entrance of dictatorship, and within two years of Sabha the regime had built an organisation of exactly that kind,'"
+  }
+ ]
+}

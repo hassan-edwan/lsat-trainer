@@ -1,0 +1,49 @@
+{
+ "cut": [
+  "3.4",
+  "3.5",
+  "5.4",
+  "5.5",
+  "6.5",
+  "6.6",
+  "8.4",
+  "20.6",
+  "22.7",
+  "36.7",
+  "36.8",
+  "36.9",
+  "38.3",
+  "38.4",
+  "40.2",
+  "43.4",
+  "49.3",
+  "49.4",
+  "59.2",
+  "36.3",
+  "41.2"
+ ],
+ "edits": [
+  {
+   "old": "An Austrian historian, the Algerian legal scholar",
+   "new": "The Austrian historian Hammer-Purgstall, the Algerian legal scholar"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading calls influence on Grotius 'a hypothesis, not a finding'",
+   "new": "The reading says that on the evidence gathered influence on Grotius 'remains a hypothesis'"
+  },
+  {
+   "old": "ends with 'The caliph was bound by a promise he had not known he was making'; the closing section returns to it: 'The last word belongs to al-Hurmuzan... the law asked what the captive could reasonably have understood, not what the caliph meant.'",
+   "new": "ends with 'the caliph was bound by a promise he had not known he was making'; the closing section returns to it: in the case of al-Hurmuzan, 'the law asked what the captive could reasonably have understood rather than what the caliph meant.'"
+  },
+  {
+   "old": "'Living earlier is a necessary condition of influence, not a sufficient one, so the argument needs a further premise: some route by which the book reached Grotius.'",
+   "new": "'Living earlier is a necessary condition of influence but not a sufficient one, so the argument needs a further premise, some route by which the book reached Grotius.'"
+  },
+  {
+   "old": "The paragraph beginning 'Did Grotius borrow?' in",
+   "new": "The paragraph beginning 'The founding-text side sometimes claims that Grotius borrowed' in"
+  }
+ ]
+}
