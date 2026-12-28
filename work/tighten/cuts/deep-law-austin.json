@@ -39,6 +39,14 @@
   {
    "old": "The 2022 Algerian article takes the other side",
    "new": "A 2022 Algerian article takes the other side"
+  },
+  {
+   "old": "such as Luckey's example of an order to serve breakfast",
+   "new": "such as the example in Charles Luckey's 2009 Edinburgh dissertation on positivism of an order to serve breakfast"
+  },
+  {
+   "old": "a phrase that Charles Luckey's 2009 Edinburgh dissertation on positivism quotes",
+   "new": "a phrase that Luckey's dissertation quotes"
   }
  ],
  "qedits": [

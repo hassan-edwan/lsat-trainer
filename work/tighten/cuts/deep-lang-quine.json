@@ -1,4 +1,38 @@
-{"cut": ["2.5","3.1","3.5","5.4","8.3","10.6","14.2","20.8","26.6","30.5","32.2","36.4","39.5","42.5","43.5","43.6","53","54.4"],
- "edits": [],
- "qedits": [{"old": "The fourth paragraph of 'The disciple and the boundary'.", "new": "The third paragraph of 'The disciple and the boundary'."},
-            {"old": "The third and fourth paragraphs of 'A pale grey lore'.", "new": "The third paragraph of 'A pale grey lore'."}]}
+{
+ "cut": [
+  "2.5",
+  "3.1",
+  "3.5",
+  "5.4",
+  "8.3",
+  "10.6",
+  "14.2",
+  "20.8",
+  "26.6",
+  "30.5",
+  "32.2",
+  "36.4",
+  "39.5",
+  "42.5",
+  "43.5",
+  "43.6",
+  "53",
+  "54.4"
+ ],
+ "edits": [
+  {
+   "old": "and Boghossian and Gillian Russell have proposed",
+   "new": "and the scholars Boghossian and Gillian Russell have proposed"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The fourth paragraph of 'The disciple and the boundary'.",
+   "new": "The third paragraph of 'The disciple and the boundary'."
+  },
+  {
+   "old": "The third and fourth paragraphs of 'A pale grey lore'.",
+   "new": "The third paragraph of 'A pale grey lore'."
+  }
+ ]
+}
