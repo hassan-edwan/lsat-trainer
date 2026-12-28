@@ -1,0 +1,62 @@
+{
+ "cut": [
+  "2.1",
+  "4.3",
+  "10.4",
+  "17.3",
+  "18.2",
+  "24.2",
+  "24.4",
+  "25.3",
+  "30.5",
+  "31.8",
+  "33.6",
+  "33.7",
+  "37.6",
+  "43.3",
+  "47.6",
+  "50.4",
+  "55.3",
+  "60",
+  "61",
+  "21.7",
+  "30.7",
+  "52.4"
+ ],
+ "edits": [
+  {
+   "old": "That book, Karl Popper, Science and Enlightenment, published open access by UCL Press in 2017, anchors the first half of this reading, and its author",
+   "new": "That book, Karl Popper, Science and Enlightenment, was published open access by UCL Press in 2017, and its author"
+  },
+  {
+   "old": "links the Algerian debate back to this reading's anchor.",
+   "new": "links the Algerian debate back to Maxwell."
+  },
+  {
+   "old": "matches the English of the anchor:",
+   "new": "matches Maxwell's English:"
+  },
+  {
+   "old": "whether the four names for one idea",
+   "new": "whether the many names for one idea"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The second paragraph and 'What it adds up to'."
+  },
+  {
+   "old": "the paragraphs beginning 'Notice what this does' and 'Popper's answer'",
+   "new": "the paragraphs beginning 'This reverses Popper's picture' and 'Popper's answer'"
+  },
+  {
+   "old": "'merely explain away each new embarrassment after the fact'",
+   "new": "'only explain away each new embarrassment after the fact'"
+  },
+  {
+   "old": "They are 'grossly ad hoc', the opposite",
+   "new": "They are ad hoc 'crackpot theories', the opposite"
+  }
+ ]
+}

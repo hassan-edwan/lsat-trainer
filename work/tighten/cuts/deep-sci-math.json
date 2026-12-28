@@ -1,0 +1,11 @@
+{"cut": ["4.6", "7.3", "11.4", "11.5", "11.6", "12.3", "14.3", "15.4", "16.5", "21.3", "21.4", "21.5", "21.6", "21.7", "22.4", "32.8", "33.4", "34.5", "36.3", "38.5", "40.6", "47.4", "48.2", "53.2", "53.4", "54.4", "54.5", "56.4", "56.5", "58.8"],
+ "edits": [
+  {"old": "died there between 1124 and 1129 (Oaks gives about 1131).", "new": "died there between 1124 and 1129."},
+  {"old": "Oaks takes that list as the key", "new": "The historian Jeffrey Oaks takes that list as the key"},
+  {"old": "Steele explains what set the algorists apart.", "new": "Robert Steele explains what set the algorists apart."},
+  {"old": "Nothaft, in a 2020 article", "new": "C. Philipp E. Nothaft, in a 2020 article"},
+  {"old": "Fibonacci brought the full system.", "new": "Leonardo of Pisa, known as Fibonacci, brought the full system."}
+ ],
+ "qedits": [
+  {"old": "The reading says he replaced the postulate with two simpler principles and did not try to prove it.", "new": "The reading says he replaced the postulate with two simpler principles he attributed to Aristotle, not that he proved it from Euclid's other postulates."}
+ ]}

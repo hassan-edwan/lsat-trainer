@@ -1,0 +1,41 @@
+{
+ "cut": [
+  "6.6",
+  "9.2",
+  "9.4",
+  "10.3",
+  "11.4",
+  "11.7",
+  "14.3",
+  "17.7",
+  "19.3",
+  "20.5",
+  "23.3",
+  "24.5",
+  "26.6",
+  "27.3",
+  "29.3",
+  "32.4",
+  "37.5",
+  "39.8",
+  "41.6",
+  "52.4",
+  "52.5",
+  "62.4"
+ ],
+ "edits": [
+  {
+   "old": "They agree that, whatever happened in al-Ma'mun's sleep",
+   "new": "The sources agree that, whatever happened in al-Ma'mun's sleep"
+  },
+  {
+   "old": "Druart notes that the letter sometimes says",
+   "new": "Therese-Anne Druart, reviewing the 2016 edition and English translation by John Lamoreaux, notes that the letter sometimes says"
+  },
+  {
+   "old": "Vagelpohl adds that he was born at al-Hira",
+   "new": "Uwe Vagelpohl, in a 2018 chapter on how Hunayn adapted Galen for Arabic readers, adds that he was born at al-Hira"
+  }
+ ],
+ "qedits": []
+}

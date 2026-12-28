@@ -1,0 +1,35 @@
+{
+ "cut": [
+  "4.3",
+  "5.5",
+  "7.2",
+  "13.5",
+  "19.7",
+  "20.6",
+  "22.5",
+  "23.8",
+  "29.6",
+  "37.4",
+  "43.2",
+  "43.3",
+  "46.4",
+  "49.5",
+  "51.10",
+  "52.8",
+  "53",
+  "55.3",
+  "66.3",
+  "23.3",
+  "46.3",
+  "67.4",
+  "69.3",
+  "69.4"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "reports Whewell's and El-Bizri's view that it was largely original",
+   "new": "reports Whewell's acceptance of Risner's judgment that it was mostly original"
+  }
+ ]
+}

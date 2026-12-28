@@ -1,0 +1,9 @@
+{"cut": ["4.4", "9.4", "10", "13.3", "15.3", "21.3", "23.3", "26.3", "35.4", "36.5", "39.3", "39.4", "39.7", "41.5", "43.2", "50.5", "51.3", "51.8", "56.9", "57.8", "59.4", "59.5", "65.5"],
+ "edits": [
+  {"old": "Meyerhof and Joseph Schacht, in passages", "new": "The historian Max Meyerhof and Joseph Schacht, in passages"},
+  {"old": "matter less to the story of modern medicine,.", "new": "matter less to the story of modern medicine."}
+ ],
+ "qedits": [
+  {"old": "The reading follows Nicolae in finding no evidence that his anatomical comments came from dissection.", "new": "The reading describes his method as philological, comparing copies and checking Ibn Sina against his sources; it says nothing of dissection."},
+  {"old": "The reading reports this without treating it as evidence against teaching at the hospital.", "new": "The reading says nothing of this, and a professor's obscurity would not show that no teaching took place."}
+ ]}

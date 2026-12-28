@@ -1,0 +1,9 @@
+{"cut": ["4.5", "5.6", "5.7", "6.7", "6.8", "7.7", "7.8", "8.9", "9.4", "9.5", "13.3", "13.4", "15.1", "19.3", "19.7", "20.3", "20.4", "23.4", "25.6", "26.4", "26.5", "27.6", "28", "31.3", "35.4", "42.5", "44.4", "45.3", "45.4", "46.3", "46.7", "46.8", "46.9", "47", "49.4", "59.4"],
+ "edits": [
+  {"old": "Flatley, dated 2023 and known here from its published abstract, studies", "new": "Flatley, dated 2023, studies"},
+  {"old": "The Rise of Colleges of 1981, whose case is known here through the summaries of later scholars, argued", "new": "The Rise of Colleges of 1981, argued"},
+  {"old": "at Toledo in 1217,.", "new": "at Toledo in 1217."},
+  {"old": "and Haskins and Metcalfe agree on its outlines", "new": "and Haskins and Alexander Metcalfe agree on its outlines"},
+  {"old": "whom Tabaja counts among", "new": "whom Mohammad Tabaja counts among"}
+ ],
+ "qedits": []}

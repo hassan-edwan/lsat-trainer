@@ -1,0 +1,40 @@
+{
+ "cut": [
+  "2.6",
+  "7.5",
+  "11.6",
+  "18.4",
+  "25.5",
+  "28.6",
+  "29.5",
+  "30.7",
+  "34.4",
+  "36.7",
+  "38.5",
+  "40.4",
+  "40.5",
+  "44.3",
+  "49",
+  "64.4",
+  "6.3",
+  "9.4",
+  "11.3",
+  "47.3",
+  "47.4",
+  "47.5",
+  "47.6",
+  "53.5",
+  "62.6"
+ ],
+ "edits": [
+  {
+   "old": "Tabaja's thesis follows the madrasa tradition",
+   "new": "Mohammad Abbas Tabaja's 2025 thesis at the American University of Beirut follows the madrasa tradition"
+  },
+  {
+   "old": "Nearly a century later the German Arabist Eduard Sachau wrote",
+   "new": "The German Arabist Eduard Sachau wrote"
+  }
+ ],
+ "qedits": []
+}

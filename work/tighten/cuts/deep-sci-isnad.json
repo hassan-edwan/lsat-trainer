@@ -1,0 +1,10 @@
+{"cut": ["2.10", "4.4", "5.7", "5.8", "6.7", "12.4", "13", "18.3", "21.3", "21.5", "24.5", "25.1", "31.5", "32.5", "46.4", "49.7", "49.8", "51.4", "56.6", "59.5", "60.5", "66"],
+ "edits": [
+  {"old": "Beyanouni's Glasgow thesis argues", "new": "Fathiddin Beyanouni's 1994 Glasgow thesis argues"},
+  {"old": "which Alshahri's thesis lays out.", "new": "which Mohammed Alshahri's 2011 Birmingham thesis lays out."}
+ ],
+ "qedits": [
+  {"old": "The Companions' exemption is mentioned in another section and belongs to the reading on Mernissi.", "new": "The Companions' exemption is mentioned in another section and is not what divides al-Khatib from the Iraqis."},
+  {"old": "and ends by listing what 'remains contested' on both fronts.", "new": "and ends by listing the questions on which 'the sources divide' on both fronts."},
+  {"old": "The reading reports influence claimed by no source and presents", "new": "The reading notes that no source claims influence either way, and it presents"}
+ ]}
