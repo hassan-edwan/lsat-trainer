@@ -32,6 +32,10 @@
   {
    "old": "Wasserstrom's book, which this reading could not consult, sits",
    "new": "Wasserstrom's book sits"
+  },
+  {
+   "old": "Neither the book nor an open review of it could be consulted for this reading, so its argument is reported here only",
+   "new": "Its argument is reported here only"
   }
  ],
  "qedits": [

@@ -1,10 +1,72 @@
-{"cut": ["2.4", "2.5", "2.6", "9.2", "11.3", "11.4", "11.5", "11.6", "11.7", "11.8", "15.5", "16.6", "19.6", "19.7", "19.8", "22", "28.3", "28.4", "29.1", "35.5", "35.6", "38.3", "38.4", "48.7", "50.6", "50.7", "54.3", "55.4", "57", "63.8", "65", "68.8"],
- "edits": [],
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "2.6",
+  "9.2",
+  "11.3",
+  "11.4",
+  "11.5",
+  "11.6",
+  "11.7",
+  "11.8",
+  "15.5",
+  "16.6",
+  "19.6",
+  "19.7",
+  "19.8",
+  "22",
+  "28.3",
+  "28.4",
+  "29.1",
+  "35.5",
+  "35.6",
+  "38.3",
+  "38.4",
+  "48.7",
+  "50.6",
+  "50.7",
+  "54.3",
+  "55.4",
+  "57",
+  "63.8",
+  "65",
+  "68.8"
+ ],
+ "edits": [
+  {
+   "old": "though the sources saved here name these ideas",
+   "new": "though the sources used here name these ideas"
+  },
+  {
+   "old": "semantic change in Arabic that this reading has found,",
+   "new": "semantic change in Arabic in the sources used here,"
+  }
+ ],
  "qedits": [
-  {"old": "The reading says the three labels 'are not three facts about the word. They are three theories of what a change of meaning is, and the jurists fought over exactly that', and later maps", "new": "The reading says the three labels 'are three theories of what a change of meaning is, more than three facts about the word', that 'the jurists fought over exactly that question', and later maps"},
-  {"old": "the reading says his reply 'does not deny the premises. It denies that they license the conclusion'.", "new": "the reading says his reply 'leaves the premises standing and denies that they license the conclusion'."},
-  {"old": "'Transferred, or only dressed?', last two paragraphs.", "new": "'Transferred, or only dressed?', last three paragraphs."},
-  {"old": "The reading says 'the structure is the same' but 'the difference is the direction of the rest of the language'", "new": "The reading says 'the two chapters share a structure' but differ 'on the direction of the rest of the language'"},
-  {"old": "the paragraph beginning 'Set the two chapters side by side'.", "new": "the paragraph beginning 'Side by side, the two chapters share a structure'."},
-  {"old": "'the more features, the fewer the things a word covers'", "new": "'the more features a word has, the fewer the things it covers'"}
- ]}
+  {
+   "old": "The reading says the three labels 'are not three facts about the word. They are three theories of what a change of meaning is, and the jurists fought over exactly that', and later maps",
+   "new": "The reading says the three labels 'are three theories of what a change of meaning is, more than three facts about the word', that 'the jurists fought over exactly that question', and later maps"
+  },
+  {
+   "old": "the reading says his reply 'does not deny the premises. It denies that they license the conclusion'.",
+   "new": "the reading says his reply 'leaves the premises standing and denies that they license the conclusion'."
+  },
+  {
+   "old": "'Transferred, or only dressed?', last two paragraphs.",
+   "new": "'Transferred, or only dressed?', last three paragraphs."
+  },
+  {
+   "old": "The reading says 'the structure is the same' but 'the difference is the direction of the rest of the language'",
+   "new": "The reading says 'the two chapters share a structure' but differ 'on the direction of the rest of the language'"
+  },
+  {
+   "old": "the paragraph beginning 'Set the two chapters side by side'.",
+   "new": "the paragraph beginning 'Side by side, the two chapters share a structure'."
+  },
+  {
+   "old": "'the more features, the fewer the things a word covers'",
+   "new": "'the more features a word has, the fewer the things it covers'"
+  }
+ ]
+}

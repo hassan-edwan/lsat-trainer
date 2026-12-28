@@ -1,6 +1,53 @@
-{"cut": ["3.2","3.3","3.4","3.5","3.7","3.8","6.3","8.4","9.6","11","13.4","15.9","17","19.4","27.5","29.4","29.5","36.7","37.4","37.5","37.6","37.7","38.5","42.7","47.5","48.4","50.8","55.8","60.5"],
- "edits": [{"old": "so close to his that Hart found", "new": "so close to his that H. L. A. Hart found"}],
+{
+ "cut": [
+  "3.2",
+  "3.3",
+  "3.4",
+  "3.5",
+  "3.7",
+  "3.8",
+  "6.3",
+  "8.4",
+  "9.6",
+  "11",
+  "13.4",
+  "15.9",
+  "17",
+  "19.4",
+  "27.5",
+  "29.4",
+  "29.5",
+  "36.7",
+  "37.4",
+  "37.5",
+  "37.6",
+  "37.7",
+  "38.5",
+  "42.7",
+  "47.5",
+  "48.4",
+  "50.8",
+  "55.8",
+  "60.5"
+ ],
+ "edits": [
+  {
+   "old": "so close to his that Hart found",
+   "new": "so close to his that H. L. A. Hart found"
+  },
+  {
+   "old": "Yaacob's thesis is the anchor for what follows,",
+   "new": "Yaacob's thesis is the main source for what follows,"
+  }
+ ],
  "qedits": [
- {"old": "and the reading concludes that privacy in his doctrine is 'a limit on finding out, not a zone where wrongs cease to be wrongs'.", "new": "and the reading concludes that in his doctrine 'privacy limits how a wrong may be found out, and a wrong done in private remains a wrong'."},
- {"old": "Hart concedes this 'acceptable proposition'", "new": "Hart concedes this 'acceptable claim'"}
- ]}
+  {
+   "old": "and the reading concludes that privacy in his doctrine is 'a limit on finding out, not a zone where wrongs cease to be wrongs'.",
+   "new": "and the reading concludes that in his doctrine 'privacy limits how a wrong may be found out, and a wrong done in private remains a wrong'."
+  },
+  {
+   "old": "Hart concedes this 'acceptable proposition'",
+   "new": "Hart concedes this 'acceptable claim'"
+  }
+ ]
+}

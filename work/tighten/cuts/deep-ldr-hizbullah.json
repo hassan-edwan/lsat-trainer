@@ -32,7 +32,20 @@
   "43.4",
   "45.5"
  ],
- "edits": [],
+ "edits": [
+  {
+   "old": "This reading's anchor is Caelum Moffatt's",
+   "new": "The main source here is Caelum Moffatt's"
+  },
+  {
+   "old": "and the saved Wikipedia articles supply only dated facts.",
+   "new": "and the Wikipedia articles used here supply only dated facts."
+  },
+  {
+   "old": "No source this reading has settles who did what in 1983.",
+   "new": "No source used here settles who did what in 1983."
+  }
+ ],
  "qedits": [
   {
    "old": "The reading describes Islamic Jihad's members as Shi'i fighters, many trained with the PLO and linked by family ties; nothing makes it Sunni.",

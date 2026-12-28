@@ -1,66 +1,70 @@
 {
-"cut": [
-"3.2",
-"3.3",
-"3.4",
-"3.6",
-"7.3",
-"7.4",
-"9.2",
-"9.3",
-"9.6",
-"10.3",
-"12.2",
-"13.4",
-"14.3",
-"15.3",
-"15.5",
-"16.5",
-"19.2",
-"19.7",
-"20.3",
-"22.5",
-"23.4",
-"27.4",
-"34.4",
-"35.4",
-"36.6",
-"36.7",
-"41.7",
-"42.3",
-"42.4",
-"42.5",
-"44.3",
-"44.4",
-"51",
-"52.4",
-"52.5",
-"52.6",
-"52.7",
-"56.5",
-"61.4",
-"63.7",
-"65.4",
-"66.2"
-],
-"edits": [
-{
-"old": "and al-Rahawi's article makes the case sharply",
-"new": "and Muhammad Khalid al-Rahawi's article makes the case sharply"
-},
-{
-"old": "The same article names the Dutch scholar",
-"new": "Wikipedia's article on Jones names the Dutch scholar"
-}
-],
-"qedits": [
-{
-"old": "'An apparent exception had turned out to follow a rule of its own",
-"new": "'An apparent exception had proved to follow a rule of its own"
-},
-{
-"old": "Typology helps choose, but the article warns symmetry can mislead.",
-"new": "Typology helps choose among candidates, but it does not show the form existed."
-}
-]
+ "cut": [
+  "3.2",
+  "3.3",
+  "3.4",
+  "3.6",
+  "7.3",
+  "7.4",
+  "9.2",
+  "9.3",
+  "9.6",
+  "10.3",
+  "12.2",
+  "13.4",
+  "14.3",
+  "15.3",
+  "15.5",
+  "16.5",
+  "19.2",
+  "19.7",
+  "20.3",
+  "22.5",
+  "23.4",
+  "27.4",
+  "34.4",
+  "35.4",
+  "36.6",
+  "36.7",
+  "41.7",
+  "42.3",
+  "42.4",
+  "42.5",
+  "44.3",
+  "44.4",
+  "51",
+  "52.4",
+  "52.5",
+  "52.6",
+  "52.7",
+  "56.5",
+  "61.4",
+  "63.7",
+  "65.4",
+  "66.2"
+ ],
+ "edits": [
+  {
+   "old": "and al-Rahawi's article makes the case sharply",
+   "new": "and Muhammad Khalid al-Rahawi's article makes the case sharply"
+  },
+  {
+   "old": "The same article names the Dutch scholar",
+   "new": "Wikipedia's article on Jones names the Dutch scholar"
+  },
+  {
+   "old": "and some are on record in the saved texts.",
+   "new": "and some are on record in the texts used here."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'An apparent exception had turned out to follow a rule of its own",
+   "new": "'An apparent exception had proved to follow a rule of its own"
+  },
+  {
+   "old": "Typology helps choose, but the article warns symmetry can mislead.",
+   "new": "Typology helps choose among candidates, but it does not show the form existed."
+  }
+ ]
 }

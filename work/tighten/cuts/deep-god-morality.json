@@ -1,4 +1,44 @@
-{"cut": ["2.9","6.5","7.4","7.5","7.6","13.5","16.8","18","20.4","23.5","28.6","28.7","37.4","40.4","44.6","48.6","56.8","56.9","57.6","62.6"],
- "edits": [{"old": "his handbook of Ash'ari theology, whose proofs for God are treated elsewhere.", "new": "his handbook of Ash'ari theology."}],
- "qedits": [{"old": "splits the moral truths rather than the horns", "new": "splits the moral truths instead of the horns"},
-            {"old": "His third reply uses the secular horn's own evidence", "new": "His third reply uses the independence horn's own evidence"}]}
+{
+ "cut": [
+  "2.9",
+  "6.5",
+  "7.4",
+  "7.5",
+  "7.6",
+  "13.5",
+  "16.8",
+  "18",
+  "20.4",
+  "23.5",
+  "28.6",
+  "28.7",
+  "37.4",
+  "40.4",
+  "44.6",
+  "48.6",
+  "56.8",
+  "56.9",
+  "57.6",
+  "62.6"
+ ],
+ "edits": [
+  {
+   "old": "his handbook of Ash'ari theology, whose proofs for God are treated elsewhere.",
+   "new": "his handbook of Ash'ari theology."
+  },
+  {
+   "old": "Foundations of Ethics, which may be paraphrased but not quoted, argues",
+   "new": "Foundations of Ethics, argues"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "splits the moral truths rather than the horns",
+   "new": "splits the moral truths instead of the horns"
+  },
+  {
+   "old": "His third reply uses the secular horn's own evidence",
+   "new": "His third reply uses the independence horn's own evidence"
+  }
+ ]
+}
