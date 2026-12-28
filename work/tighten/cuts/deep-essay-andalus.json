@@ -1,0 +1,41 @@
+{
+ "cut": [
+  "2.4",
+  "5.3",
+  "8.6",
+  "10.2",
+  "14.4",
+  "17.6",
+  "17.7",
+  "17.8",
+  "18.7",
+  "19.5",
+  "24.2",
+  "27.6",
+  "27.7",
+  "28.3",
+  "32.7",
+  "34.3",
+  "46.4",
+  "51.5",
+  "51.7",
+  "56.9",
+  "61.7",
+  "12.4"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "'Homesickness dies with the homesick. This did not.'",
+   "new": "'The homesickness of settlers would have died with them, and this habit lasted for centuries.'"
+  },
+  {
+   "old": "As the reading puts it, 'The convention becomes the evidence.'",
+   "new": "As the reading puts it, 'the convention is itself the evidence'."
+  },
+  {
+   "old": "This is the contrast the reading quotes from p. 235.",
+   "new": "This is the contrast the reading quotes from Habeeb."
+  }
+ ]
+}

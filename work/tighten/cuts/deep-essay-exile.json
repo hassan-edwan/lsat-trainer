@@ -1,0 +1,87 @@
+{
+ "cut": [
+  "2.3",
+  "5.1",
+  "5.4",
+  "6.8",
+  "7.6",
+  "10.3",
+  "13.4",
+  "13.8",
+  "14.4",
+  "14.6",
+  "15.6",
+  "17.3",
+  "19.4",
+  "24.2",
+  "24.3",
+  "24.4",
+  "24.5",
+  "29.1",
+  "29.5",
+  "30.5",
+  "42.7",
+  "43.7",
+  "44.10",
+  "45",
+  "47.6",
+  "53.1",
+  "53.2",
+  "53.3",
+  "53.4",
+  "53.5",
+  "53.6"
+ ],
+ "edits": [
+  {
+   "old": "in Clifford's words",
+   "new": "in the anthropologist James Clifford's words"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the homeland 'does two jobs at once', and 'neither can be dropped'.",
+   "new": "the homeland 'does two jobs at once', and 'the writing needs both'."
+  },
+  {
+   "old": "The reading says: 'In the poetry of staying, the chosen symbols are the ones that cannot easily be removed: rocks, the olive with its exceptionally deep roots, and above all the prickly-pear cactus',",
+   "new": "The reading says: 'The poetry of staying chose symbols that cannot easily be removed: rocks, the olive with its exceptionally deep roots, and above all the prickly-pear cactus',"
+  },
+  {
+   "old": "The paragraph beginning 'Notice what has happened to the trees'.",
+   "new": "The paragraph beginning 'The trees changed too'."
+  },
+  {
+   "old": "The reading says the novella 'shows nostalgia collapsing. It does not yet show what the past is good for once it can no longer be recovered', a task that 'falls to the thesis's last chapter'; Darwish's late poetry 'gives up literal return and still will not give up the past'.",
+   "new": "The reading says the novella 'shows nostalgia collapsing, but it stops short of showing what the past is good for once it can no longer be recovered', and that 'that question passes to other writers'; Darwish's late poetry 'gives up literal return, yet it will not give up the past'."
+  },
+  {
+   "old": "The end of the paragraph beginning 'It would be too neat', and the opening of the section on Darwish.",
+   "new": "The end of the paragraph beginning 'Schofield does not claim that Kanafani swaps the past for the future', and the opening of the section on Darwish."
+  },
+  {
+   "old": "the reading notes this is a dismantling ('Kanafani breaks the vase'), not yet a positive account.",
+   "new": "the reading notes this is a dismantling, not yet a positive account."
+  },
+  {
+   "old": "The reading introduces the novel by asking 'What if past and future were both taken away, leaving only a bare present?', reads it",
+   "new": "The reading introduces it as 'a novel in which past and future are both taken away and only a bare present remains', reads it"
+  },
+  {
+   "old": "The paragraph beginning 'Then the thesis runs the experiment to destruction', and the one after it.",
+   "new": "The paragraph beginning 'The thesis then pushes the experiment to its limit', and the one after it."
+  },
+  {
+   "old": "The reading says: 'Inside the logic Schofield has built, nothing could be worse. If the future is made of the past, a settlement that surrenders the past leaves no present and no future either.'",
+   "new": "The reading says: 'Inside the logic Schofield has built, nothing could be worse, because if the future is made of the past, a settlement that surrenders the past leaves \\\"no present and no future\\\" either.'"
+  },
+  {
+   "old": "The paragraph beginning 'The hardest test came not from a critic but from history',",
+   "new": "The paragraph beginning 'The hardest test came from history rather than from a critic',"
+  },
+  {
+   "old": "'unavailable to the mass of Palestinian exiles', and Darwish 'will not give up the past'",
+   "new": "'unavailable to the mass of Palestinian exiles', while Darwish 'will not give up the past'"
+  }
+ ]
+}

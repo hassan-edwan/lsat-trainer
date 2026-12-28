@@ -1,0 +1,14 @@
+{"cut": ["2.2","2.5","4.4","4.5","6.3","11.8","12.4","13.4","14.2","14.3","19.8","23.2","23.7","26.5","27.6","27.7","30.2","31.5","33.8","39","40.3","40.4","43.4","47.3","47.8","49.5","49.8","50.4","57.5","58.7"],
+ "edits": [
+  {"old": "The war of 1948 decided who would belong to the new state, and the sources still do not quite agree on how many stayed.", "new": "The war of 1948 decided who would belong to the new state."},
+  {"old": "They are the present absentees, and here too the figures differ.", "new": "They are the present absentees, and here the figures differ."},
+  {"old": "In Robinson's phrase, which Hackl borrows", "new": "In the historian Shira Robinson's phrase, which Hackl borrows"},
+  {"old": "Pappé's \"forgotten Palestinians\"", "new": "Ilan Pappé's \"forgotten Palestinians\""}
+ ],
+ "qedits": [
+  {"old": "The opening says the reading follows the citizens from 1948 to the 2018 law while 'a scholarly argument that has never been settled' runs through it; 'What it adds up to' restates the rival models and says 'What remains contested is nearly everything that matters.'", "new": "The opening introduces the minority who stayed and says scholars 'still dispute what kind of state this is for its minority'; 'What it adds up to' restates the rival models and says 'Nearly everything remains contested.'"},
+  {"old": "'Nobody in this spectrum denies that Arab citizens vote; nobody denies that the state prefers Jews.'", "new": "'Nobody in this spectrum denies that Arab citizens vote, and nobody denies that the state prefers Jews.'"},
+  {"old": "the comparison answers the question 'What did Land Day change?': this time", "new": "the comparison shows what Land Day changed: this time"},
+  {"old": "The paragraph beginning 'What did Land Day change?'", "new": "The paragraph beginning 'The historians Baruch Kimmerling and Joel Migdal'"},
+  {"old": "Ohana, the committee chairman, used", "new": "Ohana, the law's sponsor in committee, used"}
+ ]}
