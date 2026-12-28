@@ -1,6 +1,6 @@
 {
-  "version": 641,
-  "notes": "Tightened 21 readings: repeats, side stories and duplicate citations cut",
+  "version": 642,
+  "notes": "Tightened 3 readings: repeats, side stories and duplicate citations cut",
   "files": [
     "classic-style-test-1.json",
     "classic-style-test-2.json",
