@@ -1,0 +1,12 @@
+{"cut": ["2.4","2.5","11.4","12.7","16.6","20.3","22.3","24.3","30.2","31.5","31.6","33","34.7","43.4","44.8","45.1","45.2","45.3","53.1","53.2","53.3","54.1"],
+ "edits": [
+  {"old": "Al-Marakeby's thesis quotes one of them", "new": "Muhammad al-Marakeby's Edinburgh doctoral thesis quotes one of them"},
+  {"old": "Al-Shayyal, writing the preface", "new": "Jamal al-Din al-Shayyal, writing the preface"},
+  {"old": "objects to El-Ariss's attempt", "new": "objects to the literary scholar Tarek El-Ariss's attempt"}
+ ],
+ "qedits": [
+  {"old": "and closes by listing what 'remains contested';", "new": "and closes by listing questions that are still argued;"},
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The second paragraph and 'What it adds up to'."},
+  {"old": "The reading notes that Lane's nahda 'knows rising and flight, not waking', that tajdid", "new": "The reading notes that nahda means rising rather than waking, that tajdid"},
+  {"old": "and says 'That ambiguity is the whole debate in miniature';", "new": "and says 'The whole debate is contained in that ambiguity';"}
+ ]}

@@ -1,0 +1,9 @@
+{"cut": ["2.5","4.11","7.8","8.4","11.6","12.9","15.5","15.6","21.8","21.9","22.3","29.3","29.4","29.5","34.7","36.6","37.7","37.8","43.6","44.3","48.5","49.9","51.7","54.4","56.2","60.4"],
+ "edits": [],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph and the final section.", "new": "The second paragraph and the final section."},
+  {"old": "'These books defended Black people's worth before God; they did not question that some of them, and many others, could be owned.'", "new": "'These books defended Black people's worth before God while taking for granted that some of them, and many others, could be owned.'"},
+  {"old": "The paragraph 'Who were the Zanj?' in 'The marshes of Basra'.", "new": "The paragraph beginning 'Historians disagree over who the Zanj were' in 'The marshes of Basra'."},
+  {"old": "The last paragraph of 'A curse that would not hold'.", "new": "The paragraph beginning 'Ibn Khaldun is the hardest witness' in 'A curse that would not hold'."},
+  {"old": "The paragraph beginning 'Can the dispute be settled?' in 'Permitted but not practised'.", "new": "The paragraph beginning 'Bashir's final chapter argues' in 'Permitted but not practised'."}
+ ]}

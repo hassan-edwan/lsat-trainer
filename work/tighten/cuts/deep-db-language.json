@@ -1,0 +1,67 @@
+{
+ "cut": [
+  "2.4",
+  "6.8",
+  "6.9",
+  "6.10",
+  "7",
+  "8.5",
+  "10.6",
+  "11.3",
+  "11.8",
+  "12.2",
+  "16.7",
+  "18.4",
+  "20.2",
+  "20.3",
+  "20.6",
+  "23.5",
+  "23.6",
+  "23.7",
+  "28.1",
+  "33.4",
+  "33.5",
+  "34.5",
+  "34.6",
+  "34.7",
+  "35.3",
+  "46.4",
+  "46.6",
+  "47.2",
+  "49.7",
+  "55.4",
+  "59"
+ ],
+ "edits": [
+  {
+   "old": "Bannani's 2015 article treats",
+   "new": "The Algerian linguist Ahmed Bannani's 2015 article treats"
+  },
+  {
+   "old": "Mahmali's 2017 article speaks",
+   "new": "Usama Mahmali's 2017 article speaks"
+  },
+  {
+   "old": "several of them carry the quarrel",
+   "new": "several of the words carry the quarrel"
+  },
+  {
+   "old": "Those who took part still disagree",
+   "new": "Those who took part in the modern quarrel over that fact still disagree"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'almost everyone in it wanted Arabic to be exact'",
+   "new": "'almost everyone in this quarrel wanted Arabic to be exact'"
+  },
+  {
+   "old": "The second paragraph calls the scene 'less of a contradiction than it looks'; 'A judge at the Academy' shows Fahmi's Latin alphabet was 'designed to protect the classical language, case endings and all'; the last section opens 'Go back to the proofreader' and ends with the proofreader winning 'his point about baynamā'.",
+   "new": "The second paragraph draws the paradox from the scene; 'A judge at the Academy' says Fahmi 'designed his Latin alphabet to protect the classical language, case endings and all'; the last section returns to Fahmi giving up baynamā rather than defy a purist."
+  },
+  {
+   "old": "Al-'Aqqad says 'Simplify the Arabic script, yes'; he rejects only the Latin one.",
+   "new": "Al-'Aqqad was for simplifying the Arabic script; he rejects only the Latin one."
+  }
+ ]
+}

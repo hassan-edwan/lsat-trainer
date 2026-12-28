@@ -1,0 +1,11 @@
+{"cut": ["2.2","2.3","5.8","6.5","7.4","12.5","13.8","15.4","15.5","22.4","28","30.3","31.2","31.3","31.4","31.5","31.6","31.7","31.8","32.3","32.4","32.5","38.8","40.4","42.4","45.4","52.6","57.4","60.5","69.4","70.1","75.3","78.10"],
+ "edits": [],
+ "qedits": [{"old": "closes by listing what 'remains contested'", "new": "closes by listing what 'cannot be settled'"},
+            {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The opening paragraphs and 'What it adds up to'."},
+            {"old": "the paragraph beginning 'Is the first argument valid?'", "new": "the paragraph beginning 'Whether the first argument is valid'"},
+            {"old": "Callicles concedes this ('the opinion of the many is what you say').", "new": "Callicles does not dispute this; his reply concerns the word 'superior'."},
+            {"old": "'The Sophist in Arabic', the last paragraph.", "new": "'The Sophist in Arabic', the paragraph beginning 'Second, he applies the peritropē'."},
+            {"old": "'Fire and not-fire', the paragraphs on the perplexed and the obstinate.", "new": "'The Sophist in Arabic', the paragraphs on the perplexed and the obstinate."},
+            {"old": "'applies the peritrope'", "new": "'applies the peritropē'"},
+            {"old": "The hook calls the scene 'an exact picture of how the Sophists survive': 'heads rising briefly out of other men's books'; the closing paragraph goes back to the head and lists its later surfacings", "new": "The hook says the joke 'fits the way the Sophists survive': 'a sentence here and a paraphrase there in other men's books'; the closing paragraph returns to the image and lists their later appearances"},
+            {"old": "The reading calls the joke generous but makes no comparison among Sophists on this basis.", "new": "The reading makes no comparison among Sophists on this basis."}]}

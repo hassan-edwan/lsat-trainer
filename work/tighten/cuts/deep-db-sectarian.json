@@ -1,0 +1,50 @@
+{
+ "cut": [
+  "3.2",
+  "3.4",
+  "9.1",
+  "11.3",
+  "14.4",
+  "14.5",
+  "19.5",
+  "21.1",
+  "21.2",
+  "21.5",
+  "32.7",
+  "34.2",
+  "34.3",
+  "35.4",
+  "35.6",
+  "39.3",
+  "42.4",
+  "24.5"
+ ],
+ "edits": [
+  {
+   "old": "A third points out that the Ansar",
+   "new": "Another points out that the Ansar"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "and its closing section lists what 'remains contested'.",
+   "new": "and its closing section lists what is 'still contested'."
+  },
+  {
+   "old": "reports about the Ansar-Muhajirun quarrel that 'do not mention 'Ali's claim at all',",
+   "new": "reports about the Ansar-Muhajirun quarrel that 'leave out 'Ali's claim altogether',"
+  },
+  {
+   "old": "concluding 'it is the same refusal.'",
+   "new": "concluding 'the refusal is the same.'"
+  },
+  {
+   "old": "and that 'what did matter, the thesis suggests, was place',",
+   "new": "and that 'Place mattered more, the thesis suggests',"
+  },
+  {
+   "old": "The last three paragraphs before 'The argument is alive' in 'Should Yazid be cursed?'.",
+   "new": "The last three paragraphs before 'The argument is still alive' in 'Should Yazid be cursed?'."
+  }
+ ]
+}
