@@ -1,0 +1,10 @@
+{"cut": ["2.3","2.4","2.5","2.6","5.2","5.12","6.6","6.7","9.2","10.2","14.4","14.5","14.6","14.7","14.8","18.4","18.8","20.3","20.4","27.4","29.4","32.6","33.4","39.7","40.3","42.5","43.6","47.3","52.9","52.10","53.4","57.4"],
+ "edits": [{"old": "the root of the motivated reasoning studied in the reading on why arguments don't end", "new": "the root of the motivated reasoning"}],
+ "qedits": [
+  {"old": "with the words 'will matter at the end of this reading'", "new": "with the words 'matters at the end of this reading'"},
+  {"old": "A detail introduced with a promise ('will matter at the end')", "new": "A detail introduced with a promise ('matters at the end')"},
+  {"old": "'is explicit that it is indirect; the hypothesis awaits direct tests.'", "new": "'is explicit that it is indirect, so the hypothesis awaits direct tests.'"},
+  {"old": "'are theological, not statistical'", "new": "are 'theological rather than statistical'"},
+  {"old": "calls al-Ghazali's examples theological, not statistical.", "new": "calls al-Ghazali's examples theological rather than statistical."},
+  {"old": "The vivid detail (popularity, admiration for local government, talk of a mayoral run)", "new": "The vivid detail (the pressure, the commentators' talk of a mayoral run)"}
+ ]}

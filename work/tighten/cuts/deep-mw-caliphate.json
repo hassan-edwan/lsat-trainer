@@ -1,0 +1,8 @@
+{"cut": ["2.2","2.5","2.9","4.5","5.4","5.11","7.3","10.5","10.6","11.4","11.5","12.8","15.7","17.7","18.5","18.6","18.7","21.6","22.4","25.6","27.6","28.6","31.4","31.7","31.8","31.9","32.8","33.9","37.6","39.8","40.2","40.3","43.4","44.4","45.3","49.3","49.5"],
+ "edits": [
+  {"old": "as Khimjee quotes him from Enayat", "new": "as Khimjee quotes him from Hamid Enayat"},
+  {"old": " in March 1924, though Wikipedia's account gives four different dates and places, from his son Abdullah's winter camp in Transjordan to Friday prayers in Baghdad.", "new": " in March 1924."},
+  {"old": "as the same article reports", "new": "as Wikipedia's account reports"},
+  {"old": "On 25 March 1924, by Araghchi's dating (Wikipedia's account dates the resolution, issued under the rector Muhammad al-Jizawi, to 28 March), they", "new": "On 25 March 1924 they"}
+ ],
+ "qedits": []}

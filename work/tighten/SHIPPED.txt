@@ -296,3 +296,13 @@ deep-logic-bayes
 deep-logic-conditional
 deep-logic-frege
 deep-logic-liar
+deep-logic-syllogism
+deep-med-framing
+deep-med-propaganda
+deep-mind-biases
+deep-mind-conversion
+deep-mind-moral
+deep-mind-motivated
+deep-mw-caliphate
+deep-mw-centralasia
+deep-mw-china

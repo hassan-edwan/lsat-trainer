@@ -1,0 +1,10 @@
+{"cut": ["2.4","6.3","8.6","9.3","9.4","11","13.5","15.6","19.7","19.8","19.9","19.10","29.6","34.6","39.4","39.8","40.5","41.9","42.4","46.5","50.2","50.4","54.4"],
+ "edits": [
+  {"old": "The article on apostasy in Wikipedia, saved for this reading under its redirect from deconversion, quotes", "new": "The article on apostasy in Wikipedia quotes"},
+  {"old": "The same article, as saved in December 2026, lists", "new": "The same article lists"}
+ ],
+ "qedits": [
+  {"old": "'placed the passage under mysticism, not conversion, and cut", "new": "'placed the passage under mysticism rather than conversion, and he cut"},
+  {"old": "The paragraph beginning 'Yet two details should give a reader pause.'", "new": "The paragraph beginning 'Two details complicate the fit.'"},
+  {"old": "James judged conversion 'by their fruits, not by their roots'", "new": "James judged conversion by the rule 'By their fruits ye shall know them, not by their roots'"}
+ ]}

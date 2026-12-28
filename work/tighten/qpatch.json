@@ -26,5 +26,75 @@
    "old": "The reasoning above is most vulnerable to criticism on the grounds that it",
    "new": "A school board tried a new memorization technique in a pilot study of 18 students. The students who used the technique scored slightly higher than those who did not, but the difference was not statistically significant. The board concluded that the technique does not improve scores and decided not to adopt it. The board's reasoning is most vulnerable to criticism on the grounds that it"
   }
+ ],
+ "deep-ch-mongols": [
+  {
+   "old": "\"note\": \"The reading does not discuss where the tale came from beyond its setting in Cathay.\"",
+   "new": "\"note\": \"@@deep-ch-mongols3D@@\""
+  },
+  {
+   "old": "\"note\": \"CORRECT. The reading contrasts the 'reasons of state' framing with the thesis's personal reading.\"",
+   "new": "\"note\": \"@@deep-ch-mongols3E@@\""
+  },
+  {
+   "old": "\"note\": \"@@deep-ch-mongols3D@@\"",
+   "new": "\"note\": \"CORRECT. The reading contrasts the 'reasons of state' framing with the thesis's personal reading.\""
+  },
+  {
+   "old": "\"note\": \"@@deep-ch-mongols3E@@\"",
+   "new": "\"note\": \"The reading does not discuss where the tale came from beyond its setting in Cathay.\""
+  }
+ ],
+ "deep-cv-sophists": [
+  {
+   "old": "\"note\": \"Ibn Sina died long before al-Taftazani; the reading calls Ibn Sina's form 'older'.\"",
+   "new": "\"note\": \"@@deep-cv-sophists5C@@\""
+  },
+  {
+   "old": "\"note\": \"He defends the principle as 'the first of all true statements'.\"",
+   "new": "\"note\": \"@@deep-cv-sophists5D@@\""
+  },
+  {
+   "old": "\"note\": \"CORRECT. The two treatments are explicitly distinguished.\"",
+   "new": "\"note\": \"@@deep-cv-sophists5E@@\""
+  },
+  {
+   "old": "\"note\": \"@@deep-cv-sophists5C@@\"",
+   "new": "\"note\": \"CORRECT. The two treatments are explicitly distinguished.\""
+  },
+  {
+   "old": "\"note\": \"@@deep-cv-sophists5D@@\"",
+   "new": "\"note\": \"Ibn Sina died long before al-Taftazani; the reading calls Ibn Sina's form 'older'.\""
+  },
+  {
+   "old": "\"note\": \"@@deep-cv-sophists5E@@\"",
+   "new": "\"note\": \"He defends the principle as 'the first of all true statements'.\""
+  }
+ ],
+ "deep-novel-midaq": [
+  {
+   "old": "\"note\": \"The reading does not report Davies's rendering of these five words.\"",
+   "new": "\"note\": \"@@deep-novel-midaq5B@@\""
+  },
+  {
+   "old": "\"note\": \"The first word study says no source explains the alley's name and that the lexicon should not be made to settle it.\"",
+   "new": "\"note\": \"@@deep-novel-midaq5C@@\""
+  },
+  {
+   "old": "\"note\": \"CORRECT. The Lane senses make concrete what is lost in cover, dark, old and gossip.\"",
+   "new": "\"note\": \"@@deep-novel-midaq5D@@\""
+  },
+  {
+   "old": "\"note\": \"@@deep-novel-midaq5B@@\"",
+   "new": "\"note\": \"CORRECT. The Lane senses make concrete what is lost in cover, dark, old and gossip.\""
+  },
+  {
+   "old": "\"note\": \"@@deep-novel-midaq5C@@\"",
+   "new": "\"note\": \"The reading does not report Davies's rendering of these five words.\""
+  },
+  {
+   "old": "\"note\": \"@@deep-novel-midaq5D@@\"",
+   "new": "\"note\": \"The first word study says no source explains the alley's name and that the lexicon should not be made to settle it.\""
+  }
  ]
 }

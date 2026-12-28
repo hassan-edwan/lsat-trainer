@@ -1,0 +1,9 @@
+{"cut": ["3.4","4","6.6","8.5","15.7","18.2","20.5","24.4","26.8","26.9","27.2","27.3","31.2","40.4","50.6","51.3","53.4","63.4","65.2","65.3","68","61.3"],
+ "edits": [
+  {"old": "which Hannikainen's thesis quotes, a moral intuition", "new": "which Ivar Hannikainen's thesis quotes, a moral intuition"},
+  {"old": "And when the YouTube educator", "new": "When the YouTube educator"}
+ ],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The opening paragraphs and 'What it adds up to'."},
+  {"old": "and proposes empathy as its source: 'The utilitarian does not escape the heart'.", "new": "and proposes empathy as its source, so that 'the utilitarian, on this account, is adding up what the heart reports'."}
+ ]}
