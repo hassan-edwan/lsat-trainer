@@ -24,7 +24,12 @@
   "50.9",
   "21.4",
   "21.5",
-  "48.3"
+  "48.3",
+  "8.1",
+  "8.2",
+  "8.3",
+  "8.5",
+  "8.6"
  ],
  "edits": [
   {
@@ -36,12 +41,24 @@
    "new": "became the hinge of Qutb's late thought, yet"
   },
   {
-   "old": "are among those the saved Arabic file lacks, and the Milestones reading gives the core of them.",
-   "new": "are among those the saved Arabic file lacks."
+   "old": "The texts on al-Ma'ida, where hakimiyya is anchored in the verses on those who do not judge by what God has revealed, are among those the saved Arabic file lacks, and the Milestones reading gives the core of them.",
+   "new": "In al-Ma'ida, hakimiyya is anchored in the verses on those who do not judge by what God has revealed."
   },
   {
    "old": "though the life reading records Calvert's observation that few Muslims",
    "new": "though Calvert observes that few Muslims"
+  },
+  {
+   "old": "the al-Baqara and al-Ra'd passages in the file belong",
+   "new": "the al-Baqara and al-Ra'd passages quoted here belong"
+  },
+  {
+   "old": "is the most consequential passage in the commentary, though the saved Arabic text does not contain it.",
+   "new": "is the most consequential passage in the commentary."
+  },
+  {
+   "old": "What follows therefore rests on Mohd Nor's English",
+   "new": "What follows rests on Mohd Nor's English"
   }
  ],
  "qedits": [
@@ -59,7 +76,7 @@
   },
   {
    "old": "This is the opposite of his reading of 2:240 in the saved Arabic.",
-   "new": "This is the opposite of his reading of the widow's-year verse in the saved Arabic."
+   "new": "This is the opposite of his reading of the widow's-year verse."
   },
   {
    "old": "The paragraph beginning 'Here the sources give two readings'.",
@@ -80,6 +97,14 @@
   {
    "old": "Adam finds that Mawdudi and Qutb 'agree on most occasions'.",
    "new": "Adam finds Qutb 'close to Mawdudi in substance'."
+  },
+  {
+   "old": "Because the saved Arabic text is incomplete, nothing reliable can be said about the commentary's political teaching.",
+   "new": "Because Qutb revised only part of the commentary, nothing reliable can be said about its political teaching."
+  },
+  {
+   "old": "The reading says what the saved file lacks and quotes those passages from the theses and studies instead.",
+   "new": "The reading notes that only part of the commentary was revised, yet it sets out the commentary's political teaching at length."
   }
  ]
 }

@@ -29,8 +29,23 @@
   "52.4",
   "54.2",
   "54.4",
-  "54.6"
+  "54.6",
+  "2.6"
  ],
- "edits": [],
- "qedits": []
+ "edits": [
+  {
+   "old": "Her verse is still in copyright, so it appears here only in short lines, in Persian as printed by those studies and in English only where a named translator's version has been saved.",
+   "new": "Her verse appears here in short lines, in Persian as printed by those studies and in English only in a named translator's version."
+  },
+  {
+   "old": "None of the saved sources records",
+   "new": "None of the sources used here records"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "no saved source records an official statement",
+   "new": "no source used here records an official statement"
+  }
+ ]
 }
