@@ -1,0 +1,16 @@
+{"cut": ["2.7","4.3","5.3","5.4","5.5","5.6","6.5","13.6","13.7","16.8","17.4","17.5","26.3","27.4","27.5","45.5","51.6","53.4","61.1","63.7","64.2","65.7","65.8","65.9","70.7","80.3","80.4","80.5","81.6","83.6","86.6","86.7","94.2"],
+ "edits": [
+  {"old": " between twelve and thirteen thousand verses, while one of the old catalogues in Yaqut gives eleven thousand.", "new": " between twelve and thirteen thousand verses."},
+  {"old": "\"the most precious of gifts\", and this section follows the line in which he says so most famously.", "new": "\"the most precious of gifts\"."},
+  {"old": " which prints the line whole (checked against the page image).", "new": " which prints the line whole."},
+  {"old": "and Abed's thesis takes up the phrase.", "new": "and Majid AbdulHameed Abed's thesis takes up the phrase."}
+ ],
+ "qedits": [
+  {"old": "The reading opens and closes with the 'unnecessary necessity'", "new": "The reading opens and closes with 'the necessity of what is not necessary'"},
+  {"old": "The reading presents this as one side of an inner dialogue that 'did not end'.", "new": "The reading presents this as one side of a silent argument in which al-Ma'arri answers back, and the debate over his beliefs stays open."},
+  {"old": "the poet's letter gives the problem of evil, health and poverty.", "new": "the poet's letter gives the problem of evil and his poverty."},
+  {"old": "This is part of the Ibn al-Habbariyya story that Yaqut doubted.", "new": "Aleppo appears only in the poisoning story that Yaqut found no support for; nothing is said of an offer of money."},
+  {"old": "followed by plain reasons of health and money;", "new": "followed by plain reasons of money;"},
+  {"old": "agree about the words, and disagree about who is speaking", "new": "agree about the words and disagree about who is speaking"},
+  {"old": "the Cairo text is the one Nicholson thinks scribes altered.", "new": "it says nothing of a Cairo edition."}
+ ]}
