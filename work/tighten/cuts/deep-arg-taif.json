@@ -1,10 +1,88 @@
-{"cut": ["3.3","3.4","7.3","8.6","12.6","14.8","19.5","25.2","25.3","32.1","40.5","42.9","42.10","43.1","52.6","52.7","54.5","55.5","60.7","60.8","60.9","61.5","62.2","68.4","70.3","70.5","70.8","71.4"],
- "edits": [],
+{
+ "cut": [
+  "3.3",
+  "3.4",
+  "7.3",
+  "8.6",
+  "12.6",
+  "14.8",
+  "19.5",
+  "25.2",
+  "25.3",
+  "32.1",
+  "40.5",
+  "42.9",
+  "42.10",
+  "43.1",
+  "52.6",
+  "52.7",
+  "54.5",
+  "55.5",
+  "60.7",
+  "60.8",
+  "60.9",
+  "61.5",
+  "62.2",
+  "68.4",
+  "70.3",
+  "70.5",
+  "70.8",
+  "71.4"
+ ],
+ "edits": [
+  {
+   "old": "The header of the Arabic text saved from Wikisource places",
+   "new": "The header of the Arabic text on Wikisource places"
+  },
+  {
+   "old": "which the saved Wikisource text gives in full",
+   "new": "which the Wikisource text gives in full"
+  },
+  {
+   "old": "clause zā' of the agreement as saved.",
+   "new": "clause zā' of the agreement as published."
+  },
+  {
+   "old": "the saved text lacks an 'or' between",
+   "new": "the Arabic text lacks an 'or' between"
+  },
+  {
+   "old": "while the saved text of the constitution dates",
+   "new": "while the text of the constitution dates"
+  },
+  {
+   "old": "and the saved constitution prints the text:",
+   "new": "and the text of the constitution reads:"
+  }
+ ],
  "qedits": [
-  {"old": "The opening asks how power was to be shared and who was to guarantee the sharing;", "new": "The opening says scholars dispute what the agreement was;"},
-  {"old": "The paragraph beginning 'Here is what the reading covers' and the section 'What it adds up to'.", "new": "The second paragraph and the section 'What it adds up to'."},
-  {"old": "The reading says the text calls for troops to move east, 'not out of the country', and", "new": "The reading says the text calls for troops to move east 'while staying in the country', and"},
-  {"old": "UN forces appear only in the chapter on Israel, not in the Syria clause.", "new": "The Syria clause mentions no United Nations forces; the UN appears only in the chapter on Israel, through its resolutions."},
-  {"old": "The four paragraphs on Traboulsi in 'Two verdicts from January 1990'.", "new": "The paragraphs on Traboulsi in 'Two verdicts from January 1990'."},
-  {"old": "The paragraph beginning 'The constitution amended in 1990'.", "new": "The paragraph beginning 'When the constitution was amended in 1990'."}
- ]}
+  {
+   "old": "The opening asks how power was to be shared and who was to guarantee the sharing;",
+   "new": "The opening says scholars dispute what the agreement was;"
+  },
+  {
+   "old": "The paragraph beginning 'Here is what the reading covers' and the section 'What it adds up to'.",
+   "new": "The second paragraph and the section 'What it adds up to'."
+  },
+  {
+   "old": "The reading says the text calls for troops to move east, 'not out of the country', and",
+   "new": "The reading says the text calls for troops to move east 'while staying in the country', and"
+  },
+  {
+   "old": "UN forces appear only in the chapter on Israel, not in the Syria clause.",
+   "new": "The Syria clause mentions no United Nations forces; the UN appears only in the chapter on Israel, through its resolutions."
+  },
+  {
+   "old": "The four paragraphs on Traboulsi in 'Two verdicts from January 1990'.",
+   "new": "The paragraphs on Traboulsi in 'Two verdicts from January 1990'."
+  },
+  {
+   "old": "The paragraph beginning 'The constitution amended in 1990'.",
+   "new": "The paragraph beginning 'When the constitution was amended in 1990'."
+  },
+  {
+   "old": "of the agreement as saved'.",
+   "new": "of the agreement as published'."
+  }
+ ]
+}

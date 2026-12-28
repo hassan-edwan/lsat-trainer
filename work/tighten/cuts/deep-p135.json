@@ -1,0 +1,67 @@
+{
+ "cut": [
+  "13.3",
+  "13.5",
+  "16.4",
+  "17.4",
+  "17.5",
+  "18.7",
+  "20.5",
+  "27.7",
+  "30.4",
+  "33.4",
+  "33.5",
+  "34.4",
+  "39.5",
+  "39.8",
+  "43.6",
+  "45.8",
+  "46.9",
+  "46.10",
+  "12.4",
+  "12.5",
+  "16.5",
+  "16.6",
+  "43.5"
+ ],
+ "edits": [
+  {
+   "old": "The Mufti even bought",
+   "new": "The Mufti of Jerusalem even bought"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "says its cleanness 'is what the rest of the scholarship has put to the test,'",
+   "new": "says it is 'a clean story, and the rest of the scholarship has tested it hard,'"
+  },
+  {
+   "old": "The 'what this covers' paragraph, the sentence",
+   "new": "The second paragraph, the sentence"
+  },
+  {
+   "old": "'Doumani stresses the rope; Nadan, the lifeline,'",
+   "new": "'Doumani stresses the rope and Nadan the lifeline,'"
+  },
+  {
+   "old": "who had rested on the same ground. A register, after all, has room for only one name.'",
+   "new": "who had depended on the same ground.'"
+  },
+  {
+   "old": "after the Sursuq companies sold it to Zionist and Templer buyers before 1914",
+   "new": "after the Sursuq companies sold it to Zionist buyers before 1914"
+  },
+  {
+   "old": "('title had changed hands many times, and the people had mostly stayed')",
+   "new": "('title had changed hands many times while the people had mostly stayed')"
+  },
+  {
+   "old": "'Deeds without evictions' and the opening of",
+   "new": "The last paragraphs of 'The valley, 1869-1914' and the opening of"
+  },
+  {
+   "old": "decades before the sales to Zionist and Templer buyers.",
+   "new": "decades before the sales to Zionist buyers."
+  }
+ ]
+}

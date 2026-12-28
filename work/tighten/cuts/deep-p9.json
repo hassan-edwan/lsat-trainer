@@ -1,0 +1,13 @@
+{"cut": ["5.5","6.3","6.4","7.3","8.3","9.4","17.6","19.6","27.4","29.6","47.3","52.4","55.2","55.3","39.5","50.4"],
+ "edits": [
+  {"old": "Ahlwardt proposed a third", "new": "The scholar W. Ahlwardt proposed a third"},
+  {"old": "while Ibn Jinni reserved", "new": "while the grammarian Ibn Jinni reserved"}
+ ],
+ "qedits": [
+  {"old": "'The open question is whether the thread was only rhyme and metre ... or an order that a reader can learn to see.'", "new": "'What remains open is whether the thread was only rhyme and metre ... or an order that a reader can learn to see.'"},
+  {"old": "'The debate has not ended in a verdict'", "new": "'The debate has reached no verdict'"},
+  {"old": "'Jones and Ismail saw the same six panels. Jones called them acts of one play. Ismail called them six poems on one thread.'", "new": "'Jones and Ismail saw the same six panels, but Jones called them acts of one play and Ismail called them six poems on one thread.'"},
+  {"old": "the paragraph beginning 'Set this beside Jones'", "new": "the paragraph beginning 'Jones had seen the same divisions'"},
+  {"old": "'Each reading sees a coherent poem; they disagree about what kind of coherence it is.'", "new": "'Each finds a coherent poem, and they disagree about what kind of coherence it is.'"},
+  {"old": "the paragraph beginning 'Now comes the passage that answers Nicholson most directly'", "new": "the paragraph beginning 'The journey answers Nicholson most directly'"}
+ ]}

@@ -1,14 +1,101 @@
-{"cut": ["2.1","6.5","7.4","8.2","8.3","8.4","11.6","12.4","12.5","12.6","17.9","18.6","24.6","24.7","27.5","28.3","28.7","28.8","31.4","32.9","33.8","33.9","37.3","38.4","39.7","43.9","44.6","48.9","54.5"],
- "edits": [],
+{
+ "cut": [
+  "2.1",
+  "6.5",
+  "7.4",
+  "8.2",
+  "8.3",
+  "8.4",
+  "11.6",
+  "12.4",
+  "12.5",
+  "12.6",
+  "17.9",
+  "18.6",
+  "24.6",
+  "24.7",
+  "27.5",
+  "28.3",
+  "28.7",
+  "28.8",
+  "31.4",
+  "32.9",
+  "33.8",
+  "33.9",
+  "37.3",
+  "38.4",
+  "39.7",
+  "43.9",
+  "44.6",
+  "48.9",
+  "54.5"
+ ],
+ "edits": [
+  {
+   "old": "The thesis that anchors this reading was written to indict Saddam",
+   "new": "The main source here, a doctoral thesis, was written to indict Saddam"
+  },
+  {
+   "old": "No other saved source makes that charge.",
+   "new": "No other source used here makes that charge."
+  },
+  {
+   "old": "nearly alone among the saved sources",
+   "new": "nearly alone among the sources used here"
+  },
+  {
+   "old": "The saved encyclopedia reports a qualification",
+   "new": "An encyclopedia used here reports a qualification"
+  },
+  {
+   "old": "and the saved sources allow this reading to report only the outline of that argument.",
+   "new": "and only the outline of that argument is reported here."
+  }
+ ],
  "qedits": [
-  {"old": "and closes by saying that 'what remains contested is almost everything that matters', including what kind of regime he built.", "new": "and closes by listing what is 'still open', including whether his state was totalitarian or tribal."},
-  {"old": "contrasts them with the guard's phone video at the execution, and the last section goes 'back, finally, to the hall in July 1979', where al-Kayssi 'reads the tears as theatre and the film as a warning'.", "new": "contrasts them with the guard's phone video at the execution, and 'Twenty-two names' returns to the hall, where the thesis 'reads the tears as theatre and the film as a warning that nobody was safe'."},
-  {"old": "The first paragraph and the last paragraph.", "new": "The first paragraph and 'Twenty-two names: the summer of 1979'."},
-  {"old": "The scene is the reading's opening image and its closing callback.", "new": "The scene is the reading's opening image, and the account of the purge calls it back."},
-  {"old": "the reading says that for al-Kayssi the episode's meaning 'lies in the word complicity':", "new": "the reading says that 'for al-Kayssi the episode turns on complicity':"},
-  {"old": "That is close to Nayli's account, not the thesis's, which treats the plot as fabricated or exaggerated.", "new": "That is close to Nayli's account, not the thesis's, which reads the tears as theatre and the purge as a device of complicity."},
-  {"old": "as distinct from the one who drives from behind; the cult of", "new": "as distinct from the one who drives from behind, and the cult of"},
-  {"old": "claimed the first and, its critics say, practised the second.", "new": "claimed the first while, its critics say, practising the second."},
-  {"old": "'Twenty-two names' says of 16 July 1979: 'Every source agrees on the date; they disagree on why.'", "new": "'Twenty-two names' says that 'every source agrees that al-Bakr resigned on 16 July 1979', yet 'they disagree about why he went.'"},
-  {"old": "sixteen (the reading on Iraq)", "new": "sixteen (by another count)"}
- ]}
+  {
+   "old": "and closes by saying that 'what remains contested is almost everything that matters', including what kind of regime he built.",
+   "new": "and closes by listing what is 'still open', including whether his state was totalitarian or tribal."
+  },
+  {
+   "old": "contrasts them with the guard's phone video at the execution, and the last section goes 'back, finally, to the hall in July 1979', where al-Kayssi 'reads the tears as theatre and the film as a warning'.",
+   "new": "contrasts them with the guard's phone video at the execution, and 'Twenty-two names' returns to the hall, where the thesis 'reads the tears as theatre and the film as a warning that nobody was safe'."
+  },
+  {
+   "old": "The first paragraph and the last paragraph.",
+   "new": "The first paragraph and 'Twenty-two names: the summer of 1979'."
+  },
+  {
+   "old": "The scene is the reading's opening image and its closing callback.",
+   "new": "The scene is the reading's opening image, and the account of the purge calls it back."
+  },
+  {
+   "old": "the reading says that for al-Kayssi the episode's meaning 'lies in the word complicity':",
+   "new": "the reading says that 'for al-Kayssi the episode turns on complicity':"
+  },
+  {
+   "old": "That is close to Nayli's account, not the thesis's, which treats the plot as fabricated or exaggerated.",
+   "new": "That is close to Nayli's account, not the thesis's, which reads the tears as theatre and the purge as a device of complicity."
+  },
+  {
+   "old": "as distinct from the one who drives from behind; the cult of",
+   "new": "as distinct from the one who drives from behind, and the cult of"
+  },
+  {
+   "old": "claimed the first and, its critics say, practised the second.",
+   "new": "claimed the first while, its critics say, practising the second."
+  },
+  {
+   "old": "'Twenty-two names' says of 16 July 1979: 'Every source agrees on the date; they disagree on why.'",
+   "new": "'Twenty-two names' says that 'every source agrees that al-Bakr resigned on 16 July 1979', yet 'they disagree about why he went.'"
+  },
+  {
+   "old": "sixteen (the reading on Iraq)",
+   "new": "sixteen (by another count)"
+  },
+  {
+   "old": "According to the reading, the saved sources give different accounts",
+   "new": "According to the reading, the sources used here give different accounts"
+  }
+ ]
+}

@@ -484,3 +484,13 @@ deep-thy-recognition
 deep-tr-gender
 deep-tr-kalam
 deep-wt-averroism
+deep-tr-quran
+deep-tr-usul
+deep-wt-biruni
+deep-wt-christarabic
+deep-wt-maimonides
+deep-p1
+deep-p9
+deep-p41
+deep-p69
+deep-p135

@@ -1,3 +1,40 @@
-{"cut": ["5.5","6.5","48.4","54.6","8.7","9.3","13.4","17.3","20.7","21.3","23.4","29.5","31.4","35.4","36.6","43.1","43.5","44.5","46.6","49.5","52.3"],
- "edits": [{"old": "Naamoun's study draws out", "new": "The Algerian scholar Sonia Naamoun's 2025 study draws out"}],
- "qedits": []}
+{
+ "cut": [
+  "5.5",
+  "6.5",
+  "48.4",
+  "54.6",
+  "8.7",
+  "9.3",
+  "13.4",
+  "17.3",
+  "20.7",
+  "21.3",
+  "23.4",
+  "29.5",
+  "31.4",
+  "35.4",
+  "36.6",
+  "43.1",
+  "43.5",
+  "44.5",
+  "46.6",
+  "49.5",
+  "52.3"
+ ],
+ "edits": [
+  {
+   "old": "Naamoun's study draws out",
+   "new": "The Algerian scholar Sonia Naamoun's 2025 study draws out"
+  },
+  {
+   "old": "The clearest statement of that turn in the saved sources is",
+   "new": "The clearest statement of that turn among the sources used here is"
+  },
+  {
+   "old": "The fullest survey in the saved sources is in Arabic",
+   "new": "The fullest survey among the sources used here is in Arabic"
+  }
+ ],
+ "qedits": []
+}
