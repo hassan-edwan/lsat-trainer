@@ -1,0 +1,15 @@
+{"cut": ["3","7.3","8.2","11.2","19.4","20.7","26.3","26.4","31.6","32.3","34.3","36.3","37.6","46.3","50.3","57.5","57.8","60.8","61.7","63.3","63.4","63.5","63.6"],
+ "edits": [
+  {"old": "came out in a public exchange with al-Jabiri.", "new": "came out in a public exchange with Muhammad 'Abid al-Jabiri."},
+  {"old": "In another book, as Jum'a reports,", "new": "In another book, as Sabah Jum'a reports,"}
+ ],
+ "qedits": [
+  {"old": "the 'what this covers' paragraph names the phenomenology, the Heritage and Renewal project and Occidentalism; 'What it adds up to' says the prophet 'was there all along' and that it remains contested 'whether the two Hasans could ever have been one'.", "new": "the body moves through the phenomenology, the Heritage and Renewal project and Occidentalism; 'What it adds up to' says 'Each of Hanafi's methods arrived carrying a mission' and that what remains contested is 'whether the philosopher and the prophet in Hanafi can be separated'."},
+  {"old": "Morrissey and Nettler say the heritage's adaptability is permitted by the Qur'an and Sunna; nothing says legal theory rejected them.", "new": "Nothing in the reading says legal theory rejected the Qur'an and Sunna."},
+  {"old": "Kassab says he wrote admiringly of Camilo Torres and notes only that he did not compare the two theologies. The reading does not say he never read the texts.", "new": "Kassab says he wrote admiringly of Camilo Torres. The reading does not say he never read the texts."},
+  {"old": "the reading says: 'Hanafi rejects the word 'almaniyya as foreign and then applies it to Islam; he means by \\\"true secularism\\\" not the separation of religion and the world but their union.'", "new": "the reading says: 'Hanafi rejects the word 'almaniyya as foreign and then applies it to Islam, and by \\\"true secularism\\\" he means the union of religion and the world rather than their separation.'"},
+  {"old": "'A secular religion?', fourth paragraph.", "new": "'A secular religion?', third paragraph."},
+  {"old": "Hanafi rejected the Mashriq-Maghrib division; nothing is said about his rejecting Ibn Rushd.", "new": "Nothing is said about his praising al-Jabiri's rationalism or rejecting Ibn Rushd."},
+  {"old": "Going to the west is a sense of other forms (gharraba, aghraba), not of istaghraba as the reading presents it.", "new": "The reading gives Lane's sense of istaghraba as holding something strange, not travelling westward."},
+  {"old": "'The prophet on trial', third paragraph.", "new": "'The prophet on trial', the paragraph on al-'Alim."}
+ ]}

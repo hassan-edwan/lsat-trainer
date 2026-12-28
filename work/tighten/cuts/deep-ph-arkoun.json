@@ -1,0 +1,64 @@
+{
+ "cut": [
+  "2.2",
+  "4.4",
+  "5.8",
+  "9.12",
+  "18.3",
+  "20.8",
+  "22.6",
+  "22.7",
+  "27.3",
+  "27.4",
+  "29.5",
+  "29.7",
+  "30.4",
+  "35.7",
+  "35.8",
+  "36.6",
+  "40.5",
+  "48.6",
+  "48.7",
+  "52"
+ ],
+ "edits": [
+  {
+   "old": "On this view the politics lies in the concepts, and the rest of this reading tests that claim.",
+   "new": "On this view the politics lies in the concepts."
+  },
+  {
+   "old": "His critics, as the next section shows, asked",
+   "new": "His critics asked"
+  },
+  {
+   "old": "It claims instead that his concepts",
+   "new": "It claims that his concepts"
+  },
+  {
+   "old": "Filali-Ansary called him",
+   "new": "Abdou Filali-Ansary called him"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and the final section.",
+   "new": "The opening paragraphs and the final section."
+  },
+  {
+   "old": "The French edition used the title 'without hesitation'; it was the Arabic edition that changed.",
+   "new": "The reading says the title had to change only for the Arabic edition."
+  },
+  {
+   "old": "Lakhal's point is that naqd was never joined to Islamic reason, not that Arabic lacks the word.",
+   "new": "The opening reports Arkoun's own account that Arabic would not bear joining critique to Islamic reason, not a claim that Arabic lacks the word."
+  },
+  {
+   "old": "the last section goes back to 'the cover that Arabic would not accept'",
+   "new": "the last section goes back to 'the title that Arabic would not accept'"
+  },
+  {
+   "old": "the paragraph beginning 'Karoui does not simply accept the reading.'",
+   "new": "the paragraph beginning 'Karoui questions this reading.'"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"cut": ["2.3","3","6","8.5","12.6","18.6","20.5","25.9","39.9","49.5","50.8","51.7","52.6","52.7","53.4","60.6","61.4"],
+ "edits": [],
+ "qedits": [
+  {"old": "The opening paragraphs say the reading sets out Kant's argument and then follows his Muslim readers;", "new": "The opening paragraphs pose the question Kant's Muslim readers have argued over;"},
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The opening paragraphs and 'What it adds up to'."},
+  {"old": "The reading says 'None of these readers has won'", "new": "The reading says 'None of these readings has prevailed'"},
+  {"old": "says Copernicus 'did not say the stars were in the astronomer's head' but that part", "new": "says Copernicus 'left the stars where they were' and said only that part"},
+  {"old": "the paragraph beginning 'Notice what the comparison does and does not claim.'", "new": "the paragraph beginning 'The comparison claims less than it may seem to.'"},
+  {"old": "The reading rules this out: Copernicus 'did not say the stars were in the astronomer's head'.", "new": "The reading rules this out: Copernicus 'left the stars where they were'."}
+ ]}

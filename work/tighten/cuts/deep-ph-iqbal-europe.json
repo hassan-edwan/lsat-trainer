@@ -1,0 +1,7 @@
+{"cut": ["3","5.1","5.4","8.2","8.3","8.4","9.5","9.7","12.6","13.9","16.8","16.9","21.8","21.9","21.10","22.7","22.8","22.9","23.6","29.4","35.3","35.4","42.4","47.6","49.5","50.6","51.6","51.13","51.14","56.4","56.5","68.8","74.6","74.7"],
+ "edits": [{"old": "built on those translations", "new": "built on Arabic translations of Iqbal"}],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph sets out the pattern", "new": "The opening paragraphs set out the pattern"},
+  {"old": "leaves open 'whether this was a reading or a raid'", "new": "leaves open whether Iqbal 'read the Europeans faithfully or used them for his own ends'"},
+  {"old": "'We can aspire only for what is absolutely new'", "new": "'We can aspire only to what is absolutely new'"}
+ ]}

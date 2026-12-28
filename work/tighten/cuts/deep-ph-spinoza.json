@@ -1,0 +1,5 @@
+{"cut": ["3.4","3.5","3.6","3.7","8.1","9.7","14.1","17.7","20.5","22.5","26.5","28.8","29.4","29.5","34.6","36","40.5","42.4","49.5","52.6","52.7","53.3","54.6","55.4","62.6"],
+ "edits": [{"old": "Every one of these claims meets the same test.", "new": "Every claim of borrowing meets the same test."},
+           {"old": "What the saved sources do not supply", "new": "What the sources used here do not supply"},
+           {"old": "He also placed a Muslim milieu beside Spinoza", "new": "He placed a Muslim milieu beside Spinoza"}],
+ "qedits": []}

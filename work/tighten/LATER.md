@@ -19,3 +19,5 @@
 Re-scan all texts for: saved sources / saved for this reading / sources saved / not saved / on disk / be paraphrased / may not be quoted / could (not) consult / not among the sources / anchor (meaning main source), and fix them in the readings that were already tightened.
 - deep-lit-womenwest 45.6: "Zeidan and Brooks" never introduced.
 - deep-logic-bayes 60.3: "Johnson" never introduced.
+- deep-ph-arkoun: "Lakhal" never introduced by full name.
+- deep-pe-money: "This reading could not find that sentence…" is a research note, but Q6 relies on it; reword the sentence and Q6 together.

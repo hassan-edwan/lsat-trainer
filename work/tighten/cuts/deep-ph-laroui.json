@@ -1,0 +1,9 @@
+{"cut": ["3.2","3.3","3.4","6.3","6.4","8.2","8.4","11.4","14.3","17.4","19.3","21.8","25.7","30.2","35.3","38.7","39.6","47.6","47.7","50.8","50.10","51.1","54.9","55.5","56.4","57.4","63.5","63.6","64.5","64.6"],
+ "edits": [
+  {"old": ", and whose reading anchors this one.", "new": "."},
+  {"old": "In between came a brief political career.", "new": "Then came a brief political career."},
+  {"old": "Taha Abd al-Rahman, Viersen shows,", "new": "Taha Abd al-Rahman, Harald Viersen shows,"}
+ ],
+ "qedits": [
+  {"old": "'Amil 'refused the image altogether'", "new": "'Amil 'refused the image'"}
+ ]}

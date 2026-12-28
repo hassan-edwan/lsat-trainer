@@ -1,0 +1,77 @@
+{
+ "cut": [
+  "2.1",
+  "2.2",
+  "2.3",
+  "4.5",
+  "5.3",
+  "7.6",
+  "7.8",
+  "14.4",
+  "14.6",
+  "16.3",
+  "25.1",
+  "32.3",
+  "32.5",
+  "33.6",
+  "33.7",
+  "33.8",
+  "36.5",
+  "36.6",
+  "36.7",
+  "47.4",
+  "49.3",
+  "49.4",
+  "52.5",
+  "52.6",
+  "58.2",
+  "58.3",
+  "58.4",
+  "58.5",
+  "58.6"
+ ],
+ "edits": [
+  {
+   "old": "The Edinburgh thesis of the political theorist Gisli Vogler, discussed below, puts",
+   "new": "The Edinburgh thesis of the political theorist Gisli Vogler puts"
+  },
+  {
+   "old": "which an Algerian article discussed below calls by its Socratic name",
+   "new": "which an Algerian article calls by its Socratic name"
+  },
+  {
+   "old": "most of the Arabic work saved for this reading comes from a single circle",
+   "new": "most of the Arabic work used here comes from a single circle"
+  },
+  {
+   "old": "Of the four Arabic articles saved here,",
+   "new": "Of the four Arabic articles used here,"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "Gurs is called the 'hidden subject of the first book' only",
+   "new": "Gurs is called 'the hidden subject of her first book' only"
+  },
+  {
+   "old": "Breen is described as 'admiring and severe'; the reading",
+   "new": "Breen is said to admire the radicalism of her politics, but the reading"
+  },
+  {
+   "old": "The hook says the volume 'consisted of a heading'; the judging section ends 'That page, in the typewriter, carried a title and two epigraphs', and the closing section opens 'Go back to the typewriter' and ends on the word 'Judging'.",
+   "new": "The opening describes a single sheet in the typewriter with a title, 'Judging,' and two epigraphs; the judging section ends 'since the page in the typewriter carried only a title and two epigraphs', and the closing section opens 'The page headed \\\"Judging\\\" stayed blank' and ends on the volume she meant to call 'Judging'."
+  },
+  {
+   "old": "Cesarani argues Arendt 'underrated an antisemitism that strongly drove him'; her defenders answer that 'the banality was the banality of the man, his shallowness and clichés'",
+   "new": "Cesarani argues Arendt 'underrated the antisemitism that strongly drove him'; her defenders answer that 'the banality she meant was the banality of the man, his shallowness and his clichés'"
+  },
+  {
+   "old": "The article discusses her presence at the trial; nothing suggests it denies it.",
+   "new": "Nothing in the reading suggests the article denies it."
+  },
+  {
+   "old": "the reading says the article 'reads Arendt as saying that Eichmann had no personal motives and was not an antisemite, a stronger claim than the encyclopedia's careful formula that she never denied his antisemitism'",
+   "new": "the reading says the article 'reads Arendt as saying that Eichmann had no personal motives and was not an antisemite', which is 'a stronger claim than the encyclopedia's careful formula that she never denied his antisemitism'"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"cut": ["1.5","1.6","1.7","4.4","13.5","13.6","21.3","24.4","26.6","28.5","28.6","32.3","33.2","33.3","33.5","33.6","33.7","35.9","41.2","43.4","43.6","55","56.2","56.3","56.4"],
+ "edits": [],
+ "qedits": [
+  {"old": "reads 'less like a critique of Orientalist discourse than an unwitting instance of it'", "new": "'reads more like an unwitting instance of Orientalist discourse than a critique of it'"},
+  {"old": "Hallaq, as Youcef reports,", "new": "Hallaq, as Youcef Rahim reports,"},
+  {"old": "while El-Yousfi's objection 'is the opposite', that", "new": "while El-Yousfi's objection 'runs the other way': that"},
+  {"old": "The reading explicitly calls the second objection 'the opposite' of the first.", "new": "The reading explicitly says the second objection 'runs the other way'."},
+  {"old": "The reading calls El-Yousfi's objection the opposite, not a restatement.", "new": "The reading says El-Yousfi's objection runs the other way, not that it restates the first."}
+ ]}
