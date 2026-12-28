@@ -1,0 +1,65 @@
+{
+ "cut": [
+  "2.1",
+  "4.6",
+  "6.3",
+  "6.4",
+  "6.5",
+  "9.2",
+  "9.8",
+  "9.9",
+  "18.7",
+  "20.4",
+  "21.11",
+  "29.4",
+  "29.6",
+  "30.9",
+  "30.10",
+  "30.11",
+  "37.3",
+  "37.6",
+  "41.9",
+  "41.10",
+  "42.7",
+  "49.10",
+  "51.4",
+  "51.6",
+  "51.7"
+ ],
+ "edits": [
+  {
+   "old": "The theme reading has set out the four Qur'anic directives on which that case rests.",
+   "new": "That case rests on four Qur'anic directives."
+  },
+  {
+   "old": "The sources this reading could open do not record",
+   "new": "The sources used here do not record"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "against the carriers of the sayings most hostile to women",
+   "new": "against the men who carried the sayings most hostile to women"
+  },
+  {
+   "old": "... 'she was supplying the first half of the sentence, an istidrak in the second sense of the word.'",
+   "new": "and on this view 'A'isha 'supplied the first half of the sentence, an istidrak in the second sense of the word.'"
+  },
+  {
+   "old": "calls the arrangement 'Rehman's point about canon in miniature' and ends: 'The correction was never lost. It was filed next door.' Rehman's Conclusion holds that 'A'isha's correctives 'are frequently recorded side-by-side with those to whom she is responding' but were reduced to opinion or outweighed.",
+   "new": "says that the arrangement 'makes Rehman's point about the canon in miniature' and ends: 'The correction was preserved, filed in the very next chapter.' Elsewhere the reading reports Rehman's view that the exclusion of 'A'isha's version from al-Bukhari is the outcome of an 'all-too-human process of collection and canonisation'."
+  },
+  {
+   "old": "'the report in Muslim shows the hearers doubting Abu Hurayra and going to the Prophet's wives to check; Marwan ... sent them back to refute him.'",
+   "new": "the report in Muslim shows the hearers doubting Abu Hurayra and going to the Prophet's wives to check, and Marwan, the governor, sent them back to 'refute' him."
+  },
+  {
+   "old": "'recalled the hadith under dubious circumstances",
+   "new": "'recalled the saying under dubious circumstances"
+  },
+  {
+   "old": "'The cure for Mernissi's psychology is more method, not less'",
+   "new": "for Rehman 'the cure for Mernissi's psychology is more method'"
+  }
+ ]
+}

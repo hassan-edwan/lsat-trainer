@@ -1,0 +1,28 @@
+{
+ "cut": [
+  "5.4",
+  "8.1",
+  "8.5",
+  "12.4",
+  "18.2",
+  "18.3",
+  "26.4",
+  "30.1",
+  "31.5",
+  "35.7",
+  "37.6",
+  "38.5",
+  "42.3",
+  "53.5",
+  "58",
+  "61.4",
+  "2.2"
+ ],
+ "edits": [
+  {
+   "old": "It rejects theories of fixed cultures",
+   "new": "The book's conclusion rejects theories of fixed cultures"
+  }
+ ],
+ "qedits": []
+}

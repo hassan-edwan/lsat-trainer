@@ -1,0 +1,59 @@
+{
+ "cut": [
+  "5.2",
+  "8.6",
+  "12.4",
+  "16.5",
+  "16.6",
+  "33",
+  "35.4",
+  "37.8",
+  "41.6",
+  "42.7",
+  "43.3",
+  "46.4",
+  "12.6",
+  "42.5",
+  "42.6"
+ ],
+ "edits": [
+  {
+   "old": "Its first volume, read here, covers",
+   "new": "Its first volume covers"
+  },
+  {
+   "old": "and it answers in its second volume and its general discussion, beyond the chapters read here.",
+   "new": "and it answers in its second volume and its general discussion."
+  },
+  {
+   "old": "Ahmad Amin, as that reading recalls, thought",
+   "new": "Ahmad Amin thought"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "('does not look like a book to order')",
+   "new": "('does not look like a book written to order')"
+  },
+  {
+   "old": "'Reporting a doctrine, he insists, is not holding it.'",
+   "new": "'Reporting a doctrine, al-Jahiz insists, is not holding it.'"
+  },
+  {
+   "old": "'Al-Jahiz himself answered a critic ...'",
+   "new": "'Al-Jahiz answered a critic ...'"
+  },
+  {
+   "old": "The reading dates the early Hayawan volumes after 229 and the Jawabat before 202.",
+   "new": "The reading dates the early volumes of the Book of Animals to the end of al-Wathiq's reign, before 232, and the Jawabat before 202."
+  },
+  {
+   "old": "The reading presents the Misers as 'the same art turned to comedy': it sets out the misers' arguments ('why they called avarice good management') and concludes that 'a writer who could",
+   "new": "The reading says the Misers 'turns the same art to comedy': it sets out the misers' arguments ('why did they call avarice good management') and concludes that 'The writer who could"
+  },
+  {
+   "old": "The Shu'ubiyya material is left to another reading; nothing here calls the Misers his fullest attack.",
+   "new": "The defence against the Shu'ubiyya is in the Book of Eloquence; nothing here calls the Misers his fullest attack."
+  }
+ ]
+}

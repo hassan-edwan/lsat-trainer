@@ -1,7 +1,48 @@
-{"cut": ["3.3","11.7","12.5","14.7","18.5","22.5","24.7","26.3","26.5","29.4","33.5","36.5","37.5","47.7","48.4","50.6","50.7","54.3","54.4","54.6","54.9"],
-"edits": [],
-"qedits": [
- {"old": "The opening says Ali's claim is that 'the centre of al-Banna's project was not the state but the self', and 'What it adds up to' says his thought 'starts not from the state but from the self, and his politics grow from a theory of how selves are made'", "new": "The opening says Ali argues that 'al-Banna's project centred on the self rather than the state', and 'What it adds up to' says his thought 'starts from the self rather than the state, and that his politics grow from a theory of how selves are made'"},
- {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The opening paragraphs and 'What it adds up to'."},
- {"old": "'The vertical bond between master and disciple became a horizontal bond between brothers. In place of the shaykh stood the community itself.'", "new": "'The vertical bond between master and disciple became a horizontal bond between brothers, and the community itself took the shaykh's place.'"}
-]}
+{
+ "cut": [
+  "3.3",
+  "11.7",
+  "12.5",
+  "14.7",
+  "18.5",
+  "22.5",
+  "24.7",
+  "26.3",
+  "26.5",
+  "29.4",
+  "33.5",
+  "36.5",
+  "37.5",
+  "47.7",
+  "48.4",
+  "50.6",
+  "50.7",
+  "54.3",
+  "54.4",
+  "54.6",
+  "54.9",
+  "28.1",
+  "30.3",
+  "47.2",
+  "52.6",
+  "18.2",
+  "26.6",
+  "48.3",
+  "23.6"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "The opening says Ali's claim is that 'the centre of al-Banna's project was not the state but the self', and 'What it adds up to' says his thought 'starts not from the state but from the self, and his politics grow from a theory of how selves are made'",
+   "new": "The opening says Ali argues that 'al-Banna's project centred on the self rather than the state', and 'What it adds up to' says his thought 'starts from the self rather than the state, and that his politics grow from a theory of how selves are made'"
+  },
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The opening paragraphs and 'What it adds up to'."
+  },
+  {
+   "old": "'The vertical bond between master and disciple became a horizontal bond between brothers. In place of the shaykh stood the community itself.'",
+   "new": "'The vertical bond between master and disciple became a horizontal bond between brothers, and the community itself took the shaykh's place.'"
+  }
+ ]
+}

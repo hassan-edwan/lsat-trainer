@@ -434,3 +434,15 @@ deep-th-adwan
 deep-th-afghani
 deep-th-aflaq
 deep-th-ghannushi
+deep-th-arslan
+deep-th-ashari
+deep-th-banna
+deep-th-bishara
+deep-th-ibnarabi
+deep-th-ibnbadis
+deep-th-ibntaymiyya
+deep-th-jabiri
+deep-th-jahiz
+deep-th-juwayni
+deep-th-kindi
+deep-th-mernissi
