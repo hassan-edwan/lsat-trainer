@@ -1,0 +1,14 @@
+{"cut": ["5.3","6.1","6.6","10.7","15.4","16.4","20","21.6","21.7","23.3","24.4","26.6","28.9","41.3","42.8","45.5","45.6","46.6"],
+ "edits": [
+  {"old": "in the Kuzari is this reading's anchor for Halevi, places", "new": "in the Kuzari is the main source here for Halevi, places"},
+  {"old": "Dani Rabinowitz, whose 2013 Oxford doctoral thesis Knowledge by Way of Prophecy is this reading's anchor for the Guide's epistemology, shows", "new": "Dani Rabinowitz, in his 2013 Oxford doctoral thesis Knowledge by Way of Prophecy, shows"},
+  {"old": "which Morrissey recovers.", "new": "which Fitzroy Morrissey's 2021 article on the teachers of Samuel Stern recovers."},
+  {"old": "answers with Davidson himself, who held", "new": "answers with Herbert Davidson, who held"}
+ ],
+ "qedits": [
+  {"old": "'not that he believed in Islam'", "new": "'without believing in Islam'"},
+  {"old": "the last section goes 'back to the dream', calls", "new": "the last section returns to the dream, calls"},
+  {"old": "Al-Ghazali's crisis belongs to another reading and is not what the scene illustrates.", "new": "The scene concerns the philosopher's God; al-Ghazali appears only later, as a source for Halevi."},
+  {"old": "'the Kuzari alone is the wrong evidence: read with the poems, Halevi is not held captive by reason but reaching past it'", "new": "'the Kuzari alone is the wrong evidence, and that read with the poems, Halevi is reaching past reason rather than held captive by it'"},
+  {"old": "Retranslation is Ibn Falaquera's method and is not the 'widening' the reading describes.", "new": "Retranslation is not the 'widening' the reading describes."}
+ ]}

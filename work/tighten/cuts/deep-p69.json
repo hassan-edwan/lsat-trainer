@@ -1,0 +1,17 @@
+{"cut": ["2.1","2.2","4.3","4.4","5.1","5.2","6.6","7.6","12.4","12.8","14.4","17.7","20.5","20.6","26.5","31.6","39.7","39.8","40.6","43.8","45"],
+ "edits": [
+  {"old": "Its central question, whether an elected assembly", "new": "The lecture's central question, whether an elected assembly"}
+ ],
+ "qedits": [
+  {"old": "The fourth paragraph of 'Rereading the four sources'.", "new": "The third paragraph of 'Rereading the four sources'."},
+  {"old": "three causes of juristic conservatism (fourth paragraph), sectarian growth as a reason an assembly is now the only possible ijma' (seventh paragraph)", "new": "three causes of juristic conservatism (in 'Why the door seemed shut'), sectarian growth as a reason an assembly is now the only possible ijma' (third paragraph of 'Rereading the four sources')"},
+  {"old": "The qualification requirement appears in the ninth paragraph as", "new": "The qualification requirement appears in 'Objections from both sides' as"},
+  {"old": "CORRECT. The seventh paragraph reports that", "new": "CORRECT. The third paragraph of 'Rereading the four sources' reports that"},
+  {"old": "CORRECT. The eleventh paragraph says Iqbal 'had already called the closure a fiction' but", "new": "CORRECT. The first paragraph of 'The history beneath the headline' says Iqbal 'called the closing of the door a fiction' but"},
+  {"old": "is the very point the lecture leaves least defined.'", "new": "is the point the lecture leaves least defined.'"},
+  {"old": "discussed in Iqbal's own lecture (eighth paragraph)", "new": "discussed in Iqbal's own lecture (in 'Rereading the four sources')"},
+  {"old": "CORRECT. The twelfth paragraph says", "new": "CORRECT. The second paragraph of 'The history beneath the headline' says"},
+  {"old": "Paragraph five gives the approval", "new": "The second and third paragraphs give the approval"},
+  {"old": "Paragraph six adds his criticism", "new": "The fourth paragraph adds his criticism"},
+  {"old": "The fifth paragraph says 'the endorsement was not unqualified' and", "new": "The third paragraph of the section says 'his endorsement had limits' and"}
+ ]}

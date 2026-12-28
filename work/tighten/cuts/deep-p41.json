@@ -1,0 +1,10 @@
+{"cut": ["2.2","2.3","2.4","2.5","7.5","9.8","10","13.6","16.1","16.3","21.1","24.3","24.5","28","31.4","33.3","39.1","39.7","39.8","42.9","47.6","50.3","51.6","58.7","58.8","58.9"],
+ "edits": [],
+ "qedits": [
+  {"old": "has touched only the manifest layer', so on Said's theory Lewis's corrections 'was never going to be enough.'", "new": "has touched only the manifest layer', so Lewis's corrections were a list 'which on Said's own theory could never be enough.'"},
+  {"old": "The second paragraph of 'Latent and manifest', and the last paragraph of 'The parable and the particulars'.", "new": "The second paragraph of 'Latent and manifest'."},
+  {"old": "has touched only the manifest layer ... On Said's own theory, that was never going to be enough.'", "new": "has touched only the manifest layer.' Lewis's list of corrected facts is one 'which on Said's own theory could never be enough.'"},
+  {"old": "'found his tool'", "new": "'found his main tool'"},
+  {"old": "The paragraph beginning 'Here is the point to carry away from the exchange.'", "new": "The last paragraph of 'Grabar's question and Lewis's rejoinder'."},
+  {"old": "'grants Lewis's premise that German scholarship cannot be explained by colonial rule, but denies that the thesis therefore falls to the ground, since it finds the power at home rather than abroad.'", "new": "'grants Lewis's premise that colonial rule cannot explain German scholarship, but it denies that the thesis therefore falls to the ground, since it finds the power at home instead of abroad.'"}
+ ]}

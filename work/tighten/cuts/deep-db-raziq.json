@@ -1,5 +1,62 @@
-{"cut": ["4.3","5.3","5.4","7.4","7.5","11.3","12.4","23.3","24.6","25.5","27.6","30.4","31.5","33.5","35.9","39","42.3","45.2","53.3","53.8","54.4","56.3","61.3","61.4","61.9","61.10"],
- "edits": [],
+{
+ "cut": [
+  "4.3",
+  "5.3",
+  "5.4",
+  "7.4",
+  "7.5",
+  "11.3",
+  "12.4",
+  "23.3",
+  "24.6",
+  "25.5",
+  "27.6",
+  "30.4",
+  "31.5",
+  "33.5",
+  "35.9",
+  "39",
+  "42.3",
+  "45.2",
+  "53.3",
+  "53.8",
+  "54.4",
+  "56.3",
+  "61.3",
+  "61.4",
+  "61.9",
+  "61.10"
+ ],
+ "edits": [
+  {
+   "old": "'Abd al-Raziq's book itself is not among the sources saved for this reading, so his words are quoted as his opponent",
+   "new": "'Abd al-Raziq's words are quoted here as his opponent"
+  },
+  {
+   "old": "and as other saved sources print them.",
+   "new": "and as other sources print them."
+  },
+  {
+   "old": "on which the saved sources lean one way",
+   "new": "on which the sources used here lean one way"
+  },
+  {
+   "old": "The Arabic studies saved for this reading divide",
+   "new": "The Arabic studies used here divide"
+  },
+  {
+   "old": "Aslam El-Soudani, whose copyright notice forbids quotation without the author's consent and which is therefore only paraphrased here, follows",
+   "new": "Aslam El-Soudani follows"
+  }
+ ],
  "qedits": [
-  {"old": "(E) is not argued; the reading points elsewhere for 'Abduh's pupils.", "new": "(E) is not argued in the reading."}
- ]}
+  {
+   "old": "(E) is not argued; the reading points elsewhere for 'Abduh's pupils.",
+   "new": "(E) is not argued in the reading."
+  },
+  {
+   "old": "According to the reading, the saved sources give differing accounts",
+   "new": "According to the reading, the sources used here give differing accounts"
+  }
+ ]
+}

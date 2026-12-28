@@ -1,0 +1,9 @@
+{"cut": ["2.8","4.5","8","10.2","12.5","25.2","25.3","31.3","31.4","33.4","33.5","34.5","35.4","37.5","37.6","42","48.6","51.3","58.3","59.4","62.2","63.5"],
+ "edits": [
+  {"old": "and the guide for this reading begins with a warning about that verb.", "new": "and the main study of his translations begins with a warning about that verb."},
+  {"old": "The guide is Noémie Verdon's", "new": "That study is Noémie Verdon's"}
+ ],
+ "qedits": [
+  {"old": "The hook notes that the paragraph after the proverb is 'a defence of the ear';", "new": "The hook notes that al-Biruni spent the rest of the paragraph defending the report that the proverb ranks lower;"},
+  {"old": "The first paragraph, the end of 'A scholar in the sultan's train', the Kanauj paragraph and the last section.", "new": "The first paragraph, the paragraph on his travels in 'A scholar in the sultan's train', the Kanauj paragraph and the last section."}
+ ]}

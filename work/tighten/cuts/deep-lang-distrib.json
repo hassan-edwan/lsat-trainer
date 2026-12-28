@@ -1,5 +1,153 @@
-{"cut": ["3.1","3.2","3.3","5.1","5.2","5.3","5.6","7.5","7.6","7.7","7.8","8.5","9.4","13.2","14.4","14.5","16.4","17.3","19.5","20.8","20.9","20.10","21.6","22.4","22.5","22.6","23","25.2","25.3","25.5","25.6","26.4","26.5","27.8","32.10","32.11","34.4","34.5","34.6","34.7","35","37","42.7","44.3","45.4","46.5","46.8","47.6","58.3","58.4","58.7","60.4","60.8"],
- "edits": [{"old": "Sapir explained why a century ago", "new": "The linguist Edward Sapir explained why a century ago"},
-           {"old": "Levy and colleagues later showed", "new": "Omer Levy and colleagues later showed"}],
- "qedits": [{"old": "for Harris meaning was 'an input ... not an output: a tool, not a target', used in the repetition test", "new": "Harris used meaning 'as a tool for finding them rather than as the thing to be found', in the repetition test"},
-            {"old": "the paragraph beginning 'Here the anchor issues a warning'", "new": "the paragraph beginning 'Geeraerts and colleagues warn against an easy genealogy'"}]}
+{
+ "cut": [
+  "3.1",
+  "3.2",
+  "3.3",
+  "5.1",
+  "5.2",
+  "5.3",
+  "5.6",
+  "7.5",
+  "7.6",
+  "7.7",
+  "7.8",
+  "8.5",
+  "9.4",
+  "13.2",
+  "14.4",
+  "14.5",
+  "16.4",
+  "17.3",
+  "19.5",
+  "20.8",
+  "20.9",
+  "20.10",
+  "21.6",
+  "22.4",
+  "22.5",
+  "22.6",
+  "23",
+  "25.2",
+  "25.3",
+  "25.5",
+  "25.6",
+  "26.4",
+  "26.5",
+  "27.8",
+  "32.10",
+  "32.11",
+  "34.4",
+  "34.5",
+  "34.6",
+  "34.7",
+  "35",
+  "37",
+  "42.7",
+  "44.3",
+  "45.4",
+  "46.5",
+  "46.8",
+  "47.6",
+  "58.3",
+  "58.4",
+  "58.7",
+  "60.4",
+  "60.8"
+ ],
+ "edits": [
+  {
+   "old": "Sapir explained why a century ago",
+   "new": "The linguist Edward Sapir explained why a century ago"
+  },
+  {
+   "old": "Levy and colleagues later showed",
+   "new": "Omer Levy and colleagues later showed"
+  },
+  {
+   "old": "The anchor is the open-access monograph",
+   "new": "The main source here is the open-access monograph"
+  },
+  {
+   "old": "relations, the anchor notes, is one",
+   "new": "relations, the monograph notes, is one"
+  },
+  {
+   "old": "as the anchor quotes them",
+   "new": "as the monograph quotes them"
+  },
+  {
+   "old": "and the anchor's example is otherworldliness",
+   "new": "and the monograph's example is otherworldliness"
+  },
+  {
+   "old": "and the anchor credits it with",
+   "new": "and the monograph credits it with"
+  },
+  {
+   "old": "The anchor's way out is a parable",
+   "new": "The monograph's way out is a parable"
+  },
+  {
+   "old": "distributional work, the anchor notes, and",
+   "new": "distributional work, the monograph notes, and"
+  },
+  {
+   "old": "One more distinction from the anchor carries",
+   "new": "One more distinction from the monograph carries"
+  },
+  {
+   "old": "The anchor's example is the Dutch vest",
+   "new": "The monograph's example is the Dutch vest"
+  },
+  {
+   "old": "The anchor returns to Picasso",
+   "new": "The monograph returns to Picasso"
+  },
+  {
+   "old": "and the anchor names it:",
+   "new": "and the monograph names it:"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "for Harris meaning was 'an input ... not an output: a tool, not a target', used in the repetition test",
+   "new": "Harris used meaning 'as a tool for finding them rather than as the thing to be found', in the repetition test"
+  },
+  {
+   "old": "the paragraph beginning 'Here the anchor issues a warning'",
+   "new": "the paragraph beginning 'Geeraerts and colleagues warn against an easy genealogy'"
+  },
+  {
+   "old": "which the anchor monograph shows to be correct.",
+   "new": "which the monograph by Geeraerts and colleagues shows to be correct."
+  },
+  {
+   "old": "and the anchor warns that",
+   "new": "and the monograph warns that"
+  },
+  {
+   "old": "does not have the anchor endorse either",
+   "new": "does not have the monograph endorse either"
+  },
+  {
+   "old": "Locate the anchor's stated reason.",
+   "new": "Locate the monograph's stated reason."
+  },
+  {
+   "old": "The anchor contrasts the direction",
+   "new": "The monograph contrasts the direction"
+  },
+  {
+   "old": "the contrast the anchor draws.",
+   "new": "the contrast the monograph draws."
+  },
+  {
+   "old": "as the anchor's reason.",
+   "new": "as the monograph's reason."
+  },
+  {
+   "old": "The anchor says prediction models",
+   "new": "The monograph says prediction models"
+  }
+ ]
+}
