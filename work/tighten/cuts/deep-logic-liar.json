@@ -1,0 +1,7 @@
+{"cut": ["3","9.5","12.3","12.4","14.4","17.5","19.5","21.2","21.5","23.5","25.4","25.5","27.3","27.4","28.4","28.5","40.1","40.3","40.4","40.5","40.6","40.7","40.9","41","43.6","49.5","49.6","51.3","51.4","52.5","64.5","64.6"],
+ "edits": [{"old": "goes back to Tarski's schema", "new": "goes back to Alfred Tarski's schema"},
+  {"old": "Alfred Tarski, writing in the mid-1930s", "new": "Tarski, writing in the mid-1930s"},
+  {"old": "Kripke, seven centuries later", "new": "Saul Kripke, seven centuries later"},
+  {"old": "The anchor is The Heirs of Avicenna", "new": "The main source here is The Heirs of Avicenna"},
+  {"old": "The anchor's heading gives", "new": "The chapter's heading gives"}],
+ "qedits": []}

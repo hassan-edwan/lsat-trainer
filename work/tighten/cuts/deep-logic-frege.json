@@ -1,0 +1,7 @@
+{"cut": ["3","5.3","7.5","8.4","14.5","14.6","22.5","25.13","30","38.3","41.3","41.4","42.5","42.11","42.12","42.13","43.7","43.8","48.3","53.2","57.1","62.3"],
+ "edits": [{"old": "Gödel, in 1944, objected", "new": "Kurt Gödel, in 1944, objected"},
+  {"old": "a logician named Kurt Gödel announced", "new": "Gödel announced"},
+  {"old": "came from Zermelo, who published", "new": "came from Ernst Zermelo, who published"},
+  {"old": "Massoud Bensalmi, writing the same year in", "new": "Massoud Bensalmi, writing in 2022 in"}],
+ "qedits": [{"old": "{\"note\": \"That is Russell's theory of types, the ladder.\"}, {", "new": "{\"note\": \"That is Russell's theory of types, the ladder.\"}, {\"note\": \"CORRECT. The reasoning now shows the universe of sets is not a set.\"}, {"},
+  {"old": ", {\"note\": \"CORRECT. The reasoning now shows the universe of sets is not a set.\"}]", "new": "]"}]}

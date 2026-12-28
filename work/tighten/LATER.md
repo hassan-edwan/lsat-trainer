@@ -16,4 +16,6 @@
 - deep-ldr-saddam 57.2: "the Libyan general who named a son Saddam" appears nowhere else.
 
 ## Research-process notes in readings tightened before this rule (g01–g49)
-Re-scan all texts for: saved sources / saved for this reading / sources saved / not saved / on disk / be paraphrased / may not be quoted / could (not) consult / not among the sources, and fix them in the readings that were already tightened.
+Re-scan all texts for: saved sources / saved for this reading / sources saved / not saved / on disk / be paraphrased / may not be quoted / could (not) consult / not among the sources / anchor (meaning main source), and fix them in the readings that were already tightened.
+- deep-lit-womenwest 45.6: "Zeidan and Brooks" never introduced.
+- deep-logic-bayes 60.3: "Johnson" never introduced.
