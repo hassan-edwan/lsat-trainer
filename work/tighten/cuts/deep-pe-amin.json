@@ -1,0 +1,15 @@
+{"cut": ["3.4","5.5","6.2","6.3","8.4","8.6","11","19.3","19.5","19.7","24.5","27.6","29.6","30.3","33.5","33.6","36.5","43.5","45.5","46.7","46.8","49.7","50.6","52"],
+ "edits": [
+  {"old": "No doctoral thesis on Amin himself is openly available, so the main guide here is an open-access volume", "new": "The main guide here is an open-access volume"},
+  {"old": "as Majumdar sets them out", "new": "as Margaret Majumdar sets them out"},
+  {"old": "Kassab, who draws on the same book", "new": "Elizabeth Suzanne Kassab, who draws on the same book"},
+  {"old": "Afaq 'Ilmiyya, Yadar introduces", "new": "Afaq 'Ilmiyya, 'A'isha Yadar introduces"},
+  {"old": "According to Kiblawi, 'Amil", "new": "According to Ziad Kiblawi, 'Amil"}
+ ],
+ "qedits": [
+  {"old": "The closing section says every concept Amin made 'was an answer to part of' his one question", "new": "The closing section says Amin's concepts fit together 'as answers to one problem'"},
+  {"old": "the last section begins 'Go back to Ricardo's ledger.'", "new": "the last section begins again with Ricardo's line about a hundred Englishmen and eighty Portuguese."},
+  {"old": "CORRECT. The example plants the unequal hours and the closing section reads the 'ledger' again.", "new": "CORRECT. The example plants the unequal hours and the closing section reads Ricardo's line again."},
+  {"old": "'Amin's whole case was that the poor had not stayed behind at all: they had been tied in, the sense of irtibat'", "new": "'Amin's case was that the poor had been tied in, in the sense of irtibat, like a beast roped so that it cannot run away, and had never simply stayed behind.'"},
+  {"old": "The reading reports this about Marx; it bears on Marx's emphasis, not on Amin's claim.", "new": "The reading quotes Marx only on the possibility of such transfers; a point about Marx's emphasis does not bear on Amin's claim."}
+ ]}

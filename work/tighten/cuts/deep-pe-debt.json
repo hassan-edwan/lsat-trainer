@@ -1,0 +1,15 @@
+{"cut": ["2.6","4.3","7.3","9.8","10.4","11.3","12.5","14.2","14.8","17.6","22.3","26.4","30.5","31.6","31.7","34.2","35.5","36.1","36.4","51.4","57"],
+ "edits": [
+  {"old": "The anchor is Sam Holcroft's", "new": "The chief source is Sam Holcroft's"},
+  {"old": "They divide most sharply over whether debt caused", "new": "The sources divide most sharply over whether debt caused"}
+ ],
+ "qedits": [
+  {"old": "the sources 'record both a door and a pretext' without settling which", "new": "the sources 'record both the debt and the pretext' without settling which"},
+  {"old": "The 'what this covers' paragraph and the closing section.", "new": "The second paragraph and the closing section."},
+  {"old": "The closing section begins 'Go back to the table at the Pyramids' and finds 'everything this reading has followed' present at the dinner", "new": "The closing section returns to the dinner and finds 'most of what followed was already present at the table'"},
+  {"old": "The reading says Blunt in 1876 was still 'a believer in England's beneficence'.", "new": "The reading says Blunt at the dinner 'still believed in England's beneficence in the East'."},
+  {"old": "Its first president was Khayr al-Din, later Mustafa bin Isma'il; Khaznadar", "new": "Its first president was Khayr al-Din; Khaznadar"},
+  {"old": "Rida rejected that claim, citing Qur'anic commands to judge justly.", "new": "The reading does not report the American making this claim; Rida explained the privileges by the tolerance of Islam and the Qur'an's choice of letting non-Muslims judge by their own law."},
+  {"old": "'The debt was to be paid; the capitulations were the grievance'", "new": "'The nationalists meant to pay the debt, and their grievance was the capitulations'"},
+  {"old": "Blunt says the Note was drafted in Paris, at the Quai d'Orsay.", "new": "Blunt says the Note was drafted in Paris, not London; the reading does not say Gladstone drafted it."}
+ ]}

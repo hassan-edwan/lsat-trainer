@@ -1,0 +1,10 @@
+{"cut": ["2.4","2.5","2.7","5.4","5.7","6.8","9.2","9.3","9.8","10.3","10.4","11.5","11.6","14.4","17.5","22","23.5","23.6","23.7","25.8","29.6","31.4","31.5","31.6","33.7","34.5","34.6","38.10","44.7","44.14","48.4","48.5","51"],
+ "edits": [
+  {"old": "Its main guide is a 2023 Oxford doctoral thesis", "new": "The main guide here is a 2023 Oxford doctoral thesis"},
+  {"old": "Gohari's thesis, in paraphrase, makes", "new": "Gohari's thesis makes"},
+  {"old": "Gohari's comparison, in paraphrase, finds", "new": "Gohari's comparison finds"},
+  {"old": "They disagree on the verdict.", "new": "The sources disagree on the verdict."}
+ ],
+ "qedits": [
+  {"old": "The reading reports a surge of migration to the Gulf and Libya after 1973.", "new": "The reading reports a surge of Egyptian emigration to the Arab oil producers after 1973."}
+ ]}

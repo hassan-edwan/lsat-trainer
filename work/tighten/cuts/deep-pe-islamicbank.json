@@ -1,0 +1,7 @@
+{"cut": ["3.4","7.4","7.5","7.6","7.7","12.6","16.2","21.6","24.6","31.2","31.3","35.7","36.6","40.5","41.5","42.6","42.9","43.4","43.8","47.4","49.7","52.6","54.4","57.5","58.3","58.6"],
+ "edits": [
+  {"old": "Hamed then lists, after a 2009 study", "new": "Hamed lists, after a 2009 study"},
+  {"old": "a note in Kusuma and Caputo Silva's paper explains", "new": "a note in Ketut Ariadi Kusuma and Anderson Caputo Silva's 2014 World Bank paper explains"},
+  {"old": "The full text of AAOIFI's post-2007 statement, which this reading has only in summary, would show", "new": "The full text of AAOIFI's post-2007 statement would show"}
+ ],
+ "qedits": []}

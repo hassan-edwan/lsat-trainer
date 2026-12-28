@@ -1,0 +1,14 @@
+{"cut": ["2.5","4.4","8.2","8.8","9.5","12.5","13.2","14.6","14.7","15.3","19.4","19.5","20.4","20.7","21.4","30.3","31.8","31.9","32.3","34.9","34.10","36.3","42.3","52.2","52.3","52.4","52.5"],
+ "edits": [
+  {"old": "following Hinnebusch and Waterbury", "new": "following Raymond Hinnebusch and Waterbury"},
+  {"old": "which Gaafarawi's thesis dates", "new": "which Ibtissam Gaafarawi's thesis dates"},
+  {"old": "Kamel, citing an Egyptian documentary study", "new": "Maggie Samir Kamel, citing an Egyptian documentary study"},
+  {"old": "Awad's thesis quotes", "new": "Sara Awad's thesis quotes"},
+  {"old": "Strikou cites a total", "new": "Panagiota Strikou cites a total"}
+ ],
+ "qedits": [
+  {"old": ", repeated until bread cost five piastres by 1989.", "new": ", repeated as buyers moved to the dearer loaf."},
+  {"old": "Mubarak in October 1984 ordered one-piastre bread to be provided abundantly; no decree raised it.", "new": "The reading describes the cheaper loaf being made scarcer and worse, not raised by decree."},
+  {"old": "Under Nasser the subsidy served industry and urban workers; rural areas had few bakeries.", "new": "Under Nasser, Kawamura shows, the subsidy served industry more than the poor."},
+  {"old": "(Kamel, Gaafarawi/Handoussa, Strikou, Shahin)", "new": "(Kamel, Gaafarawi/Handoussa, Strikou)"}
+ ]}
