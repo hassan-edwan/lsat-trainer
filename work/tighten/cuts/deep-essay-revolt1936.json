@@ -1,0 +1,60 @@
+{
+ "cut": [
+  "2.5",
+  "7.6",
+  "11.8",
+  "13.7",
+  "17.4",
+  "20.5",
+  "24.5",
+  "29.5",
+  "34.6",
+  "38.9",
+  "40.10",
+  "40.12",
+  "42.5",
+  "42.6",
+  "42.7",
+  "42.8",
+  "42.9",
+  "51.10",
+  "57.5",
+  "59.4",
+  "61.3",
+  "63.5",
+  "64.1",
+  "64.2",
+  "64.3",
+  "64.4",
+  "33",
+  "41.5"
+ ],
+ "edits": [
+  {
+   "old": "has him shot on 7 November, while the Wikipedia biography says his body was found on the 8th.",
+   "new": "has him shot on 7 November."
+  },
+  {
+   "old": "destroying 220 to 240 buildings",
+   "new": "destroying 240 buildings"
+  },
+  {
+   "old": "It deported leaders to the Seychelles, four by Wagner's count, Ahmad Hilmi Pasha, Fuad Saba, Ya'qub al-Ghussein and Dr Khalidi, and five by the English account's.",
+   "new": "It deported five leaders to the Seychelles, among them Ahmad Hilmi Pasha, Fuad Saba, Ya'qub al-Ghussein and Dr Khalidi."
+  },
+  {
+   "old": "Clarke approved a similar scheme",
+   "new": "the staff officer Dudley Clarke approved a similar scheme"
+  },
+  {
+   "old": "Falb Kalisman's dissertation states",
+   "new": "The historian Hilary Falb Kalisman, in a 2015 Berkeley dissertation, states"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The second paragraph of 'Whose revolt? The argument over the keffiyeh'.",
+   "new": "The third paragraph of 'Whose revolt? The argument over the keffiyeh'."
+  }
+ ]
+}

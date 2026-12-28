@@ -1,0 +1,64 @@
+{
+ "cut": [
+  "2.3",
+  "2.4",
+  "2.5",
+  "4.6",
+  "8.6",
+  "10.4",
+  "21.2",
+  "23.5",
+  "27.6",
+  "28.7",
+  "32.3",
+  "32.4",
+  "33.3",
+  "37.8",
+  "44.4",
+  "47.6",
+  "47.7",
+  "50.5",
+  "52.5",
+  "54.2",
+  "54.3",
+  "54.4",
+  "54.5",
+  "54.6"
+ ],
+ "edits": [
+  {
+   "old": "date to 1973 and the study's conclusion to 1975,",
+   "new": "date to 1973,"
+  },
+  {
+   "old": "Tafkaji put purchases",
+   "new": "The Palestinian settlement expert Khalil Tafkaji put purchases"
+  },
+  {
+   "old": "Ehrenreich writes of nearly 40 per cent",
+   "new": "the writer Ben Ehrenreich writes of nearly 40 per cent"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the paragraph beginning 'Notice three features'",
+   "new": "the paragraph beginning 'The definition has three features'"
+  },
+  {
+   "old": "The paragraph beginning 'Here the argument over continuity sharpens'.",
+   "new": "The paragraph beginning 'The argument over continuity is sharpest here'."
+  },
+  {
+   "old": "The compensation law is dated 1973 (or 1975);",
+   "new": "The compensation law is dated 1973;"
+  },
+  {
+   "old": "Lane glosses qayyim as 'A manager, conductor, orderer, regulator, or superintendent, of an affair'; the reading notes this is 'a manager and a keeper, not an owner, which is exactly the distinction Shafrir asked to be released from', and returns to it in 'What it adds up to'.",
+   "new": "In 'What it adds up to' the reading gives Lane's qayyim as 'a manager, conductor, orderer, regulator, or superintendent', one who undertakes an affair that is not his, and then sets Murar and Baba'a's 'the Custodian became the owner' against the Habab court's 'temporary need'."
+  },
+  {
+   "old": "The second word study and the second paragraph of 'What it adds up to'.",
+   "new": "The second paragraph of 'What it adds up to'."
+  }
+ ]
+}

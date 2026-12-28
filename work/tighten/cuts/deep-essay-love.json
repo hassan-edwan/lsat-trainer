@@ -1,0 +1,78 @@
+{
+ "cut": [
+  "2.3",
+  "4.5",
+  "5",
+  "7.2",
+  "7.3",
+  "7.7",
+  "8.5",
+  "13.3",
+  "13.4",
+  "14.6",
+  "22.6",
+  "22.7",
+  "22.8",
+  "28.6",
+  "28.7",
+  "28.8",
+  "28.9",
+  "33.1",
+  "35.2",
+  "36.4",
+  "37",
+  "43.10",
+  "62.3",
+  "63.4",
+  "68.3",
+  "68.4",
+  "68.5",
+  "68.6",
+  "70.7",
+  "73.5"
+ ],
+ "edits": [
+  {
+   "old": "Nicholson calls him",
+   "new": "Reynold Nicholson calls him"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "and that 'What the theory cannot do is console': the answer",
+   "new": "and that it 'cannot console': the answer"
+  },
+  {
+   "old": "the limit ('What the theory cannot do is console')",
+   "new": "the limit ('it cannot console')"
+  },
+  {
+   "old": "posited kinship rather than halves: 'Souls are not pieces of one whole. They are kin.'",
+   "new": "posited kinship rather than halves, 'so that souls are kin rather than pieces of a single whole.'"
+  },
+  {
+   "old": "beauty is 'the doorway, not the room'.",
+   "new": "'Beauty opens the way to love, but love itself lies behind it.'"
+  },
+  {
+   "old": "The reading: 'Does slow love contradict the union of souls? No, it confirms it.' The veils",
+   "new": "The reading says Ibn Hazm argues 'that slow love confirms the union of souls.' The veils"
+  },
+  {
+   "old": "He keeps the definition and says slow love 'confirms it';",
+   "new": "He keeps the definition and argues that slow love confirms the union of souls;"
+  },
+  {
+   "old": "and that 'The patience she taught him became his posture towards a lost world', followed",
+   "new": "and that 'The book's closing pages apply that patience to his whole life', followed"
+  },
+  {
+   "old": "The paragraph beginning 'It also shows what the girl at the window was'",
+   "new": "The paragraph beginning 'The girl at the window, in the theory's terms'"
+  },
+  {
+   "old": "The reading says the theory 'can explain' her refusal; it 'cannot redeem' it. That is a limit, not a refutation.",
+   "new": "The reading says the theory 'can account for' this love 'but it offers that love no remedy'. That is a limit, not a refutation."
+  }
+ ]
+}

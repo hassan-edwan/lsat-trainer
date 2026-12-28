@@ -1,0 +1,60 @@
+{
+ "cut": [
+  "2.5",
+  "4.4",
+  "5.7",
+  "7.3",
+  "9.6",
+  "11.6",
+  "15.5",
+  "19.4",
+  "21.2",
+  "21.3",
+  "23.8",
+  "27.6",
+  "29.3",
+  "29.4",
+  "42.3",
+  "44.3",
+  "46.5",
+  "56.4",
+  "56.5",
+  "56.6",
+  "56.7",
+  "60.6",
+  "64.3",
+  "66.3",
+  "70.4"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "'single word for the same pattern: direction'",
+   "new": "'single word for the same pattern, direction'"
+  },
+  {
+   "old": "the word Jews is 'for Siddiq the most precise instrument in the study'",
+   "new": "Siddiq uses the word Jews 'as the most precise instrument in his study'"
+  },
+  {
+   "old": "'the measure Siddiq set up in the first chapter moves'",
+   "new": "'the measure Siddiq set up in his first chapter moves'"
+  },
+  {
+   "old": "the paragraph in 'Men and rifles' beginning 'And here the measure'",
+   "new": "the paragraph in 'Men and rifles' beginning 'In these stories the measure'"
+  },
+  {
+   "old": "The reading calls the driver a eunuch, smuggler and cynic; neither scholar treats him as hero.",
+   "new": "The reading presents the driver as a smuggler and a eunuch; neither scholar treats him as hero."
+  },
+  {
+   "old": "The paragraph beginning 'The two readings of this desert'.",
+   "new": "The paragraph beginning 'Set side by side, the two readings of this desert'."
+  },
+  {
+   "old": "is a figure of the inadequate consciousness of 1948, not a model,'",
+   "new": "stands for the inadequate consciousness of 1948, and the stories of the present correct him,'"
+  }
+ ]
+}
