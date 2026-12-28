@@ -1,0 +1,70 @@
+{
+ "cut": [
+  "4.4",
+  "6.4",
+  "7.4",
+  "8.6",
+  "8.7",
+  "8.8",
+  "9.6",
+  "12.8",
+  "13.7",
+  "14.7",
+  "21.5",
+  "24.6",
+  "33.6",
+  "33.8",
+  "40.8",
+  "41.8",
+  "44.13",
+  "46.4",
+  "47.8",
+  "51.3",
+  "53.7",
+  "55.4"
+ ],
+ "edits": [
+  {
+   "old": "Ismail al-Faruqi, who returns later in this reading, was a colleague",
+   "new": "Ismail al-Faruqi was a colleague"
+  },
+  {
+   "old": "by the English Wikipedia's account as saved for this reading, the professorship",
+   "new": "by the English Wikipedia's account, the professorship"
+  },
+  {
+   "old": "Against the Modern World (2004), a book not available to this reading, so its argument arrives at second hand.",
+   "new": "Against the Modern World (2004), and its argument is reported here at second hand."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'does not deny what reason learns about the material plane, it only puts that knowledge in its place'",
+   "new": "'does not deny what reason learns about the material plane, and only puts that knowledge in its place'"
+  },
+  {
+   "old": "follow 'the al-Faruqi method' without",
+   "new": "follow 'al-Faruqi's method of infusing Islamic values into each discipline' without"
+  },
+  {
+   "old": "the paragraph beginning 'What divided them?'",
+   "new": "the paragraph beginning 'Sari Hanafi's 2021 study'"
+  },
+  {
+   "old": "'a different worry: perennialism'",
+   "new": "'a different worry, about perennialism'"
+  },
+  {
+   "old": "\"establish that Sedgwick's book was not read for this reading\"",
+   "new": "\"establish that Sedgwick never read Guénon's books\""
+  },
+  {
+   "old": "The reading says Sedgwick was not read, but in the Sedgwick paragraph, not via Mir.",
+   "new": "The reading makes no such claim, and Mir follows Sedgwick rather than correcting him."
+  },
+  {
+   "old": "the paragraph beginning 'None of this made Nasr an enemy of practical measures'",
+   "new": "the paragraph beginning 'Quadir presses the point'"
+  }
+ ]
+}

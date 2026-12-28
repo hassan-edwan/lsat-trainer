@@ -1,0 +1,48 @@
+{
+ "cut": [
+  "2.3",
+  "10.1",
+  "10.8",
+  "12.8",
+  "16.7",
+  "18.2",
+  "22.5",
+  "22.6",
+  "32.8",
+  "44.8",
+  "49.7",
+  "49.8",
+  "5.3",
+  "21.2",
+  "32.7",
+  "40.9"
+ ],
+ "edits": [
+  {
+   "old": "Ahmed Shahin, whose doctoral thesis on legitimacy anchors the country reading on Egypt, cites",
+   "new": "Ahmed Shahin, in a doctoral thesis on legitimacy, cites"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The section ends: 'The vocabulary shows what Nasser said with remarkable consistency. Whether saying it proves belief is exactly what the two camps dispute.'",
+   "new": "The section ends: 'The vocabulary shows what Nasser said, and shows it with remarkable consistency, but the two camps still dispute whether saying it proves belief.'"
+  },
+  {
+   "old": "The third, fifth and sixth paragraphs of 'From the watan to the ummah'.",
+   "new": "The third, fourth and fifth paragraphs of 'From the watan to the ummah'."
+  },
+  {
+   "old": "The fifth and sixth paragraphs of 'Suez, the radio and the union'.",
+   "new": "The fourth and fifth paragraphs of 'Suez, the radio and the union'."
+  },
+  {
+   "old": "The reading says Heikal 'meant it as tribute' and that it reads now as a diagnosis.",
+   "new": "The reading says Heikal 'meant it as a tribute', though it also reads as a diagnosis."
+  },
+  {
+   "old": "functions in the anchor's argument",
+   "new": "functions in Hassouna's argument"
+  }
+ ]
+}

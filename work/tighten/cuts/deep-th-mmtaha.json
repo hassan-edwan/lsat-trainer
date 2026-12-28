@@ -1,0 +1,75 @@
+{
+ "cut": [
+  "2.2",
+  "2.3",
+  "4.4",
+  "4.6",
+  "10.5",
+  "14.5",
+  "17.6",
+  "17.7",
+  "22.4",
+  "22.5",
+  "24.10",
+  "24.11",
+  "31.7",
+  "36.4",
+  "43.4",
+  "47.6",
+  "48.3",
+  "48.4",
+  "56.10",
+  "20.6",
+  "21.3",
+  "21.4",
+  "58.2"
+ ],
+ "edits": [
+  {
+   "old": "was a young Hasan al-Turabi, a detail whose later irony belongs to the history of Sudan's Islamist movement.",
+   "new": "was a young Hasan al-Turabi."
+  },
+  {
+   "old": "religious bodies, whom the next sections meet, dividing",
+   "new": "religious bodies, dividing"
+  },
+  {
+   "old": "is disputed in the history of modern Sudan, and Thomas's",
+   "new": "is disputed, and Thomas's"
+  },
+  {
+   "old": "a study of Turabi used in the history of modern Sudan calls",
+   "new": "a study of Turabi calls"
+  },
+  {
+   "old": "The sources do not settle the question, and this reading does not try.",
+   "new": "The sources do not settle the question."
+  },
+  {
+   "old": "The charges it records range",
+   "new": "The charges Arabic Wikipedia records range"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The hook notes that the burial without washing, shroud or prayer 'is exactly what happened'; the gallows section says the will 'was carried out by the men who believed they were punishing its author'; the last lines turn the unknown grave into an argument with 'no fixed resting place'.",
+   "new": "The opening sets the will beside the burial without prayers, washing or shroud in a desert grave that was never found; the gallows section says the will 'was carried out by the men who believed they were punishing its author'."
+  },
+  {
+   "old": "The first paragraph, the paragraph on the hanging at the end of 'The perfect man, the September Laws and the gallows', and the last paragraph.",
+   "new": "The first paragraph and the paragraph on the hanging at the end of 'The perfect man, the September Laws and the gallows'."
+  },
+  {
+   "old": "A planted image recalled twice with a changed meaning.",
+   "new": "A planted image recalled at the execution with a changed meaning."
+  },
+  {
+   "old": "CORRECT. The image is planted, recalled at the execution and reused in the closing sentence.",
+   "new": "CORRECT. The image is planted in the opening and recalled at the execution."
+  },
+  {
+   "old": "from 'How good was the argument?' onward.",
+   "new": "from the paragraph beginning 'Thomas reads the argument hard' onward."
+  }
+ ]
+}

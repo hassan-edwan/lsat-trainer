@@ -1,0 +1,85 @@
+{
+ "cut": [
+  "3.4",
+  "3.5",
+  "5.6",
+  "6.5",
+  "6.6",
+  "6.7",
+  "7.7",
+  "8.2",
+  "10.2",
+  "10.5",
+  "11.7",
+  "12.5",
+  "17.6",
+  "19.4",
+  "22.1",
+  "24.9",
+  "26.4",
+  "28.4",
+  "29.4",
+  "30.3",
+  "33.4",
+  "45.10",
+  "48.4",
+  "49.6",
+  "50.3"
+ ],
+ "edits": [
+  {
+   "old": "Qusur's 2024 article on his media presence",
+   "new": "The Algerian media scholar Samhan Qusur's 2024 article on his media presence"
+  },
+  {
+   "old": "Still, Harfouch notes, he is widely",
+   "new": "Harfouch notes that he is widely"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The paragraph on the sources near the opening, and 'What it adds up to'."
+  },
+  {
+   "old": "lists what 'remains contested'",
+   "new": "lists the questions that 'remain open'"
+  },
+  {
+   "old": "Harfouch's change on democracy is reported as a change of argument.",
+   "new": "Harfouch reports that after 2011 he declared democracy's values had always been part of Islam, and the reading leaves open whether he changed his mind or only his arguments."
+  },
+  {
+   "old": "the last paragraph returns to it: 'the sitter in the midst of the ring, however he turns, always has his back to someone.'",
+   "new": "the next sentence applies it to him: 'Al-Qaradawi claimed that middle for seventy years and was attacked from every side.'"
+  },
+  {
+   "old": "The second paragraph and the final paragraph.",
+   "new": "The second paragraph."
+  },
+  {
+   "old": "A planted image recalled at the end.",
+   "new": "A planted image applied to his career."
+  },
+  {
+   "old": "also record the middling sense, 'between good and bad',",
+   "new": "also record the middling sense, 'between two extremes',"
+  },
+  {
+   "old": "'the engine is the same'",
+   "new": "'the method underneath is the same'"
+  },
+  {
+   "old": "still calls the engine the same",
+   "new": "still calls the method underneath the same"
+  },
+  {
+   "old": "Attack the 'same engine' premise.",
+   "new": "Attack the 'same method' premise."
+  },
+  {
+   "old": "'The record is best kept by date'",
+   "new": "'The record is clearest when it is kept by date'"
+  }
+ ]
+}

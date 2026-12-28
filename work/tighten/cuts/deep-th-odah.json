@@ -1,0 +1,52 @@
+{
+ "cut": [
+  "3.2",
+  "6.1",
+  "7.6",
+  "7.8",
+  "8.4",
+  "12.6",
+  "12.7",
+  "14.2",
+  "19.2",
+  "23.5",
+  "23.8",
+  "27.10",
+  "32.6",
+  "35.5",
+  "39.4",
+  "52.2",
+  "55.3",
+  "55.4",
+  "56.3",
+  "58.4",
+  "60.4",
+  "60.5",
+  "10.2",
+  "11.5"
+ ],
+ "edits": [
+  {
+   "old": "answer his critics, which the other reading uses for a different purpose.",
+   "new": "answer his critics."
+  },
+  {
+   "old": "The other reading describes how Vision 2030 took",
+   "new": "Vision 2030 took"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading says the jama'at turned against the protest; it does not blame al-Odah for refusing them",
+   "new": "The reading says his own Sururi network turned against him; it does not blame al-Odah for refusing it"
+  },
+  {
+   "old": "Lacroix's new Sahwa is described as quietist and distinct from the Islamo-liberals.",
+   "new": "The reading says the new Sahwa stopped criticizing domestic affairs; it mentions no petitions for a constitutional monarchy."
+  },
+  {
+   "old": "The second and third paragraphs of 'What it adds up to'.",
+   "new": "The paragraph on Lane's entry on wasat near the end of 'What it adds up to'."
+  }
+ ]
+}
