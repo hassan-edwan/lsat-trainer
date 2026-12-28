@@ -1,0 +1,5 @@
+{"cut": ["2.5", "5.5", "5.6", "7.3", "8.9", "11.7", "12.4", "13.4", "17.8", "17.9", "19.5", "20.4", "21", "22.5", "22.7", "25.3", "28.5", "28.6", "29", "41.4", "41.5", "45.4", "48.4", "51.6", "54.1", "56.3", "56.4", "62.3", "63.2"],
+ "edits": [
+  {"old": "according to a book chapter by Michael Gilmont and colleagues deposited in Oxford's research archive, enabled", "new": "according to a book chapter by Michael Gilmont and colleagues, enabled"}
+ ],
+ "qedits": []}

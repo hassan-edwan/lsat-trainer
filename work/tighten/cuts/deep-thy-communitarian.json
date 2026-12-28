@@ -1,0 +1,8 @@
+{"cut": ["2.5", "4.6", "6.1", "6.5", "6.6", "6.8", "9.5", "15.2", "18.5", "20.2", "20.3", "26.5", "39.4", "39.5", "39.6", "44.5", "50.3", "52.4", "62"],
+ "edits": [
+  {"old": "in the Stanford Encyclopedia of Philosophy, which supplies much of the map for what follows, dates", "new": "in the Stanford Encyclopedia of Philosophy dates"},
+  {"old": "Kellow traces how Sources of the Self", "new": "Geoffrey Kellow traces how Sources of the Self"}
+ ],
+ "qedits": [
+  {"old": "This is Walzer's own complaint against abstract universal lists, reported from Bell's entry.", "new": "This is Walzer's own complaint against abstract universal lists."}
+ ]}
