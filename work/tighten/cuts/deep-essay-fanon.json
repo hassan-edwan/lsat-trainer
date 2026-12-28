@@ -1,0 +1,77 @@
+{
+ "cut": [
+  "2.1",
+  "2.9",
+  "4.6",
+  "5.8",
+  "8.10",
+  "8.11",
+  "9.7",
+  "12.10",
+  "13.5",
+  "14.4",
+  "17.4",
+  "17.6",
+  "18.6",
+  "22.11",
+  "23.8",
+  "24.1",
+  "27.4",
+  "28.8",
+  "31.4",
+  "31.7",
+  "37.10",
+  "42.5",
+  "43.6",
+  "43.7",
+  "44.8",
+  "44.9",
+  "46.8",
+  "48.6",
+  "48.7"
+ ],
+ "edits": [
+  {
+   "old": "descended, Shatz notes in his review",
+   "new": "descended, the journalist Adam Shatz notes in his review"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'return the problem of ‘race’ to the social') and says it runs through Fanon's whole career; the reading",
+   "new": "'return the problem of ‘race’ to the social'); the reading"
+  },
+  {
+   "old": "The second paragraph, the paragraph beginning 'Now comes the decisive step', and the closing paragraphs.",
+   "new": "The second paragraph, the paragraph beginning 'The decisive step concerns the order of causes', and the closing paragraphs."
+  },
+  {
+   "old": "The paragraph opens 'Fanon's first use of the method is demolition' and says 'Each time, what looked like a racial nature turns out, on inspection, to be an answer to a situation.' Mannoni and the laziness charge are its two examples.",
+   "new": "The section 'Putting colonisation on trial' says that Fanon's 'first use of the method was to turn the charge around' and that 'Each time, what looked like a racial nature proves on inspection to be an answer to a situation'. Mannoni and the laziness charge are its two examples."
+  },
+  {
+   "old": "The paragraph beginning 'Fanon's first use of the method is demolition.'",
+   "new": "The section 'Putting colonisation on trial'."
+  },
+  {
+   "old": "The reading says that racism 'will not die by argument while the arrangement lasts' and applies the same diagnosis to independence in 'The trap of recognition': 'Change the rulers but leave the arrangement, and the arrangement will go on producing the same selves',",
+   "new": "The reading says that 'argument will not kill racism while the arrangement lasts' and applies the same diagnosis to independence in 'The trap of recognition': 'If the rulers change and the arrangement stays, the arrangement will go on producing the same selves',"
+  },
+  {
+   "old": "The paragraph beginning 'Now comes the decisive step' and the section 'The trap of recognition'.",
+   "new": "The paragraph beginning 'The decisive step concerns the order of causes' and the section 'The trap of recognition'."
+  },
+  {
+   "old": "The paragraph beginning 'Here the sociogenic idea meets its first real strain' in the section",
+   "new": "The paragraph beginning 'The nation is where the sociogenic reading first comes under real strain' in the section"
+  },
+  {
+   "old": "while her reply to Wilderson is 'her central idea turned on its rival':",
+   "new": "while her reply to Wilderson 'turns her central idea on its rival':"
+  },
+  {
+   "old": "the paragraph beginning 'Her reply is her central idea turned on its rival.'",
+   "new": "the paragraph beginning 'Her reply turns her central idea on its rival.'"
+  }
+ ]
+}

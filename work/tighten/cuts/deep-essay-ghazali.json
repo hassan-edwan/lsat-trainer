@@ -1,0 +1,74 @@
+{
+ "cut": [
+  "2.4",
+  "4.6",
+  "7.4",
+  "9.3",
+  "9.6",
+  "10.4",
+  "12.4",
+  "13.7",
+  "17.7",
+  "18.7",
+  "23.7",
+  "25.3",
+  "27.5",
+  "29.3",
+  "33.10",
+  "41.4",
+  "41.5",
+  "42.4",
+  "42.5",
+  "44.7",
+  "51.10",
+  "59.2",
+  "59.3"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "the Munqidh 'tells one story, not two', in which the highest certainty 'cannot be taught, only undergone' and the search turns",
+   "new": "the Munqidh 'tells a single story', in which the highest certainty 'can only be undergone and never taught' and the search turns"
+  },
+  {
+   "old": "the 'one story, not two' gloss",
+   "new": "the 'single story' gloss"
+  },
+  {
+   "old": "three of the four claimants 'could argue but not deliver'",
+   "new": "three of the four claimants 'could argue but could not deliver'"
+  },
+  {
+   "old": "the passage Bakar quotes 'does not belong to the doubting period at all; it comes from the Sufi chapter, years later.'",
+   "new": "the passage Bakar quotes 'belongs to the Sufi chapter, years after the doubt, and not to the doubting period at all'."
+  },
+  {
+   "old": "Then: 'for al-Musleh the deciding evidence lies outside the book', al-Farisi's testimony, and 'at this point the whole account of a sincere conversion rests on a single witness, and the thesis says so.'",
+   "new": "Then: for al-Musleh 'the deciding evidence lies outside the book', al-Farisi's testimony, which means 'that the whole account of a sincere conversion rests on a single witness, and the thesis says so.'"
+  },
+  {
+   "old": "It concludes: the certainty 'came not from a single marvel but from long practice. The standard never dropped. The road to it changed.'",
+   "new": "It concludes that the certainty 'came from long practice rather than from any single marvel, so the standard stayed as high as before while the road to it changed.'"
+  },
+  {
+   "old": "the paragraph beginning 'And here the stick and the serpent come back'",
+   "new": "the paragraph beginning 'Here the stick and the serpent come back'"
+  },
+  {
+   "old": "The reading says 'The standard never dropped'; it is met by a new road, not abandoned.",
+   "new": "The reading says 'the standard stayed as high as before'; it is met by a new road, not abandoned."
+  },
+  {
+   "old": "The reading says: 'The thesis does not explain the tension away.",
+   "new": "The reading says: 'the thesis does not explain the tension away."
+  },
+  {
+   "old": "the boy 'did not, as a reformer, demand that everyone repeat his journey': al-Ghazali 'distinguished acceptable from unacceptable taqlid',",
+   "new": "the reformer 'did not ask everyone to repeat his journey': al-Ghazali came to 'distinguish acceptable from unacceptable taqlid',"
+  },
+  {
+   "old": "The reading concludes: 'The demand for certainty no miracle could shake was a vocation, not a rule for everyone.'",
+   "new": "The reading concludes: 'His own demand for a certainty no miracle could shake was a vocation, and he never made it a rule for everyone.'"
+  }
+ ]
+}

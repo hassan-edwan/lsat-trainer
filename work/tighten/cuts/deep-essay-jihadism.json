@@ -1,0 +1,82 @@
+{
+ "cut": [
+  "2.5",
+  "4.4",
+  "4.5",
+  "7.5",
+  "13.7",
+  "17.3",
+  "17.5",
+  "22.3",
+  "22.5",
+  "29.3",
+  "33.5",
+  "39.5",
+  "41.5",
+  "42.6",
+  "42.7",
+  "44.3",
+  "45.6",
+  "46.7",
+  "59.3",
+  "64.2",
+  "64.3",
+  "64.4",
+  "64.5",
+  "64.6",
+  "64.7",
+  "65.5"
+ ],
+ "edits": [
+  {
+   "old": "Mawlana Mawdudi and Qutb, as the Milestones reading traces it, yet",
+   "new": "Mawlana Mawdudi and Qutb, yet"
+  },
+  {
+   "old": "The historian John Calvert dates it to 1979, while the Arabic article says it was written",
+   "new": "The Arabic article says it was written"
+  },
+  {
+   "old": "in the translation Calvert quotes",
+   "new": "in the translation the historian John Calvert quotes"
+  },
+  {
+   "old": "Lia, as Warren quotes,",
+   "new": "His biographer, the Norwegian researcher Brynjar Lia, as Warren quotes,"
+  },
+  {
+   "old": "Cottee quotes the political theorist",
+   "new": "The criminologist Simon Cottee quotes the political theorist"
+  },
+  {
+   "old": "against Ashour's emphasis on structure, al-Anani's on social conditions",
+   "new": "against al-Anani's emphasis on social conditions"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "says the issues 'were not unfamiliar to many jihadists'",
+   "new": "says the issues 'were familiar to many jihadists'"
+  },
+  {
+   "old": "Right after the quotation the reading says: 'Hold on to that sentence. The rest of this reading is about amendments', and the closing section returns to it: 'the Series for Correcting the Concepts was nothing but amendment'.",
+   "new": "Right after the quotation the reading says: 'The recantations that followed were amendments.' The closing section returns to it: the editor of 1995 refused to amend words written in blood, 'while the Series for Correcting the Concepts consisted of amendments written by the same hands.'"
+  },
+  {
+   "old": "'moved only the third link, rebellion, from the fixed to the flexible side of the law. Hakimiyya and takfir stayed where they were.'",
+   "new": "'had moved only the third link, rebellion, from the fixed to the flexible side of the law, and left hakimiyya and takfir where they were.'"
+  },
+  {
+   "old": "Al-Zawahiri attacked the revisions and called them retraction and betrayal.",
+   "new": "Nothing in the reading has al-Zawahiri accept any revision; he attacked Fadl's as 'a call to a new American religion'."
+  },
+  {
+   "old": "'valid only in their own time and place' and summarises: 'The fatwa had not been refuted; it had been dated', using the maxim that fatwas change with times and circumstances.",
+   "new": "'valid only in their own time and place', and that, using the maxim that fatwas change with times, places and circumstances, the leaders 'left the fatwa standing and confined it to its own age'."
+  },
+  {
+   "old": "'like the Egyptian revisionists, ... judged the movement by its results, and found them catastrophic. Unlike them, he concluded that the remedy was a better war.'",
+   "new": "'Like the Egyptian revisionists, he judged the movement by its results and found them catastrophic, but unlike them he concluded that the remedy was a better war.'"
+  }
+ ]
+}

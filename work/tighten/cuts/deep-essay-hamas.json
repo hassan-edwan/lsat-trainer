@@ -1,0 +1,59 @@
+{
+ "cut": [
+  "2.4",
+  "3.2",
+  "5.5",
+  "11.3",
+  "12.6",
+  "17.6",
+  "18.9",
+  "19.6",
+  "19.7",
+  "20.5",
+  "27.4",
+  "32.6",
+  "33.4",
+  "38.4",
+  "39.6",
+  "41.3",
+  "51.2",
+  "52.8",
+  "52.9",
+  "53.6",
+  "53.8",
+  "60.3",
+  "63.6",
+  "63.7",
+  "63.8",
+  "64.5",
+  "69.1"
+ ],
+ "edits": [
+  {
+   "old": "The PLO signed the accords in 1993, and their text deserves a close reading of its own.",
+   "new": "The PLO signed the accords in 1993."
+  },
+  {
+   "old": "The English Wikipedia's results table gives Hamas 44.45 per cent of the vote and 74 of the 132 seats, while Tareq Baconi, in a chapter of a 2021 volume edited by Leila Farsakh, gives 76 seats to Fatah's 43.",
+   "new": "Tareq Baconi, in a chapter of a 2021 volume edited by Leila Farsakh, gives Hamas 76 of the 132 seats to Fatah's 43."
+  },
+  {
+   "old": "dated by Brahimi to 8 February 2007 and by the Arabic Wikipedia's article to March 2007.",
+   "new": "dated by Brahimi to 8 February 2007."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The paragraph beginning 'Jews third' and the opening of 'Did it change?'.",
+   "new": "The paragraph beginning 'On the Jews, clauses 16 and 17' and the opening of 'Did it change?'."
+  },
+  {
+   "old": "Keeping the charter 'as a record of our past'",
+   "new": "Keeping the charter 'as a record of its past'"
+  },
+  {
+   "old": "The seat count is a separate discrepancy between sources.",
+   "new": "The seat count belongs to the 2006 election and has nothing to do with the truce."
+  }
+ ]
+}
