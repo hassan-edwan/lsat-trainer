@@ -1,0 +1,60 @@
+{
+ "cut": [
+  "4.4",
+  "5.5",
+  "8.5",
+  "8.6",
+  "8.7",
+  "10.3",
+  "10.6",
+  "12.9",
+  "16.8",
+  "18.3",
+  "19.4",
+  "20.7",
+  "20.8",
+  "34.6",
+  "42.5",
+  "42.6",
+  "49.9",
+  "52",
+  "54.6",
+  "70.5",
+  "23.6",
+  "23.7",
+  "23.8",
+  "69.6",
+  "73.4",
+  "42.2",
+  "7.8",
+  "33.3"
+ ],
+ "edits": [
+  {
+   "old": "and that al-ʿAqqad fixed the year",
+   "new": "and that the critic ʿAbbas Mahmud al-ʿAqqad fixed the year"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "its closing section says the lament-or-war-song question 'is not a question the sources settle'",
+   "new": "its closing section says 'The sources do not settle whether the Basra elegy is a lament or a war song'"
+  },
+  {
+   "old": "The reading takes only what the poem needs from history and points to deep-db-slavery for the revolt; it makes no accuracy comparison with al-Tabari.",
+   "new": "The reading takes only what the poem needs from history; it makes no accuracy comparison with al-Tabari."
+  },
+  {
+   "old": "The paragraph beginning 'The furda deserves a second look'.",
+   "new": "The paragraph beginning 'The furḍa shows a poet thinking with the city's actual shape'."
+  },
+  {
+   "old": "the poem makes Basra a city of departures and arrivals, and then stops every ship.",
+   "new": "the poem makes Basra a city of departures and arrivals, and then brings all its traffic to a halt."
+  },
+  {
+   "old": "before the poem 'stops every ship'",
+   "new": "before the poem 'brings all its traffic to a halt'"
+  }
+ ]
+}

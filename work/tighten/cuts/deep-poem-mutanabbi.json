@@ -1,0 +1,8 @@
+{"cut": ["4.4","9.6","24.3","62.2","5.5","5.8","10.1","10.5","10.6","10.7","10.8","10.9","11.1","12.4","14.6","15.3","16.7","21","27.6","32.5","36.5","36.6","43.6","43.7","44.5","46.6","46.7","46.8","46.9","51.4","57.1","61.5","81.6"],
+ "edits": [
+  {"old": ", a reading that is not among Arberry's variants and whose printed source the digital file does not name.", "new": ", a reading that is not among Arberry's variants."}
+ ],
+ "qedits": [
+  {"old": "Arberry calls it 'probably the poet's most celebrated line'.", "new": "Arberry calls it 'probably the poet's most celebrated'."},
+  {"old": "The paragraph after line 22 and the third paragraph", "new": "The paragraphs after line 22 and the third paragraph"}
+ ]}
