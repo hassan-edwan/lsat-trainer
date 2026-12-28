@@ -1,0 +1,73 @@
+{
+ "cut": [
+  "2.2",
+  "2.3",
+  "7.7",
+  "8.1",
+  "8.6",
+  "8.7",
+  "8.8",
+  "9.4",
+  "10.6",
+  "10.9",
+  "15.3",
+  "15.4",
+  "19.4",
+  "23.4",
+  "31.6",
+  "32.6",
+  "33.4",
+  "37.6",
+  "38.5",
+  "38.6",
+  "38.7",
+  "42.3",
+  "44.4",
+  "44.10",
+  "45.1",
+  "45.4",
+  "48.6",
+  "49.7",
+  "52.4",
+  "56.4",
+  "59.1",
+  "59.2",
+  "59.3"
+ ],
+ "edits": [
+  {
+   "old": "English Wikipedia lists it among the six compulsory states",
+   "new": "English Wikipedia lists Saudi Arabia among the six compulsory states"
+  },
+  {
+   "old": "| the Qutb reading already gives the senses of increase and purity; Lane's English",
+   "new": "| Lane's English"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading says Lane 'was not being vague'; it does not call the gloss an error.",
+   "new": "The reading says Lane did not choose between alms and tax; it does not call the gloss an error."
+  },
+  {
+   "old": "Ricardo is cited for the English sense of 'poor rate'; nothing links Ricardo to Arabic texts.",
+   "new": "Ricardo is cited only on England's poor laws; nothing links Ricardo to Arabic texts."
+  },
+  {
+   "old": "Ricardo's call for abolition is reported, not endorsed.",
+   "new": "Ricardo's criticism of the poor laws is reported, and the reading argues for abolishing nothing."
+  },
+  {
+   "old": "Lane is a dictionary of the 1860s; the reading",
+   "new": "Lane is a lexicographer, not a witness to collection; the reading"
+  },
+  {
+   "old": "The hook ends with 'Alms, or tax' and says the argument is 'still standing on that comma'; the final section begins 'Go back to Lane's comma'.",
+   "new": "The opening quotes Lane's 'alms, or tax' and says scholars still argue over which it is; the final section returns to Lane's phrase \\\"The alms, or tax\\\" and finds each strand of the history bearing out both halves of it."
+  },
+  {
+   "old": "Locate what the reading attributes to the anchor thesis.",
+   "new": "Locate what the reading attributes to Hasan-uz-Zaman's thesis."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "2.6",
+  "2.7",
+  "2.8",
+  "4.3",
+  "6.1",
+  "6.3",
+  "9.9",
+  "10.1",
+  "11.5",
+  "13.2",
+  "14.4",
+  "15.5",
+  "21.6",
+  "21.7",
+  "25.7",
+  "25.8",
+  "26.5",
+  "27.7",
+  "29.9",
+  "29.10",
+  "32.5",
+  "37.4",
+  "38.10",
+  "38.11",
+  "43.6",
+  
+  "46.6",
+  "49.5",
+  "51.5",
+  "52.6",
+  "55"
+ ],
+ "edits": [
+  {
+   "old": "and the saved sources do not settle between them",
+   "new": "and the sources used here do not settle between them"
+  },
+  {
+   "old": "says Pavia, where Augustine's tomb lies, and the saved sources disagree on that one word.",
+   "new": "says Pavia, where Augustine's tomb lies."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and the final section.",
+   "new": "The opening paragraphs and the final section."
+  },
+  {
+   "old": "The hook ends 'whose is Augustine?'; 'The colonisers' saint' begins 'Go back to the arm' and explains Dupuch's relic; the last paragraph returns to 'the arm in its glass tube' and to peregrinatur.",
+   "new": "The hook ends by asking whom Augustine belongs to; 'The colonisers' saint' returns to the details of the opening scene and explains Dupuch's relic; the last paragraph returns to the ownership quarrel and to peregrinatur."
+  },
+  {
+   "old": "mentions Augustine only once, in a single sentence about al-Ash'ari",
+   "new": "names Augustine only once, in a single sentence about al-Ash'ari"
+  },
+  {
+   "old": "argued about power and justice, not about a lump of sin",
+   "new": "argued about power and justice rather than about a lump of sin"
+  },
+  {
+   "old": "'from schism into a hybrid category'",
+   "new": "'out of schism into a hybrid category'"
+  },
+  {
+   "old": "says the parallel 'is this reading's own'",
+   "new": "says the parallel is 'therefore this reading's own'"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "cut": [
+  "5",
+  "10.3",
+  "11.7",
+  "27.5",
+  "30.4",
+  "31.6",
+  "31.7",
+  "37.2",
+  "41.2",
+  "41.5",
+  "42.7",
+  "43.4",
+  "44.7",
+  "45.7",
+  "46.5",
+  "53",
+  "36.8"
+ ],
+ "edits": [
+  {
+   "old": "and Akram's thesis lays them out",
+   "new": "and Sitara Akram's doctoral thesis *Ribā Reconstructed* (University of Leeds, 2022) lays them out"
+  },
+  {
+   "old": "Kuran reports, as Wikipedia summarises the work,",
+   "new": "The economist Timur Kuran reports, as Wikipedia summarises the work,"
+  },
+  {
+   "old": "followed in Dubai, in 1975 by Latif's account and in 1979 by Wikipedia's.",
+   "new": "followed in Dubai in 1975."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and the closing section.",
+   "new": "The opening scene and the closing section."
+  },
+  {
+   "old": "The hook calls Abduh's answer 'a wall and a door' and says the scene 'holds almost the whole of the modern argument'; the final section goes 'back, finally, to the three thousand depositors' and reads the wall and the door as the two answers of the century.",
+   "new": "The opening calls the two halves of Abduh's answer a wall and a door and says the scene 'holds almost the whole of the modern argument'; the closing section returns to 'the three thousand depositors of 1903' and reads the wall and the door as the century's two answers."
+  },
+  {
+   "old": "The paragraph beginning 'That small scene', and the closing section.",
+   "new": "The paragraph beginning 'The scene holds almost the whole of the modern argument', and the closing section."
+  },
+  {
+   "old": "El-Gamal's critique 'differs from Kuran's in where it stands... the critique is made from inside jurisprudence'",
+   "new": "'El-Gamal's critique stands in a different place from Kuran's' and 'the critique is made from inside jurisprudence'"
+  },
+  {
+   "old": "the end of the first paragraph on Akram in 'Rebuilding the word'",
+   "new": "the end of the second paragraph on Akram in 'Rebuilding the word'"
+  }
+ ]
+}
