@@ -55,3 +55,15 @@ deep-arg-lazynative
 deep-arg-lebwar
 deep-arg-maghreb
 deep-arg-memmi
+deep-arg-memory
+deep-arg-mensun
+deep-arg-milestones
+deep-arg-muwafaqat
+deep-arg-onviolence
+deep-arg-oslo
+deep-arg-pessoptimist
+deep-arg-philrev
+deep-arg-rainsong
+deep-arg-resistance
+deep-arg-risala
+deep-arg-rundi
