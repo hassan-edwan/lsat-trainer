@@ -1,8 +1,64 @@
-{"cut": ["5.1","5.2","6.4","6.5","6.6","6.7","6.10","7.4","8.4","8.6","11.4","13.2","21.6","22.4","26.5","28","33.5","33.6","36.3","38.5","40.3","40.7","41.8","42.3","42.4","48.3","51.8","51.9","53.3","53.4","54.7","54.8","54.9","59.8","61.5","62.2"],
+{
+ "cut": [
+  "5.1",
+  "5.2",
+  "6.4",
+  "6.5",
+  "6.6",
+  "6.7",
+  "6.10",
+  "7.4",
+  "8.4",
+  "8.6",
+  "11.4",
+  "13.2",
+  "21.6",
+  "22.4",
+  "26.5",
+  "28",
+  "33.5",
+  "33.6",
+  "36.3",
+  "38.5",
+  "40.3",
+  "40.7",
+  "41.8",
+  "42.3",
+  "42.4",
+  "48.3",
+  "51.8",
+  "51.9",
+  "53.3",
+  "53.4",
+  "54.7",
+  "54.8",
+  "54.9",
+  "59.8",
+  "61.5",
+  "62.2"
+ ],
  "edits": [
-  {"old": "it argues, unsettles that mainstream picture", "new": "it argues, unsettles the mainstream picture"},
-  {"old": "Mustafa translated \"The Other in the Mirror\"", "new": "Shakir Mustafa translated \"The Other in the Mirror\""}
+  {
+   "old": "it argues, unsettles that mainstream picture",
+   "new": "it argues, unsettles the mainstream picture"
+  },
+  {
+   "old": "Mustafa translated \"The Other in the Mirror\"",
+   "new": "Shakir Mustafa translated \"The Other in the Mirror\""
+  }
  ],
  "qedits": [
-  {"old": "their survivors being 'the ones who bear witness'", "new": "the bearing of witness falling 'to their survivors'"}
- ]}
+  {
+   "old": "their survivors being 'the ones who bear witness'",
+   "new": "the bearing of witness falling 'to their survivors'"
+  },
+  {
+   "old": "Combine the anchor's thesis, the comparative readings",
+   "new": "Combine Abdullah's thesis, the comparative readings"
+  },
+  {
+   "old": "It joins the anchor's claim, the other readings",
+   "new": "It joins Abdullah's claim, the other critics' readings"
+  }
+ ]
+}
