@@ -1,0 +1,10 @@
+{"cut": ["2.8","2.9","5.6","11.4","12.1","14.3","14.7","17.1","26.6","29.5","30.6","34.3","37.5","37.6","40.6","41.6","41.7","53.6","53.8"],
+ "edits": [
+  {"old": "Arsan notes that its phrase", "new": "Andrew Arsan notes that its phrase"},
+  {"old": "Nur's 2024 essay on Namık Kemal", "new": "Abdurrahman Nur's 2024 essay on Namık Kemal"},
+  {"old": "Ueno's 2026 article in Nationalities Papers", "new": "Masayuki Ueno's 2026 article in Nationalities Papers"},
+  {"old": "Damascene Muslim accounts of the summer, which this reading does not use at first hand, would", "new": "Damascene Muslim accounts of the summer would"}
+ ],
+ "qedits": [
+  {"old": "A, C and E repeat Ueno's own evidence,", "new": "A and C repeat Ueno's own evidence, E fits his picture of a vague word,"}
+ ]}

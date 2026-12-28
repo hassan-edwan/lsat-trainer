@@ -1,0 +1,67 @@
+{
+ "cut": [
+  "8.2",
+  "10.4",
+  "15.5",
+  "16.3",
+  "16.4",
+  "16.5",
+  "17.6",
+  "23.5",
+  "24.7",
+  "25.3",
+  "30.7",
+  "31.7",
+  "31.11",
+  "32.7",
+  "39.2",
+  "40.6",
+  "41.7",
+  "42.5",
+  "42.6",
+  "43.4",
+  "49.6",
+  "49.7",
+  "54.5"
+ ],
+ "edits": [
+  {
+   "old": " (the article on the Damascus Eyalet dates the Mutasarrifate of Jerusalem to 1872)",
+   "new": ""
+  },
+  {
+   "old": "Najm al-Din al-Ghazzi (Itawi dates his death to 1651, while the 2025 thesis of Hussein Bachacha gives 1067 of the hijra, which it renders as 1657) came from",
+   "new": "Najm al-Din al-Ghazzi came from"
+  },
+  {
+   "old": "took Acre, then a minor place (in 1750 by their dating, though English Wikipedia's article on the Sidon province puts Acre's tax farm in his hands by the mid-1740s).",
+   "new": "took Acre, then a minor place."
+  },
+  {
+   "old": "Al-Muradi's biographical dictionary, Silk al-durar",
+   "new": "Muhammad Khalil al-Muradi's biographical dictionary, Silk al-durar"
+  },
+  {
+   "old": "Neither the essay nor Khoury's Urban Notables and Arab Nationalism (1983) is among this reading's sources, so what follows takes the model as its critics present it.",
+   "new": "What follows takes the model as its critics present it."
+  },
+  {
+   "old": "Bachacha's 2025 thesis at the American University of Beirut, Divergent",
+   "new": "Hussein Bachacha's 2025 thesis at the American University of Beirut, Divergent"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The opening paragraph names the two arguments",
+   "new": "The second paragraph names the two arguments"
+  },
+  {
+   "old": "'the very figures whom Kurd 'Ali blamed', and concludes that both verdicts 'may be true of different objects: the sultan far away, the pasha close at hand.'",
+   "new": "'the very figures Kurd 'Ali blamed', and concludes that both verdicts may be true, 'each of a different object: the sultan far away and the pasha close at hand.'"
+  },
+  {
+   "old": "the reading says 'Remember Lane's definition: one who acts at his own discretion in the management of an affair', and draws",
+   "new": "the reading recalls Lane's sense of the word, one who acts at his own discretion in the management of an affair, and draws"
+  }
+ ]
+}

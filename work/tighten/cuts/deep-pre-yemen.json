@@ -1,0 +1,17 @@
+{"cut": ["2.3","2.4","2.5","9.4","9.8","11.5","13.5","18.4","19.3","19.4","22.3","27.3","27.4","30.5","30.6","33.4","36.5","38.3","40.4","43.5","46.5","46.6","46.7","56.6","57.6","57.7","58.3","60.2","68"],
+ "edits": [
+  {"old": "These sources disagree on many dates", "new": "The sources disagree on many dates"},
+  {"old": "as Tritton's thesis puts it", "new": "as A. S. Tritton's thesis puts it"},
+  {"old": "Oman's thesis to 1629", "new": "Carol Oman's thesis to 1629"},
+  {"old": "while Kurdi gives 1635", "new": "while Ahmad Yahya Amin Kurdi gives 1635"},
+  {"old": "Al-Amri's thesis describes the slave soldiers", "new": "Husayn Abdullah al-Amri's thesis describes the slave soldiers"},
+  {"old": "fell to bombardment on 19 January, with 300 British infantry, 40 artillerymen and 350 Indian infantry, and al-Amri", "new": "fell to bombardment on 19 January, and al-Amri"}
+ ],
+ "qedits": [
+  {"old": "the paragraph beginning 'The commission's work is a lesson'", "new": "the paragraph beginning 'The commission's work shows'"},
+  {"old": "The paragraph beginning 'What was agreed?' lays the four versions side by side and ends: 'One document, then, read four ways.'", "new": "The paragraph beginning 'On what was agreed at Da''an' lays the four versions side by side and ends: 'The one document can thus be read four ways.'"},
+  {"old": "'The second Ottoman Yemen', the paragraph beginning 'What was agreed?'", "new": "'The second Ottoman Yemen', the paragraph beginning 'On what was agreed at Da''an'"},
+  {"old": "the paragraph beginning 'His diagnosis survives'", "new": "the paragraph beginning 'Al-Shawkani's diagnosis of the country survives'"},
+  {"old": "the paragraph beginning 'The British answer: neither.'", "new": "the paragraph beginning 'The British answer was neither.'"},
+  {"old": "even the Zaydi case 'is not simple'", "new": "even in the Zaydi case 'the case is complicated'"}
+ ]}

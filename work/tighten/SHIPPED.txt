@@ -377,3 +377,16 @@ deep-pol-prince
 deep-pol-property
 deep-pre-arabia
 deep-pre-gulf
+deep-pre-egypt
+deep-pre-iraq
+deep-pre-lines
+deep-pre-maghrib
+deep-pre-nile
+deep-pre-sham
+deep-pre-tanzimat
+deep-pre-yemen
+deep-qh-compile
+deep-qh-hermeneutics
+deep-qh-maqasid
+deep-qh-naskh
+deep-qh-orientalist
