@@ -1,8 +1,87 @@
-{"cut": ["2.4","2.5","4.5","10.6","11.6","12.5","12.6","13.4","13.7","13.8","16.4","16.5","21.4","25.5","28.7","29.5","30.4","30.5","32.8","34.2","36.6","36.7","42.9","43.3","45.7","45.10","45.11","46.5","46.6","52.2","55.7"],
- "edits": [{"old": "Cubert, in a St Andrews doctoral thesis", "new": "The historian Harold Cubert, in a St Andrews doctoral thesis"}],
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "4.5",
+  "10.6",
+  "11.6",
+  "12.5",
+  "12.6",
+  "13.4",
+  "13.7",
+  "13.8",
+  "16.4",
+  "16.5",
+  "21.4",
+  "25.5",
+  "28.7",
+  "29.5",
+  "30.4",
+  "30.5",
+  "32.8",
+  "34.2",
+  "36.6",
+  "36.7",
+  "42.9",
+  "43.3",
+  "45.7",
+  "45.10",
+  "45.11",
+  "46.5",
+  "46.6",
+  "52.2",
+  "55.7"
+ ],
+ "edits": [
+  {
+   "old": "Cubert, in a St Andrews doctoral thesis",
+   "new": "The historian Harold Cubert, in a St Andrews doctoral thesis"
+  },
+  {
+   "old": "The Arabic and English encyclopaedia entries, saved for this reading in December 2026, place",
+   "new": "The Arabic and English encyclopaedia entries place"
+  },
+  {
+   "old": "The anchor of this reading, a doctoral thesis completed at Durham",
+   "new": "The main source here, a doctoral thesis completed at Durham"
+  },
+  {
+   "old": "is disputed in the saved sources.",
+   "new": "is disputed in the sources."
+  },
+  {
+   "old": "and here the anchor of this reading comes into its own.",
+   "new": "and here Fangalua's thesis comes into its own."
+  },
+  {
+   "old": "The saved sources record all of these positions",
+   "new": "The sources used here record all of these positions"
+  }
+ ],
  "qedits": [
-  {"old": "The reading calls the line from gun to olive branch 'less a conversion than a constant' and does not report the sources as agreeing on betrayal.", "new": "The reading finds 'something constant beneath the change' from the gun to the olive branch and does not report the sources as agreeing on betrayal."},
-  {"old": "The hook notes that 'al-Sulta' was 'the very word in that slogan' and that the question 'was put back to him'; the closing section goes 'back, finally, to Amman' and reads Lane's definition of sulṭān as delegated power.", "new": "The hook notes that al-Sulta was 'the very word in that slogan'; the word study and the closing section read the dictionary's definition of sulṭa as power 'given to one who is not a king'."},
-  {"old": "Nottingham points to Fatah's 'apparent inability to move quickly' in September 1970.", "new": "Nottingham says Fatah 'was slow in September 1970'."},
-  {"old": "'Fatah's founding move, putting the Entity first and Arab unity second, is in this vocabulary a move from qawmiyya to waṭaniyya.'", "new": "'In this vocabulary Fatah's founding move, putting the Entity first and Arab unity second, is a move from qawmiyya to waṭaniyya.'"}
- ]}
+  {
+   "old": "The reading calls the line from gun to olive branch 'less a conversion than a constant' and does not report the sources as agreeing on betrayal.",
+   "new": "The reading finds 'something constant beneath the change' from the gun to the olive branch and does not report the sources as agreeing on betrayal."
+  },
+  {
+   "old": "The hook notes that 'al-Sulta' was 'the very word in that slogan' and that the question 'was put back to him'; the closing section goes 'back, finally, to Amman' and reads Lane's definition of sulṭān as delegated power.",
+   "new": "The hook notes that al-Sulta was 'the very word in that slogan'; the word study and the closing section read the dictionary's definition of sulṭa as power 'given to one who is not a king'."
+  },
+  {
+   "old": "Nottingham points to Fatah's 'apparent inability to move quickly' in September 1970.",
+   "new": "Nottingham says Fatah 'was slow in September 1970'."
+  },
+  {
+   "old": "'Fatah's founding move, putting the Entity first and Arab unity second, is in this vocabulary a move from qawmiyya to waṭaniyya.'",
+   "new": "'In this vocabulary Fatah's founding move, putting the Entity first and Arab unity second, is a move from qawmiyya to waṭaniyya.'"
+  },
+  {
+   "old": "Identify a position the anchor would hold.",
+   "new": "Identify a position Fangalua's thesis would hold."
+  },
+  {
+   "old": "the saved sources give different accounts of each",
+   "new": "the sources give different accounts of each"
+  }
+ ]
+}

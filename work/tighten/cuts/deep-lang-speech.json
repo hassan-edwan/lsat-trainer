@@ -43,6 +43,10 @@
   {
    "old": "The lectures he gave at Oxford",
    "new": "The lectures Austin gave at Oxford"
+  },
+  {
+   "old": "The edition saved for this reading, printed in Beirut",
+   "new": "The edition quoted here, printed in Beirut"
   }
  ],
  "qedits": [

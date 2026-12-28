@@ -26,12 +26,20 @@
   {
    "old": "Al-Shatibi adds two Andalusian versions.",
    "new": "Al-Shatibi adds an Andalusian version."
+  },
+  {
+   "old": "The anchor here is the 1990 Edinburgh",
+   "new": "The main source here is the 1990 Edinburgh"
   }
  ],
  "qedits": [
   {
    "old": "the last section returns to 'the dream came by ittifāq … and the book asks for muwāfaqa'.",
    "new": "the word study calls it 'a title that came by coincidence for a book that demands conformity', and the last section returns to a purpose that is muwāfiq to God's."
+  },
+  {
+   "old": "what the reading reports about the anchor thesis.",
+   "new": "what the reading reports about Mtupah's thesis."
   }
  ]
 }

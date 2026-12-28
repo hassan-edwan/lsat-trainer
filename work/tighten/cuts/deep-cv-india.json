@@ -1,9 +1,83 @@
-{"cut": ["2.4","2.5","5.6","5.7","5.8","7.5","8.8","9.2","12.9","15.5","15.6","20.4","24.2","28.4","28.5","28.6","28.7","28.8","30.5","31.4","36.4","40.2","43.3","44.4","45.3","50.1","50.6","53.2","55.4","55.5","57.1","57.2","57.3","58.5","62.3","63.9","66.2","66.3","68.5"],
- "edits": [{"old": "makes the same claim for the materialists: Hindu", "new": "reports that Hindu"},
-           {"old": "And one book that may come", "new": "One book that may come"}],
- "qedits": [{"old": "a list of what 'remains contested'", "new": "a list of questions that 'remain open'"},
-            {"old": "'attacks the instrument: a method", "new": "'attacks the instrument, since a method"},
-            {"old": "the paragraph beginning 'Notice how much'", "new": "the paragraph beginning 'The argument claims little'"},
-            {"old": "the paragraph beginning 'So who drew the map'", "new": "the paragraph beginning 'Modern scholars disagree'"},
-            {"old": "'where the argument's assumption becomes explicit'", "new": "where 'the argument's assumption becomes explicit'"},
-            {"old": "'the Cārvāka's whole case is aimed at the third member'", "new": "'the Cārvāka's whole case is aimed at this third member'"}]}
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "5.6",
+  "5.7",
+  "5.8",
+  "7.5",
+  "8.8",
+  "9.2",
+  "12.9",
+  "15.5",
+  "15.6",
+  "20.4",
+  "24.2",
+  "28.4",
+  "28.5",
+  "28.6",
+  "28.7",
+  "28.8",
+  "30.5",
+  "31.4",
+  "36.4",
+  "40.2",
+  "43.3",
+  "44.4",
+  "45.3",
+  "50.1",
+  "50.6",
+  "53.2",
+  "55.4",
+  "55.5",
+  "57.1",
+  "57.2",
+  "57.3",
+  "58.5",
+  "62.3",
+  "63.9",
+  "66.2",
+  "66.3",
+  "68.5"
+ ],
+ "edits": [
+  {
+   "old": "makes the same claim for the materialists: Hindu",
+   "new": "reports that Hindu"
+  },
+  {
+   "old": "And one book that may come",
+   "new": "One book that may come"
+  },
+  {
+   "old": "Wikipedia's article on Indian philosophy, saved for this reading in December 2026, gives",
+   "new": "Wikipedia's article on Indian philosophy gives"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "a list of what 'remains contested'",
+   "new": "a list of questions that 'remain open'"
+  },
+  {
+   "old": "'attacks the instrument: a method",
+   "new": "'attacks the instrument, since a method"
+  },
+  {
+   "old": "the paragraph beginning 'Notice how much'",
+   "new": "the paragraph beginning 'The argument claims little'"
+  },
+  {
+   "old": "the paragraph beginning 'So who drew the map'",
+   "new": "the paragraph beginning 'Modern scholars disagree'"
+  },
+  {
+   "old": "'where the argument's assumption becomes explicit'",
+   "new": "where 'the argument's assumption becomes explicit'"
+  },
+  {
+   "old": "'the Cārvāka's whole case is aimed at the third member'",
+   "new": "'the Cārvāka's whole case is aimed at this third member'"
+  }
+ ]
+}

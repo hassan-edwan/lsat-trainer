@@ -1,7 +1,56 @@
-{"cut": ["2.5","4.5","4.6","4.7","5.4","9.5","15.4","17.5","18.5","22.7","22.8","25.1","28.3","31.3","31.4","31.5","31.6","33","35.7","36.4","45.3","49.1","51.7","53.6","53.7","54","60.4","61"],
- "edits": [{"old": "whom Nicholson calls", "new": "whom R. A. Nicholson calls"}],
+{
+ "cut": [
+  "2.5",
+  "4.5",
+  "4.6",
+  "4.7",
+  "5.4",
+  "9.5",
+  "15.4",
+  "17.5",
+  "18.5",
+  "22.7",
+  "22.8",
+  "25.1",
+  "28.3",
+  "31.3",
+  "31.4",
+  "31.5",
+  "31.6",
+  "33",
+  "35.7",
+  "36.4",
+  "45.3",
+  "49.1",
+  "51.7",
+  "53.6",
+  "53.7",
+  "54",
+  "60.4",
+  "61"
+ ],
+ "edits": [
+  {
+   "old": "whom Nicholson calls",
+   "new": "whom R. A. Nicholson calls"
+  },
+  {
+   "old": "(1996), the anchor for this reading, places",
+   "new": "(1996), the main source here, places"
+  }
+ ],
  "qedits": [
-  {"old": "The 'what this covers' paragraph, the section", "new": "The second paragraph, the section"},
-  {"old": "The second paragraph says the scene 'holds the whole quarrel in small': the question was 'who owned' the law. The closing section opens by going 'back to 'Isa ibn Musa and his list of jurists'.", "new": "The second paragraph says that what 'Isa wanted to know was 'who owned that law'. The closing section opens by returning to the answers 'Isa ibn Musa did not want to hear."},
-  {"old": "'The Shu'ubi does not need to refute Ibn Qutayba. He only needs to quote him.'", "new": "'He has no need to refute Ibn Qutayba, since quoting him is enough.'"}
- ]}
+  {
+   "old": "The 'what this covers' paragraph, the section",
+   "new": "The second paragraph, the section"
+  },
+  {
+   "old": "The second paragraph says the scene 'holds the whole quarrel in small': the question was 'who owned' the law. The closing section opens by going 'back to 'Isa ibn Musa and his list of jurists'.",
+   "new": "The second paragraph says that what 'Isa wanted to know was 'who owned that law'. The closing section opens by returning to the answers 'Isa ibn Musa did not want to hear."
+  },
+  {
+   "old": "'The Shu'ubi does not need to refute Ibn Qutayba. He only needs to quote him.'",
+   "new": "'He has no need to refute Ibn Qutayba, since quoting him is enough.'"
+  }
+ ]
+}

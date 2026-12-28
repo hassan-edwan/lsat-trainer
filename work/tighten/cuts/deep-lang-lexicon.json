@@ -1,5 +1,84 @@
-{"cut": ["2.7","4.3","4.6","5.3","9.8","10.5","11.3","11.6","11.7","11.8","12.3","12.4","14.4","18.2","18.6","19.8","22.3","24.12","24.13","27.6","28.1","28.2","28.3","28.4","28.5","31.4","35","37.2","38.4","38.5","45.5","46.4","46.5","47","49.5","51.4","51.5","51.9","53.7","53.8","53.9","54.3","55"],
- "edits": [{"old": "Against that stands the praise the same article quotes", "new": "Against that stands the praise al-Jughayman's article quotes"},
-           {"old": "died around 393 (the sources vary, and the editors of the ʿAyn give 383).", "new": "died around 393."}],
- "qedits": [{"old": "'The facts are not in dispute between them. The value is.'", "new": "'The two agree on the facts and differ over their value.'"},
-            {"old": "'three dictionaries, across four centuries, on one verb'", "new": "'three dictionaries, across four centuries, weighed in on one verb'"}]}
+{
+ "cut": [
+  "2.7",
+  "4.3",
+  "4.6",
+  "5.3",
+  "9.8",
+  "10.5",
+  "11.3",
+  "11.6",
+  "11.7",
+  "11.8",
+  "12.3",
+  "12.4",
+  "14.4",
+  "18.2",
+  "18.6",
+  "19.8",
+  "22.3",
+  "24.12",
+  "24.13",
+  "27.6",
+  "28.1",
+  "28.2",
+  "28.3",
+  "28.4",
+  "28.5",
+  "31.4",
+  "35",
+  "37.2",
+  "38.4",
+  "38.5",
+  "45.5",
+  "46.4",
+  "46.5",
+  "47",
+  "49.5",
+  "51.4",
+  "51.5",
+  "51.9",
+  "53.7",
+  "53.8",
+  "53.9",
+  "54.3",
+  "55",
+  "54.6"
+ ],
+ "edits": [
+  {
+   "old": "Against that stands the praise the same article quotes",
+   "new": "Against that stands the praise al-Jughayman's article quotes"
+  },
+  {
+   "old": "died around 393 (the sources vary, and the editors of the ʿAyn give 383).",
+   "new": "died around 393."
+  },
+  {
+   "old": "The modern printing of the Mukhtar saved for this reading, from al-Maktaba al-ʿAsriyya in Beirut, sets out",
+   "new": "The modern printing of the Mukhtar from al-Maktaba al-ʿAsriyya in Beirut sets out"
+  },
+  {
+   "old": "In the saved edition of the Qamus",
+   "new": "In the edition of the Qamus used here"
+  },
+  {
+   "old": "in 1290, according to the Wikipedia article saved for this reading.",
+   "new": "in 1290, according to the Wikipedia article on it."
+  },
+  {
+   "old": "It can only observe how exactly Ullmann's charge",
+   "new": "What can be observed is how exactly Ullmann's charge"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'The facts are not in dispute between them. The value is.'",
+   "new": "'The two agree on the facts and differ over their value.'"
+  },
+  {
+   "old": "'three dictionaries, across four centuries, on one verb'",
+   "new": "'three dictionaries, across four centuries, weighed in on one verb'"
+  }
+ ]
+}

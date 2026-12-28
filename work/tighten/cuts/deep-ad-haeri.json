@@ -1,3 +1,48 @@
-{"cut": ["2.6","4.4","6","8.2","8.3","8.4","11.5","11.6","11.7","19.5","19.6","21.6","22.5","28.3","29.5","32.5","34.4","37.6","37.7","37.8","39.3","39.4","40.4","40.5","50.4","50.6","51.3","54.1"],
- "edits": [{"old": "Shifa' with Mesbah Yazdi", "new": "Shifa' with Muhammad Taqi Mesbah Yazdi"}],
- "qedits": [{"old": "The reading mentions the break with Khomeini in one paragraph and expressly does not follow it.", "new": "The reading names Khomeini only as one of Haeri Yazdi's teachers; its subject is the epistemology book."}]}
+{
+ "cut": [
+  "2.6",
+  "4.4",
+  "6",
+  "8.2",
+  "8.3",
+  "8.4",
+  "11.5",
+  "11.6",
+  "11.7",
+  "19.5",
+  "19.6",
+  "21.6",
+  "22.5",
+  "28.3",
+  "29.5",
+  "32.5",
+  "34.4",
+  "37.6",
+  "37.7",
+  "37.8",
+  "39.3",
+  "39.4",
+  "40.4",
+  "40.5",
+  "50.4",
+  "50.6",
+  "51.3",
+  "54.1"
+ ],
+ "edits": [
+  {
+   "old": "Shifa' with Mesbah Yazdi",
+   "new": "Shifa' with Muhammad Taqi Mesbah Yazdi"
+  },
+  {
+   "old": "The book's own chapters on mystical language, and whatever they say about particular modern writers, are not among the texts this reading could open, so the argument has to be judged here by its principles.",
+   "new": "The book's own chapters on mystical language are not quoted here, so the argument has to be judged by its principles."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading mentions the break with Khomeini in one paragraph and expressly does not follow it.",
+   "new": "The reading names Khomeini only as one of Haeri Yazdi's teachers; its subject is the epistemology book."
+  }
+ ]
+}

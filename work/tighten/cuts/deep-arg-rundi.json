@@ -1,11 +1,74 @@
-{"cut": ["2.6","5.5","9.1","9.4","9.5","9.6","18","24.3","27","31.1","37.4","41.3","42.1","51.3","52.3","53.4","61.3","62.4","62.6","62.7","71.3","74.4","80.1","83.6","85.6","85.7"],
+{
+ "cut": [
+  "2.6",
+  "5.5",
+  "9.1",
+  "9.4",
+  "9.5",
+  "9.6",
+  "18",
+  "24.3",
+  "27",
+  "31.1",
+  "37.4",
+  "41.3",
+  "42.1",
+  "51.3",
+  "52.3",
+  "53.4",
+  "61.3",
+  "62.4",
+  "62.6",
+  "62.7",
+  "71.3",
+  "74.4",
+  "80.1",
+  "83.6",
+  "85.6",
+  "85.7"
+ ],
  "edits": [
-  {"old": "Nicholson, introducing his 1922 translation", "new": "Reynold Nicholson, introducing his 1922 translation"},
-  {"old": "Zaouche, summarising al-Daya,", "new": "Zaouche, summarising Muhammad Ridwan al-Daya,"}
+  {
+   "old": "Nicholson, introducing his 1922 translation",
+   "new": "Reynold Nicholson, introducing his 1922 translation"
+  },
+  {
+   "old": "Zaouche, summarising al-Daya,",
+   "new": "Zaouche, summarising Muhammad Ridwan al-Daya,"
+  },
+  {
+   "old": "because no older copy is in the sources this reading could open.",
+   "new": "because no older copy is among the sources used here."
+  },
+  {
+   "old": "No named English translation of these two lines is in the sources this reading used.",
+   "new": "No named English translation of these two lines is quoted here."
+  },
+  {
+   "old": "In the sources this reading could open, the poem's modern afterlife",
+   "new": "In the sources used here, the poem's modern afterlife"
+  },
+  {
+   "old": "No named English translation is in the sources; this reading's prose gloss follows.",
+   "new": "No named English translation is quoted here; this reading's prose gloss follows."
+  }
  ],
  "qedits": [
-  {"old": "\"explanation\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty. It names only a sea.'\"", "new": "\"explanation\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty, only a sea.'\""},
-  {"old": "\"analysis\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty. It names only a sea.'\"", "new": "\"analysis\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty, only a sea.'\""},
-  {"old": "\"explanation\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi, 'not al-Rundi'.\"", "new": "\"explanation\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi 'rather than al-Rundi'.\""},
-  {"old": "\"analysis\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi, 'not al-Rundi'.\"", "new": "\"analysis\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi 'rather than al-Rundi'.\""}
- ]}
+  {
+   "old": "\"explanation\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty. It names only a sea.'\"",
+   "new": "\"explanation\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty, only a sea.'\""
+  },
+  {
+   "old": "\"analysis\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty. It names only a sea.'\"",
+   "new": "\"analysis\": \"The reading says Nicholson names the Almohads, Zaouche (after 'Inan's dating to 665) the Marinids, and that 'The two answers belong to the two datings'; 'The poem itself names no dynasty, only a sea.'\""
+  },
+  {
+   "old": "\"explanation\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi, 'not al-Rundi'.\"",
+   "new": "\"explanation\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi 'rather than al-Rundi'.\""
+  },
+  {
+   "old": "\"analysis\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi, 'not al-Rundi'.\"",
+   "new": "\"analysis\": \"The afterlife section notes the resemblances (the Iwan, Thahlan, the market scenes) but says 'The sources do not say that Shawqi had al-Rundi's poem open as he wrote' and that Shawqi's preface names al-Buhturi 'rather than al-Rundi'.\""
+  }
+ ]
+}

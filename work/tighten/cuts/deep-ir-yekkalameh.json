@@ -1,9 +1,79 @@
-{"cut": ["5.5","8","10.5","12.4","15.1","22","23.5","27.4","32.5","33.3","37.6","37.7","41.3","42.6","42.7","43.4","46.3","46.5","47.4","49.6","50.6","50.7","50.8","53.4","53.5","59.2","60.5","63.5","64.5","65.2","65.8"],
- "edits": [{"old": "closed it and exiled him, though Kilerci's thesis puts the exile a year earlier.", "new": "closed it and exiled him."},
-           {"old": "In April 1876 it printed", "new": "In April 1876 Akhtar printed"}],
- "qedits": [{"old": "The editors note that the nineteen-point structure does not match the Civil Code.", "new": "The reading takes the nineteen principles from the French constitution then in force, and the friend says Persia need not copy the French code."},
-            {"old": "A clerical veto belongs to the 1907 debates in another reading, not to the editors' reading of One Word.", "new": "The reading reports no demand for a clerical veto; the editors' point is that the shari'a's role in politics is reduced."},
-            {"old": "the paragraph beginning 'Set the list beside the treatise'", "new": "the paragraph beginning 'When the list is set beside the treatise'"},
-            {"old": "the reading notes Malkum's coinage 'narrowed it to codified, public, rationally administered law'", "new": "the reading notes Malkum's use of qanun 'for law that is codified, available to the public and rationally administered'"},
-            {"old": "The words block and the paragraph beginning 'Two things stand out'.", "new": "The words block and the paragraph beginning 'In Francis Steingass's Persian dictionary'."},
-            {"old": "The reading says Lane gives qanun no article of its own.", "new": "The reading cites Lane only for kalima, not for qanun."}]}
+{
+ "cut": [
+  "5.5",
+  "8",
+  "10.5",
+  "12.4",
+  "15.1",
+  "22",
+  "23.5",
+  "27.4",
+  "32.5",
+  "33.3",
+  "37.6",
+  "37.7",
+  "41.3",
+  "42.6",
+  "42.7",
+  "43.4",
+  "46.3",
+  "46.5",
+  "47.4",
+  "49.6",
+  "50.6",
+  "50.7",
+  "50.8",
+  "53.4",
+  "53.5",
+  "59.2",
+  "60.5",
+  "63.5",
+  "64.5",
+  "65.2",
+  "65.8"
+ ],
+ "edits": [
+  {
+   "old": "closed it and exiled him, though Kilerci's thesis puts the exile a year earlier.",
+   "new": "closed it and exiled him."
+  },
+  {
+   "old": "In April 1876 it printed",
+   "new": "In April 1876 Akhtar printed"
+  },
+  {
+   "old": "though the sources saved for this reading do not say",
+   "new": "though the sources used here do not say"
+  },
+  {
+   "old": "The saved sources raise without settling",
+   "new": "The sources raise without settling"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The editors note that the nineteen-point structure does not match the Civil Code.",
+   "new": "The reading takes the nineteen principles from the French constitution then in force, and the friend says Persia need not copy the French code."
+  },
+  {
+   "old": "A clerical veto belongs to the 1907 debates in another reading, not to the editors' reading of One Word.",
+   "new": "The reading reports no demand for a clerical veto; the editors' point is that the shari'a's role in politics is reduced."
+  },
+  {
+   "old": "the paragraph beginning 'Set the list beside the treatise'",
+   "new": "the paragraph beginning 'When the list is set beside the treatise'"
+  },
+  {
+   "old": "the reading notes Malkum's coinage 'narrowed it to codified, public, rationally administered law'",
+   "new": "the reading notes Malkum's use of qanun 'for law that is codified, available to the public and rationally administered'"
+  },
+  {
+   "old": "The words block and the paragraph beginning 'Two things stand out'.",
+   "new": "The words block and the paragraph beginning 'In Francis Steingass's Persian dictionary'."
+  },
+  {
+   "old": "The reading says Lane gives qanun no article of its own.",
+   "new": "The reading cites Lane only for kalima, not for qanun."
+  }
+ ]
+}

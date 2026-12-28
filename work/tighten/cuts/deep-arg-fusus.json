@@ -45,6 +45,14 @@
   {
    "old": "For him the two hands are pairs",
    "new": "For Ibn Arabi the two hands are pairs"
+  },
+  {
+   "old": "The modern argument is anchored here by Nader Alsamaani's",
+   "new": "The main source here for the modern argument is Nader Alsamaani's"
+  },
+  {
+   "old": "in the passages saved for this reading, discusses",
+   "new": "in the passages cited here, discusses"
   }
  ],
  "qedits": [
@@ -67,6 +75,18 @@
   {
    "old": "and does not on this page call them fixed entities'",
    "new": "and on this page does not call them fixed entities'"
+  },
+  {
+   "old": "is not, in the saved passages, aimed at this gloss.",
+   "new": "is not, in the passages cited, aimed at this gloss."
+  },
+  {
+   "old": "in the passages saved, discusses the shield.",
+   "new": "in the passages cited, discusses the shield."
+  },
+  {
+   "old": "discusses the shield in the saved passages.",
+   "new": "discusses the shield in the passages cited."
   }
  ]
 }

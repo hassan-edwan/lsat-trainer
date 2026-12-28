@@ -1,6 +1,53 @@
-{"cut": ["3.5","7.7","12.5","13.5","16.2","17.5","17.7","27.5","28","52.9","53.3","53.4","56.5"],
- "edits": [{"old": "One is where the burden of proof lies: al-'Aqqad said the denier may not rest in his bed, and Draper argues that theism starts far behind.", "new": "One is where the burden of proof lies: Draper argues that theism starts far behind."}],
- "qedits": [{"old": "'Here ... is a move that will come back in the modern debate about hiddenness: the claim that we are in no position to judge what a wise God would do'", "new": "the chronicle 'already makes a move that returns in the modern debate about hiddenness, the claim that we are in no position to judge what a wise God would do'"},
-            {"old": "'Both agree that a God who is there would be in plain view.", "new": "'Al-Ghazali and Schellenberg agree that a God who is there would be in plain view."},
-            {"old": "The reading says al-'Aqqad's box-of-letters reply does not name anyone and came ten years later.", "new": "The reading says al-'Aqqad's box-of-letters reply came ten years later, and does not say it named Adham."},
-            {"old": "That was al-'Aqqad's definition, which Adham rejected, as the reading on Nietzsche reports.", "new": "The reading reports no such definition; Adham defined atheism as the negation of the unseen."}]}
+{
+ "cut": [
+  "3.5",
+  "7.7",
+  "12.5",
+  "13.5",
+  "16.2",
+  "17.5",
+  "17.7",
+  "27.5",
+  "28",
+  "52.9",
+  "53.3",
+  "53.4",
+  "56.5"
+ ],
+ "edits": [
+  {
+   "old": "One is where the burden of proof lies: al-'Aqqad said the denier may not rest in his bed, and Draper argues that theism starts far behind.",
+   "new": "One is where the burden of proof lies: Draper argues that theism starts far behind."
+  },
+  {
+   "old": "The text itself could not be obtained for this reading, and what is known of it comes from reports.",
+   "new": "What is known of the text itself comes from reports."
+  },
+  {
+   "old": "is the strongest answer the saved sources contain:",
+   "new": "is the strongest answer in the sources used here:"
+  },
+  {
+   "old": "The saved sources do not say that Adham wrote",
+   "new": "The sources used here do not say that Adham wrote"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'Here ... is a move that will come back in the modern debate about hiddenness: the claim that we are in no position to judge what a wise God would do'",
+   "new": "the chronicle 'already makes a move that returns in the modern debate about hiddenness, the claim that we are in no position to judge what a wise God would do'"
+  },
+  {
+   "old": "'Both agree that a God who is there would be in plain view.",
+   "new": "'Al-Ghazali and Schellenberg agree that a God who is there would be in plain view."
+  },
+  {
+   "old": "The reading says al-'Aqqad's box-of-letters reply does not name anyone and came ten years later.",
+   "new": "The reading says al-'Aqqad's box-of-letters reply came ten years later, and does not say it named Adham."
+  },
+  {
+   "old": "That was al-'Aqqad's definition, which Adham rejected, as the reading on Nietzsche reports.",
+   "new": "The reading reports no such definition; Adham defined atheism as the negation of the unseen."
+  }
+ ]
+}

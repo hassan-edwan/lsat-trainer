@@ -1,7 +1,69 @@
-{"cut": ["2.3","3","5.7","5.8","9.3","9.5","13.5","13.6","17.6","17.7","18.3","18.5","24.3","24.6","27.5","30.6","30.7","30.8","31.6","36.5","38.6","39.7","47.7","47.8","55"],
- "edits": [{"old": "All four accounts share", "new": "All the accounts share"},
-           {"old": "The article also reports a harsher motive", "new": "Boudjemaa's article also reports a harsher motive"}],
- "qedits": [{"old": "the critics (Bennasi; the line followed in the reading on Hallaq; Feldman)", "new": "the critics (Bennasi; Feldman)"},
-            {"old": "The opening three paragraphs and 'What it adds up to'.", "new": "The opening paragraphs and 'What it adds up to'."},
-            {"old": "introduces the detail 'for the next section'", "new": "introduces the detail as one that 'bears on the next section'"},
-            {"old": "The argument would work even if the Algerian code differed in wording; the reading notes it even ranks the shari'a higher.", "new": "The argument concerns the Egyptian article's wording and would work whatever the Algerian code's wording."}]}
+{
+ "cut": [
+  "2.3",
+  "3",
+  "5.7",
+  "5.8",
+  "9.3",
+  "9.5",
+  "13.5",
+  "13.6",
+  "17.6",
+  "17.7",
+  "18.3",
+  "18.5",
+  "24.3",
+  "24.6",
+  "27.5",
+  "30.6",
+  "30.7",
+  "30.8",
+  "31.6",
+  "36.5",
+  "38.6",
+  "39.7",
+  "47.7",
+  "47.8",
+  "55"
+ ],
+ "edits": [
+  {
+   "old": "All four accounts share",
+   "new": "All the accounts share"
+  },
+  {
+   "old": "The article also reports a harsher motive",
+   "new": "Boudjemaa's article also reports a harsher motive"
+  },
+  {
+   "old": "The saved Arabic text shows the rhythm",
+   "new": "The Arabic text shows the rhythm"
+  },
+  {
+   "old": "The note under article 26 in the saved printing",
+   "new": "The note under article 26 in the printing used here"
+  },
+  {
+   "old": "An editor's note in the saved printing ties",
+   "new": "An editor's note in the printing used here ties"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the critics (Bennasi; the line followed in the reading on Hallaq; Feldman)",
+   "new": "the critics (Bennasi; Feldman)"
+  },
+  {
+   "old": "The opening three paragraphs and 'What it adds up to'.",
+   "new": "The opening paragraphs and 'What it adds up to'."
+  },
+  {
+   "old": "introduces the detail 'for the next section'",
+   "new": "introduces the detail as one that 'bears on the next section'"
+  },
+  {
+   "old": "The argument would work even if the Algerian code differed in wording; the reading notes it even ranks the shari'a higher.",
+   "new": "The argument concerns the Egyptian article's wording and would work whatever the Algerian code's wording."
+  }
+ ]
+}
