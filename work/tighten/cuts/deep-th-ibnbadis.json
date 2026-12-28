@@ -1,0 +1,91 @@
+{
+ "cut": [
+  "2.3",
+  "3",
+  "5.3",
+  "5.5",
+  "6.6",
+  "6.7",
+  "7.5",
+  "9.8",
+  "19.4",
+  "21.2",
+  "25.7",
+  "28.7",
+  "33.7",
+  "34.4",
+  "44.5",
+  "46.4",
+  "53.7",
+  "53.8",
+  "25.9"
+ ],
+ "edits": [
+  {
+   "old": "and McDougall's History of Algeria (2017) traces the line.",
+   "new": "and James McDougall's History of Algeria (2017) traces the line."
+  },
+  {
+   "old": "In the other, he spent whole nights",
+   "new": "He spent whole nights"
+  },
+  {
+   "old": "He complained of the Association's growing politicisation",
+   "new": "Al-'Uqbi complained of the Association's growing politicisation"
+  },
+  {
+   "old": "No published English translation of it was among the sources this reading could use, so the lines",
+   "new": "No English translation is quoted here, so the lines"
+  },
+  {
+   "old": "and the documents this reading has seen do not settle it.",
+   "new": "and the sources used here do not settle it."
+  },
+  {
+   "old": "The Algerian articles this reading has used are",
+   "new": "The Algerian articles used here are"
+  },
+  {
+   "old": "who led the elected deputies with Bendjelloul,",
+   "new": "who led the elected deputies with Mohamed-Salah Bendjelloul,"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The opening paragraphs and 'What it adds up to'."
+  },
+  {
+   "old": "The reading calls the re-filing of the hadith 'the whole problem of Ibn Badis in a single gesture' and returns to it in the closing section,",
+   "new": "The closing section says that Ibn Badis's comment on the hadith 'describes his own career' and returns to the scene,"
+  },
+  {
+   "old": "The second paragraph ('A scholar of hadith re-filing a hadith...') and the last paragraph.",
+   "new": "The first paragraph and the first paragraph of 'What it adds up to'."
+  },
+  {
+   "old": "The reading names the gesture as the problem of Ibn Badis in miniature and calls it back at the close.",
+   "new": "The closing section says the comment describes his own career and calls the scene back."
+  },
+  {
+   "old": "The reading notes the text is a hearer's report, but that detail does not explain the opening's purpose.",
+   "new": "The commentary was compiled from his own articles, and authorship is not what the opening is about."
+  },
+  {
+   "old": "The physician and the chemist are among the views he set aside, not his sources.",
+   "new": "The reading names no Western physicians or chemists as his sources."
+  },
+  {
+   "old": "'the evidence for the private Ibn Badis is reported by his students, decades later, and the record of the public one is in his own papers'",
+   "new": "'The evidence for the private Ibn Badis comes from his students, reported decades later, while the record of the public one is in his own papers'"
+  },
+  {
+   "old": "arguing that tawhid had 'divisive as well as unifying effects' as the charge",
+   "new": "arguing that tawhid united Muslims against foreign rule but 'began to divide them' as the charge"
+  },
+  {
+   "old": "'these are criticisms of the state that inherited his formula, not of his texts'",
+   "new": "'These criticisms are aimed at the state that inherited his formula rather than at his texts'"
+  }
+ ]
+}

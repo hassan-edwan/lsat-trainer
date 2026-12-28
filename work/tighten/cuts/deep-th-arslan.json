@@ -1,0 +1,75 @@
+{
+ "cut": [
+  "6.3",
+  "6.8",
+  "7.1",
+  "9.8",
+  "10.6",
+  "12.7",
+  "15.4",
+  "17.4",
+  "19.3",
+  "19.4",
+  "21.1",
+  "21.8",
+  "29.1",
+  "32.4",
+  "33.1",
+  "33.5",
+  "33.8",
+  "35.7",
+  "38.3",
+  "39.2",
+  "41.4",
+  "43.3",
+  "43.6",
+  "47.3",
+  "47.4",
+  "52.4",
+  "54.3",
+  "54.4",
+  "49.1",
+  "49.2",
+  "49.3",
+  "49.4",
+  "45.3",
+  "16.2",
+  "31.5"
+ ],
+ "edits": [
+  {
+   "old": "Both also record what followed in 1937: a meeting",
+   "new": "The Algerian studies also record a meeting"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "calls the facts 'not much disputed' but the frame contested.",
+   "new": "says the sources 'largely agree on the facts' and differ over how to frame them."
+  },
+  {
+   "old": "the ledger section places it beside 'death for the sake of life', and the final paragraph returns to 'the old line whose verbs are the verbs of his title'.",
+   "new": "the ledger section places it beside 'death for the sake of life', and the word study notes that Lane defines the two title verbs against each other."
+  },
+  {
+   "old": "The hook, the two-deaths passage in 'The ledger of sacrifice', the word study and the last paragraph.",
+   "new": "The hook, the two-deaths passage in 'The ledger of sacrifice' and the word study."
+  },
+  {
+   "old": "The verbs link the title, the two deaths and the closing ledger.",
+   "new": "The verbs link the title, the two deaths and the ledger of sacrifice."
+  },
+  {
+   "old": "his claim is 'narrower and sharper: keeping a religion is not what holds a people back'.",
+   "new": "his claim is 'narrower: keeping a religion is not what holds a people back'."
+  },
+  {
+   "old": "The reading explicitly says the argument 'does not say religion causes progress'.",
+   "new": "The reading explicitly says the argument 'does not claim that religion causes progress'."
+  },
+  {
+   "old": "The reading says the jamid 'is not wicked like the denier, Arslan grants, only ignorant and fanatical; but he does as much harm, because it is he who gives the enemies of Islamic civilisation their argument'.",
+   "new": "The reading says 'Arslan grants that he is ignorant and fanatical where the denier is wicked', and adds: 'Yet he does as much harm, because it is he who gives the enemies of Islamic civilisation their argument'."
+  }
+ ]
+}

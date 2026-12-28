@@ -1,0 +1,10 @@
+{"cut": ["3","6.4","8.6","17.1","17.2","20.6","21.5","21.6","21.7","21.8","21.9","26.9","31.5","31.6","31.7","32.6","38.3","41.7","44.5","47.5","47.9","48.4","49.6","49.8","53.6","53.7","60.7","60.9"],
+ "edits": [
+  {"old": "The anchor of this reading is Carl Sharif El-Tobgui's", "new": "The main source here is Carl Sharif El-Tobgui's"},
+  {"old": "The book sets out to bring the thinker back, and this reading follows it.", "new": "The book sets out to bring the thinker back."}
+ ],
+ "qedits": [
+  {"old": "The opening promises to follow 'the whole man'; El-Tobgui's aim", "new": "El-Tobgui's aim"},
+  {"old": "It matches the closing synthesis and the anchor's stated aim.", "new": "It matches the closing synthesis and El-Tobgui's stated aim."},
+  {"old": "The phrase 'It will matter' points forward;", "new": "The sentence 'It would later be disputed letter by letter' points forward;"}
+ ]}

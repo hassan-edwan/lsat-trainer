@@ -1,0 +1,10 @@
+{"cut": ["6.4", "6.5", "7.6", "8.6", "8.7", "10.5", "16.6", "19.5", "24.1", "24.2", "29.2", "38.3", "38.4", "45.2", "45.4", "47.6", "50.6", "51", "53.6", "53.7", "54", "63.6", "64.7", "66.5", "67.2"],
+ "edits": [
+  {"old": "The anchor for this reading is Peter Adamson's", "new": "The main source here is Peter Adamson's"},
+  {"old": "Samia Jabbara's Algerian study discussed below, place", "new": "Samia Jabbara's Algerian study, place"},
+  {"old": "J. de Boer, as the overview of the field reports, called him", "new": "J. de Boer called him"}
+ ],
+ "qedits": [
+  {"old": "The second paragraph says Sanad's sentence 'is very nearly the sentence for which al-Kindi is remembered', and the final section goes 'back to the receipt', noting that Sanad then lied to the caliph: 'Truth was followed, and then managed.'", "new": "The second paragraph says Sanad's sentence 'is very nearly the one for which al-Kindi is remembered', and the final section returns to the story, noting that Sanad then lied to the caliph: 'He followed the truth in one matter and then bent it in the next.'"},
+  {"old": "'foreignness is measured by distance from the truth, not by birth or language'", "new": "'foreignness is measured by distance from the truth rather than by birth or language'"}
+ ]}

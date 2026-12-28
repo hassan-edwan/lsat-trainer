@@ -1,0 +1,12 @@
+{"cut": ["3.1","3.2","3.3","5.7","5.8","6.1","6.2","14.1","16.2","16.3","23.6","23.7","24.3","24.4","32.2","40.8","40.9","40.10","48.4","55","61.4","61.5","64"],
+"edits": [
+ {"old": "Its guide to al-Ash'ari's arguments on free will", "new": "This reading's guide to al-Ash'ari's arguments on free will"},
+ {"old": "The critics in the next sections deny that this answers", "new": "Its critics deny that this answers"},
+ {"old": "His heirs have argued over that last step ever since.", "new": "His heirs have argued over acquisition ever since."},
+ {"old": "As a comparison of three saved texts shows,", "new": "As a comparison of three texts shows,"}
+],
+"qedits": [
+ {"old": "the absence of an act is due to the absence of created power, not of skill or limb;", "new": "the absence of an act is due to the absence of created power, not of skill;"},
+ {"old": "The reading reports that the absence of a limb matters only because power is absent; soundness of limb is not the power itself.", "new": "The reading says the power to act is something other than the agent and is created with the act; soundness of limb is not that power."},
+ {"old": "The reading says the comparison 'settles nothing by itself' about how the sentence got there.", "new": "The reading says the comparison by itself 'settles nothing' about how the sentence got there."}
+]}

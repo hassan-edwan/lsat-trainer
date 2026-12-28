@@ -1,0 +1,58 @@
+{
+ "cut": [
+  "3.1",
+  "3.2",
+  "5.6",
+  "6.2",
+  "7.4",
+  "9.4",
+  "16.2",
+  "16.5",
+  "17.5",
+  "20.9",
+  "27.4",
+  "36.4",
+  "42.5",
+  "42.6",
+  "43.4",
+  "43.5",
+  "43.6",
+  "43.7",
+  "46.4",
+  "48.7",
+  "56.2",
+  "57.8",
+  "57.9",
+  "58.5",
+  "20.6",
+  "54.3"
+ ],
+ "edits": [
+  {
+   "old": " (the Muqaddima itself is the subject of another reading).",
+   "new": "."
+  },
+  {
+   "old": "At the end of the story, by Lasha'al and Shuwayrib's reading,",
+   "new": "At the end of the story, by the Algerian scholars Ahmed Lasha'al and Haniya Shuwayrib's reading,"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The second paragraph says 'That sentence holds the whole programme in small'; 'The Bedouin who taught the scholars' explains the thesis; the final section returns to the Bedouin's 'time of repetition and monotony' and to the question of clocks.",
+   "new": "The second paragraph locates the cause in 'an instrument forged in one century and never re-forged since'; 'The Bedouin who taught the scholars' explains the thesis; the final section returns to 'the time of repetition' and to the question of time."
+  },
+  {
+   "old": "'does not oppose' the lower forms 'but includes them'",
+   "new": "'includes the lower forms instead of opposing them'"
+  },
+  {
+   "old": "'The difference between the two Moroccans, on this reading, is less a difference between secular and religious than a difference between two clocks.'",
+   "new": "'On this reading the two Moroccans differ less as secular and religious thinkers than in their conceptions of time.'"
+  },
+  {
+   "old": "It restates the 'two clocks' point.",
+   "new": "It restates the point about conceptions of time."
+  }
+ ]
+}
