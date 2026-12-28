@@ -28,3 +28,5 @@ Re-scan all texts for: saved sources / saved for this reading / sources saved / 
 - deep-sci-isnad 43.1: "Shukri" never introduced.
 - deep-th-adwan: "read here through three routes" is still a research note; reword.
 - deep-th-abdulwahhab: Karbala sack given as 1801 vs 1803; the usual date is April 1802. Check the sources before changing.
+- deep-thy-games: paragraph now opening "in such a game" after the Delium cut reads loosely.
+- deep-thy-elites: "the 1915 translation" of Michels has no setup now.

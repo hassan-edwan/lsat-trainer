@@ -1,0 +1,31 @@
+{
+ "cut": [
+  "2.6",
+  "5.7",
+  "6.3",
+  "6.4",
+  "7.6",
+  "10.3",
+  "20.4",
+  "23.7",
+  "30.7",
+  "31",
+  "32.5",
+  "47",
+  "53.4",
+  "53.5",
+  "54.7",
+  "56"
+ ],
+ "edits": [
+  {
+   "old": "as Jafar-Shaghaghi's thesis puts it, laid the ground",
+   "new": "as Kayhan Jafar-Shaghaghi's thesis puts it, laid the ground"
+  },
+  {
+   "old": "whether a resource becomes a blessing or a curse, a question the theory of the rentier state takes up for the oil states in its own terms.",
+   "new": "whether a resource becomes a blessing or a curse."
+  }
+ ],
+ "qedits": []
+}
