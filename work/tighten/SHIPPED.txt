@@ -317,3 +317,11 @@ deep-mw-turkey
 deep-novel-children
 deep-novel-midaq
 deep-novel-salih
+deep-novel-frankenstein
+deep-novel-memory
+deep-now-borders
+deep-now-cities
+deep-now-climate
+deep-now-data
+deep-now-gerd
+deep-now-platforms

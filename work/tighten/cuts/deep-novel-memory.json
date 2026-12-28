@@ -1,0 +1,8 @@
+{"cut": ["2.4","5.5","5.8","8.4","10.5","11.5","11.6","11.9","13.6","13.7","13.8","20","24.8","30.8","31.2","31.3","36.4","40.4","43.3","45.10","51.3","51.4","51.5"],
+ "edits": [{"old": "is one of the fullest readings in the saved Arabic scholarship, point out", "new": "is one of the fullest readings, point out"},
+           {"old": "The thesis this reading leans on most, Waleed Obaidallah Alsubhi's 2019 Birmingham doctorate on translating the trilogy into English, summarises", "new": "Waleed Obaidallah Alsubhi's 2019 Birmingham doctorate on translating the trilogy into English summarises"},
+           {"old": "and the saved sources hedge differently", "new": "and the sources hedge differently"},
+           {"old": "and the saved record holds the beginnings of that charge, though no saved critic calls", "new": "and the sources hold the beginnings of that charge, though no critic cited here calls"}],
+ "qedits": [{"old": "The reading says 'The title is in that sentence'", "new": "The reading says 'The title comes from that sentence'"},
+            {"old": "'A memory carried on the body', fourth paragraph", "new": "'A memory carried on the body', third paragraph"},
+            {"old": "The reading says Laglaiti's answer 'has two sides, and the article holds both'", "new": "The reading says Laglaiti's article 'holds two answers'"}]}

@@ -1,0 +1,8 @@
+{"cut": ["5.4","7.5","10.3","13.4","25.5","26.5","27.3","37.4","41","46.3","46.5","47.4","51.5","52.3","55.5","55.6","56.8","57.4","60.5"],
+ "edits": [
+  {"old": "written in the university's School of Geography, which is the main guide to Cairo in this reading.", "new": "written in the university's School of Geography."},
+  {"old": "at the University of Alberta, which is the main guide to Beirut here, more than", "new": "at the University of Alberta, more than"},
+  {"old": "Behzad Sarmadi, whose 2016 doctoral thesis in anthropology at the University of Toronto is the main guide to Dubai here, dates", "new": "Behzad Sarmadi, in a 2016 doctoral thesis in anthropology at the University of Toronto, dates"},
+  {"old": "By 2018 Sharp could write", "new": "By 2018 the scholar Deen Sharp could write"}
+ ],
+ "qedits": []}
