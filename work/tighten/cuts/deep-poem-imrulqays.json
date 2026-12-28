@@ -1,0 +1,63 @@
+{
+ "cut": [
+  "6.1",
+  "6.11",
+  "7.1",
+  "8.5",
+  "8.6",
+  "15.6",
+  "16.7",
+  "16.8",
+  "16.9",
+  "22.3",
+  "28.5",
+  "28.6",
+  "28.7",
+  "40.4",
+  "43.6",
+  "47.6",
+  "49.6",
+  "53.4",
+  "53.8",
+  "70.8",
+  "84.7",
+  "84.8",
+  "66.5",
+  "58.2",
+  "49.4",
+  "12.7",
+  "86.1"
+ ],
+ "edits": [
+  {
+   "old": "the horse whose description, Berdom notes,",
+   "new": "the horse whose description, the Durham scholar Abduladim Berdom notes,"
+  },
+  {
+   "old": "Another traced the gloom",
+   "new": "One commentator traced the gloom"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "and concludes 'the dual is not about a headcount'.",
+   "new": "and concludes that the dual 'has little to do with a headcount'."
+  },
+  {
+   "old": "on Zwettler's view the dual is 'not about a headcount'.",
+   "new": "on Zwettler's view the dual 'has little to do with a headcount'."
+  },
+  {
+   "old": "The reading states the dual 'is a way of making the speaker a figure worth attending'.",
+   "new": "The reading states that the dual 'makes the speaker a figure worth attending'."
+  },
+  {
+   "old": "The reading says Husayn's objection 'is not that colloquial English is wrong in itself' but that 'nobody can know what effect the poem had on its first hearers fifteen centuries ago, because we are not sure what it meant or what it was for.'",
+   "new": "The reading says Husayn 'has no quarrel with colloquial English as such' but objects 'that nobody can know what effect the poem had on its first hearers fifteen centuries ago, because its meaning and its purpose are uncertain.'"
+  },
+  {
+   "old": "discussed in the previous section, not mu'awwal.",
+   "new": "discussed earlier in the same section, not mu'awwal."
+  }
+ ]
+}

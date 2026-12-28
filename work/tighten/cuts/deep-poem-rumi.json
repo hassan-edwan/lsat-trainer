@@ -1,0 +1,51 @@
+{
+ "cut": [
+  "2.3",
+  "4.6",
+  "9.2",
+  "10.4",
+  "10.5",
+  "10.6",
+  "10.7",
+  "12.2",
+  "12.6",
+  "15.3",
+  "16.5",
+  "17.3",
+  "17.4",
+  "17.5",
+  "18.4",
+  "20.2",
+  "24.1",
+  "29.7",
+  "32.3",
+  "34.2",
+  "36.5",
+  "40",
+  "52.2",
+  "57.4",
+  "67.4",
+  "77.3",
+  "77.4",
+  "77.5",
+  "78.5",
+  "78.6",
+  "79.4"
+ ],
+ "edits": [
+  {
+   "old": "Firoozeh Papan-Matin, whose 2005 study \"The Crisis of Identity in Rumi's 'Tale of the Reed'\" is the close reading this essay leans on most, reports",
+   "new": "Firoozeh Papan-Matin, in her 2005 study \"The Crisis of Identity in Rumi's 'Tale of the Reed'\", reports"
+  },
+  {
+   "old": "The transliterations are Gamard's, who follows the same manuscript.",
+   "new": "The transliterations are Gamard's, who follows the Konya manuscript."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the entry 'closes a circle the poem never closes aloud'",
+   "new": "the entry 'links the poem's end to its beginning, though the poem never makes the link itself'"
+  }
+ ]
+}

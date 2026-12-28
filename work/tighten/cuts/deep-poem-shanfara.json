@@ -1,0 +1,60 @@
+{
+ "cut": [
+  "3.3",
+  "3.7",
+  "3.8",
+  "5.4",
+  "5.5",
+  "12.6",
+  "13.3",
+  "14.4",
+  "15.1",
+  "15.4",
+  "15.5",
+  "20.6",
+  "25.7",
+  "31.6",
+  "36.5",
+  "43.5",
+  "43.7",
+  "45.4",
+  "53.6",
+  "59.2",
+  "69.3",
+  "75.4",
+  "75.9",
+  "77.6",
+  "77.7",
+  "77.8",
+  "35.2",
+  "35.3"
+ ],
+ "edits": [
+  {
+   "old": "one poem or a string of pieces has already treated it as its hardest test case.",
+   "new": "one poem or a string of pieces has treated it as its hardest test case."
+  },
+  {
+   "old": "Its guide is the fourth chapter of The Mute Immortals Speak",
+   "new": "The guide here is the fourth chapter of The Mute Immortals Speak"
+  },
+  {
+   "old": "They call the whole wolf passage",
+   "new": "Twalbiya and Okasha call the whole wolf passage"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'The medieval grammarian gives the poet a grievance; the modern critic gives him a direction.'",
+   "new": "'So the medieval grammarian reads the line as a grievance against the kinsmen, while the modern critic reads it as the speaker choosing a direction.'"
+  },
+  {
+   "old": "the paragraph beginning 'For authenticity'.",
+   "new": "the paragraph beginning 'On the side of authenticity'."
+  },
+  {
+   "old": "'If we wish to say the poem was composed in Islamic times, there is no evidence to rule it out; but there is no historical proof",
+   "new": "'Nothing rules out composition in Islamic times, but there is no historical proof"
+  }
+ ]
+}

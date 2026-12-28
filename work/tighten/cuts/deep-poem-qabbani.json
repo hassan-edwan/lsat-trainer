@@ -1,0 +1,20 @@
+{"cut": ["2.6","3.3","3.4","3.5","7.2","7.5","13.6","13.7","15.7","17.5","21.6","25.2","29.4","29.5","29.6","39.4","39.5","39.6","51.5","53.3","55.5","59.3","62.3","64.4","75.3","82.2","88.4"],
+ "edits": [
+  {"old": "Lane's lexicon gives the verb", "new": "Edward Lane's nineteenth-century Arabic-English Lexicon gives the verb"},
+  {"old": "The classical Arabic poem, as the career reading explains, is built", "new": "The classical Arabic poem is built"},
+  {"old": "In these lines, which the career reading quotes, wars are lost", "new": "In these lines wars are lost"},
+  {"old": " in two lines that the career reading quotes, about putting on", "new": " in two lines about putting on"},
+  {"old": ", printed under the translation and checked here against the page image, reads", "new": ", printed under the translation, reads"},
+  {"old": "The saved sources do not say which reading", "new": "The sources used here do not say which reading"},
+  {"old": "The seventeenth stanza is the longest, and the career reading links it to the poem's ban in Egypt.", "new": "The seventeenth stanza is the longest."},
+  {"old": "and al-Shahham's own chapters, which the career reading follows, find", "new": "and al-Shahham's own chapters find"},
+  {"old": "in the terms of his own sexuality, a claim the career reading tests through the poems of 1967, 1973 and after.", "new": "in the terms of his own sexuality."},
+  {"old": "and the saved sources cannot say which word", "new": "and the sources cannot say which word"}
+ ],
+ "qedits": [
+  {"old": "The reading points the third stanza to another reading and treats it here only as a hinge;", "new": "The reading treats the third stanza only as a hinge;"},
+  {"old": "'the first stanza ends on the plain word, al-hazima, defeat, and so does the last'", "new": "'the first stanza and the last both end on the plain word, al-hazima, defeat'"},
+  {"old": "'Stanza six gave the Arabs a sword longer than their bodies. Stanza seventeen ... will give", "new": "'Stanza six gave the Arabs a sword longer than their bodies, and stanza seventeen, below, will give"},
+  {"old": "Lane's entry mentions 'they are swords' for parties of men ready to fight, but the reading does not use that sense.", "new": "The reading reports no such sense of the word."},
+  {"old": "The reading says the saved sources do not explain how the variant arose.", "new": "The reading says the sources do not explain how the variant arose."}
+ ]}

@@ -1,0 +1,4 @@
+{"cut": ["3.1","3.5","5.3","5.4","5.5","6.3","6.4","6.5","6.6","6.7","7.7","7.8","9.7","10.5","16.2","20.1","20.7","21.6","22.2","25.3","25.4","26.7","31.8","33.6","34.1","37.3","37.5","38.5","41.6","42.4","45.2","47.6","54.5","54.6","55.4","55.7","56.7","58.7","61.8"],
+ "edits": [{"old": "Its anchor is the doctoral thesis", "new": "Its main source is the doctoral thesis"}],
+ "qedits": [{"old": "the paragraph beginning 'Notice what this does to the debate.'", "new": "the paragraph beginning 'Al-Salimi changes the terms of the debate.'"},
+            {"old": "The Bushire withdrawal is explained by Karim Khan's hostility, not by the 1801-1821 figures.", "new": "The Bushire withdrawal came decades before the 1801-1821 figures."}]}

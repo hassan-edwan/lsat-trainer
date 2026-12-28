@@ -1,0 +1,9 @@
+{"cut": ["4.5","5.4","6.4","11.5","13.2","13.3","13.4","16.8","25.2","26.4","26.5","36.2","37.3","42.5","43.7","45.7","47.5","48.3","48.6","48.7","48.8","48.9","49.4","50.4","50.5","50.6","55.8","57.3"],
+ "edits": [
+  {"old": "The reading is anchored in Nassir Saleh's", "new": "The reading draws chiefly on Nassir Saleh's"},
+  {"old": "is not among the sources saved for this reading, but his treatise", "new": "is not quoted here, but his treatise"}
+ ],
+ "qedits": [
+  {"old": "and 'The vocabulary already said so' in the last section", "new": "and the paragraph on the period's own vocabulary in the last section"},
+  {"old": "The paragraph beginning 'When al-Rihani wrote his history of Najd'", "new": "The paragraph beginning 'Al-Rihani wrote his history of Najd'"}
+ ]}

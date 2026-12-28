@@ -1,0 +1,12 @@
+{"cut": ["2.2","8.4","9.3","16.5","19.5","22.6","22.7","25.3","27.7","31.2","31.4","35.3","41.1","43.8","44.6","47.5","48","54.4","54.5","55.9","56.4","58.8","63.3","64.2","64.3","64.4","64.5"],
+ "edits": [
+  {"old": "The anchor for this stage is Jeng-Guo Chen's doctoral thesis", "new": "This stage follows Jeng-Guo Chen's doctoral thesis"},
+  {"old": "did not change, but the texts in which he first did so are missing from this reading's sources.", "new": "did not change."},
+  {"old": "The encyclopedia's summary still shows the direction", "new": "The encyclopedia's summary shows the direction"}
+ ],
+ "qedits": [
+  {"old": "'the despot of Asia had become a warning against socialism'", "new": "'the despot of Asia became a warning against socialism'"},
+  {"old": "the figure 'was available, from the start, as a figure for any state that swallowed property, Eastern or not'", "new": "'From the start, then, the despot who owns everything could stand for any state that swallowed property, Eastern or not'"},
+  {"old": "yet 'does not stop at acquittal', affirming", "new": "yet 'refuses to acquit the Arab-Islamic world of despotism', affirming"},
+  {"old": "The reading says 'the disagreement is exact'.", "new": "The reading says 'the two disagree exactly'."}
+ ]}

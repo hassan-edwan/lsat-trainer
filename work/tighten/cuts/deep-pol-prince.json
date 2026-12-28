@@ -1,0 +1,7 @@
+{"cut": ["2.8","4.4","4.5","5.3","6.4","11.7","11.8","11.9","11.10","11.11","12.4","13.7","23.1","25.6","25.7","30.1","36.3","36.4","40.4","46.4","46.5","46.6","46.7","47.4","47.5","48.7","48.8","49.2","52.4","55.7","56.4","57"],
+ "edits": [
+  {"old": "And the anecdotes of Mahmud", "new": "The anecdotes of Mahmud"}
+ ],
+ "qedits": [
+  {"old": "'the condition without which power cannot exist, or one tool among several'", "new": "'the condition without which power cannot exist or as one tool among several'"}
+ ]}
