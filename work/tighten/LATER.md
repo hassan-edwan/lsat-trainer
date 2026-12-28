@@ -21,3 +21,6 @@ Re-scan all texts for: saved sources / saved for this reading / sources saved / 
 - deep-logic-bayes 60.3: "Johnson" never introduced.
 - deep-ph-arkoun: "Lakhal" never introduced by full name.
 - deep-pe-money: "This reading could not find that sentence…" is a research note, but Q6 relies on it; reword the sentence and Q6 together.
+- deep-qh-tafsir 24.1: "Ceylan's examples" now has only one example left.
+- deep-qh-maqasid 20.4: garbled sentence "His views are given here as two theses that read the translation closely report them".
+- deep-pm-elmessiri 15.3: heavy sentence introducing Global Secularity.

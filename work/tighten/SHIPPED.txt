@@ -390,3 +390,10 @@ deep-qh-hermeneutics
 deep-qh-maqasid
 deep-qh-naskh
 deep-qh-orientalist
+deep-qh-ijaz
+deep-qh-isnad
+deep-qh-sira
+deep-qh-tafsir
+deep-rev-arabspring
+deep-rev-theory
+deep-sa-allahabad

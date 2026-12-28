@@ -1,0 +1,14 @@
+{"cut": ["2.5","2.6","4.4","5.7","7.4","9.6","11.6","13.3","29.5","29.7","45.3","45.4","45.5","47.7","52.6","52.7","53.8","55.7","57.5","57.8","60.5","61.3","62.1","62.3","62.6","66.3","66.5","14.9","16.3","49.6","50.4","51.8"],
+ "edits": [
+  {"old": "on 22 December even Shamsul Hasan advised", "new": "on 22 December even the office secretary, Syed Shamsul Hasan, advised"},
+  {"old": ", which is known here from the summary in Francesca Chubb-Confer's Chicago dissertation of 2020, since the book itself is not on hand for this reading.", "new": ", summarised in Francesca Chubb-Confer's Chicago dissertation of 2020."},
+  {"old": "The English Wikipedia article on the address, as saved for this reading in December 2026, says", "new": "The English Wikipedia article on the address says"},
+  {"old": "and gives Muslim Zion as her example", "new": "and gives Devji's book Muslim Zion (2013) as her example"}
+ ],
+ "qedits": [
+  {"old": "The opening 'what this covers' paragraph and 'What it adds up to'.", "new": "The second paragraph of the opening and 'What it adds up to'."},
+  {"old": "Iqbal 'does not reject it' and calls such a formation 'quite possible'.", "new": "Iqbal calls such a formation 'quite possible'."},
+  {"old": "the reading says Iqbal's point was 'the opposite of a cheer'.", "new": "the reading says Iqbal meant the opposite."},
+  {"old": "The paragraph beginning 'Here the third European enters'.", "new": "The paragraph beginning 'Then the third European enters'."},
+  {"old": "and calls that distinction 'the hinge' on which the north-west demand turns;", "new": "and says the couplet that draws it 'holds the key to the address';"}
+ ]}
