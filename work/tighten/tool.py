@@ -97,6 +97,12 @@ def main():
         else:
             new = new.replace(e['old'], e['new'])
     qs = json.dumps(s['questions'], ensure_ascii=False)
+    # Fixed repairs to the original questions (e.g. arguments the build had dropped), applied before the writer's own.
+    pf = 'work/tighten/qpatch.json'
+    for e in (json.load(open(pf)).get(rid, []) if os.path.exists(pf) else []):
+        if qs.count(e['old']) != 1:
+            problems.append(f'qpatch not found exactly once: {e["old"][:60]}')
+        qs = qs.replace(e['old'], e['new'], 1)
     for e in c.get('qedits', []):
         n = qs.count(e['old'])
         if n != 1:

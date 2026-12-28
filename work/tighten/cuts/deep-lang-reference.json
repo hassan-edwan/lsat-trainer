@@ -1,0 +1,58 @@
+{
+ "cut": [
+  "3.4",
+  "5.2",
+  "7.6",
+  "7.7",
+  "8.5",
+  "9.4",
+  "11.3",
+  "16.3",
+  "17.4",
+  "21.7",
+  "23.3",
+  "24.6",
+  "28.6",
+  "28.7",
+  "29.9",
+  "29.10",
+  "29.11",
+  "29.12",
+  "30",
+  "33.5",
+  "33.6",
+  "34.8",
+  "34.9",
+  "35.3",
+  "42.5",
+  "43.5",
+  "49.7",
+  "50.6",
+  "60.4",
+  "61.3",
+  "66.5",
+  "66.6",
+  "66.7",
+  "69.4"
+ ],
+ "edits": [
+  {
+   "old": "Al-Razi added a second argument",
+   "new": "Al-Razi added an argument"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading says Zayd's case 'is not Kripke's distinction' and that the sources do not equate them.",
+   "new": "The reading says al-Ghazali's line between a name and a description 'differs from Kripke's line between rigid and non-rigid designators', and that the sources do not equate them."
+  },
+  {
+   "old": "The reading asks 'when a name points, what does it point at?'",
+   "new": "The reading asks 'what a name points at when it points'"
+  },
+  {
+   "old": "the reading calls it 'an informative identity' read beside Frege: 'One man, two modes of understanding'.",
+   "new": "the reading calls it 'an informative identity' read beside Frege, 'in which one man is understood in two ways'."
+  }
+ ]
+}

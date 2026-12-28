@@ -52,3 +52,7 @@ The "larger figure" rule applies to counts and amounts only: deaths, people, mon
 Leftover pointers like these were missed by the earlier pass, so search each text for "reading" and check every hit: "belongs to another reading", "The other reading tells", "as the career reading explains", "The theme reading on women", "the life reading", "the readings above". Uses of "reading" that mean an interpretation are fine and stay, as in "the mystical reading of the commentators" or "the nihilist reading".
 
 A range or gap is only "slight" if the figures are within about 10% of each other (800,000 against 750,000). A wide range such as "between eight and twenty-five billion" is real uncertainty: keep it as it is.
+
+## Patched questions
+
+work/tighten/qpatch.json holds fixed repairs to a few original questions, mostly arguments the build had dropped. tool.py applies them before your qedits, so write your qedits against the patched wording, which `show` does not display. Never edit qpatch.json.

@@ -1,0 +1,30 @@
+{
+ "deep-lang-definition": [
+  {
+   "old": "Which one of the following most accurately describes a flaw in the developer's reasoning?",
+   "new": "A city ordinance exempts historic buildings from the riverfront redevelopment plan. A developer argues: 'The old textile mill on River Street is not historic. A building is historic only if a nationally significant event took place in it, and nothing of national significance ever happened at the mill. So the ordinance's exemption does not apply, and the mill can be redeveloped.' Which one of the following most accurately describes a flaw in the developer's reasoning?"
+  }
+ ],
+ "deep-lang-implicature": [
+  {
+   "old": "If the statement above is true, which one of the following must also be true, reading \\\"some\\\" as the reading says the LSAT reads it?",
+   "new": "Some of the orchestra's violinists trained at the conservatory. If this statement is true, which one of the following must also be true, reading \\\"some\\\" as the reading says the LSAT reads it?"
+  },
+  {
+   "old": "Which one of the following is entailed by the supervisor's reply, rather than merely implicated by it, as the reading uses those terms?",
+   "new": "Asked whether the new hire had finished the quarterly report, a supervisor replied: 'She finished the summary section.' Which one of the following is entailed by the supervisor's reply, rather than merely implicated by it, as the reading uses those terms?"
+  }
+ ],
+ "deep-mind-biases": [
+  {
+   "old": "Which one of the following is most strongly supported by the information above?",
+   "new": "Political analysts agree that the minister is under heavy pressure and may resign before the end of the year. Several commentators have also speculated that, if the minister does resign, the minister might then announce a run for mayor. Which one of the following is most strongly supported by this information?"
+  }
+ ],
+ "deep-mind-replication": [
+  {
+   "old": "The reasoning above is most vulnerable to criticism on the grounds that it",
+   "new": "A school board tried a new memorization technique in a pilot study of 18 students. The students who used the technique scored slightly higher than those who did not, but the difference was not statistically significant. The board concluded that the technique does not improve scores and decided not to adopt it. The board's reasoning is most vulnerable to criticism on the grounds that it"
+  }
+ ]
+}
