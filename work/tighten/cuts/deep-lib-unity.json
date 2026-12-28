@@ -1,3 +1,52 @@
-{"cut": ["2.5","2.6","4.2","11.2","12","14.3","17.6","17.7","18","22.6","31.1","31.2","31.4","39.2","40.3","46.3","50.5","55.5","56.7","57.3","61.3"],
- "edits": [{"old":"MERIP's primer records that Palestinian citizens","new":"The Middle East Research and Information Project's primer on Palestine and Israel records that Palestinian citizens"}],
- "qedits": []}
+{
+ "cut": [
+  "2.5",
+  "2.6",
+  "4.2",
+  "11.2",
+  "12",
+  "14.3",
+  "17.6",
+  "17.7",
+  "18",
+  "22.6",
+  "31.1",
+  "31.2",
+  "31.4",
+  "39.2",
+  "40.3",
+  "46.3",
+  "50.5",
+  "55.5",
+  "56.7",
+  "57.3",
+  "61.3"
+ ],
+ "edits": [
+  {
+   "old": "MERIP's primer records that Palestinian citizens",
+   "new": "The Middle East Research and Information Project's primer on Palestine and Israel records that Palestinian citizens"
+  },
+  {
+   "old": "The clearest account of the theory available in open form comes from",
+   "new": "The clearest account of the theory used here comes from"
+  },
+  {
+   "old": "in a study of nonviolent activists in the West Bank available through University College London's repository, quotes",
+   "new": "in a study of nonviolent activists in the West Bank, quotes"
+  },
+  {
+   "old": "Routledge Handbook of Terrorism and Counterterrorism that Lancaster University makes available under an open licence, summarises",
+   "new": "Routledge Handbook of Terrorism and Counterterrorism, summarises"
+  },
+  {
+   "old": "in a review essay available through Oxford's repository, discusses",
+   "new": "in a review essay, discusses"
+  },
+  {
+   "old": "The anchor for this part of the history is",
+   "new": "The main source for this part of the history is"
+  }
+ ],
+ "qedits": []
+}

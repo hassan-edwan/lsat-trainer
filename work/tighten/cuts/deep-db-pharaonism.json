@@ -38,6 +38,10 @@
   {
    "old": "support one answer, Colla's sentence",
    "new": "support one answer, the scholar Elliott Colla's sentence"
+  },
+  {
+   "old": "The saved sources take sides on each",
+   "new": "The sources take sides on each"
   }
  ],
  "qedits": [
@@ -64,6 +68,10 @@
   {
    "old": "and the paragraph after the block says 'the Arabists' strongest card was written into the word before they played it';",
    "new": "and the paragraph after the block says 'the Arabists' strongest argument was already present in the word';"
+  },
+  {
+   "old": "Infer a view the anchor would endorse.",
+   "new": "Infer a view Miller's thesis would endorse."
   }
  ]
 }

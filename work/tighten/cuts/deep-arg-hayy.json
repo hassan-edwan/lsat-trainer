@@ -1,11 +1,68 @@
-{"cut": ["4.8","5.11","5.12","6.4","7.3","9.3","9.5","9.8","10.4","13.1","13.5","13.6","13.7","14.9","25.7","29.7","30.11","32.9","35.2","36.9","41.4","41.5","42.4","43.7","44.8","46.4","46.5","46.6","48.5","49.8","49.9","56.4"],
+{
+ "cut": [
+  "4.8",
+  "5.11",
+  "5.12",
+  "6.4",
+  "7.3",
+  "9.3",
+  "9.5",
+  "9.8",
+  "10.4",
+  "13.1",
+  "13.5",
+  "13.6",
+  "13.7",
+  "14.9",
+  "25.7",
+  "29.7",
+  "30.11",
+  "32.9",
+  "35.2",
+  "36.9",
+  "41.4",
+  "41.5",
+  "42.4",
+  "43.7",
+  "44.8",
+  "46.4",
+  "46.5",
+  "46.6",
+  "48.5",
+  "49.8",
+  "49.9",
+  "56.4"
+ ],
  "edits": [
-  {"old": "and Aurachi reads these pages", "new": "and Isma'il Aurachi of Cadi Ayyad University in Marrakesh reads these pages"},
-  {"old": "Bel'adel's comparative study, from Ziane Achour", "new": "Ibrahim Bel'adel's comparative study, from Ziane Achour"}
+  {
+   "old": "and Aurachi reads these pages",
+   "new": "and Isma'il Aurachi of Cadi Ayyad University in Marrakesh reads these pages"
+  },
+  {
+   "old": "Bel'adel's comparative study, from Ziane Achour",
+   "new": "Ibrahim Bel'adel's comparative study, from Ziane Achour"
+  },
+  {
+   "old": "Against it, the saved scholarship offers",
+   "new": "Against it, the scholarship used here offers"
+  }
  ],
  "qedits": [
-  {"old": "and 'the second confirms the first rather than refutes it'", "new": "and the taster's sight 'confirms what he knew before'"},
-  {"old": "The paragraph beginning 'Here is a convergence' and the end of 'Two births on an island'.", "new": "The paragraph beginning 'Readers three centuries apart reach the same verdict' and Khadim's inference in 'Two births and an empty chamber'."},
-  {"old": "unnecessary for the philosopher; Ockley to condemn it, Khadim", "new": "unnecessary for the philosopher, Ockley to condemn it and Khadim"},
-  {"old": "judging the argument weak 'because those who held the world eternal meant an infinity in time, not in body; proving bodies finite does not prove time finite.'", "new": "judging the argument weak and full of fallacy: 'Those who held the world eternal meant an infinity in time and not in body, and proving bodies finite does not prove time finite.'"}
- ]}
+  {
+   "old": "and 'the second confirms the first rather than refutes it'",
+   "new": "and the taster's sight 'confirms what he knew before'"
+  },
+  {
+   "old": "The paragraph beginning 'Here is a convergence' and the end of 'Two births on an island'.",
+   "new": "The paragraph beginning 'Readers three centuries apart reach the same verdict' and Khadim's inference in 'Two births and an empty chamber'."
+  },
+  {
+   "old": "unnecessary for the philosopher; Ockley to condemn it, Khadim",
+   "new": "unnecessary for the philosopher, Ockley to condemn it and Khadim"
+  },
+  {
+   "old": "judging the argument weak 'because those who held the world eternal meant an infinity in time, not in body; proving bodies finite does not prove time finite.'",
+   "new": "judging the argument weak and full of fallacy: 'Those who held the world eternal meant an infinity in time and not in body, and proving bodies finite does not prove time finite.'"
+  }
+ ]
+}

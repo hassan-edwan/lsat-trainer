@@ -1,1 +1,90 @@
-{"cut": ["2.2", "4.3", "5.4", "6.5", "10.5", "11.2", "12.3", "13.3", "17.6", "17.7", "30.7", "32.10", "38.4", "42.5", "42.10", "50.4", "21.4", "25", "34.2", "34.3", "34.5", "51.7"], "edits": [{"old": "Morocco 250,000 to 265,000 Jews", "new": "Morocco 265,000 Jews"}, {"old": "Libya 35,000 to 38,000", "new": "Libya 38,000"}, {"old": "Iraq 135,000 to 140,000", "new": "Iraq 140,000"}, {"old": "Egypt 75,000 to 80,000 and", "new": "Egypt 80,000 and"}, {"old": "perhaps 20,000 of the 75,000 to 80,000 Jews", "new": "perhaps 20,000 of the 80,000 Jews"}, {"old": "does not choose among them. ## What to call them", "new": "does not choose among them.\n\n## What to call them"}], "qedits": [{"old": "closes by listing what 'remains contested'", "new": "closes by listing the larger questions that 'remain open'"}, {"old": "the paragraph beginning 'Then, for a few years'", "new": "the paragraph beginning 'For a few years afterwards'"}, {"old": "The reading says communal courts were recognised until 1955; nothing says 1949.", "new": "The reading reports a demand for certificates, not the abolition of the court."}, {"old": "The reading says the Karaites had no organised involvement in political Zionism and called Palestine Filastin.", "new": "The reading says the Karaites were steeped in Egyptian Arab culture and that their newspaper called Palestine Filastin."}, {"old": "'The Arabic word does not decide between them'", "new": "'The Arabic word does not decide between the two'"}, {"old": "closes by calling the debate an argument over 'which of those two meanings to read'", "new": "closes by saying 'the sources have not settled which meaning fits'"}, {"old": "; the reading also notes that those leaving 1957-67 were better off and mostly went elsewhere", "new": ""}, {"old": "The communist émigrés in Paris are one atypical subgroup; nothing makes this the expected outcome.", "new": "The reading reports nothing about a communist movement in exile."}]}
+{
+ "cut": [
+  "2.2",
+  "4.3",
+  "5.4",
+  "6.5",
+  "10.5",
+  "11.2",
+  "12.3",
+  "13.3",
+  "17.6",
+  "17.7",
+  "30.7",
+  "32.10",
+  "38.4",
+  "42.5",
+  "42.10",
+  "50.4",
+  "21.4",
+  "25",
+  "34.2",
+  "34.3",
+  "34.5",
+  "51.7"
+ ],
+ "edits": [
+  {
+   "old": "Morocco 250,000 to 265,000 Jews",
+   "new": "Morocco 265,000 Jews"
+  },
+  {
+   "old": "Libya 35,000 to 38,000",
+   "new": "Libya 38,000"
+  },
+  {
+   "old": "Iraq 135,000 to 140,000",
+   "new": "Iraq 140,000"
+  },
+  {
+   "old": "Egypt 75,000 to 80,000 and",
+   "new": "Egypt 80,000 and"
+  },
+  {
+   "old": "perhaps 20,000 of the 75,000 to 80,000 Jews",
+   "new": "perhaps 20,000 of the 80,000 Jews"
+  },
+  {
+   "old": "does not choose among them. ## What to call them",
+   "new": "does not choose among them.\n\n## What to call them"
+  },
+  {
+   "old": "The anchor of this reading is Beinin's",
+   "new": "The main source here is Beinin's"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "closes by listing what 'remains contested'",
+   "new": "closes by listing the larger questions that 'remain open'"
+  },
+  {
+   "old": "the paragraph beginning 'Then, for a few years'",
+   "new": "the paragraph beginning 'For a few years afterwards'"
+  },
+  {
+   "old": "The reading says communal courts were recognised until 1955; nothing says 1949.",
+   "new": "The reading reports a demand for certificates, not the abolition of the court."
+  },
+  {
+   "old": "The reading says the Karaites had no organised involvement in political Zionism and called Palestine Filastin.",
+   "new": "The reading says the Karaites were steeped in Egyptian Arab culture and that their newspaper called Palestine Filastin."
+  },
+  {
+   "old": "'The Arabic word does not decide between them'",
+   "new": "'The Arabic word does not decide between the two'"
+  },
+  {
+   "old": "closes by calling the debate an argument over 'which of those two meanings to read'",
+   "new": "closes by saying 'the sources have not settled which meaning fits'"
+  },
+  {
+   "old": "; the reading also notes that those leaving 1957-67 were better off and mostly went elsewhere",
+   "new": ""
+  },
+  {
+   "old": "The communist émigrés in Paris are one atypical subgroup; nothing makes this the expected outcome.",
+   "new": "The reading reports nothing about a communist movement in exile."
+  }
+ ]
+}

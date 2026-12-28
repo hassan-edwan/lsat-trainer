@@ -20,6 +20,11 @@
   "63.1",
   "29.3"
  ],
- "edits": [],
+ "edits": [
+  {
+   "old": "Mi'raj Scenes, is the anchor of what follows.",
+   "new": "Mi'raj Scenes, is the main source for what follows."
+  }
+ ],
  "qedits": []
 }

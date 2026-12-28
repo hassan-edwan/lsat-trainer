@@ -1,3 +1,52 @@
-{"cut": ["4.5","5.5","6.5","8.8","8.9","13.7","17.4","20","21.1","23.3","23.4","23.6","25.2","30.6","31.4","33","35.3","38.6","41.5","43.4","44","50.5","50.6","50.7","55.5","56.4","57.6","59.6","60.4","60.5","65.4","65.5"],
- "edits": [{"old": "McDonald counts 'Abd al-Wahhab", "new": "David McDonald counts 'Abd al-Wahhab"}],
- "qedits": [{"old": "The paragraph beginning 'The test cases the thesis offers are telling.'", "new": "The paragraph beginning 'The thesis offers two test cases.'"}]}
+{
+ "cut": [
+  "4.5",
+  "5.5",
+  "6.5",
+  "8.8",
+  "8.9",
+  "13.7",
+  "17.4",
+  "20",
+  "21.1",
+  "23.3",
+  "23.4",
+  "23.6",
+  "25.2",
+  "30.6",
+  "31.4",
+  "33",
+  "35.3",
+  "38.6",
+  "41.5",
+  "43.4",
+  "44",
+  "50.5",
+  "50.6",
+  "50.7",
+  "55.5",
+  "56.4",
+  "57.6",
+  "59.6",
+  "60.4",
+  "60.5",
+  "65.4",
+  "65.5"
+ ],
+ "edits": [
+  {
+   "old": "McDonald counts 'Abd al-Wahhab",
+   "new": "David McDonald counts 'Abd al-Wahhab"
+  },
+  {
+   "old": "The anchor work for this reading is the 2002",
+   "new": "The main source here is the 2002"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The paragraph beginning 'The test cases the thesis offers are telling.'",
+   "new": "The paragraph beginning 'The thesis offers two test cases.'"
+  }
+ ]
+}

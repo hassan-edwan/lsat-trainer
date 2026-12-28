@@ -1,12 +1,69 @@
-{"cut": ["2.3","2.4","4.4","5.6","5.7","8.4","13.3","13.8","17.5","20.3","20.4","27.8","28.5","32.4","32.8","34.3","34.4","39.4","40.10","46.9","47.3","51.5","53.2","57.5","63.3"],
+{
+ "cut": [
+  "2.3",
+  "2.4",
+  "4.4",
+  "5.6",
+  "5.7",
+  "8.4",
+  "13.3",
+  "13.8",
+  "17.5",
+  "20.3",
+  "20.4",
+  "27.8",
+  "28.5",
+  "32.4",
+  "32.8",
+  "34.3",
+  "34.4",
+  "39.4",
+  "40.10",
+  "46.9",
+  "47.3",
+  "51.5",
+  "53.2",
+  "57.5",
+  "63.3"
+ ],
  "edits": [
-  {"old": "Bouzidi's thesis records", "new": "Hassan Bouzidi's thesis records"},
-  {"old": ", while Zouaoui's own text once places the revision of the national definition in 2000", "new": ""},
-  {"old": ", while the English article places the king's announcement of the intent in 1995", "new": ""},
-  {"old": "He had proclaimed, in 1962 by its dating (Zouaoui's source places the proclamation in the spring of 1963), \"We are Arabs", "new": "He had proclaimed \"We are Arabs"}
+  {
+   "old": "Bouzidi's thesis records",
+   "new": "Hassan Bouzidi's thesis records"
+  },
+  {
+   "old": ", while Zouaoui's own text once places the revision of the national definition in 2000",
+   "new": ""
+  },
+  {
+   "old": ", while the English article places the king's announcement of the intent in 1995",
+   "new": ""
+  },
+  {
+   "old": "He had proclaimed, in 1962 by its dating (Zouaoui's source places the proclamation in the spring of 1963), \"We are Arabs",
+   "new": "He had proclaimed \"We are Arabs"
+  },
+  {
+   "old": "textbooks, the main anchor on the Amazigh side of this reading, cites",
+   "new": "textbooks, the main source here on the Amazigh side, cites"
+  },
+  {
+   "old": "On the Kurdish side the second anchor of this reading is",
+   "new": "On the Kurdish side the main source here is"
+  }
  ],
  "qedits": [
-  {"old": "the final paragraph asks whether what the constitutions 'mark is a living house or the remains of one'", "new": "the final paragraph asks whether official status will mean 'a living language in schools and offices or only a mark on a document'"},
-  {"old": "the outlook that Bajalan calls 'Kurdish-Ottomanism'", "new": "the outlook that Bajalan calls 'an Ottoman patriotism with Kurdish colours'"},
-  {"old": "The second and third paragraphs of 'Before the borders'.", "new": "The first and second paragraphs of 'Before the borders'."}
- ]}
+  {
+   "old": "the final paragraph asks whether what the constitutions 'mark is a living house or the remains of one'",
+   "new": "the final paragraph asks whether official status will mean 'a living language in schools and offices or only a mark on a document'"
+  },
+  {
+   "old": "the outlook that Bajalan calls 'Kurdish-Ottomanism'",
+   "new": "the outlook that Bajalan calls 'an Ottoman patriotism with Kurdish colours'"
+  },
+  {
+   "old": "The second and third paragraphs of 'Before the borders'.",
+   "new": "The first and second paragraphs of 'Before the borders'."
+  }
+ ]
+}

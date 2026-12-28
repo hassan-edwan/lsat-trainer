@@ -36,7 +36,12 @@
   "86.6",
   "92"
  ],
- "edits": [],
+ "edits": [
+  {
+   "old": "are damaged in the saved scan of the translation and are left out;",
+   "new": "are damaged in the scanned copy of the translation and are left out;"
+  }
+ ],
  "qedits": [
   {
    "old": "says 'The story may be false', and calls it 'the Rostam and Sohrab story told about the poet himself'",

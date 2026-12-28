@@ -1,15 +1,91 @@
-{"cut": ["2.5","2.6","2.7","4.4","6.4","8.3","8.4","10.3","12.9","15.2","20.6","21.6","23.5","25.2","26.5","29.8","33.2","33.3","34.6","34.7","34.8","39.2","42.6","43","44.2","44.8","46.5","49.2","52.4","52.5","52.6","53.2","54.8","56.3","56.4","57.4","58.6","60.5","60.6"],
+{
+ "cut": [
+  "2.5",
+  "2.6",
+  "2.7",
+  "4.4",
+  "6.4",
+  "8.3",
+  "8.4",
+  "10.3",
+  "12.9",
+  "15.2",
+  "20.6",
+  "21.6",
+  "23.5",
+  "25.2",
+  "26.5",
+  "29.8",
+  "33.2",
+  "33.3",
+  "34.6",
+  "34.7",
+  "34.8",
+  "39.2",
+  "42.6",
+  "43",
+  "44.2",
+  "44.8",
+  "46.5",
+  "49.2",
+  "52.4",
+  "52.5",
+  "52.6",
+  "53.2",
+  "54.8",
+  "56.3",
+  "56.4",
+  "57.4",
+  "58.6",
+  "60.5",
+  "60.6"
+ ],
  "edits": [
-  {"old": "So the Arabic voices here are", "new": "The Arabic voices here are"},
-  {"old": "It appears as a chapter in", "new": "His account appears as a chapter in"},
-  {"old": "It holds that Assad's foreign policy", "new": "This account holds that Assad's foreign policy"}
+  {
+   "old": "So the Arabic voices here are",
+   "new": "The Arabic voices here are"
+  },
+  {
+   "old": "It appears as a chapter in",
+   "new": "His account appears as a chapter in"
+  },
+  {
+   "old": "It holds that Assad's foreign policy",
+   "new": "This account holds that Assad's foreign policy"
+  },
+  {
+   "old": "The anchor of this reading asks why.",
+   "new": "The main source here asks why."
+  }
  ],
  "qedits": [
-  {"old": "ends by naming what 'remains contested'.", "new": "ends by naming what is 'still contested'."},
-  {"old": "The 'what this covers' paragraph and the final section.", "new": "The opening paragraphs and the final section."},
-  {"old": "This is the thesis of the reading on Syria's modern history; here sect is one answer among several.", "new": "Sect is one answer among several here, and the reading does not make Alawite loyalty the chief cause."},
-  {"old": "'but the claims are not quite opposed. Perthes means that officers stopped launching coups; Stacher means that the military establishment took a standing share in deciding policy.'", "new": "'but the claims are less opposed than they look. Perthes means that officers stopped launching coups, while Stacher means that the military establishment took a standing share in deciding policy.'"},
-  {"old": "The paragraph beginning 'Two quarrels with Stacher follow'.", "new": "The paragraph beginning 'Perthes and Stacher quarrel twice'."},
-  {"old": "'would end the strategic rent, push Syria from the front line to the backyard, and expose the security state to the question of what it was for.'", "new": "'would end the strategic rent, move Syria from the front line to the backyard, and leave the security state facing the question of what it was for.'"},
-  {"old": "'Stacher writes that the amendment lowered the age from forty to thirty-four; the text ... as Wikisource reproduces it ... gives the thirty-fifth year.'", "new": "Stacher writes that it lowered the age from forty to thirty-four, while the 1973 text that Wikisource reproduces gives 'the thirty-fifth year'."}
- ]}
+  {
+   "old": "ends by naming what 'remains contested'.",
+   "new": "ends by naming what is 'still contested'."
+  },
+  {
+   "old": "The 'what this covers' paragraph and the final section.",
+   "new": "The opening paragraphs and the final section."
+  },
+  {
+   "old": "This is the thesis of the reading on Syria's modern history; here sect is one answer among several.",
+   "new": "Sect is one answer among several here, and the reading does not make Alawite loyalty the chief cause."
+  },
+  {
+   "old": "'but the claims are not quite opposed. Perthes means that officers stopped launching coups; Stacher means that the military establishment took a standing share in deciding policy.'",
+   "new": "'but the claims are less opposed than they look. Perthes means that officers stopped launching coups, while Stacher means that the military establishment took a standing share in deciding policy.'"
+  },
+  {
+   "old": "The paragraph beginning 'Two quarrels with Stacher follow'.",
+   "new": "The paragraph beginning 'Perthes and Stacher quarrel twice'."
+  },
+  {
+   "old": "'would end the strategic rent, push Syria from the front line to the backyard, and expose the security state to the question of what it was for.'",
+   "new": "'would end the strategic rent, move Syria from the front line to the backyard, and leave the security state facing the question of what it was for.'"
+  },
+  {
+   "old": "'Stacher writes that the amendment lowered the age from forty to thirty-four; the text ... as Wikisource reproduces it ... gives the thirty-fifth year.'",
+   "new": "Stacher writes that it lowered the age from forty to thirty-four, while the 1973 text that Wikisource reproduces gives 'the thirty-fifth year'."
+  }
+ ]
+}

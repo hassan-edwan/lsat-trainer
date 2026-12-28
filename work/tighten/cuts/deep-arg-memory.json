@@ -1,9 +1,49 @@
-{"cut": ["1.5","3.5","9.3","16.3","19.5","23.6","25.4","25.10","26.9","33.2","33.3","36.7","38.2","38.3","29.5","50.7","51.4"],
- "edits": [],
+{
+ "cut": [
+  "1.5",
+  "3.5",
+  "9.3",
+  "16.3",
+  "19.5",
+  "23.6",
+  "25.4",
+  "25.10",
+  "26.9",
+  "33.2",
+  "33.3",
+  "36.7",
+  "38.2",
+  "38.3",
+  "29.5",
+  "50.7",
+  "51.4"
+ ],
+ "edits": [
+  {
+   "old": "The scholar whose reading anchors this account is Evren Akaltun,",
+   "new": "The main source here is the scholar Evren Akaltun,"
+  }
+ ],
  "qedits": [
-  {"old": "its claim that in Memory for Forgetfulness memory 'is not simply good'?", "new": "its claim that in Memory for Forgetfulness memory can be 'a duty imposed by others'?"},
-  {"old": "follows the tuberculosis line with: 'So memory, in this book, is not simply good. It can be a duty imposed by others, a reason to keep people homeless.'", "new": "follows the tuberculosis line with: 'Memory in this book can also be a duty imposed by others, and a reason to keep people homeless.'"},
-  {"old": "('A reader who has followed the day can now reconstruct the argument')", "new": "('Read as a whole, the book answers')"},
-  {"old": "The book refuses to produce war verse on demand; Muhawi calls it a collection of prose poems.", "new": "The book refuses to produce war verse on demand."},
-  {"old": "but 'takes it as a vantage point';", "new": "but 'converts the threshold that held him into a vantage point';"}
- ]}
+  {
+   "old": "its claim that in Memory for Forgetfulness memory 'is not simply good'?",
+   "new": "its claim that in Memory for Forgetfulness memory can be 'a duty imposed by others'?"
+  },
+  {
+   "old": "follows the tuberculosis line with: 'So memory, in this book, is not simply good. It can be a duty imposed by others, a reason to keep people homeless.'",
+   "new": "follows the tuberculosis line with: 'Memory in this book can also be a duty imposed by others, and a reason to keep people homeless.'"
+  },
+  {
+   "old": "('A reader who has followed the day can now reconstruct the argument')",
+   "new": "('Read as a whole, the book answers')"
+  },
+  {
+   "old": "The book refuses to produce war verse on demand; Muhawi calls it a collection of prose poems.",
+   "new": "The book refuses to produce war verse on demand."
+  },
+  {
+   "old": "but 'takes it as a vantage point';",
+   "new": "but 'converts the threshold that held him into a vantage point';"
+  }
+ ]
+}

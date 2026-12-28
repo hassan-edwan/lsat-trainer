@@ -1,8 +1,77 @@
-{"cut": ["2.5","4.2","6.3","8.4","8.6","9.3","9.4","15.9","20.9","22.2","22.3","28.5","28.6","28.7","28.8","29.13","32.3","42.5","46.5","46.6","55.3","58.6","58.7","60.8","68.3","68.4","68.5","72.10","72.11","72.12","73.8","74.4","78.6","79.4","80.6","81","83.4"],
- "edits": [{"old": "In Vermander's translation:", "new": "In Benoît Vermander's translation:"}],
- "qedits": [{"old": "the paragraph beginning 'Notice what kind of argument this is'", "new": "the paragraph beginning 'The argument asks the reader'"},
-            {"old": "'is not a survey of behaviour but an appeal to the reader's imagination.'", "new": "'offers no survey of how people actually behave.'"},
-            {"old": "Water forced uphill is 'merely a result of force.'", "new": "Water forced uphill shows 'force at work.'"},
-            {"old": "'does not prove that human nature is good. What it does is remove one piece of evidence against the claim,'", "new": "'does not prove that human nature is good' and that it 'removes one piece of evidence against the claim,'"},
-            {"old": "there would be nothing for sages and rites to do,'", "new": "sages and rites would have nothing to do,'"},
-            {"old": "'whatever a person lacks within, they seek outside; the rich do not long for wealth.'", "new": "'whatever a person lacks within, they seek outside, and the rich do not long for wealth.'"}]}
+{
+ "cut": [
+  "2.5",
+  "4.2",
+  "6.3",
+  "8.4",
+  "8.6",
+  "9.3",
+  "9.4",
+  "15.9",
+  "20.9",
+  "22.2",
+  "22.3",
+  "28.5",
+  "28.6",
+  "28.7",
+  "28.8",
+  "29.13",
+  "32.3",
+  "42.5",
+  "46.5",
+  "46.6",
+  "55.3",
+  "58.6",
+  "58.7",
+  "60.8",
+  "68.3",
+  "68.4",
+  "68.5",
+  "72.10",
+  "72.11",
+  "72.12",
+  "73.8",
+  "74.4",
+  "78.6",
+  "79.4",
+  "80.6",
+  "81",
+  "83.4"
+ ],
+ "edits": [
+  {
+   "old": "In Vermander's translation:",
+   "new": "In Benoît Vermander's translation:"
+  },
+  {
+   "old": "No English translation of the Xunzi is saved for this reading.",
+   "new": "No English translation of the Xunzi is quoted here."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the paragraph beginning 'Notice what kind of argument this is'",
+   "new": "the paragraph beginning 'The argument asks the reader'"
+  },
+  {
+   "old": "'is not a survey of behaviour but an appeal to the reader's imagination.'",
+   "new": "'offers no survey of how people actually behave.'"
+  },
+  {
+   "old": "Water forced uphill is 'merely a result of force.'",
+   "new": "Water forced uphill shows 'force at work.'"
+  },
+  {
+   "old": "'does not prove that human nature is good. What it does is remove one piece of evidence against the claim,'",
+   "new": "'does not prove that human nature is good' and that it 'removes one piece of evidence against the claim,'"
+  },
+  {
+   "old": "there would be nothing for sages and rites to do,'",
+   "new": "sages and rites would have nothing to do,'"
+  },
+  {
+   "old": "'whatever a person lacks within, they seek outside; the rich do not long for wealth.'",
+   "new": "'whatever a person lacks within, they seek outside, and the rich do not long for wealth.'"
+  }
+ ]
+}

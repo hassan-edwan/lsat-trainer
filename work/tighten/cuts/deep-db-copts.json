@@ -1,1 +1,50 @@
-{"cut": ["2.2", "2.3", "9.4", "10.3", "11.6", "15.6", "17.3", "17.6", "18.6", "23.3", "23.6", "25.9", "30.9", "31.4", "33.8", "34.8", "35.8", "36.4", "39.3", "51.2", "52.4", "53.5"], "edits": [], "qedits": [{"old": "The reading says 'Notice the last words of 'Amr's message' and calls", "new": "The reading says 'The last words of 'Amr's message set a pattern that lasted for centuries' and calls"}, {"old": "the closing section goes 'back to 'Amr's message' and sets it", "new": "the closing section returns to the office 'Amr defined 'in his message to Benjamin' and sets it"}, {"old": "notes that 1919 was 'the same year as the crescent-and-cross revolution in Cairo'", "new": "notes that 1919 was 'the year of the crescent-and-cross revolution in Cairo'"}, {"old": "It sums up: 'one made himself small so that a nation could be one, the other made himself large so that a nation could exist.'", "new": "It sums up: 'one patriarch held back his community's distinct claims so that a nation could stay united, and the other pressed his community's claim so that a nation could exist.'"}]}
+{
+ "cut": [
+  "2.2",
+  "2.3",
+  "9.4",
+  "10.3",
+  "11.6",
+  "15.6",
+  "17.3",
+  "17.6",
+  "18.6",
+  "23.3",
+  "23.6",
+  "25.9",
+  "30.9",
+  "31.4",
+  "33.8",
+  "34.8",
+  "35.8",
+  "36.4",
+  "39.3",
+  "51.2",
+  "52.4",
+  "53.5"
+ ],
+ "edits": [
+  {
+   "old": "These facts come from the anchor of this reading, Fiona",
+   "new": "These facts come from the main source here, Fiona"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading says 'Notice the last words of 'Amr's message' and calls",
+   "new": "The reading says 'The last words of 'Amr's message set a pattern that lasted for centuries' and calls"
+  },
+  {
+   "old": "the closing section goes 'back to 'Amr's message' and sets it",
+   "new": "the closing section returns to the office 'Amr defined 'in his message to Benjamin' and sets it"
+  },
+  {
+   "old": "notes that 1919 was 'the same year as the crescent-and-cross revolution in Cairo'",
+   "new": "notes that 1919 was 'the year of the crescent-and-cross revolution in Cairo'"
+  },
+  {
+   "old": "It sums up: 'one made himself small so that a nation could be one, the other made himself large so that a nation could exist.'",
+   "new": "It sums up: 'one patriarch held back his community's distinct claims so that a nation could stay united, and the other pressed his community's claim so that a nation could exist.'"
+  }
+ ]
+}

@@ -1,13 +1,70 @@
-{"cut": ["5.8","7.1","7.12","9","13.7","13.8","18.6","20.2","32.8","37.4","39.8","43.4","43.6","52.2"],
+{
+ "cut": [
+  "5.8",
+  "7.1",
+  "7.12",
+  "9",
+  "13.7",
+  "13.8",
+  "18.6",
+  "20.2",
+  "32.8",
+  "37.4",
+  "39.8",
+  "43.4",
+  "43.6",
+  "52.2"
+ ],
  "edits": [
-  {"old": "surprised nearly everyone, including, as the next section shows, the American government.", "new": "surprised nearly everyone, including the American government."},
-  {"old": "Sadeghi-Boroujerdi's thesis says some twenty million votes, about 70 per cent, and Harris's thesis, citing another study, says 22 million", "new": "Harris's thesis, citing another study, says 22 million"}
+  {
+   "old": "surprised nearly everyone, including, as the next section shows, the American government.",
+   "new": "surprised nearly everyone, including the American government."
+  },
+  {
+   "old": "Sadeghi-Boroujerdi's thesis says some twenty million votes, about 70 per cent, and Harris's thesis, citing another study, says 22 million",
+   "new": "Harris's thesis, citing another study, says 22 million"
+  },
+  {
+   "old": "and quoted in the saved Wikipedia article on the revolution",
+   "new": "and quoted in the English Wikipedia article on the revolution"
+  },
+  {
+   "old": "gives the fullest account in the saved sources of how",
+   "new": "gives the fullest account in the sources used here of how"
+  },
+  {
+   "old": "The English Wikipedia article on the war, as saved, puts",
+   "new": "The English Wikipedia article on the war puts"
+  },
+  {
+   "old": "had not appeared in public by the time the articles were saved,",
+   "new": "had not appeared in public as of December 2026,"
+  }
  ],
  "qedits": [
-  {"old": "'test all of them and settle none'", "new": "'test all of these readings and settle none'"},
-  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The second paragraph ('This reading covers...') and 'What it adds up to'."},
-  {"old": "the reading says 'The resemblance to Morady-Kolkhouran's uneven development is plain.'", "new": "the reading says 'The assessment comes close to Morady-Kolkhouran's uneven development.'"},
-  {"old": "True per Blout, but irrelevant to the detentions.", "new": "The reading does not say this, and it is irrelevant to the detentions."},
-  {"old": "This is a later consequence Harris mentions, not a reconciliation.", "new": "The reading reports nothing of this, and it would not reconcile the two accounts."},
-  {"old": "Harris describes the Guard as dedicated to the Leader's absolute guardianship, not to presidents.", "new": "The reading reports Harris saying the Guard condemned Khatami's reforms; the argument as reported does not rest on its loyalty to presidents."}
- ]}
+  {
+   "old": "'test all of them and settle none'",
+   "new": "'test all of these readings and settle none'"
+  },
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The second paragraph ('This reading covers...') and 'What it adds up to'."
+  },
+  {
+   "old": "the reading says 'The resemblance to Morady-Kolkhouran's uneven development is plain.'",
+   "new": "the reading says 'The assessment comes close to Morady-Kolkhouran's uneven development.'"
+  },
+  {
+   "old": "True per Blout, but irrelevant to the detentions.",
+   "new": "The reading does not say this, and it is irrelevant to the detentions."
+  },
+  {
+   "old": "This is a later consequence Harris mentions, not a reconciliation.",
+   "new": "The reading reports nothing of this, and it would not reconcile the two accounts."
+  },
+  {
+   "old": "Harris describes the Guard as dedicated to the Leader's absolute guardianship, not to presidents.",
+   "new": "The reading reports Harris saying the Guard condemned Khatami's reforms; the argument as reported does not rest on its loyalty to presidents."
+  }
+ ]
+}

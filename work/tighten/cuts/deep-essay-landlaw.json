@@ -37,6 +37,10 @@
   {
    "old": "Ehrenreich writes of nearly 40 per cent",
    "new": "the writer Ben Ehrenreich writes of nearly 40 per cent"
+  },
+  {
+   "old": "and the saved sources do not give its derivation",
+   "new": "and the sources used here do not give its derivation"
   }
  ],
  "qedits": [
