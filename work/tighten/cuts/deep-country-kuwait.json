@@ -1,0 +1,53 @@
+{
+ "cut": [
+  "3.3",
+  "3.4",
+  "8.8",
+  "11.6",
+  "11.7",
+  "14.3",
+  "16.5",
+  "28.5",
+  "28.9",
+  "28.10",
+  "29.4",
+  "29.6",
+  "29.7",
+  "30.4",
+  "33.4",
+  "34.3",
+  "43.6",
+  "47.7",
+  "48.4",
+  "48.6",
+  "50.7",
+  "60.3",
+  "10.6",
+  "32.6",
+  "44.2",
+  "47.6"
+ ],
+ "edits": [
+  {
+   "old": "Most Arab states, as the broader story of the region's states describes them, were caught",
+   "new": "Most Arab states were caught"
+  },
+  {
+   "old": "He signed the treaty of 1899 that made Kuwait a British protectorate, which AlTerkait dates to 22 January 1899 and the Arabic Wikipedia to 23 January.",
+   "new": "He signed the treaty of 1899 that made Kuwait a British protectorate."
+  },
+  {
+   "old": "thirty-four of the fifty seats in Courtney Freer's count, which the rentier reading follows, and thirty-five in Almazkuri's",
+   "new": "thirty-five of the fifty seats in Almazkuri's count"
+  },
+  {
+   "old": "by 44 to 21 in AlTerkait's account and 41 to 21 in Almazkuri's, and",
+   "new": "by 44 to 21, and"
+  },
+  {
+   "old": "between sharing and hoarding power, which the larger story of Arab states makes central, has",
+   "new": "between sharing and hoarding power has"
+  }
+ ],
+ "qedits": []
+}

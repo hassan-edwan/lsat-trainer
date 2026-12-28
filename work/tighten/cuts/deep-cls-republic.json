@@ -1,0 +1,7 @@
+{"cut": ["4.4","4.7","8.2","12.1","14.5","16.3","17.4","17.5","20.3","20.4","26.4","28.9","30","31.5","44.5","46.4","50.6","52.5","54.4","60.6"],
+ "edits": [{"old": "Some lines had also come down because Augustine", "new": "Some lines had come down because Augustine"}],
+ "qedits": [
+  {"old": "The fourth paragraph of 'Consuls, senate and people'.", "new": "The third paragraph of 'Consuls, senate and people'."},
+  {"old": "Hobbes himself named religion as a second cause of the English war, so this fits his account.", "new": "A second cause of the war would not show that divided power played no part in it, so this leaves his argument standing."},
+  {"old": "The reading says consent served as the basis of sovereignty for James Wilson.", "new": "The reading says James Wilson placed sovereignty in the people, who could alter or abolish their government."}
+ ]}

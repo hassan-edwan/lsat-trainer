@@ -1,0 +1,53 @@
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "7",
+  "9.4",
+  "11.6",
+  "12.10",
+  "19.6",
+  "20.3",
+  "23.7",
+  "26.1",
+  "30.3",
+  "34.2",
+  "38.5",
+  "44.4",
+  "44.5",
+  "60.1",
+  "21.3",
+  "29.7",
+  "38.2",
+  "45.4",
+  "57.7"
+ ],
+ "edits": [
+  {
+   "old": "Yet the war had mobilised",
+   "new": "The war had mobilised"
+  },
+  {
+   "old": "Its leaders adopted the slogan",
+   "new": "The new state's leaders adopted the slogan"
+  },
+  {
+   "old": "Roberts, writing on the London Review of Books blog",
+   "new": "The political scientist Hugh Roberts, writing on the London Review of Books blog"
+  },
+  {
+   "old": "in which at least several dozen protesters were killed by McDougall's count, and more than a hundred by MERIP's",
+   "new": "in which more than a hundred protesters were killed"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "it reports that the Hirak's watchwords were peaceful and that Roberts read the slogan of the republic as a protest against the privatisation of the state by self-serving cliques",
+   "new": "it reports that the Hirak's watchwords were peaceful and that Roberts read them as a careful message to the high command"
+  },
+  {
+   "old": "The reading reports Parks's and Roberts's accounts of grievances about corrupt businessmen and the privatisation of the state;",
+   "new": "The reading reports Parks's account of businessmen close to the president's brother seeming to run the economy;"
+  }
+ ]
+}

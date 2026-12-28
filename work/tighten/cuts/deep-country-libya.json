@@ -1,0 +1,46 @@
+{
+ "cut": [
+  "2.4",
+  "5.3",
+  "5.6",
+  "7.6",
+  "16.6",
+  "22.4",
+  "23.3",
+  "38.9",
+  "39.8",
+  "40.5",
+  "42.5",
+  "48.3",
+  "49.8",
+  "50.10",
+  "52.6",
+  "63.5",
+  "64.7",
+  "20.2",
+  "30.1",
+  "34.1",
+  "37.5",
+  "52.3",
+  "11.5"
+ ],
+ "edits": [
+  {
+   "old": "about 20,000 people by one count of the encyclopaedia and 12,000 by another, was expelled",
+   "new": "about 20,000 people, was expelled"
+  },
+  {
+   "old": "at Zaltan in Cyrenaica, though one passage of the English encyclopaedia puts it in 1958.",
+   "new": "at Zaltan in Cyrenaica."
+  },
+  {
+   "old": "French jets struck first on 19 March, though the Arabic encyclopaedia's account places the French action under the earlier Resolution 1970 of 26 February, which imposed sanctions.",
+   "new": "French jets struck first on 19 March."
+  },
+  {
+   "old": "had been formed, on 27 February by the English encyclopaedia's date and on 28 February by Saouli and Abdelaziz's.",
+   "new": "had been formed on 27 February."
+  }
+ ],
+ "qedits": []
+}
