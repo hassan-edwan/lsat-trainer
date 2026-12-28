@@ -1,0 +1,85 @@
+{
+ "cut": [
+  "5.7",
+  "5.9",
+  "8.4",
+  "10.3",
+  "11.7",
+  "13.3",
+  "16.4",
+  "23.3",
+  "24.8",
+  "34.9",
+  "36.4",
+  "37.5",
+  "38.7",
+  "38.8",
+  "39.10",
+  "42.7",
+  "45.8",
+  "48.5",
+  "49.6",
+  "50.7",
+  "50.8",
+  "50.9",
+  "21.4",
+  "21.5",
+  "48.3"
+ ],
+ "edits": [
+  {
+   "old": "found the scholarship shallow, and the Milestones reading gives his words.",
+   "new": "found the scholarship shallow."
+  },
+  {
+   "old": "became the hinge of Qutb's late thought, as the life and Milestones readings show, yet",
+   "new": "became the hinge of Qutb's late thought, yet"
+  },
+  {
+   "old": "are among those the saved Arabic file lacks, and the Milestones reading gives the core of them.",
+   "new": "are among those the saved Arabic file lacks."
+  },
+  {
+   "old": "though the life reading records Calvert's observation that few Muslims",
+   "new": "though Calvert observes that few Muslims"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "closes in 'What it adds up to' by listing what 'remains contested':",
+   "new": "closes in 'What it adds up to' by listing what is 'still contested':"
+  },
+  {
+   "old": "The 'what this covers' paragraph and 'What it adds up to'.",
+   "new": "The second paragraph and 'What it adds up to'."
+  },
+  {
+   "old": "The introduction ends: 'for whom was this book a shelter, and for whom was it heat?' The final paragraph says the 'two shades of the opening remain the best summary of the quarrel'.",
+   "new": "The second paragraph says readers quarrel over 'whether it has been a shelter or a source of heat for those who read it', and the final paragraph returns to 'whether the book has sheltered its readers or inflamed them'."
+  },
+  {
+   "old": "This is the opposite of his reading of 2:240 in the saved Arabic.",
+   "new": "This is the opposite of his reading of the widow's-year verse in the saved Arabic."
+  },
+  {
+   "old": "The paragraph beginning 'Here the sources give two readings'.",
+   "new": "The paragraph beginning 'The sources give two readings of what the stages mean'."
+  },
+  {
+   "old": "the reading says 'What follows from that order is not what a reader of Milestones might expect.'",
+   "new": "the reading says 'A reader of Milestones might not expect what Qutb draws from that order.'"
+  },
+  {
+   "old": "Qutb 'opposes the Shi'i opinion' of an infallible ruler.",
+   "new": "Qutb 'rejects the Shi'i idea of an infallible ruler'."
+  },
+  {
+   "old": "Adam says Qutb's interest in these verses is political.",
+   "new": "The reading reports his conclusions about caliphs, governors, eligibility and election."
+  },
+  {
+   "old": "Adam finds that Mawdudi and Qutb 'agree on most occasions'.",
+   "new": "Adam finds Qutb 'close to Mawdudi in substance'."
+  }
+ ]
+}

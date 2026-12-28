@@ -1,0 +1,60 @@
+{
+ "cut": [
+  "3.3",
+  "10.7",
+  "10.9",
+  "13.3",
+  "14.5",
+  "14.6",
+  "23.3",
+  "24.4",
+  "32.2",
+  "32.3",
+  "32.4",
+  "33.3",
+  "36.5",
+  "36.6",
+  "39.3",
+  "40.2",
+  "42.6",
+  "44.1",
+  "44.2",
+  "46.5",
+  "47.3",
+  "47.4",
+  "48.2",
+  "48.5",
+  "50.7",
+  "51.6",
+  "51.7",
+  "51.8",
+  "53.7",
+  "53.8",
+  "58.7",
+  "64.4"
+ ],
+ "edits": [
+  {
+   "old": "Nachman shows that Khomeini added to it",
+   "new": "Alexander Nachman, the author of an Oxford doctoral thesis of 2019 comparing Khomeini and Fadlallah, shows that Khomeini added to it"
+  },
+  {
+   "old": "Soroush replaced Khomeini's question",
+   "new": "Abdolkarim Soroush replaced Khomeini's question"
+  },
+  {
+   "old": "Whether Shariati's 'committed democracy'",
+   "new": "Whether Ali Shariati's 'committed democracy'"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'Everything that follows is a quarrel over which of those meanings the jurist inherits'",
+   "new": "'The quarrel that follows is over which of those meanings the jurist inherits'"
+  },
+  {
+   "old": "The paragraph before the first word study and the last paragraph of the reading.",
+   "new": "The paragraph before the first word study and the first paragraph of 'What it adds up to'."
+  }
+ ]
+}

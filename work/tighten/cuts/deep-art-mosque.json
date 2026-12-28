@@ -1,0 +1,7 @@
+{"cut": ["4.2","8.5","9.2","13.6","13.7","13.8","14.4","19.10","20.4","20.5","26.6","27.6","28.4","28.5","28.6","29.8","31.3","33.6","37.2","38.5","42.6","44.8","45.6","48.4","49.3","52.6","52.7","55"],
+ "edits": [
+  {"old": "Most surveys of Islamic architecture since the late twentieth century, the same summary reports, accept", "new": "Most surveys of Islamic architecture since the late twentieth century accept"},
+  {"old": "is accepted in most recent surveys by the Wikipedia summary's account,", "new": "is accepted in most recent surveys,"},
+  {"old": "Rüstem reports Necipoğlu's suggestion", "new": "Rüstem reports Gülru Necipoğlu's suggestion"}
+ ],
+ "qedits": []}
