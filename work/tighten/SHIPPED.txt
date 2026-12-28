@@ -462,3 +462,10 @@ deep-th-tabari
 deep-th-tahtawi
 deep-thy-agency
 deep-thy-bourdieu
+deep-th-wadud
+deep-thy-calculation
+deep-thy-commons
+deep-thy-communitarian
+deep-thy-construct
+deep-thy-development
+deep-thy-elites

@@ -1,0 +1,10 @@
+{"cut": ["2.10", "6.7", "7.3", "7.4", "7.5", "12.6", "13.2", "19.5", "20.9", "22.11", "24.5", "26.4", "26.5", "29.4", "33.3", "33.8", "34.9", "41.6", "44.4", "59.5"],
+ "edits": [
+  {"old": "sets out Searle's account in detail before testing it on race and gender, and this section follows that exposition.", "new": "sets out Searle's account in detail before testing it on race and gender."},
+  {"old": "Epstein reports that Searle was sceptical", "new": "Brian Epstein reports that Searle was sceptical"},
+  {"old": "in the American Journal of Economics and Sociology whose abstract is held in the University of Hertfordshire's repository, singles out", "new": "in the American Journal of Economics and Sociology, singles out"},
+  {"old": "an open-access study of 2017 that sets", "new": "a study of 2017 that sets"},
+  {"old": "in an open-access study of interdisciplinarity", "new": "in a study of interdisciplinarity"},
+  {"old": "and the most detailed case in these sources is Baz's thesis.", "new": "and the most detailed case is Baz's thesis."}
+ ],
+ "qedits": []}
