@@ -1,0 +1,71 @@
+{
+ "cut": [
+  "2.4",
+  "7.1",
+  "9.1",
+  "11.2",
+  "25.6",
+  "27.3",
+  "31.4",
+  "34",
+  "35.4",
+  "35.5",
+  "35.9",
+  "41.3",
+  "46.4",
+  "47.3",
+  "49.3",
+  "53.4",
+  "57.8",
+  "59.7",
+  "64.7",
+  "65.7",
+  "71.5",
+  "71.6",
+  "71.7",
+  "71.8",
+  "74.1",
+  "4.5",
+  "26.9"
+ ],
+ "edits": [
+  {
+   "old": "The anchor of this reading is Richard M. Eaton's The Rise",
+   "new": "Eaton's book is The Rise"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'in the east overwhelmingly Muslim holy men, mullās and pioneers'",
+   "new": "who 'in the east were overwhelmingly Muslim holy men, mullās and pioneers'"
+  },
+  {
+   "old": "'For each theory Eaton asks what it would predict about where Muslims should be found, and then looks at where they actually were', and later, 'Each theory is tested against the same map, and each fails the same way: it predicts",
+   "new": "'For each theory Eaton asks where it predicts Muslims should be found, and then looks at where they actually were', and later, 'Each theory is checked against the same map, and each fails in the same way. It predicts"
+  },
+  {
+   "old": "the paragraph beginning 'Here is the pattern'.",
+   "new": "the paragraph beginning 'All four tests follow one pattern'."
+  },
+  {
+   "old": "to a Sikandar Khan Ghazi, not the saint. And Ibn Battuta ... recorded miracles, not battles'",
+   "new": "to a Sikandar Khan Ghazi rather than to the saint. And Ibn Battuta ... recorded miracles and no battles'"
+  },
+  {
+   "old": "'Eaton rejects the reading: to speak of synthesis assumes two self-contained religions that then combined', noting that 'the separation came at the end, not the beginning'",
+   "new": "'Eaton rejects the reading, because to speak of synthesis assumes two self-contained religions that then combined', noting that 'the separation came at the end of the story rather than at its beginning'"
+  },
+  {
+   "old": "it is something else: each prophet",
+   "new": "it is something more. Each prophet"
+  },
+  {
+   "old": "It concludes that the epic provides the rationale for displacing other prophets and avatars.",
+   "new": "It sets the epic beside Ibn Ishaq's history of the prophets: both claimed Islam as heir to all that came before."
+  },
+  {
+   "old": "The paragraph beginning 'But displacement is not only modern'.",
+   "new": "The paragraph beginning 'Displacement is older than the reformers, though.'"
+  }
+ ]
+}

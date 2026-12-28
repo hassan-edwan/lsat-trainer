@@ -1,0 +1,10 @@
+{"cut": ["7.7","9.2","15.3","17.6","17.7","21.6","21.7","25.1","25.2","25.3","30.4","30.5","30.6","30.7","30.8","33","36.4","38.4","38.5","38.6","43.6","43.7","43.8","44.8","44.9","51.5","51.6","51.7"],
+ "edits": [
+  {"old": "Sohal also separates Azad from", "new": "Sohal separates Azad from"},
+  {"old": "and Samad, as the earlier sections showed, wrote that", "new": "and Samad wrote that"}
+ ],
+ "qedits": [
+  {"old": "This is the 'grand narrative' Sohal argues against", "new": "This is the usual story Sohal argues against"},
+  {"old": "sums up the League's case as 'a claim about power':", "new": "sums up the League's case as one that 'concerned power':"},
+  {"old": "The reading says the religious question 'never quite disappeared' and that his Kashmir often collapsed into a Muslim majoritarianism.", "new": "The reading says religion 'never quite left this picture' and that a self-governing Kashmir would protect its Muslims by its own weight."}
+ ]}

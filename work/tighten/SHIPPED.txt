@@ -397,3 +397,17 @@ deep-qh-tafsir
 deep-rev-arabspring
 deep-rev-theory
 deep-sa-allahabad
+deep-sa-darashikoh
+deep-sa-deoband
+deep-sa-gandhi
+deep-sa-ghazal
+deep-sa-jinnah
+deep-sa-kashmir
+deep-sa-maududi
+deep-sa-mughals
+deep-sa-pakistan
+deep-sa-partitionlit
+deep-sa-qawwali
+deep-sa-sayyidahmad
+deep-sa-sufism
+deep-sa-thirdway

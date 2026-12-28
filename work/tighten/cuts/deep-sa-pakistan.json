@@ -1,0 +1,54 @@
+{
+ "cut": [
+  "4.7",
+  "8.4",
+  "18.4",
+  "22.2",
+  "22.3",
+  "22.7",
+  "27.9",
+  "28.5",
+  "30.2",
+  "35.4",
+  "46.7",
+  "48.3",
+  "49.2",
+  "49.3",
+  "49.4",
+  "58.4",
+  "60.1",
+  "61.1",
+  "62.1",
+  "47.2",
+  "60.4",
+  "67.4",
+  "68.3",
+  "68.4",
+  "68.5",
+  "68.6"
+ ],
+ "edits": [
+  {
+   "old": "a post given to Munir along with, according to the reference accounts, lifelong immunity",
+   "new": "a post given to Munir along with lifelong immunity"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "Jalal calls the colonial martial-races theory spurious; the reading does not attribute this explanation to Jalal.",
+   "new": "The reading never offers this explanation; Jalal's account rests on money, fear of India, the Cold War alliance and officials' choices."
+  },
+  {
+   "old": "The third to sixth paragraphs of 'A tent pitched in 1947'.",
+   "new": "The third to fifth paragraphs of 'A tent pitched in 1947'."
+  },
+  {
+   "old": "The reading says Jinnah ordered the army in and was dissuaded by the shortage of ammunition; the warning is not used to explain this.",
+   "new": "The reading says Jinnah ordered the army in, when it had ammunition for about five hours; it never says the army refused, and the warning is not used to explain this."
+  },
+  {
+   "old": "The sixth paragraph of 'What the ulama wanted'.",
+   "new": "The last paragraph of 'What the ulama wanted'."
+  }
+ ]
+}

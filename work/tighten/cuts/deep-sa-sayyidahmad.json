@@ -1,0 +1,14 @@
+{"cut": ["3.4","5.3","6.4","6.5","7.3","7.12","8.5","11.5","18.5","20.6","21.3","21.4","21.5","23.2","28.4","28.5","32.6","35.7","35.8","37.6","44.3","44.4","44.5","45.4","45.5","55.8","56.5","56.6","61.5","67.1","67.2","67.3","67.4","67.5"],
+ "edits": [
+  {"old": "quoted in English Wikipedia's article (as read on 22 December 2026), catches", "new": "quoted in English Wikipedia's article, catches"}
+ ],
+ "qedits": [
+  {"old": "The opening 'what this covers' paragraph and 'What it adds up to'.", "new": "The third paragraph of the opening and 'What it adds up to'."},
+  {"old": "The paragraph beginning 'Under all of these lay what he called the one great root.'", "new": "The paragraph beginning 'Beneath all of these lay what he called the one great root.'"},
+  {"old": "He presents the old king as a figure no one expected to revive the empire.", "new": "He presents the old king as a deluded dotard, not the leader of a planned restoration."},
+  {"old": "the two men 'came to share the standards by which a report about the past is judged' and that 'The apologist answered the historian on the historian's ground'", "new": "the two men 'shared the standards by which a report about the past is judged' and that 'The apologist answered the historian on the historian's own ground'"},
+  {"old": "reform as pruning 'does not uproot the tree', reason is 'a restraint as much as a light', and 'nature bears a seal', set against", "new": "reform as pruning 'leaves its roots in place', reason 'restrains as much as it lights the way', and nature is 'something stamped on a thing by its maker', set against"},
+  {"old": "The paragraph beginning 'Was this an attack on his ideas or on his politics?'", "new": "The paragraph beginning 'Al-Afghani's attack can be read as a quarrel over ideas or as a quarrel over politics.'"},
+  {"old": "a 'historical distortion' that 'flows from' his opposition", "new": "a 'historical distortion' 'born of' his opposition"},
+  {"old": "The paragraph beginning 'The case against reading him as Pakistan's prophet'.", "new": "The paragraph beginning 'The historian Ayesha Jalal makes the strongest case against reading him as Pakistan's prophet.'"}
+ ]}
