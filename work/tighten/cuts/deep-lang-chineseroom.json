@@ -1,0 +1,5 @@
+{"cut": ["2.4","2.5","4.3","5.7","11.9","12.4","12.5","12.6","12.7","13.1","13.7","14.3","16.7","16.8","19.5","19.7","24.7","32.2","38.6","40.8","46.2","47.3","49.6","50.9","51.6","52","56.6","57.6"],
+ "edits": [],
+ "qedits": [
+  {"old": "Developmental robotics is mentioned in the Stanford entry, not in Searle's reply, and the reading does not use it.", "new": "The reading reports no robotics experiments; Searle's reply is a variation on the thought experiment."},
+  {"old": "and the Turing test entry says GPT-3 is not close to passing", "new": "and the Turing test entry calls it highly contentious whether GPT-3 is a site of understanding"}]}
