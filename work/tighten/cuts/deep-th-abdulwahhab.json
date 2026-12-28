@@ -1,0 +1,36 @@
+{
+ "cut": [
+  "2.3",
+  "7.6",
+  "10.9",
+  "11.4",
+  "15.2",
+  "30.4",
+  "38.5",
+  "40.4",
+  "48.8",
+  "60.5",
+  "62.2",
+  "63.4"
+ ],
+ "edits": [
+  {
+   "old": "one of the four Sunni schools of law and, as Lacroix notes,",
+   "new": "one of the four Sunni schools of law and, as Stéphane Lacroix notes,"
+  },
+  {
+   "old": "Saouli, following the historian Madawi al-Rasheed, gives two reasons.",
+   "new": "The political scientist Adham Saouli, following the historian Madawi al-Rasheed, gives two reasons."
+  },
+  {
+   "old": "He also preserves the most quoted anecdote",
+   "new": "He preserves the most quoted anecdote"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The opening promises to tell the kingdom's story 'from the side of the book';",
+   "new": "The opening promises to tell the kingdom's story through books;"
+  }
+ ]
+}

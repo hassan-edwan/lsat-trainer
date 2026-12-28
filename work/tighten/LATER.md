@@ -25,3 +25,4 @@ Re-scan all texts for: saved sources / saved for this reading / sources saved / 
 - deep-qh-maqasid 20.4: garbled sentence "His views are given here as two theses that read the translation closely report them".
 - deep-pm-elmessiri 15.3: heavy sentence introducing Global Secularity.
 - deep-sci-geography 41.2: "Boulting" has no first name or introduction.
+- deep-sci-isnad 43.1: "Shukri" never introduced.

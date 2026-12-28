@@ -1,0 +1,5 @@
+{"cut": ["2.7", "7.6", "13.9", "13.10", "13.11", "13.12", "24.6"],
+ "edits": [],
+ "qedits": [
+  {"old": "The first paragraph of 'Three questions, and an order of reading'.", "new": "The first paragraph of 'Three questions'."}
+ ]}
