@@ -242,3 +242,7 @@ deep-lang-jurjani
 deep-lang-lexicon
 deep-lang-loanwords
 deep-lang-majaz
+deep-lang-modern
+deep-lang-octopus
+deep-lang-quine
+deep-lang-reference
