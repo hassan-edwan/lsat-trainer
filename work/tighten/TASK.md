@@ -56,3 +56,5 @@ A range or gap is only "slight" if the figures are within about 10% of each othe
 ## Patched questions
 
 work/tighten/qpatch.json holds fixed repairs to a few original questions, mostly arguments the build had dropped. tool.py applies them before your qedits, so write your qedits against the patched wording, which `show` does not display. Never edit qpatch.json.
+
+A pointer to another reading inside a `:::words` block may be removed too, by a minimal edit that deletes only the pointer clause. Keep every gloss, citation and quotation in the entry.

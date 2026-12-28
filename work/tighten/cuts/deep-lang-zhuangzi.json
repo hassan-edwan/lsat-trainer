@@ -1,0 +1,19 @@
+{"cut": ["3","5.2","5.3","12.6","20.4","23.2","23.4","32.8","32.9","32.10","33.2","38.6","41.7","47.7","48.6","49.7","51.8","58.4","58.5","58.6","58.7","66"],
+ "edits": [
+  {"old": "Chai prints the Chinese from Guo Qingfan's", "new": "David Chai prints the Chinese from Guo Qingfan's"}
+ ],
+ "qedits": [
+  {"old": "The opening three paragraphs and 'What it adds up to'.", "new": "The opening two paragraphs and 'What it adds up to'."},
+  {"old": "its closing section lists what 'remains contested'.", "new": "its closing section lists what is 'still unsettled'."},
+  {"old": "The reading says the Arabic critics asked the question 'with no knowledge of the Chinese at all'.", "new": "The reading says the Arabic critics 'knew nothing of the Chinese'."},
+  {"old": "Jên Kung Tzŭ's great fish", "new": "the giant fish landed at Kuei-chi"},
+  {"old": "After the three stories the reading says the chapter 'is a chapter about catching, and about the gap between the thing and the means of reaching it', and that the fish trap 'is not an attack on traps' but 'a claim about what the trap is for'.", "new": "After the three stories the reading says the chapter 'is about catching, and about the gap between a thing and the means of reaching it', and that the fish trap does not reject traps but 'says what a trap is for'."},
+  {"old": "Carefree wandering is mentioned only in Chai's account of forgetting, not in connection with these stories.", "new": "The reading never connects these stories with carefree wandering."},
+  {"old": "The reading says the opposite: 'Nobody catches a fish by refusing to use one.'", "new": "The reading says the opposite: the fish trap does not reject traps, 'since nobody catches a fish without one'."},
+  {"old": "to prefer a line 'for its meaning alone is not to judge it as poetry'", "new": "a critic who prefers a line 'for its meaning alone is not judging it as poetry'"},
+  {"old": "The reading says he does not say this: 'His meanings are ordered in the mind first'.", "new": "The reading says he does not say this, 'because his meanings are ordered in the mind first'."},
+  {"old": "adding that Sapir in 1921 'was not the determinist he is often taken for'.", "new": "adding that Sapir in 1921 'was less of a determinist than he is often taken to be'."},
+  {"old": "'is saying that some visions are too wide to be ferried across, too large for any interpretation'", "new": "'is saying that some visions are too wide to be ferried across and too large for any interpretation'"},
+  {"old": "The reading says the traditions asked the question 'without hearing each other'.", "new": "The reading says the Arabic critics 'knew nothing of the Chinese', and it gives no sign that al-Niffari read Zhuangzi."},
+  {"old": "where the reading says it is 'not talking about English or Hopi'", "new": "where the reading says Wittgenstein means logic 'rather than English or Hopi'"}
+ ]}

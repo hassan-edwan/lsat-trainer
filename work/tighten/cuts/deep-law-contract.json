@@ -1,0 +1,5 @@
+{"cut": ["6.7","11.2","11.4","16.4","18.3","18.5","22.10","36.6","40.6","40.7","55.4","55.5","56.4","60.5","64.3","66.8","71.5","72.5","72.6","74","77"],
+ "edits": [],
+ "qedits": [{"old": "The scene gives dates of the second imamate (177-179 AH), not the first arrival of the Ibadis; al-Julanda's imamate is not even mentioned there.", "new": "The scene gives dates of a pledge and its withdrawal (177-179 AH), not the first arrival of the Ibadis."},
+            {"old": "the reading asks 'who makes promises to whom', answers 'Every subject promises every other subject. The sovereign promises nothing', and says 'That is why' Hobbes concludes the sovereign cannot be accused of breach.", "new": "the reading says that 'every subject promises every other subject, and the sovereign promises nothing', and draws from this ('Hence') Hobbes's conclusion that the sovereign cannot be accused of breaking the covenant."},
+            {"old": "The paragraph beginning 'Read the formula again'.", "new": "The paragraph beginning 'In this formula every subject promises'."}]}
