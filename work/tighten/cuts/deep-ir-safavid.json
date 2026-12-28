@@ -1,0 +1,5 @@
+{"cut": ["2.7","9.2","10.5","10.6","11.3","12.3","12.6","13.3","14.3","16.2","21","23.4","33.2","39.4","39.5","39.6","39.7","39.8","44.2","46.3","47.4","49.5","49.6","49.7","52.3","56.6","56.11","58.8","63.5"],
+ "edits": [{"old": "Aidjouli and Xu both describe", "new": "Aidjouli and Weijie Xu both describe"},
+           {"old": "Tabatabaei Lotfi's thesis on ijtihad, written", "new": "Esmat al-Sadat Tabatabaei Lotfi's thesis on ijtihad, written"},
+           {"old": "sixteenth century: Karaki, who died in 1533", "new": "sixteenth century: 'Ali al-Karaki, who died in 1533"}],
+ "qedits": [{"old": "The closing section 'goes back to Tabriz', calls Dawwani's line 'a whole theory of the first Safavid generation in one sentence', and links it", "new": "The closing section returns to Dawwani's line, asks how much of the first generation's conversion 'went any deeper than his', and links it"}]}

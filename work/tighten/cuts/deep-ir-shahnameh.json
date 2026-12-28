@@ -1,0 +1,71 @@
+{
+ "cut": [
+  "3.7",
+  "6.4",
+  "9.2",
+  "9.3",
+  "10.6",
+  "14.2",
+  "14.3",
+  "14.8",
+  "33.3",
+  "39.2",
+  "39.4",
+  "42.5",
+  "50.6",
+  "52.3",
+  "52.4",
+  "61.3",
+  "68.4",
+  "68.5",
+  "71.3",
+  "76.7",
+  "77.4",
+  "77.6",
+  "84.3",
+  "86.3",
+  "86.4",
+  "86.9",
+  "88.3",
+  "88.4",
+  "88.5",
+  "88.6",
+  "76.4",
+  "76.5",
+  "84.7",
+  "86.6",
+  "92"
+ ],
+ "edits": [
+  {
+   "old": "by a team of four or five compilers",
+   "new": "by a team of five compilers"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "says 'The story may be false', and calls it 'the Rostam and Sohrab story told about the poet himself'",
+   "new": "says it 'may well be false', and that it 'retells Rostam and Sohrab about the poet himself'"
+  },
+  {
+   "old": "The daughter refuses the sultan's gift, not the poem.",
+   "new": "The reading mentions no daughter of Ferdowsi."
+  },
+  {
+   "old": "The reading reports the minister's switch to Persian and the later return to Arabic; nothing is said of a permanent change.",
+   "new": "The reading reports only the minister's switch of the chancery from Arabic to Persian; nothing is said of a permanent change in 1010."
+  },
+  {
+   "old": "The fourth paragraph of 'A book of kings for a Turkish sultan'.",
+   "new": "The paragraph beginning 'Andrew Peacock's article' in 'A book of kings for a Turkish sultan'."
+  },
+  {
+   "old": "'Put those two words side by side'",
+   "new": "'Set side by side, the two words in the study explain how the duel ended'"
+  },
+  {
+   "old": "'That is as close as the poem comes to answering its own opening question.'",
+   "new": "'That is as near as the poem comes to answering its own opening question.'"
+  }
+ ]
+}

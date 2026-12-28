@@ -1,0 +1,46 @@
+{
+ "cut": [
+  "4.6",
+  "4.8",
+  "5.3",
+  "6.6",
+  "9.4",
+  "19.2",
+  "19.3",
+  "21.4",
+  "25.5",
+  "25.6",
+  "25.8",
+  "26",
+  "40.4",
+  "41.6"
+ ],
+ "edits": [
+  {
+   "old": "the thing the law of 1951 took back; the reading on oil and rent follows its Arabic twin, nafṭ\n",
+   "new": "the thing the law of 1951 took back\n"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph, 'Who overthrew Mossadegh?' and 'What it adds up to'.",
+   "new": "The opening paragraphs, 'Who overthrew Mossadegh?' and 'What it adds up to'."
+  },
+  {
+   "old": "the reading says the demand 'did not begin with Mossadegh' (Rahimian in 1944, Eskandari in 1948-49)",
+   "new": "the reading says 'others had already raised the demand' (Rahimian in 1944, Eskandari in 1948-49)"
+  },
+  {
+   "old": "The reading says explicitly that the demand did not begin with Mossadegh; his 1944 speech",
+   "new": "The reading says others had already raised the demand; his 1944 speech"
+  },
+  {
+   "old": "and 'What it adds up to' goes 'back to the balcony', comparing",
+   "new": "and 'What it adds up to' returns to the pyjamas, comparing"
+  },
+  {
+   "old": "'ordinary citizens, not the hired thugs the agencies had recruited'",
+   "new": "'ordinary citizens rather than the hired thugs the agencies had recruited'"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"cut": ["3.2","6.4","15.4","17.2","18.6","22.5","29.7","33.4","37.8","45.3","50.4","52.2"],
+ "edits": [
+  {"old": "Sadeghi-Boroujerdi records that Ehsan Tabari", "new": "Eskandar Sadeghi-Boroujerdi records that Ehsan Tabari"},
+  {"old": "founded it in 1965 with the help of friends, and the Arabic Wikipedia gives 1964.", "new": "founded it in 1965 with the help of friends."}
+ ],
+ "qedits": [
+  {"old": "The reading reports Saffari's claim, via the Shariati reading, as one claim, and gives no such verdict.", "new": "The reading notes that Goudarzi was influenced by Shariati's writings but gives no such verdict."},
+  {"old": "The reading says 'Motahhari did not deny any text'.", "new": "The reading says 'Motahhari denied no text'."}
+ ]}

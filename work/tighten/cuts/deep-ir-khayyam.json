@@ -1,0 +1,14 @@
+{"cut": ["5.3","5.4","6.7","6.8","6.9","10.4","10.6","14.4","19.4","22.5","27.7","27.8","36","37.3","39.7","40.3","45.3","54.4","54.5","75.3","76.6","79"],
+ "edits": [
+  {"old": "Al-Jubouri and Ghazi, following the introduction", "new": "Muhammad Falih al-Jubouri and Fawziyya La'yus Ghazi, following the introduction"},
+  {"old": "Repetition and Corruption\", and Heron-Allen counted 510 in it.", "new": "Repetition and Corruption\"."},
+  {"old": "and that, as the section on the wandering quatrains showed, is the one thing", "new": "and that is the one thing"}
+ ],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The paragraph beginning 'The problem has three parts' and 'What it adds up to'."},
+  {"old": "calls this 'the whole problem of Khayyam' in miniature, and", "new": "says the same thing has happened to Khayyam on a larger scale, and"},
+  {"old": "The reading says the one syllable 'made a rose-bush out of an orchard' and calls back to it twice.", "new": "The reading says the single word 'had turned an orchard into a rose-bush' and calls back to it twice."},
+  {"old": "The paragraph beginning 'Here is the first real disagreement'.", "new": "The paragraph beginning 'The first real disagreement is a quiet one'."},
+  {"old": "the reading says the idiom contains 'the quarrel of the next section'.", "new": "the reading says the idiom 'holds in small the quarrel over the wine'."},
+  {"old": "Al-Hasnawi reports Rami's fame (via Umm Kulthum); nothing suggests al-Jubouri and Ghazi deny it.", "new": "The reading reports Rami's fame (via Umm Kulthum); nothing suggests either side denies it."}
+ ]}

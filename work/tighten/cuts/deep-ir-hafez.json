@@ -1,0 +1,62 @@
+{
+ "cut": [
+  "3.3",
+  "6.3",
+  "7.3",
+  "7.6",
+  "17.3",
+  "18",
+  "24.3",
+  "24.5",
+  "24.6",
+  "36.3",
+  "42.6",
+  "49.2",
+  "49.4",
+  "66.1",
+  "68.3",
+  "77.4",
+  "90.7",
+  "95.6",
+  "95.7",
+  "95.8",
+  "95.9",
+  "95.10",
+  "97.5",
+  "97.6",
+  "98.8",
+  "102.4",
+  "107.1",
+  "9.6",
+  "27.4",
+  "102.3"
+ ],
+ "edits": [
+  {
+   "old": "Edward FitzGerald, whose Rubaiyat this collection reads in its Khayyam essay, put",
+   "new": "Edward FitzGerald put"
+  },
+  {
+   "old": " The same entry, with its \"one whose exterior is liable to censure, but who at heart is sound,\" is read in this collection's reading of Khayyam\n",
+   "new": " The same entry also gives \"one whose exterior is liable to censure, but who at heart is sound.\"\n"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'The lexicographer is not reading Hafez allegorically. The language had been doing it for centuries.'",
+   "new": "'Steingass was not reading Hafez allegorically, since the language had joined the two senses for centuries.'"
+  },
+  {
+   "old": "that 'The brackets are where the argument lives,' and that",
+   "new": "and that"
+  },
+  {
+   "old": "listing what 'remains contested.'",
+   "new": "listing what 'remain contested.'"
+  },
+  {
+   "old": "notes that 'every party agrees about the facts of the text'; the closing lists what 'remains contested' without a verdict.",
+   "new": "notes that 'All three agree about what the text says'; the closing lists what 'remain contested' without a verdict."
+  }
+ ]
+}

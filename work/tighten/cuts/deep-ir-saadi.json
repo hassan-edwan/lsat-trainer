@@ -1,0 +1,8 @@
+{"cut": ["2.5","2.6","2.7","5.5","6.6","6.7","7.4","11.3","12.3","13.2","15.3","19.4","20.8","21.3","22.6","26.4","26.5","26.6","34.7","34.8","37.6","41.2","41.3","45.5","48.2","48.3","48.4","51.4","51.5","51.6","51.7","52.9","55.4","58.6","61.6","62.7","66.5"],
+ "edits": [{"old": "about 1184 by Browne's reckoning, though Edwards gives 1175.", "new": "about 1184 by Browne's reckoning."},
+           {"old": "Eastwick, Edwards and the unsigned introduction", "new": "Eastwick, A. Hart Edwards and the unsigned introduction"},
+           {"old": "he answers, in Ross's version,", "new": "he answers, in James Ross's version,"}],
+ "qedits": [{"old": "On this small question, then, Eastwick has", "new": "On this small question Eastwick has"},
+            {"old": "it 'does not deny that the king prefers a falsehood; it only insists on the \\\"shade of difference\\\"'", "new": "it 'accepts that the king prefers a falsehood, and insists only on the \\\"shade of difference\\\"'"},
+            {"old": "The paragraphs beginning 'Now notice what comes before' and", "new": "The paragraphs beginning 'The four couplets before the famous lines' and"},
+            {"old": "'Only then... does the argument change level", "new": "'Only in the last three couplets does the argument change level"}]}

@@ -1,0 +1,45 @@
+{
+ "cut": [
+  "3.4",
+  "5.11",
+  "6.7",
+  "7.3",
+  "8.3",
+  "8.4",
+  "17.5",
+  "17.6",
+  "18.5",
+  "22.6",
+  "23.3",
+  "31.1",
+  "32.4",
+  "34.4",
+  "34.6",
+  "36.3",
+  "39.3",
+  "39.7",
+  "42.5",
+  "43.8",
+  "47.9",
+  "54.5",
+  "54.6",
+  "56.3",
+  "56.7"
+ ],
+ "edits": [
+  {
+   "old": "Sadeghi-Boroujerdi's Oxford thesis puts the same compromise",
+   "new": "Eskandar Sadeghi-Boroujerdi's Oxford doctoral thesis on the clerical constitutionalists puts the same compromise"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "saying 'The difference is not trivial'",
+   "new": "saying 'The difference matters'"
+  },
+  {
+   "old": "the final section begins 'Go back to the gallows', weighs",
+   "new": "the final section returns to Nuri's last words, weighs"
+  }
+ ]
+}

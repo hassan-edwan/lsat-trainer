@@ -1,0 +1,11 @@
+{"cut": ["3.3","6.5","11.4","19.7","20.3","20.5","20.6","23.8","29.5","30.4","32.2","32.3","39.9","52.8","54.5","55.9"],
+ "edits": [],
+ "qedits": [
+  {"old": "lists the questions on which 'the named witnesses disagree'.", "new": "lists the questions the sources 'do not settle'."},
+  {"old": "the second paragraph calls the exchange the Pahlavi problem 'in miniature',", "new": "the second paragraph says the exchange 'states the problem of the Pahlavi state',"},
+  {"old": "Mukhbir grants that the hat kept off sun and rain, but practicality is not the point the reading draws.", "new": "The reading says nothing about the hat's practicality; that is not the point it draws."},
+  {"old": "'still governs through rules and people it does not wholly control; arbitrary rule is purely personal, so that no one, however loyal, is safe'", "new": "'still governs through rules and through people it does not wholly control. Arbitrary rule is purely personal, so that no one, however loyal, is safe'"},
+  {"old": "as the moment an American diplomat 'noticed the contradiction this reading has been following since 1921', then reports that 'the strong central government won' and that 'Reza Shah's war on the tribes was finished by his son, with American help'.", "new": "as the moment an American diplomat 'put his finger on the contradiction this reading has been following since 1921', then reports that 'the strong central government won' and that 'the son, with American help, finished his father's war on the tribes'."},
+  {"old": "than in the inability to gain the attention of policy makers'", "new": "than in its inability to gain the attention of policy makers'"},
+  {"old": "'Fifteen Khordad', second paragraph;", "new": "'Fifteen Khordad', third paragraph;"}
+ ]}
