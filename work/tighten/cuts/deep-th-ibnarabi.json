@@ -1,0 +1,44 @@
+{
+ "cut": [
+  "4.3",
+  "4.7",
+  "5.5",
+  "7.5",
+  "8.5",
+  "10.4",
+  "12.3",
+  "12.5",
+  "16.6",
+  "27.3",
+  "29.5",
+  "37.8",
+  "48.5",
+  "48.6",
+  "49.9",
+  "50.4",
+  "51.5",
+  "53.4",
+  "33.7",
+  "47.6"
+ ],
+ "edits": [
+  {
+   "old": "The Syrian poet Adonis, the subject of another reading, rebuilt",
+   "new": "The Syrian poet Adonis rebuilt"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "and says it is 'the shape of almost everything that follows';",
+   "new": "and the conclusion says it 'has the shape of every quarrel this reading has followed';"
+  },
+  {
+   "old": "the paragraph beginning 'Did he ever call any of this wahdat al-wujud?'",
+   "new": "the paragraph beginning 'Ibn Arabi apparently never called any of this wahdat al-wujud.'"
+  },
+  {
+   "old": "'Abbas doubts it: if the secret had been handed on, the heirs would have agreed.'",
+   "new": "'Abbas doubts it, because if the secret had been handed on, the heirs would have agreed.'"
+  }
+ ]
+}

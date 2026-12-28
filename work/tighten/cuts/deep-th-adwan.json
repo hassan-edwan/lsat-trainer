@@ -1,0 +1,49 @@
+{
+ "cut": [
+  "2.4",
+  "22.3",
+  "33.6",
+  "34.6",
+  "48.6",
+  "53.3",
+  "61.3",
+  "61.4",
+  "28.5"
+ ],
+ "edits": [
+  {
+   "old": "What could be opened is the 2024 biography by Ahmad Jamil Azem",
+   "new": "The main source is the 2024 biography by Ahmad Jamil Azem"
+  },
+  {
+   "old": "Azem is the anchor for what follows, and Adwan's words appear",
+   "new": "Adwan's words appear"
+  },
+  {
+   "old": "They spoke the common language of the resistance",
+   "new": "These statements spoke the common language of the resistance"
+  },
+  {
+   "old": "in Doha, through three routes:",
+   "new": "in Doha, read here through three routes:"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "while Khalaf places the uniting conference in Kuwait in 1962, and that the sources do not settle the difference.",
+   "new": "while Khalaf places the uniting conference in Kuwait in 1962."
+  },
+  {
+   "old": "not Adwan's own views, which the reading says are not in the sources.",
+   "new": "not Adwan's own views."
+  },
+  {
+   "old": "The reading says Adwan's own arguments in these exchanges are not in the sources; it was the students who opposed the meeting.",
+   "new": "The reading gives no view of Adwan's on the meeting; it was the students who opposed it."
+  },
+  {
+   "old": "The reading says the Jeddah mediation failed.",
+   "new": "The reading mentions no Jeddah mediation; it says only that students asked about the Saudi and Egyptian mediation."
+  }
+ ]
+}

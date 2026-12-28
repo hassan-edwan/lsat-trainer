@@ -1,0 +1,20 @@
+{"cut": ["2.1","2.4","4.3","7.5","10.5","10.6","11.2","11.3","15.4","20.3","25.3","30.1","30.5","32.3","32.4","38.3","40.9","42.8","52.4","55.5","61.2","61.7","61.8"],
+ "edits": [
+  {"old": "Its anchor is a doctoral thesis", "new": "The main source here is a doctoral thesis"},
+  {"old": "Ghannouchi's most noted book was written in prison, and this reading can show it only through the eyes of others.", "new": "Ghannouchi's most noted book was written in prison."},
+  {"old": "released under Ben Ali's early amnesty, as the Tunisian reading records.", "new": "released under Ben Ali's early amnesty."},
+  {"old": "Altuntas-Cakir's Durham thesis on Muslim democracy, which may be paraphrased but not quoted)", "new": "Altuntas-Cakir's Durham thesis on Muslim democracy)"},
+  {"old": "Read together with the passage in Khomeini's Najaf lectures that Ghannouchi took for a scholar's slip, these positions", "new": "These positions"},
+  {"old": "as his objection to Khomeini's lectures and his argument that Islam has no church both show.", "new": "as his argument that Islam has no church shows."},
+  {"old": "a move Ghannouchi called a coup, and the Tunisian reading tells the story of that night.", "new": "a move Ghannouchi called a coup."}
+ ],
+ "qedits": [
+  {"old": "The hook ends by asking whether the man 'went on shedding, and what, if anything, he kept';", "new": "The hook ends: 'After so much shedding, scholars still dispute what he kept';"},
+  {"old": "'a long series of further sheddings'", "new": "'a long series of further ones'"},
+  {"old": "The section says: 'A right is something you may waive. A duty is not. If freedom is a duty, then a person who consents to tyranny, or a people that hands its liberty to a strongman for the sake of order, has failed in an obligation to God, not merely made a bad bargain.'", "new": "The section says: 'A person may waive a right, but no one may waive a duty. If freedom is a duty, then a person who consents to tyranny, or a people that hands its liberty to a strongman for the sake of order, has failed in an obligation to God, which is worse than making a bad bargain.'"},
+  {"old": "the paragraph beginning 'Stop on that sentence'", "new": "the paragraph beginning 'That sentence is the hinge'"},
+  {"old": "end by revising their own doctrine to justify the bargains. Theology did not produce the compromise; the compromise produced theology.'", "new": "end by revising their own doctrine to justify the bargains, so that on this account the compromise came first and the theology followed.'"},
+  {"old": "'Yet the same scholar judges this discourse the best available ... A critic who thinks the formula vague also thinks it is the least bad formula on offer.'", "new": "'Yet Qasim judges this discourse the best available ... A critic who finds the formula vague also finds it the least bad formula on offer.'"},
+  {"old": "Qasim criticises the rejectionist discourse too.", "new": "The reading mentions no rejectionist school, and Qasim judges the conciliatory discourse the best available."},
+  {"old": "the paragraph beginning 'Set this beside the prison book'", "new": "the paragraph beginning 'Compared with the prison book'"}
+ ]}

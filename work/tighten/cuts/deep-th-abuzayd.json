@@ -1,0 +1,49 @@
+{
+ "cut": [
+  "4.3",
+  "6.9",
+  "10.4",
+  "10.5",
+  "12.5",
+  "12.6",
+  "17.6",
+  "21.3",
+  "29.4",
+  "34.5",
+  "46.4",
+  "50.5",
+  "50.6",
+  "53.4",
+  "53.5",
+  "59.3",
+  "61.4"
+ ],
+ "edits": [
+  {
+   "old": "Its verdict, which the last section of this reading will weigh, is that",
+   "new": "Its verdict is that"
+  },
+  {
+   "old": "Soliman shows Abu Zayd agreeing",
+   "new": "Samia Sadek Soliman, writing in an Algerian philosophy journal in 2019, shows Abu Zayd agreeing"
+  },
+  {
+   "old": "This reading cannot settle the dates from what is on file.",
+   "new": "This reading cannot settle the dates from these sources."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "says it 'cannot settle the dates from what is on file'",
+   "new": "says it 'cannot settle the dates from these sources'"
+  },
+  {
+   "old": "The paragraph beginning 'The saved sources disagree about the sequence'.",
+   "new": "The paragraph beginning 'The sources this reading relies on disagree about the sequence'."
+  },
+  {
+   "old": "Harb found 'not an enemy of religious thought but one of its practitioners'",
+   "new": "Harb found 'a practitioner of religious thought where others had seen its enemy'"
+  }
+ ]
+}

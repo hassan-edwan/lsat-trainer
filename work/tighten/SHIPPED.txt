@@ -427,3 +427,10 @@ deep-sci-medicine
 deep-sci-paradigms
 deep-sci-religion
 deep-sci-translation
+deep-sci-overview
+deep-th-abdulwahhab
+deep-th-abuzayd
+deep-th-adwan
+deep-th-afghani
+deep-th-aflaq
+deep-th-ghannushi

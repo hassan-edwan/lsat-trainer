@@ -26,3 +26,5 @@ Re-scan all texts for: saved sources / saved for this reading / sources saved / 
 - deep-pm-elmessiri 15.3: heavy sentence introducing Global Secularity.
 - deep-sci-geography 41.2: "Boulting" has no first name or introduction.
 - deep-sci-isnad 43.1: "Shukri" never introduced.
+- deep-th-adwan: "read here through three routes" is still a research note; reword.
+- deep-th-abdulwahhab: Karbala sack given as 1801 vs 1803; the usual date is April 1802. Check the sources before changing.
