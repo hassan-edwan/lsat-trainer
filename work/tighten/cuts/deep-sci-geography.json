@@ -1,8 +1,56 @@
-{"cut": ["2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12","2.13","2.14","8.10","9.3","11.5","15.6","16","19.5","23.3","26.6","27.5","27.7","30.6","35.4","36.6","37.3","37.4","37.5","42.8","62.4"],
- "edits": [
-  {"old": "Le Strange describes Ibn Khurdadhbih", "new": "Guy Le Strange describes Ibn Khurdadhbih"},
-  {"old": "Baadj describes Muhammad ibn Yusuf al-Warraq", "new": "Amar Baadj describes Muhammad ibn Yusuf al-Warraq"},
-  {"old": "The Calcutta translation adds a sharper scene", "new": "The 1897 Calcutta translation adds a sharper scene"},
-  {"old": "Katz reads that Sicilian map closely.", "new": "Dana Katz reads that Sicilian map closely."}
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "2.6",
+  "2.7",
+  "2.8",
+  "2.9",
+  "2.10",
+  "2.11",
+  "2.12",
+  "2.13",
+  "2.14",
+  "8.10",
+  "9.3",
+  "11.5",
+  "15.6",
+  "16",
+  "19.5",
+  "23.3",
+  "26.6",
+  "27.5",
+  "27.7",
+  "30.6",
+  "35.4",
+  "36.6",
+  "37.3",
+  "37.4",
+  "37.5",
+  "42.8",
+  "62.4"
  ],
- "qedits": []}
+ "edits": [
+  {
+   "old": "Le Strange describes Ibn Khurdadhbih",
+   "new": "Guy Le Strange describes Ibn Khurdadhbih"
+  },
+  {
+   "old": "Baadj describes Muhammad ibn Yusuf al-Warraq",
+   "new": "Amar Baadj describes Muhammad ibn Yusuf al-Warraq"
+  },
+  {
+   "old": "The Calcutta translation adds a sharper scene",
+   "new": "The 1897 Calcutta translation adds a sharper scene"
+  },
+  {
+   "old": "Katz reads that Sicilian map closely.",
+   "new": "Dana Katz reads that Sicilian map closely."
+  },
+  {
+   "old": "Boulting's account, whose notes send readers",
+   "new": "William Boulting's account in the book Four Pilgrims, whose notes send readers"
+  }
+ ],
+ "qedits": []
+}

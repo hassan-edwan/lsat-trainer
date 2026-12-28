@@ -30,6 +30,10 @@
   {
    "old": "The anchor here is the 1990 Edinburgh",
    "new": "The main source here is the 1990 Edinburgh"
+  },
+  {
+   "old": "Beside the agreements between Ibn al-Qasim and Abu Hanifa stands a deeper one, between",
+   "new": "Beside any reconciling of Ibn al-Qasim and Abu Hanifa stands a deeper agreement, between"
   }
  ],
  "qedits": [

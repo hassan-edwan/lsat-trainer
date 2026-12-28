@@ -1,16 +1,79 @@
-{"cut": ["4.4","4.5","5.3","7.3","9.5","9.6","13.6","13.7","14","18.8","23","26.7","27","29.7","30.5","48.4","49.2","50.5","50.6","54.2","65.4","65.6","66.3","66.4","67","71","72.5"],
+{
+ "cut": [
+  "4.4",
+  "4.5",
+  "5.3",
+  "7.3",
+  "9.5",
+  "9.6",
+  "13.6",
+  "13.7",
+  "14",
+  "18.8",
+  "23",
+  "26.7",
+  "27",
+  "29.7",
+  "30.5",
+  "48.4",
+  "49.2",
+  "50.5",
+  "50.6",
+  "54.2",
+  "65.4",
+  "65.6",
+  "66.3",
+  "66.4",
+  "67",
+  "71",
+  "72.5"
+ ],
  "edits": [
-  {"old": "Wages doubled because the workers died, and that is a story about population, to which this reading returns below.", "new": "Wages doubled because the workers died, and that is a story about population."},
-  {"old": "This reading could not find that sentence in the saved edition of the Shudhur", "new": "This reading could not find that sentence in the edition of the Shudhur used here"},
-  {"old": "and Ma'touq and Harrath read it", "new": "and Jamal Ma'touq and Samir Harrath read it"}
+  {
+   "old": "Wages doubled because the workers died, and that is a story about population, to which this reading returns below.",
+   "new": "Wages doubled because the workers died, and that is a story about population."
+  },
+  {
+   "old": "This reading could not find that sentence in the saved edition of the Shudhur",
+   "new": "The sentence does not appear in the edition of the Shudhur used here"
+  },
+  {
+   "old": "and Ma'touq and Harrath read it",
+   "new": "and Jamal Ma'touq and Samir Harrath read it"
+  }
  ],
  "qedits": [
-  {"old": "closes by naming what 'remains contested'", "new": "closes by naming what 'remains open'"},
-  {"old": "could not find the key quoted passage in the saved Shudhur", "new": "could not find the key quoted passage in the edition of the Shudhur used here"},
-  {"old": "says the rule 'has a job to do': the fleas 'are there to deflate a panic', so that the crisis is 'not a punishment beyond understanding; it has causes'", "new": "says 'the rule prepares the argument': the fleas 'are there to calm a panic', so that the crisis 'is no punishment beyond understanding. It has causes'"},
-  {"old": "It appears word for word in the saved edition of the Shudhur, in the section on the Ayyubid sultans.", "new": "It appears word for word in the edition of the Shudhur used here, in the section on the Ayyubid sultans."},
-  {"old": "The reading could not find it in the saved edition of the Shudhur, which instead", "new": "The reading could not find it in the edition of the Shudhur used here, which instead"},
-  {"old": "Stated in the paragraph beginning 'What is the evidence?'.", "new": "Stated in the paragraph beginning 'The evidence offered for the claim is of two kinds'."},
-  {"old": "Gresham's letter concerns English coinage under Henry VIII and Edward VI as the article reports it; nothing links it to Saladin.", "new": "Gresham's letter, as the article reports it, concerns English coinage under Elizabeth I; nothing links it to Saladin."},
-  {"old": "'could not find that sentence in the saved edition of the Shudhur'", "new": "'could not find that sentence in the edition of the Shudhur used here'"}
- ]}
+  {
+   "old": "closes by naming what 'remains contested'",
+   "new": "closes by naming what 'remains open'"
+  },
+  {
+   "old": "but the reading could not find the key quoted passage in the saved Shudhur",
+   "new": "but the key quoted passage does not appear in the edition of the Shudhur used here"
+  },
+  {
+   "old": "says the rule 'has a job to do': the fleas 'are there to deflate a panic', so that the crisis is 'not a punishment beyond understanding; it has causes'",
+   "new": "says 'the rule prepares the argument': the fleas 'are there to calm a panic', so that the crisis 'is no punishment beyond understanding. It has causes'"
+  },
+  {
+   "old": "It appears word for word in the saved edition of the Shudhur, in the section on the Ayyubid sultans.",
+   "new": "It appears word for word in the edition of the Shudhur used here, in the section on the Ayyubid sultans."
+  },
+  {
+   "old": "The reading could not find it in the saved edition of the Shudhur, which instead",
+   "new": "It does not appear in the edition of the Shudhur used here, which instead"
+  },
+  {
+   "old": "Stated in the paragraph beginning 'What is the evidence?'.",
+   "new": "Stated in the paragraph beginning 'The evidence offered for the claim is of two kinds'."
+  },
+  {
+   "old": "Gresham's letter concerns English coinage under Henry VIII and Edward VI as the article reports it; nothing links it to Saladin.",
+   "new": "Gresham's letter, as the article reports it, concerns English coinage under Elizabeth I; nothing links it to Saladin."
+  },
+  {
+   "old": "the reading says it 'could not find that sentence in the saved edition of the Shudhur'",
+   "new": "the reading says 'The sentence does not appear in the edition of the Shudhur used here'"
+  }
+ ]
+}

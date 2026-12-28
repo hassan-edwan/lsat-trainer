@@ -1,6 +1,49 @@
-{"cut": ["2.6","4.6","8.3","9.4","9.5","10.6","10.7","10.8","12","14.2","15.2","15.3","21","23.2","24.7","28.4","29.1","31.2","33.4","42.5","43.6","54.2","56.6","56.7","57.6","58","62.8","63.8","66.5"],
- "edits": [],
+{
+ "cut": [
+  "2.6",
+  "4.6",
+  "8.3",
+  "9.4",
+  "9.5",
+  "10.6",
+  "10.7",
+  "10.8",
+  "12",
+  "14.2",
+  "15.2",
+  "15.3",
+  "21",
+  "23.2",
+  "24.7",
+  "28.4",
+  "29.1",
+  "31.2",
+  "33.4",
+  "42.5",
+  "43.6",
+  "54.2",
+  "56.6",
+  "56.7",
+  "57.6",
+  "58",
+  "62.8",
+  "63.8",
+  "66.5"
+ ],
+ "edits": [
+  {
+   "old": "And some of his own allies, as Zawawi's survey of setia and durhaka, loyalty and rebellion, in Malay political culture shows, disagree",
+   "new": "And some of his own allies disagree"
+  }
+ ],
  "qedits": [
-  {"old": "'oppression and cruelty of the Rajas'", "new": "'oppression and cruelty of the rajas'"},
-  {"old": "'unlike his British contemporary he did not generalize.'", "new": "'unlike his British contemporaries, Abdullah did not generalize.'"}
- ]}
+  {
+   "old": "'oppression and cruelty of the Rajas'",
+   "new": "'oppression and cruelty of the rajas'"
+  },
+  {
+   "old": "'unlike his British contemporary he did not generalize.'",
+   "new": "'unlike his British contemporaries, Abdullah did not generalize.'"
+  }
+ ]
+}

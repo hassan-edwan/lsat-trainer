@@ -1,3 +1,29 @@
-{"cut": ["2.4","6.4","8.5","13.3","13.6","21.2","23.5","28.4","28.6","30.4","37.1","41.1","50.6","58.3"],
- "edits": [],
- "qedits": []}
+{
+ "cut": [
+  "2.4",
+  "6.4",
+  "8.5",
+  "13.3",
+  "13.6",
+  "21.2",
+  "23.5",
+  "28.4",
+  "28.6",
+  "30.4",
+  "37.1",
+  "41.1",
+  "50.6",
+  "58.3"
+ ],
+ "edits": [
+  {
+   "old": "and Norman notes that numerous scholars",
+   "new": "and the scholar Julie Norman notes that numerous scholars"
+  },
+  {
+   "old": "The scholar Julie Norman, in an article on the memory of the intifada, cites",
+   "new": "Norman, in an article on the memory of the intifada, cites"
+  }
+ ],
+ "qedits": []
+}

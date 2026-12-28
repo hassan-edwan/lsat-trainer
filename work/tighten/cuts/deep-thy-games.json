@@ -1,3 +1,50 @@
-{"cut": ["5.3", "5.4", "5.5", "7.1", "7.2", "7.3", "7.4", "7.5", "7.6", "11.4", "11.5", "15.2", "15.5", "16.8", "16.9", "19.3", "22.9", "23.7", "23.8", "24.4", "24.5", "32.2", "32.3", "32.4", "38.1", "43.7", "46.4", "50.2", "54.6", "54.8"],
- "edits": [{"old": "Raiffa had been running informal experiments", "new": "Howard Raiffa had been running informal experiments"}],
- "qedits": [{"old": "The induction relies on a Bayesian calculation, so this is backwards.", "new": "The reading says nothing about Bayes's rule."}]}
+{
+ "cut": [
+  "5.3",
+  "5.4",
+  "5.5",
+  "7.1",
+  "7.2",
+  "7.3",
+  "7.4",
+  "7.5",
+  "7.6",
+  "11.4",
+  "11.5",
+  "15.2",
+  "15.5",
+  "16.8",
+  "16.9",
+  "19.3",
+  "22.9",
+  "23.7",
+  "23.8",
+  "24.4",
+  "24.5",
+  "32.2",
+  "32.3",
+  "32.4",
+  "38.1",
+  "43.7",
+  "46.4",
+  "50.2",
+  "54.6",
+  "54.8"
+ ],
+ "edits": [
+  {
+   "old": "Raiffa had been running informal experiments",
+   "new": "Howard Raiffa had been running informal experiments"
+  },
+  {
+   "old": "would choose in such a game, where interests partly clash",
+   "new": "would choose in a game where interests partly clash"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The induction relies on a Bayesian calculation, so this is backwards.",
+   "new": "The reading says nothing about Bayes's rule."
+  }
+ ]
+}

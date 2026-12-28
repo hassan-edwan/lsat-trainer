@@ -28,6 +28,10 @@
   {
    "old": "The anchor is the philosopher Richard Swinburne's",
    "new": "The main source here is the philosopher Richard Swinburne's"
+  },
+  {
+   "old": "against Earman and Johnson,",
+   "new": "against Earman and the scholar Johnson,"
   }
  ],
  "qedits": [
