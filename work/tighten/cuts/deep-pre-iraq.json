@@ -1,0 +1,9 @@
+{"cut": ["3","7","12.8","16.4","17.6","18.7","19.9","19.10","24","25.8","26.1","29.6","36.2","40.4","40.8","41.6","45.5","46.7","50.7","52.2","57.4","61.6","38.1","45.1","60.1"],
+ "edits": [{"old": "Iraq: A Study in Political Consciousness 1908-1921, anchors this reading, sets out", "new": "Iraq: A Study in Political Consciousness 1908-1921, is the main source here, sets out"},
+           {"old": " (al-Karmali dates the first British agent there to 1764)", "new": ""},
+           {"old": "Nadhmi, in a reading that can only be paraphrased here, judges", "new": "Nadhmi judges"},
+           {"old": "A fourth position stands behind all three, and the overview of the Arab state since the Ottoman collapse sets it out in full: the view", "new": "A fourth position stands behind all three: the view"},
+           {"old": "The thesis notes that the Allies'", "new": "Atiyyah's thesis notes that the Allies'"}],
+ "qedits": [{"old": "The 'what this covers' paragraph and the last two sections.", "new": "The opening paragraphs and the last two sections."},
+            {"old": "Infer what the anchor thesis claims.", "new": "Infer what Atiyyah's thesis claims."},
+            {"old": "it names the book as the first history of Iraq for its schools.", "new": "it presents the book as a history written for Baghdad's classrooms."}]}

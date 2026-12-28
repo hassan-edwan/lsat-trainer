@@ -1,0 +1,11 @@
+{"cut": ["3.1","8.6","14.4","14.5","23.5","24.4","25.3","25.4","25.5","30.8","36.7","48","55.1","58.8","60.3","60.4","67.5","20.2","47.4"],
+ "edits": [{"old": "in October 1912 (the article dates it both the 15th and the 18th).", "new": "in October 1912."},
+           {"old": " (its title page is dated 2005, the archive's record 2006)", "new": ""},
+           {"old": "proclaimed himself caliph (5 March in Lacey's account, 15 March in Belalia's).", "new": "proclaimed himself caliph."},
+           {"old": "Medina surrendered in December 1925 (on the 9th by the date of the Saudi historian Fattouh al-Khatrash, on the 5th by another given in the same Wikipedia account).", "new": "Medina surrendered in December 1925."},
+           {"old": "Turkey accepted in the frontier treaty of 1926 (Ahmad dates the agreement on the Iraq-Turkey border to July 1926).", "new": "Turkey accepted in the frontier treaty of 1926."}],
+ "qedits": [{"old": "The opening scene, the 'what this covers' paragraph and the closing section.", "new": "The opening scene, the paragraph introducing the main sources and the closing section."},
+            {"old": "The reading starts after San Remo and points to the Arab Revolt reading for Sykes-Picot; its Mosul section shows the wartime allotment changing.", "new": "The reading never mentions Sykes-Picot; its Mosul section shows France ceding its wartime claim to the province."},
+            {"old": "The delegates did speak; the chairman only barred discussion of the Hijaz by others (not stated as a general ban).", "new": "The delegates did speak, and Rihani reports their speeches."},
+            {"old": "as 'the same instrument seen from two sides'", "new": "as showing 'the same British instrument from two sides'"},
+            {"old": "the pencil paragraph and the 'Hold on to that scrap of paper' callback.", "new": "the pencil paragraph and the sentence linking it to Dickson's red line."}]}

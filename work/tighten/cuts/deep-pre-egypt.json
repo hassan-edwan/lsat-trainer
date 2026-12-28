@@ -1,0 +1,8 @@
+{"cut": ["6.2","6.3","7.10","7.11","8.1","8.2","9.1","16.5","19.3","22.4","23.5","23.6","23.7","23.8","26.3","27.2","27.3","27.4","27.7","28.6","29.4","29.5","34.7","34.8","37.4","37.5","40.3","43.4","45.7","49.9","54.2","54.4","62.3"],
+ "edits": [
+  {"old": "Its anchor is a 1928 study", "new": "Its main source is a 1928 study"},
+  {"old": "The anchor for this period is The Beginnings", "new": "The main source for this period is The Beginnings"},
+  {"old": "Engel's thesis (introduced below) shows", "new": "Mücahide Nihal Engel's thesis (introduced below) shows"},
+  {"old": "The Arabic school history of al-Iskandari and Selim Hasan", "new": "The Arabic school history of 'Umar al-Iskandari and Selim Hasan"}
+ ],
+ "qedits": []}
