@@ -1,0 +1,57 @@
+{
+ "cut": [
+  "2.3",
+  "4.5",
+  "5.5",
+  "6.4",
+  "10.3",
+  "10.9",
+  "10.10",
+  "15.1",
+  "17.3",
+  "17.8",
+  "18.4",
+  "18.6",
+  "20.12",
+  "21.4",
+  "23.3",
+  "24.4",
+  "25.5",
+  "29.3",
+  "31.6",
+  "31.9",
+  "32.6",
+  "36.2",
+  "38.8",
+  "40.6",
+  "43.10",
+  "51.2",
+  "6.6",
+  "30.2",
+  "54.2"
+ ],
+ "edits": [
+  {
+   "old": "Harris's thesis puts it plainly",
+   "new": "The Daniel Harris thesis of 2012 at the American University of Beirut puts it plainly"
+  },
+  {
+   "old": "as Wells's thesis dates it",
+   "new": "as Robert Wells's 1982 Edinburgh thesis on the writer Jalal Al-e Ahmad dates it"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'work that ran beneath the surface of the Islamic Republic and came up years later'",
+   "new": "'His work ran beneath the surface of the Islamic Republic and came up years later'"
+  },
+  {
+   "old": "'includes scientific authority among those that may not appoint a ruler. The engineer did not exempt engineers.'",
+   "new": "'counts scientific authority among those that may not appoint a ruler, so the engineer did not exempt engineers.'"
+  },
+  {
+   "old": "'Bridge or naive partner?', the second paragraph.",
+   "new": "'Bridge or naive partner?', the paragraph beginning 'Von Nordheim's thesis puts nationalism'."
+  }
+ ]
+}
