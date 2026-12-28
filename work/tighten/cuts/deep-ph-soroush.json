@@ -1,0 +1,23 @@
+{"cut": ["5.3","5.4","6.6","7.3","7.4","8.1","8.6","10.7","21.1","21.2","21.3","26.5","27.7","29.7","29.8","35.3","36.1","40.1","41.3","41.4","41.5","43.4","43.5","43.7","43.8","45.6","59.6"],
+ "edits": [
+  {"old": "The anchor is Sadeghi-Boroujerdi's Oxford DPhil", "new": "The first is Sadeghi-Boroujerdi's Oxford DPhil"},
+  {"old": "The anchor also records that Soroush had been a devotee", "new": "Sadeghi-Boroujerdi also records that Soroush had been a devotee"},
+  {"old": ", and it is why the anchor, a political history, gives the theory pride of place.", "new": "."},
+  {"old": "as the anchor glosses it", "new": "as Sadeghi-Boroujerdi glosses it"},
+  {"old": "The anchor also points to a tension", "new": "Sadeghi-Boroujerdi also points to a tension"},
+  {"old": "in the sources saved for this reading,", "new": "in the sources used here,"},
+  {"old": "In Qabz va bast, the anchor writes,", "new": "In Qabz va bast, Sadeghi-Boroujerdi writes,"},
+  {"old": "The anchor calls the move", "new": "The Oxford thesis calls the move"},
+  {"old": "The anchor presses two objections.", "new": "Sadeghi-Boroujerdi presses two objections."},
+  {"old": "They do show how the quarrel turned personal and political.", "new": "The quarrel turned personal and political."},
+  {"old": "The anchor concedes that the essay struck a nerve.", "new": "Sadeghi-Boroujerdi concedes that the essay struck a nerve."},
+  {"old": "The label, the anchor explains,", "new": "The label, Sadeghi-Boroujerdi explains,"},
+  {"old": "The anchor hears in this", "new": "Sadeghi-Boroujerdi hears in this"},
+  {"old": "Mirdamadi's critique, the most searching in the saved sources, tests", "new": "Mirdamadi's critique tests"},
+  {"old": "The anchor grants that", "new": "The Oxford thesis grants that"}
+ ],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph sets out the Kantian line, Popper and the holism, and their political use;", "new": "The opening paragraphs set out the separation of religion from the knowledge of religion and the disputes over it;"},
+  {"old": "The loudspeaker is Soroush's caricature of Sobhani's view of revelation.", "new": "The reading mentions no loudspeaker."},
+  {"old": "'Loftier than ideology', second and fourth paragraphs.", "new": "'Loftier than ideology', first and third paragraphs."}
+ ]}

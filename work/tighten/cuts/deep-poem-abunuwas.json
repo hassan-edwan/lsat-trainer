@@ -1,0 +1,55 @@
+{
+ "cut": [
+  "3",
+  "6.1",
+  "6.7",
+  "6.9",
+  "7.8",
+  "8.10",
+  "11.6",
+  "12.4",
+  "12.6",
+  "23.9",
+  "24.2",
+  "26.6",
+  "27.4",
+  "30.4",
+  "34.4",
+  "41.9",
+  "41.10",
+  "44.8",
+  "47.5",
+  "48.6",
+  "59.3",
+  "63.5",
+  "67.5",
+  "77.2",
+  "78.6",
+  "10.4",
+  "43.2",
+  "19.6",
+  "75.6",
+  "38.6",
+  "18.4"
+ ],
+ "edits": [
+  {
+   "old": "it continues, in lines that no named translator in this reading's sources has put into English, from",
+   "new": "it continues from"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "'Counting the ruins', first and fifth paragraphs.",
+   "new": "'Counting the ruins', first and fourth paragraphs."
+  },
+  {
+   "old": "'The wretch at the ruin', the paragraph after the verse block, and the word study.",
+   "new": "'The wretch at the ruin', the second paragraph after the verse block, and the word study."
+  },
+  {
+   "old": "The hook sets 'named for a covering' against a poet who 'refuses every covering'; the closing paragraph recalls that 'the word for wine, Lane reminds us, means the thing that veils'",
+   "new": "The hook sets a root meaning to veil against a poet who 'refuses every covering'; the closing section recalls that 'the word for wine, as Lane records, means the thing that veils'"
+  }
+ ]
+}

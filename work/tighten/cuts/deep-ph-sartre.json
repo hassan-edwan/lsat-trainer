@@ -1,0 +1,19 @@
+{"cut": ["2.2","3","9.6","12.4","22.5","35.8","35.9","35.10","40.6","43.2","44.5","44.6","45.4","45.5","46.3","49.4","51.7","51.8","55.5"],
+ "edits": [
+  {"old": "Its subtitle, as Gibson notes,", "new": "Its subtitle, as Catrin Gibson's 2019 Oxford thesis notes,"},
+  {"old": "Wrathall and von Knobelsdorff sharpen the reading", "new": "Mark Wrathall and Wanda von Knobelsdorff sharpen the reading"},
+  {"old": "yet the saved sources do not settle who first chose it, and this reading does not guess.", "new": "yet the sources used here do not settle who first chose it."},
+  {"old": "Wikipedia's saved account adds that he came to know", "new": "By one account he came to know"},
+  {"old": "She explained in 1978, as the saved account of the book records, that", "new": "She explained in 1978 that"},
+  {"old": "Shatz records that he called", "new": "Adam Shatz records that Sartre called"}
+ ],
+ "qedits": [
+  {"old": "The paragraph before the first heading promises Sartre's thought and his Muslim readers;", "new": "The opening paragraphs present Sartre's arrival in Arabic and the dispute over his freedom;"},
+  {"old": "The 'This reading follows both halves' paragraph and 'What it adds up to'.", "new": "The opening paragraphs and 'What it adds up to'."},
+  {"old": "The reading says the saved sources do not settle who first chose the word", "new": "The reading says the sources used here do not settle who first chose the word"},
+  {"old": "the paragraph beginning 'Then comes the surprise.'", "new": "the paragraph beginning 'Many commentators have assumed that the cure for bad faith is good faith'"},
+  {"old": "The paragraph beginning 'The word the Arab critics chose was not new.'", "new": "The paragraph beginning 'The word the Arab critics chose was already a word of civil law and of fiqh'"},
+  {"old": "Abd al-Ghani Hasan's call for cannon", "new": "Abd al-Ghani Hasan's call for weapons"},
+  {"old": "The paragraph beginning 'There was defence.'", "new": "The paragraph beginning 'Some of it was defence.'"},
+  {"old": "The paragraph beginning 'For Sartre's Arab disciples the war settled it.'", "new": "The paragraph beginning 'For Sartre's Arab disciples the war settled the matter.'"}
+ ]}

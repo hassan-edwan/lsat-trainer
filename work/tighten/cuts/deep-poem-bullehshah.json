@@ -1,0 +1,67 @@
+{
+ "cut": [
+  "3",
+  "7.6",
+  "13.3",
+  "17.3",
+  "17.6",
+  "17.7",
+  "17.8",
+  "24.5",
+  "46.1",
+  "49.5",
+  "55.4",
+  "67",
+  "70.2",
+  "72.6",
+  "72.9",
+  "74",
+  "76.6",
+  "76.7",
+  "77",
+  "78.9",
+  "80.14",
+  "85.3",
+  "85.4",
+  "85.5"
+ ],
+ "edits": [],
+ "qedits": [
+  {
+   "old": "'was a Muslim Sufi first, and that the poem's famous denials make full sense only inside his Islamic mysticism and his devotion to his master'",
+   "new": "'was a Muslim Sufi first, and that the denials make full sense only inside his Islamic mysticism and his devotion to his master'"
+  },
+  {
+   "old": "The third paragraph of the opening, 'First and last",
+   "new": "The second paragraph of the opening, 'First and last"
+  },
+  {
+   "old": "The second paragraph of 'The question in the refrain' and the first paragraph of 'Neither Arab nor Lahori'.",
+   "new": "The paragraph after the refrain in 'The question in the refrain' and the paragraph after the verse in 'Neither Arab nor Lahori'."
+  },
+  {
+   "old": "No interpolation is claimed for this verse; interpolation is mentioned only for very long kāfīs in general.",
+   "new": "No interpolation is claimed for this verse."
+  },
+  {
+   "old": "the essay asks 'So was Bulleh Shah against learning?' and answers with this kāfī",
+   "new": "the essay gives 'reasons for caution before calling Bulleh Shah an enemy of learning' and cites this kāfī"
+  },
+  {
+   "old": "The paragraph beginning 'So was Bulleh Shah against learning?' in",
+   "new": "The paragraph beginning 'Shackle's edition gives reasons for caution' in"
+  },
+  {
+   "old": "The essay says the law is the first stage of the path, 'not its enemy'.",
+   "new": "The essay says the law is the beginning of the path and gives it an honored place."
+  },
+  {
+   "old": "This is the logic of our poem in miniature.",
+   "new": "This is the logic of kāfī 106 in miniature."
+  },
+  {
+   "old": "'The poem praises the real scholars. Its target is the half-learned.'",
+   "new": "'The poem praises the real scholars, and its target is the half-learned.'"
+  }
+ ]
+}

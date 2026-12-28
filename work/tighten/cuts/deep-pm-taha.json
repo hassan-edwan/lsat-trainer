@@ -1,0 +1,67 @@
+{
+ "cut": [
+  "3.1",
+  "3.2",
+  "3.4",
+  "6",
+  "7.1",
+  "7.5",
+  "7.6",
+  "7.7",
+  "8.2",
+  "8.4",
+  "9.4",
+  "9.5",
+  "9.6",
+  "14.1",
+  "14.2",
+  "14.3",
+  "14.4",
+  "16.2",
+  "18.11",
+  "20.6",
+  "27.2",
+  "35.1",
+  "36",
+  "41.8",
+  "48.6",
+  "52.2",
+  "55.5",
+  "56.4",
+  "56.9",
+  "57.3",
+  "59.5"
+ ],
+ "edits": [
+  {
+   "old": "as Viersen records from a preface",
+   "new": "as Harald Viersen records from a preface"
+  },
+  {
+   "old": "The same ladder turned al-Jabiri's",
+   "new": "The ladder turned al-Jabiri's"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "Sufism is part of the system, not a replacement for philosophy, and Hashas explicitly rejects reducing Taha to theology.",
+   "new": "Sufism is part of the system, not a replacement for philosophy, and the critics the reading reports disagree among themselves."
+  },
+  {
+   "old": "Foucault, in Eido's account, holds that confession can free and produce truth; the trusteeship view makes confession truthful under conditions. Neither claim is 'always domination'.",
+   "new": "The reading sets Eido's trusteeship critique against Foucault; on that view confession produces truth when neither party seeks mastery, so it is not 'always domination'."
+  },
+  {
+   "old": "Eido answers the repressive hypothesis by placing it inside Taha's analysis of hidden mastery.",
+   "new": "Eido answers Foucault with the trusteeship critique; the chapter concedes only that the paradigm's power to change its surroundings is limited and slow."
+  },
+  {
+   "old": "'Confession without a master', first and last paragraphs.",
+   "new": "'Confession without a master', last paragraph."
+  },
+  {
+   "old": "Nothing of the kind is reported; Viersen even defers to Hallaq's detailed account of creativity.",
+   "new": "Nothing of the kind is reported."
+  }
+ ]
+}

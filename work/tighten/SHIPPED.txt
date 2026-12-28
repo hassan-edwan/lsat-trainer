@@ -353,3 +353,13 @@ deep-ph-laroui
 deep-ph-nietzsche
 deep-ph-spinoza
 deep-ph-weber
+deep-ph-sartre
+deep-ph-soroush
+deep-pm-derrida
+deep-pm-elmessiri
+deep-pm-foucaultiran
+deep-pm-postsecular
+deep-pm-taha
+deep-poem-abunuwas
+deep-poem-bullehshah
+deep-poem-khansa
