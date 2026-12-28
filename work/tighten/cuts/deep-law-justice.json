@@ -1,0 +1,65 @@
+{
+ "cut": [
+  "2.4",
+  "2.5",
+  "2.6",
+  "4.3",
+  "4.4",
+  "4.5",
+  "7.4",
+  "7.7",
+  "9.2",
+  "10.8",
+  "14.9",
+  "15.9",
+  "18.5",
+  "18.6",
+  "19.3",
+  "20.5",
+  "22.2",
+  "22.4",
+  "25.9",
+  "34",
+  "37.6",
+  "44.7",
+  "45.1",
+  "48.6",
+  "53.6",
+  "58.7",
+  "58.8",
+  "59.7",
+  "65.1"
+ ],
+ "edits": [
+  {
+   "old": "(2018), which, like Haslewood's, may be paraphrased but not quoted.",
+   "new": "(2018)."
+  },
+  {
+   "old": "It won a National Book Award",
+   "new": "The book won a National Book Award"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading says the Arabic vocabulary offers 'not an answer but a reminder'.",
+   "new": "The reading says the older Arabic vocabulary adds no answer, only a record of how much the words already contained."
+  },
+  {
+   "old": "The paragraph beginning 'Why should the parties play it so safe?'",
+   "new": "The section 'Behind the veil', the paragraph beginning 'The best-known objection, from John Harsanyi'."
+  },
+  {
+   "old": "The reading says the objection 'is not that Fadel is wrong but that the bargain is lopsided':",
+   "new": "The reading says Altuntas-Cakir accepts that Muslims can reach liberal principles this way but objects that Fadel's bargain is lopsided:"
+  },
+  {
+   "old": "The paragraph beginning 'Altuntas-Cakir's objection'.",
+   "new": "The paragraph beginning 'Altuntas-Cakir accepts'."
+  },
+  {
+   "old": "Too strong: the reading says the objection is not that Fadel is wrong.",
+   "new": "Too strong: the reading says Altuntas-Cakir accepts that Muslims can reach liberal principles this way."
+  }
+ ]
+}
