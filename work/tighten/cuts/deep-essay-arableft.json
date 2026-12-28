@@ -1,0 +1,56 @@
+{
+ "cut": [
+  "2.2",
+  "2.4",
+  "4.4",
+  "7.6",
+  "8.7",
+  "8.8",
+  "9.1",
+  "11.5",
+  "17.5",
+  "21",
+  "24.6",
+  "29.6",
+  "32.3",
+  "32.4",
+  "33.5",
+  "38.9",
+  "39.5",
+  "42.4",
+  "46.5",
+  "48.5",
+  "51.4",
+  "51.5",
+  "55",
+  "60.4",
+  "60.5",
+  "60.6",
+  "5.5",
+  "13.4"
+ ],
+ "edits": [
+  {
+   "old": "Unlike most Arab communist parties, Saleh notes",
+   "new": "Unlike most Arab communist parties, Jehan Saleh notes"
+  },
+  {
+   "old": "In Egypt, Alkhadher's thesis reports",
+   "new": "In Egypt, Talal Alkhadher's thesis reports"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "and 'What it adds up to' begins 'Go back to the two confessions'.",
+   "new": "and 'What it adds up to' returns to the two confessions."
+  },
+  {
+   "old": "reports both estimates and calls this 'one of the places where the sources differ widely'.",
+   "new": "reports both estimates and says 'The sources differ widely on what followed'."
+  },
+  {
+   "old": "closes with a list of what 'remains contested'.",
+   "new": "closes with a list of what is 'still contested'."
+  }
+ ]
+}

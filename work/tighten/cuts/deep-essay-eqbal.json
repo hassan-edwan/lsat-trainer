@@ -1,0 +1,13 @@
+{"cut": ["2.5","4.4","5.3","5.6","6.6","8.4","9.8","10.6","11.9","13.4","15.7","18.3","21.4","23.10","26.9","33.6","34.3","37.8","41.7","41.8","41.9","44.4","45.7","45.8","45.9","46.10","47.7","50.6","52.3"],
+"edits": [],
+"qedits": [
+ {"old": "and gathers the three in the paragraph beginning 'Step back'.", "new": "and gathers the three in the first paragraph of 'What it adds up to'."},
+ {"old": "The reading calls this 'the first strain in Ahmad's theory':", "new": "The reading says that here 'Ahmad's theory meets its first strain':"},
+ {"old": "The reading says the argument is 'not that a state on part of Palestine is the whole of the cause.'", "new": "The reading says 'He never offered a state on part of Palestine as the whole of the cause.'"},
+ {"old": "He predicts Syria, Iraq and Libya would back the opponents of recognition.", "new": "The reading reports no such expectation; Ahmad instead called for open criticism of the Syrian-backed splinter groups."},
+ {"old": "it adds: 'Ahmad's objection to the raids was the objection he would later make to the PLO: a heroic act that changes nothing in the public's mind is not a strategy.' In the PLO section it returns to the point: 'The Harrisburg quarrel is audible here.'", "new": "it adds: 'Ahmad later made the same objection to the PLO that he had made to the raids: a heroic act that changes nothing in the public's mind is not a strategy.' In the PLO section it returns to the point: 'The argument repeats his quarrel at Harrisburg.'"},
+ {"old": "'The lesson of Algeria' says: 'There is a disputed detail here.'", "new": "'The lesson of Algeria' says: 'One detail of these years is disputed.'"},
+ {"old": "The reading continues: 'What is not disputed is the debt.'", "new": "The reading continues: 'The debt itself is not in doubt.'"},
+ {"old": "(beginning 'Here the theory met its second strain')", "new": "(beginning 'Pakistan also exposed the second strain in Ahmad's theory')"},
+ {"old": "It adds: 'That is consistent with Ahmad's idea,", "new": "It adds: 'That fits Ahmad's idea,"}
+]}

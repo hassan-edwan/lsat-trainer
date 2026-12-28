@@ -1,0 +1,20 @@
+{"cut": ["2.3","2.4","5.5","6.4","7.1","8.2","11.1","11.5","11.7","14","15.5","17.5","17.7","19.6","20.3","23.1","31.7","32.6","34.1","36.4","37.8","39.2","42.5","46.2","49.4","50.2","52.5","54","55.5","57.2","60","65.3"],
+ "edits": [
+  {"old": "strong in Darwish's poetry", "new": "strong in Mahmoud Darwish's poetry"},
+  {"old": "drove some 750,000 Palestinians", "new": "drove some 800,000 Palestinians"},
+  {"old": "stateless refugees, the Arabs, some seven to eight hundred thousand of them.", "new": "stateless refugees, the Arabs."}
+ ],
+ "qedits": [
+  {"old": "'what separates an exile from an expatriate is not how much it hurts to be away, but who controls the way back', and the reading shows Barghouti's visit renewing his exile: 'His return of 1996 renewed his exile instead of ending it.'", "new": "the difference 'lies in who controls the way back, and the pain of being away does not decide it', and the reading closes on the claim 'that his return of 1996 renewed his exile'."},
+  {"old": "the closing claim that 'someone else holds the key.'", "new": "the closing claim that 'the decision to return belongs to someone else.'"},
+  {"old": "'does not say Palestinians love home more than other people'", "new": "'does not say that Palestinians love home more than other people'"},
+  {"old": "'The Americans give the chapter a return that was real and freely chosen, a lit doorway against which the barred Palestinian one shows up clearly.'", "new": "'The Americans give the chapter a return that was real and freely chosen, and against it the barred Palestinian return shows up clearly.'"},
+  {"old": "that 'What his friends have and he lacks is not a feeling but a power', and that 'his confession does not weaken the distinction in the slightest: the distinction concerns freedom, not feeling.'", "new": "that 'his friends have a power that he lacks', and that 'His confession therefore leaves the distinction intact, since the distinction concerns freedom and has nothing to do with feeling.'"},
+  {"old": "the paragraph beginning 'Notice what the passage declines to say'.", "new": "the paragraph beginning 'The passage does not say'."},
+  {"old": "'a diagram of the power relations of Oslo: autonomy on the surface, control behind the glass', then reports Barghouti's 1998 observation that no one passes 'without an Israeli permit, Israeli stamps, an Israeli search and a check against an Israeli blacklist; it is the same arrangement Weizman found behind the mirrors', and concludes that the bridge is 'the spot where each of the three conditions is refused in turn.'", "new": "'a diagram of the power relations of Oslo, with autonomy on the surface and control behind the glass', then reports Barghouti's 1998 observation that no one passes 'without an Israeli permit, Israeli stamps, an Israeli search and a check against an Israeli blacklist, which is the same arrangement Weizman found behind the mirrors', and concludes that 'the bridge refuses each in turn.'"},
+  {"old": "from the paragraph beginning 'First, the object' to the paragraph beginning 'Now hold the bridge up'.", "new": "from the paragraph beginning 'The Allenby Bridge' to the paragraph beginning 'Set against Barghouti's three conditions'."},
+  {"old": "The reading says the opposite: 'autonomy on the surface, control behind the glass'.", "new": "The reading says the opposite: 'autonomy on the surface and control behind the glass'."},
+  {"old": "the reading's close says it lies 'between the person who decides when to go home and the person left standing in the heat'.", "new": "the reading's close says that for Barghouti 'the decision to return belongs to someone else'."},
+  {"old": "'getting used to a strange city is not a chosen route but what the exception does to those who live inside it too long.'", "new": "'getting used to a strange city is something the exception does to those who live inside it too long, and not a route they chose'."},
+  {"old": "the paragraph beginning 'Consider what that would do to the thesis'.", "new": "the paragraph beginning 'If the stranger adapts'."}
+ ]}
