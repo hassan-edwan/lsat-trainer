@@ -1,0 +1,12 @@
+{"cut": ["2.1","4.6","6.7","11.4","13.6","16.8","18.3","19.5","24","29.8","33.3","36.8","37.7","42.6","44.7","46.4","50","55.7","55.8","58.2"],
+ "edits": [],
+ "qedits": [
+  {"old": "The hook ends: 'A book that its own critics had left for dead became the founding text of a national literature... a good place to start asking how a canon is made.'", "new": "The hook ends: 'a book its own critics had left for dead became the founding text of a national literature', and the reading then asks 'who decided which of them count'."},
+  {"old": "the thesis insists the early writers 'did not set out to write the kind of novel", "new": "the thesis insists the early writers 'never set out to write the kind of novel"},
+  {"old": "Aplin calls that reading far-fetched: Khashoggi grew up", "new": "Aplin declines to call her foreign settings evasion: Khashoggi grew up"},
+  {"old": "the reading calls it 'the book on which almost all critics agree'", "new": "the reading calls it 'The one early Saudi novel that nearly every critic accepts'"},
+  {"old": "'The side roads' opens: 'Lane's little daughters of the road, the side streets branching from the main one, fit the writers who ended up beside the canon rather than in it', and the final paragraph returns to the main road and its side roads.", "new": "'The side roads' opens by placing the writers who 'ended up beside its canon rather than in it' on 'what Lane's dictionary calls the little daughters of the road, the side streets branching from the main one'."},
+  {"old": "The :::words block, 'The side roads' and the last paragraph.", "new": "The :::words block and the opening of 'The side roads'."},
+  {"old": "The image structures the section on exclusions and the closing callback.", "new": "The image structures the section on exclusions."},
+  {"old": "Alharthi itself reports 'Awwad's harsh criticism.", "new": "The reading reports 'Awwad's harsh review, and nothing in Alharthi's thesis disputes it."}
+ ]}

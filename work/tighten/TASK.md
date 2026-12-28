@@ -60,3 +60,7 @@ work/tighten/qpatch.json holds fixed repairs to a few original questions, mostly
 A pointer to another reading inside a `:::words` block may be removed too, by a minimal edit that deletes only the pointer clause. Keep every gloss, citation and quotation in the entry.
 
 Obvious typos inside kept sentences (a stray letter, a doubled comma) may be fixed with a minimal edit. When a name is used a sentence or two before it is introduced, move the full name to the first use with a minimal edit.
+
+## Notes about how the reading was researched
+
+Some texts contain notes about the research process that a reader should never see: "the saved sources", "sources saved for this reading", "not saved", "on disk", "may be paraphrased but not quoted", "may not be quoted", "could not consult", "not among the sources". Remove each one. Cut the sentence if it is only such a note. Otherwise make a minimal edit: drop the clause, or say the same thing plainly ("the sources used here", "No English translation is quoted here"). Keep any real content, such as who said what or which edition is quoted.

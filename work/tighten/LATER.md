@@ -14,3 +14,6 @@
 - deep-lib-civil: "Norman" in 39.3 before "the scholar Julie Norman" in 40.6.
 - deep-lib-defection: "Graham's study" in 35.1, one sentence before Graham is introduced in 35.2.
 - deep-ldr-saddam 57.2: "the Libyan general who named a son Saddam" appears nowhere else.
+
+## Research-process notes in readings tightened before this rule (g01–g49)
+Re-scan all texts for: saved sources / saved for this reading / sources saved / not saved / on disk / be paraphrased / may not be quoted / could (not) consult / not among the sources, and fix them in the readings that were already tightened.

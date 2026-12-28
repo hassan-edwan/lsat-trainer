@@ -1,0 +1,14 @@
+{"cut": ["4","6.5","7.3","9.6","11.3","13","15.4","15.5","16.5","17.5","20.6","20.7","27.3","28.4","31.6","31.7","34.3","35.2","43.3","51.2","52.3","52.4","58.4","58.7","60.2"],
+ "edits": [
+  {"old": "in a sentence Ringrose quotes, that emancipation", "new": "in a sentence Priscilla Ringrose quotes, that emancipation"},
+  {"old": "Abdellaoui places the emphasis elsewhere.", "new": "Hamoudi Abdellaoui places the emphasis elsewhere."},
+  {"old": "as she told Gauvin,", "new": "as she told the critic Lise Gauvin,"}
+ ],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph, 'Three readings'", "new": "The paragraph on Algerian women novelists, 'Three readings'"},
+  {"old": "is exactly the question the novel forces on its reader", "new": "is the question the novel forces on its reader"},
+  {"old": "The sources note says only two reports were consulted, and the reading makes no claim about the drunkenness version.", "new": "The reading reports Djebar's complaint about the drunkenness version and makes no claim that she misread al-Tabari."},
+  {"old": "The reversal concerns which language carries hostility; the words study on ʿaduww supports it.", "new": "The reversal concerns which language carries hostility."},
+  {"old": "as 'making room where women can relate freely to one another'", "new": "as 'room where women can relate freely to one another'"},
+  {"old": "The reading's line 'The same room has three different doors' sets Gadant, Ringrose and Abdellaoui side by side.", "new": "The reading's line 'So the critics read the same return to women's spaces three ways' sets Gadant, Ringrose and Abdellaoui side by side."}
+ ]}
