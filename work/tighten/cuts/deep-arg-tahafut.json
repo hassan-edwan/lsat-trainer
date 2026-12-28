@@ -1,16 +1,83 @@
-{"cut": ["2.1","5.7","5.8","5.9","9.3","9.4","9.5","9.6","11.6","11.7","13.5","19.2","19.3","19.4","19.5","22.1","25.5","25.10","26.7","39","47.5","55.7"],
+{
+ "cut": [
+  "2.1",
+  "5.7",
+  "5.8",
+  "5.9",
+  "9.3",
+  "9.4",
+  "9.5",
+  "9.6",
+  "11.6",
+  "11.7",
+  "13.5",
+  "19.2",
+  "19.3",
+  "19.4",
+  "19.5",
+  "22.1",
+  "25.5",
+  "25.10",
+  "26.7",
+  "39",
+  "47.5",
+  "55.7",
+  "7.4",
+  "7.5",
+  "23.10",
+  "23.11",
+  "23.12",
+  "36.4",
+  "43.9",
+  "44.7",
+  "52.4"
+ ],
  "edits": [
-  {"old": "The book's key sentences are also quoted in its Arabic", "new": "The book's key sentences are quoted in its Arabic"},
-  {"old": "Among the Muslims, he added, none", "new": "Among the Muslims, he wrote, none"}
+  {
+   "old": "The book's key sentences are also quoted in its Arabic",
+   "new": "The book's key sentences are quoted in its Arabic"
+  },
+  {
+   "old": "Among the Muslims, he added, none",
+   "new": "Among the Muslims, he wrote, none"
+  }
  ],
  "qedits": [
-  {"old": "and 'Everything in the Tahafut is that tool applied twenty times.'", "new": "and 'everything in the Tahafut is that tool applied twenty times.'"},
-  {"old": "The first paragraph says the book 'does not set scripture against reason'; 'final bankruptcy' is not claimed by the reading.", "new": "The first paragraph says the book 'does not set scripture against reason'; the reading does not claim it ended philosophy in the Islamic East."},
-  {"old": "his quarrel was 'with metaphysics alone'.", "new": "his quarrel was 'with metaphysics'."},
-  {"old": "The paragraph beginning 'Al-Ghazali's reply does not deny any of this with a counter-proof' says", "new": "The paragraph beginning 'Al-Ghazali offers no counter-proof' says"},
-  {"old": "('A delayed effect is unusual, but it is not self-contradictory')", "new": "('a delayed effect is unusual without being self-contradictory')"},
-  {"old": "the paragraph beginning 'Al-Ghazali's reply does not deny any of this with a counter-proof'.", "new": "the paragraph beginning 'Al-Ghazali offers no counter-proof'."},
-  {"old": "The reading says the reply 'does not deny any of this with a counter-proof'; scripture", "new": "The reading says he 'offers no counter-proof'; scripture"},
-  {"old": "'What al-Ghazali added, in Fakhry's account, was not the doctrine but the logic.'", "new": "'What al-Ghazali added, in Fakhry's account, was the logic.'"},
-  {"old": "They prove God exists by reasoning from the world as effect to God as its cause. If causal reasoning is unreliable, how can that ascent from creature to Creator stand?'", "new": "They prove that God exists by reasoning from the world as effect to God as its cause, and if causal reasoning is unreliable, that ascent from creature to Creator cannot stand.'"}
- ]}
+  {
+   "old": "and 'Everything in the Tahafut is that tool applied twenty times.'",
+   "new": "and 'everything in the Tahafut is that tool applied twenty times.'"
+  },
+  {
+   "old": "The first paragraph says the book 'does not set scripture against reason'; 'final bankruptcy' is not claimed by the reading.",
+   "new": "The first paragraph says the book 'does not set scripture against reason'; the reading does not claim it ended philosophy in the Islamic East."
+  },
+  {
+   "old": "his quarrel was 'with metaphysics alone'.",
+   "new": "his quarrel was 'with metaphysics'."
+  },
+  {
+   "old": "The paragraph beginning 'Al-Ghazali's reply does not deny any of this with a counter-proof' says",
+   "new": "The paragraph beginning 'Al-Ghazali offers no counter-proof' says"
+  },
+  {
+   "old": "('A delayed effect is unusual, but it is not self-contradictory')",
+   "new": "('a delayed effect is unusual without being self-contradictory')"
+  },
+  {
+   "old": "the paragraph beginning 'Al-Ghazali's reply does not deny any of this with a counter-proof'.",
+   "new": "the paragraph beginning 'Al-Ghazali offers no counter-proof'."
+  },
+  {
+   "old": "The reading says the reply 'does not deny any of this with a counter-proof'; scripture",
+   "new": "The reading says he 'offers no counter-proof'; scripture"
+  },
+  {
+   "old": "'What al-Ghazali added, in Fakhry's account, was not the doctrine but the logic.'",
+   "new": "'What al-Ghazali added, in Fakhry's account, was the logic', the principle of contradiction applied to the philosophers' own premises."
+  },
+  {
+   "old": "They prove God exists by reasoning from the world as effect to God as its cause. If causal reasoning is unreliable, how can that ascent from creature to Creator stand?'",
+   "new": "They prove that God exists by reasoning from the world as effect to God as its cause, and if causal reasoning is unreliable, that ascent from creature to Creator cannot stand.'"
+  }
+ ]
+}

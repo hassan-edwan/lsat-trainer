@@ -1,0 +1,91 @@
+{
+ "cut": [
+  "3.2",
+  "3.3",
+  "5.6",
+  "7.9",
+  "16.6",
+  "17.6",
+  "19.3",
+  "21.7",
+  "33.1",
+  "35.4",
+  "39.3",
+  "40.6",
+  "41.4",
+  "45.6",
+  "47.1",
+  "48.8",
+  "50.3",
+  "55.3",
+  "55.4",
+  "57.3",
+  "65.3",
+  "5.3",
+  "5.4",
+  "26.6",
+  "44.5",
+  "44.6",
+  "44.7",
+  "45.2",
+  "47.4",
+  "67.3",
+  "67.4"
+ ],
+ "edits": [
+  {
+   "old": "The thinker reading above this one followed al-Banna's whole project, the training of the self that he called tarbiya, through the doctoral thesis of the scholar Khalidah Ali",
+   "new": "Al-Banna's whole project, the training of the self that he called tarbiya, is followed in the doctoral thesis of the scholar Khalidah Ali"
+  },
+  {
+   "old": "The tract itself does not settle it, since",
+   "new": "The tract itself does not settle which rung defined the Brotherhood, since"
+  },
+  {
+   "old": "Its first sentence, in the Prelude translation Ali uses, sets the terms",
+   "new": "The first sentence of the ninth pillar, brotherhood, in the Prelude translation Ali uses, sets the terms"
+  },
+  {
+   "old": "the list has a second and less noticed character, since",
+   "new": "the list has a less noticed character, since"
+  },
+  {
+   "old": "the overnight vigils and the family circles described in the readings above.",
+   "new": "the overnight vigils and the family circles."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "comments that al-Banna 'neither endorses tawassul nor condemns it. It reclassifies it... he took it out of the zone where one Muslim may judge another's faith.'",
+   "new": "comments that 'Without endorsing tawassul or condemning it, it reclassifies the practice', so that al-Banna 'took it out of the zone where one Muslim may judge another's faith.'"
+  },
+  {
+   "old": "Choice B states that link.",
+   "new": "Choice E states that link."
+  },
+  {
+   "old": "B makes that explicit.",
+   "new": "E makes that explicit."
+  },
+  {
+   "old": "and that critics and defenders 'disagree above all about what exactly was being bought'. The sacrifice pillar is called 'the inventory', and the final section asks 'So what was sold, and what was bought?'",
+   "new": "and that its readers 'disagree over what exactly was being bought'. The sacrifice pillar's definition 'reads as an inventory', and the final section calls the tract 'the inventory of that sale'."
+  },
+  {
+   "old": "defenders answer the critics 'by quoting the fourth and fourteenth principles against amulets and the cult of graves', and concludes: 'Both sides read the same twenty principles; one sees too little condemned, the other enough.'",
+   "new": "defenders 'answer from the text, quoting the fourth and fourteenth principles against amulets and the cult of graves', and concludes: 'Both sides read the same twenty principles, and one sees too little condemned where the other sees enough.'"
+  },
+  {
+   "old": "'Readers against the text', first paragraph.",
+   "new": "'Readers against the text', the paragraph on the Salafis."
+  },
+  {
+   "old": "The reading asks: 'The tract forbids declaring any Muslim an unbeliever. It also asks the Brother to understand Islam \\\"as we understand it\\\" and to strip himself of every other loyalty. Can a text be inclusive in doctrine and exclusive in practice?'",
+   "new": "The reading notes: 'The tract forbids declaring any Muslim an unbeliever, yet it also asks the Brother to understand Islam \\\"as we understand it\\\" and to strip himself of every other loyalty.' Al-Kharbawi holds that 'a text can be inclusive in doctrine and exclusive in practice'."
+  },
+  {
+   "old": "'Readers against the text', second paragraph.",
+   "new": "'Readers against the text', the paragraph on former Brothers and secular critics."
+  }
+ ]
+}
