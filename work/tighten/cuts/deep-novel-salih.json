@@ -1,0 +1,12 @@
+{"cut": ["4.5","5.4","8","9.1","15.8","23.5","23.12","25.9","26.3","31.6","36.4","36.5","39.4","40.1","42.1","46.6","47.5","52.6","54.5","54.6","57.6","62.4","26.4","26.5","48.1"],
+ "edits": [
+  {"old": "Nasr, the critic Ayad cites, gives", "new": "Nahmad Nasr, the critic Ayad cites, gives"}
+ ],
+ "qedits": [
+  {"old": "The reading says Ayad's interest 'is not Conrad' but the African and Arabic novels of the student abroad.", "new": "The reading says that in Ayad's family tree 'Conrad matters less' than the Arabic and African novels of the student abroad."},
+  {"old": "Identify the main claim attributed to the anchor thesis.", "new": "Identify the main claim attributed to Ayad's thesis."},
+  {"old": "says mawsim is 'a recurring one' and that 'Migration, read through this word, is not a single catastrophe but a cycle, and that matches Ayad's ritual frame: departure and return, repeated by generation after generation,'", "new": "says a mawsim is 'a recurring season' and that, 'Read through this word, migration is a cycle more than a single catastrophe, which matches Ayad's ritual frame of departure and return',"},
+  {"old": "Schmitz notes most Anglophone readers meet the novel in translation, but does not object", "new": "The reading notes that most English-speaking readers meet the novel in translation, but Schmitz does not object"},
+  {"old": "'For Davidson the oppression Hosna suffers is not an import from England but was already present in Sudanese patriarchy before the British came.'", "new": "'For Davidson the oppression Hosna suffers was already present in Sudanese patriarchy before the British came, and was no import from England.'"},
+  {"old": "is allowed to go through; it is also a reconstruction", "new": "is allowed to go through. It is also a reconstruction"}
+ ]}

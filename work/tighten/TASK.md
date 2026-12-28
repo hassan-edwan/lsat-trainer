@@ -64,3 +64,5 @@ Obvious typos inside kept sentences (a stray letter, a doubled comma) may be fix
 ## Notes about how the reading was researched
 
 Some texts contain notes about the research process that a reader should never see: "the saved sources", "sources saved for this reading", "not saved", "on disk", "may be paraphrased but not quoted", "may not be quoted", "could not consult", "not among the sources", and "the anchor" or "anchor" used to mean the reading's main source (say the source's name instead). Remove each one. Cut the sentence if it is only such a note. Otherwise make a minimal edit: drop the clause, or say the same thing plainly ("the sources used here", "No English translation is quoted here"). Keep any real content, such as who said what or which edition is quoted.
+
+Never change a figure that someone is reported as claiming ("Bukharans put the figure at 365"), and never change a figure inside a quotation. The larger-figure rule is only for two sources estimating the same thing.

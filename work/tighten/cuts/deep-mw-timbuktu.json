@@ -1,0 +1,7 @@
+{"cut": ["2.4","4.7","4.8","6.4","6.6","7.3","9.4","10.4","10.5","10.6","11.4","14.8","14.9","18.5","19.5","20.2","20.4","21.5","28.4","28.5","30.5","30.7","33.4","36.3","38.5","39.3","39.7","40.8","47.3","47.4","49.7","52.3","57.4","61.3","64.4","68.1"],
+ "edits": [{"old": "by the account Dubois collected", "new": "by the account the French journalist Félix Dubois collected in the 1890s"},
+           {"old": "He also wrote that its civilisation", "new": "Al-Sa'di wrote that its civilisation"},
+           {"old": "adds a caution that runs against the legend from another side.", "new": "adds a caution that runs against the legend."},
+           {"old": "Both Barth and Dubois tell the story", "new": "Both the German traveller Heinrich Barth and Dubois tell the story"},
+           {"old": "Wikipedia's article on them, a background source here, reports", "new": "Wikipedia's article on them reports"}],
+ "qedits": []}

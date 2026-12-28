@@ -1,0 +1,11 @@
+{"cut": ["4.6","6.4","12.4","12.5","12.6","12.7","15.3","17.4","17.6","18.3","19.5","19.6","21.4","21.5","28.1","31.3","32.2","32.4","36.5","36.8","39.2","40.4","40.7","45.2","45.3","45.4","45.5","46.1","46.2","46.3","46.4","48.3","48.5","48.6","57.2","57.3","57.6","60.2","62.2","62.3"],
+ "edits": [
+  {"old": "Edinburgh doctoral thesis, the anchor of this reading, sets out", "new": "Edinburgh doctoral thesis sets out"},
+  {"old": "Somekh, in a passage Wazzan quotes", "new": "Sasson Somekh, in a passage Wazzan quotes"},
+  {"old": "The 1966 version also cut the end", "new": "The 1966 version cut the end"}
+ ],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The second paragraph and 'What it adds up to'."},
+  {"old": "the section on the film says the film offers a different answer to it, and 'What it adds up to' goes 'back to the first sentence' and says the question 'has several answers' (Wazzan's, Dadoua's, Deeb's, the translators').", "new": "the section on the film says the film gives both sides of the argument something to point to, and 'What it adds up to' says the sources answer it 'in several ways' (Wazzan's, Dadoua's, Deeb's, the translators')."},
+  {"old": "Identify how the anchor builds and limits its claim.", "new": "Identify how Wazzan's thesis builds and limits its claim."}
+ ]}

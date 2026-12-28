@@ -1,0 +1,8 @@
+{"cut": ["2.2","2.3","2.4","6.4","6.5","6.6","7.1","8.4","9.2","20.2","20.3","21.5","26.5","26.6","27.7","28.5","30.2","30.3","34.3","37.5","58","63.10","64.6","65.4"],
+ "edits": [
+  {"old": "in Romero's account", "new": "in Felipe Romero's account"},
+  {"old": "Joseph Simmons and their colleagues, it names p-hacking", "new": "Joseph Simmons and their colleagues, Pooley's thesis names p-hacking"}
+ ],
+ "qedits": [
+  {"old": "'Preregistration had fixed the main test; it had not closed the garden.'", "new": "'Preregistration had fixed the main test, but it had left the rest of the garden open.'"}
+ ]}

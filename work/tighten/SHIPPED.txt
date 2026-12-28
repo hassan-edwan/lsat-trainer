@@ -306,3 +306,14 @@ deep-mind-motivated
 deep-mw-caliphate
 deep-mw-centralasia
 deep-mw-china
+deep-mind-replication
+deep-mod-press
+deep-mw-indonesia
+deep-mw-ottoman
+deep-mw-sokoto
+deep-mw-swahili
+deep-mw-timbuktu
+deep-mw-turkey
+deep-novel-children
+deep-novel-midaq
+deep-novel-salih

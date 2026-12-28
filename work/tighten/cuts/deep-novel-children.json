@@ -1,0 +1,11 @@
+{"cut": ["6.5","6.6","6.7","6.8","11.5","15.6","16.3","16.4","16.5","16.6","18.4","23.4","26.2","26.3","28.4","33.3","33.6","35.5","36.1","37.5","41.6","43.6","43.7","46.5","48.6","48.8","50.4","56.5","62.4","62.5","64.1","67.3","67.4","67.5"],
+ "edits": [{"old": "No saved source settles whether", "new": "No source settles whether"},
+           {"old": "Lane, who, as a note in the same article reminds the reader, had also written a work on the modern Egyptians, defines it", "new": "Lane defines it"}],
+ "qedits": [{"old": "says no saved source settles copying or coincidence and turns the mirror into an image of translation.", "new": "says no source settles copying or coincidence."},
+            {"old": "says no saved source settles copying or coincidence.\"", "new": "says no source settles copying or coincidence.\""},
+            {"old": "A planted image that the conclusion recalls with a changed meaning.", "new": "A planted image that the conclusion recalls."},
+            {"old": "'does not decide what Mahfouz meant'", "new": "'cannot settle what Mahfouz meant'"},
+            {"old": "Infer what the anchor thesis would endorse.", "new": "Infer what Khalifa's thesis would endorse."},
+            {"old": "says Stewart's text 'was not retranslated because it had aged' but 'because Stewart would not sell it", "new": "says Stewart's 1981 text 'had not aged' and that it 'was retranslated because Stewart would not sell it"},
+            {"old": "The paragraph beginning 'Ghanim is not a simple admirer'.", "new": "The paragraph beginning 'Ghanim's admiration has limits.'"},
+            {"old": "'in step with events'", "new": "'in step with those events'"}]}

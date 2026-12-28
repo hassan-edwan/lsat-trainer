@@ -1,0 +1,42 @@
+{
+ "cut": [
+  "2.5",
+  "2.6",
+  "2.7",
+  "2.8",
+  "2.9",
+  "4.6",
+  "17.5",
+  "17.6",
+  "19.4",
+  "26.3",
+  "34.6",
+  "34.7",
+  "35.6",
+  "39.6",
+  "39.8",
+  "40.7",
+  "40.8",
+  "45.5",
+  "51.6",
+  "53.5",
+  "53.6",
+  "53.7"
+ ],
+ "edits": [
+  {
+   "old": "scholars of al-Azhar were commissioning",
+   "new": "scholars of al-Azhar, the thousand-year-old mosque-college of Cairo, were commissioning"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The reading does not discuss where Islamists mainly recruit, beyond Mohamed's remark on professional profiles.",
+   "new": "The reading does not discuss where Islamists mainly recruit."
+  },
+  {
+   "old": "from Nasser's socialism to the 1979 peace.",
+   "new": "from Nasser's socialism to Sadat's peace with Israel."
+  }
+ ]
+}
