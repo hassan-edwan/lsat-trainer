@@ -1,0 +1,13 @@
+{"cut": ["2.3","3.2","9.3","15","19.5","22.5","26.5","31.7","31.8","32.9","35","42.4","43.4","51.6","55.5","57.2","57.3","57.4","58.3","59.2","64.2","64.3","64.4","64.5","64.6","64.7"],
+ "edits": [
+  {"old": "They and their critics still disagree", "new": "Heidegger's readers and their critics still disagree"},
+  {"old": "Vogel, quoted by Yavuz, calls it uncanny", "new": "The scholar Lawrence Vogel, quoted by Yavuz, calls it uncanny"}
+ ],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph promises the thought and the readers; 'What it adds up to' summarises the question of being, Dasein, death, authenticity, technology and the Nazism, then lists", "new": "The opening paragraphs introduce Heidegger's readers and the dispute over him; the body sets out the question of being, Dasein, death, authenticity, technology and the Nazism; 'What it adds up to' lists"},
+  {"old": "The paragraph before the first heading that begins 'This reading follows', and 'What it adds up to'.", "new": "The opening paragraphs, and 'What it adds up to'."},
+  {"old": "The reading says death is not a fulfilment; the graduation example appears nowhere.", "new": "The reading compares death to an outstanding debt rather than a completion; the graduation example appears nowhere."},
+  {"old": "'Corbin's French ... pointed towards the human; Badawi's Arabic reached back to a medieval vocabulary of existence.'", "new": "'Corbin's French, taken up by Sartre, pointed towards the human, while Badawi's Arabic reached back to a medieval vocabulary of existence.'"},
+  {"old": "the paragraphs beginning 'His most consequential decision was a word'", "new": "the paragraphs beginning 'Badawi's most consequential decision'"},
+  {"old": "The reading says Heidegger never apologised; the Spiegel remark is not part of Sartre's 1944 reply.", "new": "The reading reports no apology from Heidegger, and the Spiegel remark is not part of Sartre's 1944 reply."}
+ ]}

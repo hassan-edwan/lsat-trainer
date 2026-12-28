@@ -1,0 +1,11 @@
+{"cut": ["3","5.2","5.3","5.4","5.5","7.3","16.3","22.4","28.1","37.3","43.4","44.8","44.9","44.10","44.11","49.6","51.5","58.6","62.3","62.5","66.3","68.1","68.2","71.1"],
+ "edits": [
+  {"old": ", and the magazines saved in Arabic Wikisource bear this out.", "new": "."}
+ ],
+ "qedits": [
+  {"old": "The opening says the reading first sets out what Nietzsche said and then follows his Muslim readers;", "new": "The opening frames the fight over whether Nietzsche's godlessness was something a believer could complete or a clean break;"},
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The opening paragraphs and 'What it adds up to'."},
+  {"old": "Faris wrote to the professor to check his interpretation of the desert song, not because he was asked to translate.", "new": "The professor appears only as the source of a reading of the desert song that Faris reported; nothing says he asked Faris to translate."},
+  {"old": "Iqbal himself notes this, and it is irrelevant to the objection.", "new": "The reading says nothing of this, and it is irrelevant to the objection."},
+  {"old": "Only Lawati's footnote gives the edition, and no disagreement is mentioned.", "new": "The reading says nothing about where Faris's translation was published, and no disagreement is mentioned."}
+ ]}

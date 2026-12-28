@@ -340,3 +340,16 @@ deep-pe-oil
 deep-pe-riba
 deep-pe-zakat
 deep-ph-augustine
+deep-ph-arendt
+deep-ph-arkoun
+deep-ph-descartes
+deep-ph-foucault
+deep-ph-hanafi
+deep-ph-hegel
+deep-ph-heidegger
+deep-ph-iqbal-europe
+deep-ph-kant
+deep-ph-laroui
+deep-ph-nietzsche
+deep-ph-spinoza
+deep-ph-weber
