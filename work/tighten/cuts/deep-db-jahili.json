@@ -1,0 +1,11 @@
+{"cut": ["2","4.3","4.4","5.3","11.1","11.2","14","17.1","17.4","23.8","24.3","25.5","28.2","29.4","36.9","38.4","39.3","39.4","44.2","44.4","46","48.5","49.6","51.1","52.4","54.7","55.5","58.5","58.6","60.2","62.4"],
+ "edits": [{"old": "Abed's thesis treats the article", "new": "A doctoral thesis submitted at the University of Leeds in 2016 by Majid AbdulHameed Abed treats the article"}],
+ "qedits": [
+  {"old": "The 'what this covers' paragraph and 'What it adds up to'.", "new": "The opening paragraph and 'What it adds up to'."},
+  {"old": "The hook says the borrowed sentence 'will matter again at the end'; the final section", "new": "The final section returns to the borrowed sentence,"},
+  {"old": "The reading dates Taha Husayn's book to 1926 and the refutation to 1926 or 1927.", "new": "The reading says the refutation came within a year or so of Taha Husayn's book of 1926, which it answers."},
+  {"old": "The Minister of Education accepted the destruction of the book;", "new": "The Minister of Education said the university had already bought up the copies;"},
+  {"old": "The government had already suppressed the book and agreed to its destruction;", "new": "The government had already suppressed the book;"},
+  {"old": "Abed says Margoliouth's article lacked the statistics that Lyall had used.", "new": "The reading mentions no such study."},
+  {"old": "This supports Abed, who cites such imitations as evidence of an existing pre-Islamic poetry.", "new": "Early imitations would if anything support Abed's view that an earlier poetry existed."}
+ ]}
