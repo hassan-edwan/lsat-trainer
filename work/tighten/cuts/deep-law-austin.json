@@ -1,0 +1,54 @@
+{
+ "cut": [
+  "3",
+  "5.5",
+  "5.6",
+  "6.2",
+  "6.3",
+  "6.4",
+  "10.3",
+  "11.7",
+  "12.7",
+  "19.5",
+  "19.8",
+  "19.9",
+  "21.2",
+  "24.3",
+  "32.5",
+  "32.6",
+  "33.3",
+  "37",
+  "38.7",
+  "39.1",
+  "46.1",
+  "50.4",
+  "52.7",
+  "54",
+  "58.7",
+  "60.2",
+  "60.3",
+  "60.4",
+  "60.5",
+  "60.6"
+ ],
+ "edits": [
+  {
+   "old": "and Khir's thesis prints it:",
+   "new": "and Bustami Muhammad Sa'id Muhammad Khir's 1990 Edinburgh doctoral thesis, The Islamic Concept of Sovereignty, prints it:"
+  },
+  {
+   "old": "The 2022 Algerian article takes the other side",
+   "new": "A 2022 Algerian article takes the other side"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The paragraphs beginning 'Then comes the passage' and 'Al-Ghazali's reply is more concessive'.",
+   "new": "The paragraphs beginning 'The next passage brings' and 'Al-Ghazali's reply concedes more'."
+  },
+  {
+   "old": "The paragraph beginning 'First definition: the obligatory is what one is punished for omitting'.",
+   "new": "The paragraph beginning 'The first definition holds that the obligatory is what one is punished for omitting'."
+  }
+ ]
+}

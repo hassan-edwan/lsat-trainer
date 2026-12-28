@@ -1,0 +1,38 @@
+{
+ "cut": [
+  "2.5",
+  "4.1",
+  "5.3",
+  "9.1",
+  "9.4",
+  "17.5",
+  "18.2",
+  "21.6",
+  "22.6",
+  "23.4",
+  "24.4",
+  "30.5",
+  "31.7",
+  "35.2",
+  "37.4",
+  "43.2",
+  "45.4",
+  "47.4",
+  "52.8",
+  "68.5",
+  "70.2",
+  "70.4",
+  "7.3",
+  "31.6",
+  "49.2",
+  "64.6",
+  "68.3"
+ ],
+ "edits": [
+  {
+   "old": "Watumull's rejoinder, published in the open-access journal",
+   "new": "The linguist Jeffrey Watumull's rejoinder, published in the open-access journal"
+  }
+ ],
+ "qedits": []
+}

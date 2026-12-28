@@ -1,0 +1,9 @@
+{"cut": ["2.5","4.5","4.6","6.6","7","8.6","11.2","13.6","18.7","19.5","19.6","20.6","21.4","21.5","26.4","28.2","30","35.4","35.5","37.6","37.7","39.6","47.6","50.4","55.4","55.5","55.6","58.6"],
+ "edits": [
+  {"old": "He held that reasoning about matters of fact", "new": "Hume held that reasoning about matters of fact"},
+  {"old": "Fricker's own work on reliability", "new": "Elizabeth Fricker's work on reliability"}
+ ],
+ "qedits": [
+  {"old": "Number and character of witnesses come from Hume's list and from Reid's later remark about corroboration, not from this distinction.", "new": "Reid's distinction concerns pledging, not the number of witnesses or the character of the one judging."},
+  {"old": "The reading leaves the historicity of the chains to another reading and takes no side.", "new": "The reading takes no position on whether the chains are reliable records."}
+ ]}

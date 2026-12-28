@@ -1,0 +1,58 @@
+{
+ "cut": [
+  "4.1",
+  "2.3",
+  "2.4",
+  "2.8",
+  "2.9",
+  "2.10",
+  "2.11",
+  "2.12",
+  "4.2",
+  "4.3",
+  "7.3",
+  "11.7",
+  "12.3",
+  "14.3",
+  "15.5",
+  "15.6",
+  "15.7",
+  "16.3",
+  "16.4",
+  "17.6",
+  "18.1",
+  "23.7",
+  "23.8",
+  "23.9",
+  "26",
+  "28.5",
+  "29.5",
+  "31.7",
+  "33.6",
+  "35.4",
+  "36.4",
+  "36.5",
+  "40.5",
+  "41.4",
+  "55.6",
+  "58.3",
+  "65",
+  "66"
+ ],
+ "edits": [
+  {
+   "old": "The lectures he gave at Oxford",
+   "new": "The lectures Austin gave at Oxford"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The 'what this covers' paragraph, 'Did they get there first?' and 'What it adds up to'.",
+   "new": "The second paragraph, 'Did they get there first?' and 'What it adds up to'."
+  },
+  {
+   "old": "The reading says the opponents used the future-tense case against the report view.",
+   "new": "The reading mentions no future-tense report; the opponents' third argument used a conditional formula against the report view."
+  }
+ ]
+}
