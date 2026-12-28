@@ -1,0 +1,59 @@
+{
+ "cut": [
+  "12.1",
+  "19.5",
+  "21.6",
+  "21.7",
+  "29.4",
+  "32.8",
+  "39.3",
+  "42.9",
+  "46.3",
+  "46.5",
+  "47.6",
+  "49.3",
+  "52.6",
+  "59.5",
+  "4.5",
+  "27.5",
+  "31.4",
+  "35.11",
+  "53.5"
+ ],
+ "edits": [
+  {
+   "old": "and Blochmann records that the old idea",
+   "new": "and Heinrich Blochmann records that the old idea"
+  },
+  {
+   "old": "and Heinrich Blochmann printed his translation",
+   "new": "and Blochmann printed his translation"
+  },
+  {
+   "old": "For forty years, Blochmann adds,",
+   "new": "For forty years, Blochmann records,"
+  },
+  {
+   "old": "the sources consulted here say little",
+   "new": "the sources used here say little"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "The opening paragraph's list of questions and the last two sections.",
+   "new": "The list of questions at the end of the opening and the last two sections."
+  },
+  {
+   "old": "The last section uses this against",
+   "new": "'The last arrow in the quiver' uses this against"
+  },
+  {
+   "old": "Abu'l-Fazl's death comes from Blochmann and is not touched by Sood.",
+   "new": "Abu'l-Fazl's death is a separate event that Sood's finding does not touch."
+  },
+  {
+   "old": "The third paragraph of 'The last arrow in the quiver'.",
+   "new": "The paragraph beginning 'In this version Akbar is the danger' in 'The last arrow in the quiver'."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "cut": [
+  "4.3",
+  "4.4",
+  "5.4",
+  "6.7",
+  "6.8",
+  "7.4",
+  "11.4",
+  "14.3",
+  "16.5",
+  "19.6",
+  "19.7",
+  "24.9",
+  "25.7",
+  "26.8",
+  "32.6",
+  "38.5",
+  "40.5",
+  "41.7",
+  "42.4",
+  "46.8",
+  "48.1",
+  "52.5",
+  "52.6",
+  "52.7",
+  "52.9",
+  "53.2",
+  "53.9",
+  "53.10",
+  "61.2",
+  "61.4"
+ ],
+ "edits": [
+  {
+   "old": "The father later fell under",
+   "new": "His father, Ahmad Hasan, later fell under"
+  },
+  {
+   "old": "Maidul Islam, writing of the Jamaat's ideal state",
+   "new": "The scholar Maidul Islam, writing of the Jamaat's ideal state"
+  }
+ ],
+ "qedits": [
+  {
+   "old": "the line 'turns the whole debate between Congress and League, about majorities, safeguards and seats, into a question about the kitchen rather than the cook. What mattered was not who ruled but by what law.'",
+   "new": "the line 'moves the whole debate between Congress and League, about majorities, safeguards and seats, from the cook to the kitchen. What counted for Maududi was the law by which a state was run, and the religion of its rulers made no difference.'"
+  },
+  {
+   "old": "The reading notes that in India the Jamaat even held that Hindus could run an Islamic state if they accepted its principles; the image is about principles, not the rulers' religion.",
+   "new": "The reading says it made no difference to Maududi whether a Hindu or a Muslim ran a state not built on the sharia; the image is about the law, not the rulers' religion."
+  },
+  {
+   "old": "'It differed from Hegel's in one crucial respect. There was no synthesis; Islam was to emerge from the struggle victorious and uncontaminated.'",
+   "new": "'It differed from Hegel's in one decisive respect, since there was no synthesis, and Islam was to emerge from the struggle victorious and uncontaminated.'"
+  },
+  {
+   "old": "This is the 'one crucial respect' the reading names.",
+   "new": "This is the 'one decisive respect' the reading names."
+  },
+  {
+   "old": "The economic clash is Marx's view as Maududi summarised it, and the reading does not set Maududi against Hegel in this way.",
+   "new": "The reading says Maududi credited Hegel and Marx alike with seeing history as a battle of opposites; it does not set Maududi against Hegel in this way."
+  },
+  {
+   "old": "That is the Hegelian view of prophets that Maududi faulted, as Ahmad reports it; the reading does not attribute it to Maududi.",
+   "new": "The reading attributes no such view to Maududi; it says that under Muhammad Islam appeared in its pure form."
+  },
+  {
+   "old": "disagree over whether the believers' share makes it a democracy.'",
+   "new": "disagree over whether the believers' share in it makes it a democracy.'"
+  },
+  {
+   "old": "'The criterion now was not belief in the kalima but support for the restoration of democracy'",
+   "new": "'The criterion had shifted from belief in the kalima to support for the restoration of democracy'"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "cut": [
+  "3.4",
+  "5.4",
+  "7.5",
+  "7.7",
+  "8.5",
+  "11.4",
+  "11.5",
+  "11.6",
+  "11.7",
+  "18.7",
+  "18.8",
+  "22.6",
+  "36.7",
+  "36.8",
+  "38.6",
+  "39.5",
+  "46.4",
+  "48.3",
+  "52.6",
+  "56.4",
+  "60.3",
+  "62.2",
+  "35.1",
+  "35.4",
+  "55.6",
+  "31.6"
+ ],
+ "edits": [
+  {
+   "old": "Yet every chapter works by the same method.",
+   "new": "Every chapter works by the same method."
+  }
+ ],
+ "qedits": [
+  {
+   "old": "Gandhi argues he was asking for fairness to both sides, 'not throwing off the law'.",
+   "new": "Gandhi reads him as keeping the law and asking for fairness to both sides."
+  },
+  {
+   "old": "The reading uses this to show that takfir was a familiar weapon of rivals, which supports reading Aurangzeb's rhetoric as conventional.",
+   "new": "The reading mentions only an Iranian court poet hailing the Mughal retreat from Qandahar as a holy war won, and does not use it in Gandhi's argument about the war of succession."
+  },
+  {
+   "old": "Aurangzeb's language of harmony to Mewar, the routine use of takfir, and",
+   "new": "Aurangzeb's language of harmony to Mewar, and"
+  }
+ ]
+}

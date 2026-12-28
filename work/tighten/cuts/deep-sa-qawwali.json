@@ -1,0 +1,21 @@
+{"cut": ["3.4","5.5","9.2","13.7","14.9","16.6","16.8","24.4","28.8","29.5","32.2","32.3","32.4","32.5","37","40.2","49.1","49.2","49.5","57.4","62.8","74.3","77","78.1","79.1"],
+ "edits": [
+  {"old": ", a code that readers of the wine poetry of the Arab Sufis will recognise.", "new": "."},
+  {"old": "And Rang moves people.", "new": "Rang moves people."}
+ ],
+ "qedits": [
+  {"old": "The last paragraph of the opening and the second paragraph of 'What it adds up to'.", "new": "The last paragraph of the opening and the first paragraph of 'What it adds up to'."},
+  {"old": "the defenders answered 'not by declaring music free for everyone, but by fencing it in':", "new": "the defenders answered the doubters 'by fencing it in':"},
+  {"old": "ends with the summary that music 'is neither good nor bad in itself'.", "new": "ends with the summary that music 'has no fixed worth of its own'."},
+  {"old": "The reading says the opposite: music is neither good nor bad in itself.", "new": "The reading says the opposite: music has no fixed worth of its own."},
+  {"old": "The second and third paragraphs after the first verse in 'The fair one sleeps: songs of separation'.", "new": "The two paragraphs after the first verses in 'The fair one sleeps: songs of separation'."},
+  {"old": "CORRECT. This is the 'hinge of the chapter' and Graves's sentence about seven centuries of devotees.", "new": "CORRECT. This is Graves's sentence about seven centuries of devotees."},
+  {"old": "the song of colour carries inside it the night of union.", "new": "the song of colour carries the night of union inside it."},
+  {"old": "Graves 'organises this into a scale of what the thesis calls co-presence'", "new": "Graves 'orders these experiences on a scale of what the thesis calls co-presence'"},
+  {"old": "a recording 'allows none: it cannot repeat the moving line for the listener who needs it.'", "new": "a recording 'allows none, since it cannot repeat the moving line for the listener who needs it.'"},
+  {"old": "Religion is discussed elsewhere (Basant, DEQS sample), not in this distinction.", "new": "Religion is discussed elsewhere (Basant, the limits on Hindu disciples), not in this distinction."},
+  {"old": "'music and lyrics facilitate trance; the prime cause, for listeners, is their connection with God', and adds: 'That is al-Hujwiri's definition of a state, the gift that cannot be summoned, restated in the language of the social sciences'", "new": "'music and lyrics facilitate trance, and for listeners the prime cause is their connection with God', and adds: 'The conclusion restates al-Hujwiri's definition of a state, the gift that cannot be summoned, in the language of the social sciences'"},
+  {"old": "The reading plants al-Hujwiri's definition early ('We will meet this idea again') and returns to it", "new": "The reading gives al-Hujwiri's definition early and returns to it"},
+  {"old": "Graves's interviews only 'partly bear Qureshi out', and", "new": "Graves's interviews bear out Qureshi's account 'only in part', and"},
+  {"old": "in which hāl is received, not done'", "new": "in which hāl is received rather than done'"}
+ ]}
