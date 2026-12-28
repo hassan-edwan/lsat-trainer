@@ -1,0 +1,7 @@
+{"cut": ["4.1","4.2","4.3","4.4","10.6","11.6","11.8","12.1","12.6","18.3","19","24.8","31.7","36.4","37.5","39.3","39.4","41.6","47","51.3","52.7","54.5","58.3","61.7","61.8","61.9","63.3","68.4","75.1"],
+ "edits": [{"old": "Its anchor is a 2022 doctoral thesis", "new": "This reading's anchor is a 2022 doctoral thesis"}],
+ "qedits": [{"old": "'Notice what kind of argument this is'", "new": "'Arjuna does not say that war is always wrong'"},
+  {"old": "'to cut the knot between action and desire. What binds is not the deed but the craving for its fruit,'", "new": "'to cut the knot between action and desire, since on his account it is the craving for the fruit that binds, and the deed alone does not,'"},
+  {"old": "'Notice what this argument assumes'", "new": "'This argument assumes'"},
+  {"old": "'needs only the doctrine of 2.47 and the setting of chapter 1. Gandhi needed the same doctrine to reach the opposite conclusion. The difference lies entirely in the premise each adds.'", "new": "'needs only the doctrine of 2.47 and the setting of chapter 1', and that 'Gandhi needed the same doctrine to reach the opposite conclusion, and the difference lies entirely in the premise each adds.'"},
+  {"old": "'it would excuse every killing, not just Arjuna's, which is exactly why Ambedkar thought it proved too much.'", "new": "'it would excuse every killing, Arjuna's among them, which is exactly why Ambedkar thought it proved too much.'"}]}

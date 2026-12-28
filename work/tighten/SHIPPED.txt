@@ -125,3 +125,15 @@ deep-country-libya
 deep-country-morocco
 deep-country-saudi
 deep-country-syria
+deep-country-sudan
+deep-country-tunisia
+deep-country-uae
+deep-country-yemen
+deep-cv-antigone
+deep-cv-aristotle
+deep-cv-atman
+deep-cv-china
+deep-cv-daodejing
+deep-cv-epicurus
+deep-cv-gita
+deep-cv-india
